@@ -189,6 +189,7 @@ function studio(w) {
       if (confirm("确定删除本机录音？"))
         try {
           await clipStore("delete", w.word);
+          localKeys.delete(w.word);
           localStorage.removeItem(legacy);
           existing(null);
           msg.textContent = "已删除";
@@ -241,6 +242,7 @@ function studio(w) {
       const pending = candidate;
       try {
         await clipStore("put", w.word, pending);
+        localKeys.add(w.word);
         if (closed) return;
         existing(pending);
         if (candidate === pending) show(preview, null);
@@ -302,31 +304,29 @@ async function listening() {
   const target = $("#listen");
   try {
     const keys = await clipStore("getAllKeys");
-    const pool = words.filter((w) => keys.includes(w.word));
-    if (!pool.length) {
-      target.innerHTML =
-        '打开词条录制或导入一个读音，保存后即可听辨。<div class="verse">' +
-        link("食饭") +
-        link("水") +
-        "</div>";
-      return;
-    }
+    const local = words.filter((w) => keys.includes(w.word));
+    const pool = local.length ? local : words;
     const choices =
       pool.length > 1 ? pool.filter((x) => x !== lastHeard) : pool;
     const pick = choices[Math.floor(Math.random() * choices.length)];
     lastHeard = pick;
-    const blob = await clipStore("get", pick.word);
+    const blob = local.length ? await clipStore("get", pick.word) : null;
     if (!target.isConnected) return;
     const player = document.createElement("audio");
     player.controls = true;
-    player.src = URL.createObjectURL(blob);
-    target.innerHTML =
-      "<small>本机录音 · 已收集 " + pool.length + " 个词</small><br>";
+    player.src = blob
+      ? URL.createObjectURL(blob)
+      : "data:audio/mpeg;base64," + sounds[pick.py.split(" / ")[0]];
+    target.innerHTML = local.length
+      ? "<small>本机录音 · 已收集 " + pool.length + " 个词</small><br>"
+      : "<small>神经合成试读 · 待校音</small><br>";
     target.append(player);
     const grid = document.createElement("div");
     grid.className = "choices";
     target.append(grid);
-    const others = words.filter((w) => w !== pick);
+    const others = words.filter(
+      (w) => !w.py.split(" / ").includes(pick.py.split(" / ")[0]),
+    );
     const options = [pick];
     while (options.length < 4)
       options.splice(

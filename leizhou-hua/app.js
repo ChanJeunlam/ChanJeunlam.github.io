@@ -21,6 +21,10 @@ function btn(label, fn, active = false) {
     "</button>"
   );
 }
+if (window.indexedDB)
+  clipStore("getAllKeys")
+    .then((keys) => keys.forEach((k) => localKeys.add(k)))
+    .catch(() => {});
 function render(n) {
   stopAudio();
   page = n;
@@ -41,6 +45,7 @@ function render(n) {
     const search = $("input");
     search.value = query;
     search.oninput = () => {
+      silence();
       query = search.value;
       group = "全部";
       list();
@@ -54,6 +59,11 @@ function list() {
     $("#filters").innerHTML = ["全部", ...new Set(words.map((w) => w.group))]
       .map((g) => btn(g, "group='" + g + "';list()", g === group))
       .join("");
+  const full = !page && fullText(query);
+  if (full) {
+    $("#list").innerHTML = full;
+    return;
+  }
   const found = words.filter((w) =>
     page
       ? saved.includes(w.word)
@@ -62,6 +72,8 @@ function list() {
           norm(s).includes(norm(query)),
         ),
   );
+  if (query && !page)
+    found.sort((a, b) => Number(b.word === query) - Number(a.word === query));
   $("#list").innerHTML =
     '<div class="row"><h2>' +
     (page ? "我的收藏" : query ? "搜索结果" : "基础字词") +
@@ -118,13 +130,16 @@ function detail(i) {
           "',this,0.75)\">慢读</button></div>",
       )
       .join("") +
-    '<small id="soundStatus" role="status">音标合成试读 · 待母语者校音</small><div><button id="save">' +
+    '<small id="soundStatus" role="status">神经合成试读 · 待母语者校音</small><div><button id="save">' +
     (saved.includes(w.word) ? "取消收藏" : "加入收藏") +
-    '</button></div><hr><p>我的录音 · 仅存本机</p><div id="player"></div><label>导入音频 <input type="file" accept="audio/*"></label><p id="msg"></p><small>请仅导入获许可的录音，单条限 8 MB。清理应用数据会移除录音。</small><hr><a target="_blank" rel="noopener" href="https://en.wiktionary.org/w/index.php?oldid=' +
-    w.rev +
-    '">Wiktionary「' +
-    w.orig +
-    "」贡献者 ↗</a><br><small>读音资料改编 · CC BY-SA 4.0</small>";
+    '</button></div><hr><p>我的录音 · 仅存本机</p><div id="player"></div><label>导入音频 <input type="file" accept="audio/*"></label><p id="msg"></p><small>请仅导入获许可的录音，单条限 8 MB。清理应用数据会移除录音。</small><hr>' +
+    (w.rev
+      ? '<a target="_blank" rel="noopener" href="https://en.wiktionary.org/w/index.php?oldid=' +
+        w.rev +
+        '">Wiktionary「' +
+        w.orig +
+        "」贡献者 ↗</a><br><small>读音资料改编 · CC BY-SA 4.0</small>"
+      : "<small>参考 MCPDict 雷州字表 · Kiattan 转写。选读仅供参考，多字词按单字组合，须复核语境与变调。</small>");
   $("#save").onclick = () => {
     const next = saved.includes(w.word)
       ? saved.filter((x) => x !== w.word)
@@ -154,50 +169,46 @@ function link(w) {
 function sentence(i) {
   silence();
   speaker = i;
-  const options = ["我", "汝", "伊"];
+  const base = i - (i % 3);
+  const [text, zh, py] = drills[i];
   body.innerHTML =
-    "<h2>饭桌上的一句话</h2><section><p>换一个说话对象，看看句子怎么变。</p><br>" +
-    options.map((x, j) => btn(x, "sentence(" + j + ")", i === j)).join("") +
-    '<div class="verse">' +
-    link(options[i]) +
-    link("食饭") +
-    "。</div><p>普通话　" +
-    ["我", "你", "他 / 她"][i] +
-    "吃饭。</p>" +
+    "<h2>日常组句</h2><section><p>换一个人称，再选下面的动作。</p>" +
+    ["我", "汝", "伊"]
+      .map((x, j) => btn(x, "sentence(" + (base + j) + ")", i % 3 === j))
+      .join("") +
+    '<div><button class="verse" onclick="speak(phrases[speaker],this)">' +
+    rubyLine(text, py) +
+    "。</button></div><p>普通话　" +
+    zh +
+    "。</p>" +
     readPhrase(i) +
-    "<hr><p>人称代词 ＋ 动宾短语</p><p>「食饭」整词记作 jia6 bui1。点上方词语查看单独读音。</p><br><small>教学拟句，待母语者审校。暂不推算连读变调。</small></section>";
+    '<small>教学拟句，语法和连读待母语者审校。</small></section><h3>换个说法 · 20 组</h3><div class="verbs">' +
+    drills
+      .map(([t], k) =>
+        k % 3
+          ? ""
+          : btn(t.slice(1), "sentence(" + (k + (i % 3)) + ")", k === base),
+      )
+      .join("") +
+    "</div>";
 }
 function poems() {
   body.innerHTML =
-    "<h2>诗里查字</h2><p>点红色字听词典首个读音。诗中实际诵读待核。</p>" +
-    [
-      [
-        "静夜思",
-        "李白",
-        "床前明月光，疑是地上霜。举头望明月，低头思故乡。",
-        "月",
-      ],
-      [
-        "春晓",
-        "孟浩然",
-        "春眠不觉晓，处处闻啼鸟。夜来风雨声，花落知多少。",
-        "风",
-      ],
-    ]
-      .map(
-        ([name, author, line, focus]) =>
-          "<section><strong>" +
-          name +
-          "</strong>　唐 · " +
-          author +
-          '<div class="verse">' +
-          [...line]
-            .map((c) => link(c) + ("，。".includes(c) ? "<br>" : ""))
-            .join("") +
-          "</div><small>文白对读　·　试着比较「" +
-          focus +
-          "」的两个读音。</small></section>",
-      )
-      .join("");
+    "<h2>整诗朗读 · " +
+    anthology.length +
+    ' 首</h2><p>点击诗文播放或暂停。上方小字为候选读音，数字为调号，文白读法待核。</p><input type="search" placeholder="搜诗名、诗人或诗句" aria-label="搜诗词"><div class="anthology"></div>';
+  const search = $("main input");
+  search.oninput = () => {
+    silence();
+    $(".anthology").innerHTML =
+      anthology
+        .map(([name, author, lines], i) =>
+          (name + author + lines.join("")).includes(search.value.trim())
+            ? poemCard(i)
+            : "",
+        )
+        .join("") || "没有匹配的诗词";
+  };
+  search.oninput();
 }
 render(0);

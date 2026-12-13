@@ -37,7 +37,9 @@ function study() {
     $("#quiz").textContent = "今天的练习已完成。";
     return;
   }
-  const pool = words.filter((x) => x !== pick);
+  const pool = words.filter(
+    (x) => !x.py.split(" / ").some((p) => pick.py.split(" / ").includes(p)),
+  );
   const opts = [
     pick,
     ...Array.from(
@@ -69,6 +71,10 @@ function study() {
         " · " +
         pick.meaning +
         "</p>" +
+        btn(
+          "听读音",
+          "speak(words[" + words.indexOf(pick) + "].py.split(' / ')[0],this)",
+        ) +
         btn("查看读音", "detail(" + words.indexOf(pick) + ")") +
         btn("继续", "study()", true);
       try {
@@ -98,21 +104,16 @@ function assistant() {
   };
 }
 function answer(input) {
+  silence();
+  const full = fullText(input);
+  if (full) {
+    $("#answer").innerHTML = full;
+    return;
+  }
   const q = norm(input).replace(
     /雷州话|怎么说|怎么读|是什么|请问|拼音|的|文读|白读|读音|[?？。！]/g,
     "",
   );
-  const s = ["我", "你", "他", "她", "汝", "伊"].indexOf(q[0]);
-  if (s >= 0 && ["吃饭", "食饭"].includes(q.slice(1))) {
-    const i = [0, 1, 2, 2, 1, 2][s];
-    $("#answer").innerHTML =
-      "<h2>" +
-      ["我", "汝", "伊"][i] +
-      "食饭。</h2>教学拟句，待审校。" +
-      readPhrase(i) +
-      btn("练习组句", "render(1);sentence(" + i + ")", true);
-    return;
-  }
   let hits = words.filter((w) =>
     [
       w.word,
@@ -185,6 +186,7 @@ function community() {
  <section><h3>云端账户</h3>${session ? '<p id="email"></p><button id="backup">备份到云端</button><button id="restore">从云端恢复</button><button id="logout">退出</button><p>备份包含本机收藏和练习进度。退出后本机记录仍保留。</p>' : '<form id="login"><input type="email" required placeholder="邮箱"><input type="password" minlength="8" required placeholder="密码，至少 8 位"><button class="action">登录</button><button value="signup">注册</button></form>'}
  <p id="notice" role="status"></p></section><section><button id="feed" class="on">查看已审核投稿</button><div id="entries"></div></section>`;
   const notice = $("#notice");
+  mountCorpus();
   const run = async (fn) => {
     notice.textContent = "连接中…";
     try {

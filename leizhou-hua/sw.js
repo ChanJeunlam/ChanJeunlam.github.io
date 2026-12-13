@@ -1,9 +1,12 @@
-const version = "leiyu-0.4.0-r1";
+const version = "leiyu-0.6.0-r1";
 const assets = [
   "./",
   "./index.html",
   "./style.css",
   "./data.js",
+  "./library.js",
+  "./fflate.js",
+  "./corpus.js",
   "./config.js",
   "./features.js",
   "./studio.js",
