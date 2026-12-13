@@ -1,0 +1,121 @@
+#rangeInfo{color:#94deca;display:flex;gap:7px;font-size:13px;margin:0 0 10px;pointer-events:auto;text-shadow:0 1px 4px #000}
+#rangeInfo:hover{color:var(--gold)}
+#rangePanel{position:absolute;left:var(--pad);top:3%;width:min(32%,435px);height:94%;background:#091522ee;border:1px solid #26384a;border-radius:18px;padding:18px;display:flex;flex-direction:column}
+#rangePanel button,.footnotes button{pointer-events:auto}
+.rangeHead,.paging,#sampleControls{display:flex;justify-content:space-between;align-items:center;gap:6px}
+#rangeTitle{color:var(--gold);font-weight:500;font-size:17px}
+#panelBack,#periodMeta,#sampleControls,.paging{font-size:12px;color:#a8bbcb}
+#periodMeta{margin:5px 0 10px}
+#periodList{flex:1;min-height:0;overflow:auto;overscroll-behavior:contain;font-size:13px;padding-right:5px;color:#b4c5d4}
+#periodList>button{display:flex;justify-content:space-between;text-align:left;white-space:normal;width:100%;border-bottom:1px solid var(--line);padding:12px 0;gap:8px}
+#periodList b{font-weight:450;color:#f0f3f5}
+#periodList small{text-align:right;min-width:80px;font:11px/1.4 var(--mono)}
+#periodList button:hover b,.paging button,#mapSamples{color:var(--gold)}
+.paging{position:sticky;top:0;padding:7px 2px;background:#091522;z-index:1}
+#sampleControls{margin:6px 0;flex-wrap:wrap}
+.tabs{border-bottom:1px solid var(--line);margin-bottom:6px}
+.tabs button{flex:1;font-size:13px;padding:5px 1px;border-bottom:2px solid transparent;color:var(--dim)}
+.tabs .on{color:#90dcc5;border-color:currentColor}
+#panelBody select,#panelBody input[type=search]{background:#081420;width:100%;padding:8px;border:1px solid var(--line);border-radius:10px;color:inherit}
+.occList a{display:block;font-size:13px;margin:12px 0}
+#axis{margin-top:23px;height:73px}
+#ticks{height:28px;bottom:auto}
+#ticks span:after{height:8px}
+#time{top:0;height:42px;opacity:1;background:transparent;outline:0}
+#time::-webkit-slider-thumb{opacity:0}
+#time::-moz-range-thumb{opacity:0}
+#time::-moz-range-track{background:transparent}
+#bands{top:44px;height:26px;cursor:crosshair;touch-action:none}
+#bands span{line-height:26px}
+#bands span:hover{filter:brightness(1.35)}
+#needle{height:57px;top:16px;z-index:3}
+#marks{position:absolute;top:28px;left:0;right:0;height:14px;pointer-events:none;z-index:2}
+#marks button{position:absolute;height:13px;width:12px;transform:translateX(-50%);pointer-events:auto;display:grid;place-items:center}
+#marks button:after{content:"";background:#95c7cd;width:5px;height:5px;border-radius:50%}
+#marks .many:after{width:7px;height:7px;background:#f1cb8a}
+#marks button:hover:after{box-shadow:0 0 0 4px #efc78f55;background:white}
+#hoverAge{position:absolute;top:-28px;padding:4px 9px;color:#ffdaa4;white-space:nowrap;background:#193349;border-radius:6px;font-size:12px;pointer-events:none;transform:translateX(-50%);z-index:3}
+#brush{position:absolute;top:44px;height:26px;background:#ffe09655;border:1.5px solid #ffc16a;pointer-events:none}
+#zoomTools{display:flex;align-items:center;gap:6px}
+#zoomTools button,#intervalPick{height:26px;min-width:24px;padding:0 5px;border-radius:6px;font-size:13px;color:#c7d8e5;background:#152131;border:0}
+#zoomTools button:hover{color:var(--gold)}
+#intervalPick{max-width:100px}
+.footnotes{margin-top:8px;font-size:12px}
+footer{padding-top:9px;padding-bottom:11px}
+@media(max-width:980px){.tip{display:none}#rangePanel{padding:12px;width:34%}#rangeTitle{font-size:14px}}
+@media(max-width:760px){
+ body{min-height:800px}
+ #rangePanel{top:auto;bottom:0;left:14px;right:14px;width:auto;height:42%;padding:9px 12px}
+ #rangePanel:not([hidden])~#place{bottom:44%}
+ #rangeInfo{font-size:12px;margin:4px 0 0}
+ #periodMeta{margin:0 0 3px;font-size:11px}
+ #periodList>button{padding:7px 0}
+ #sampleControls{margin:0}
+ #mapped{font-size:10px}
+ #legend{display:none}
+ .footnotes .tip{display:none}
+ #axis{margin-top:8px;height:64px}
+ #ticks{height:21px}
+ #bands,#brush{top:38px;height:22px}
+ #bands span{line-height:22px}
+ #marks{top:23px}
+ #needle{height:50px;top:12px}
+ #time{height:36px}
+ #zoomTools{width:100%;justify-content:space-between}
+ #intervalPick{width:100px}
+ #hoverAge{font-size:10px}
+}
+#needle{pointer-events:auto;cursor:ew-resize;touch-action:none}
+#needle:after{content:"";position:absolute;left:-8px;top:0;width:16px;height:100%}
+#nowAt{color:#98e7cb;font-size:13px}
+#periodList h4{color:var(--gold);margin:15px 0 2px;font-weight:500}
+#periodList b{overflow-wrap:anywhere}
+@media(max-width:760px){
+ #rangePanel{height:46%}
+ #rangePanel:not([hidden])~#place{bottom:46%}
+ #nowAt{font-size:11px}
+ #needle:before{width:14px;height:16px}
+ #frameNote:after{content:"拖动金线 · 色带框选";margin-left:auto;color:var(--gold)}
+}
+#taxon{width:100%;min-width:0;background:#081521;padding:6px 9px;border:1px solid #364c5e;border-radius:6px;color:#ecf7fb;font-size:13px}
+#density{position:absolute;bottom:44px;left:0;width:100%;height:13px;pointer-events:none;display:flex;align-items:end;gap:1px}
+#density i{flex:1;background:linear-gradient(#70d7bd99,#357c8080);border-radius:1px 1px 0 0}
+#axis #ticks{background:none}
+#ticks span:after{margin-top:2px}
+@media(max-width:760px){
+ #density{bottom:41px;height:10px}
+ #rangePanel{height:49%}
+ #rangePanel:not([hidden])~#place{bottom:50%}
+ #sampleControls{gap:2px}
+ #taxon{padding:3px 7px;font-size:12px}
+ #rangePanel .tabs{margin-bottom:1px}
+ #rangePanel .tabs button{padding:2px}
+ #mapped{line-height:1.25}
+ #periodList .paging{padding:3px 0}
+}
+/* Keep the timeline reachable on short phone screens, even with an open list. */
+@media(max-width:760px){
+ body{min-height:630px}
+ #rangePanel{height:max(52%,245px)}
+ #rangePanel:not([hidden])~#place{bottom:max(53%,250px)}
+ main:has(#rangePanel:not([hidden])) #scene{height:calc(100% - max(52%,245px))}
+ main:has(#rangePanel:not([hidden])) #tools{top:21%}
+ #periodList>button{padding:6px 0}
+}
+@media(max-width:760px) and (max-height:790px){
+ header{height:54px}
+ #scene{height:calc(100% - 181px)}
+ #tools{top:25%;gap:4px}
+ #summary{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden}
+ #story .tag{display:none}
+ h1,h1.long{margin:3px 0}
+ #evidence{top:calc(1.25 * clamp(26px,8.2vw,42px) + 28px)}
+ #place{bottom:42%}
+ #rangePanel{padding:6px 10px}
+ #rangePanel .rangeHead{line-height:1.4}
+ #rangePanel #periodMeta{margin:0;font-size:10px}
+ #nowAt{position:absolute;right:66px;top:7px;max-width:37%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+ #rangeTitle{font-size:12px;max-width:47%;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+ footer{padding-top:6px;padding-bottom:7px}
+ #frameNote{margin-top:4px}
+}

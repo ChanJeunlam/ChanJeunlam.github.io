@@ -1,0 +1,125 @@
+#labBar,#labTabs,.labHead,.choice,.scale,#seaValues{display:flex;align-items:center;gap:8px}
+#labBar{align-self:center;margin:-6px auto 8px;border:1px solid #85c4df22;border-radius:24px;background:#0e1d2baa;padding:1px 7px}
+[data-lab]{font-size:13px;color:#c9d8e4;border-radius:20px;padding:7px 14px;gap:7px}
+[data-lab] i{color:#8dd5ca}
+[data-lab] svg{width:16px;height:16px}
+[data-lab]:hover,[data-lab][aria-pressed=true]{color:var(--gold);background:#253446}
+#lab{width:min(1080px,95vw);max-height:94svh;background:#0a1523}
+.labHead{position:sticky;top:0;background:#0f1e2f;z-index:4;justify-content:space-between;padding:14px 22px;border-bottom:1px solid var(--line)}
+#labClose{font-size:25px;line-height:1;width:35px;height:35px;border-radius:50%;border:1px solid var(--line)}
+#labGrid{display:grid;grid-template-columns:minmax(0,1.34fr) minmax(325px,1fr)}
+#stage{position:relative;display:grid;place-items:center;overflow:hidden;background:radial-gradient(ellipse,#173952 0%,#081525 60%,#050c18);min-height:450px;padding:30px 0 62px}
+#orb{width:min(80%,54svh);aspect-ratio:1;position:relative;border-radius:50%;box-shadow:0 0 35px #51bbff40;transform:scale(var(--zoom,1))}
+#orb canvas{display:block;width:100%;height:100%;touch-action:none;cursor:grab;border-radius:50%}
+#orb.loading canvas{opacity:.4}
+#probe{position:absolute;transform:translate(-50%,-50%);width:13px;height:13px;border-radius:50%;background:#e38829;border:2px solid white;box-shadow:0 0 0 5px #06162477;pointer-events:none}
+#caption{position:absolute;bottom:18px;left:6%;width:88%;color:#c0d4e1;font-size:13px;text-align:center;pointer-events:none}
+#graphic{width:87%;overflow-wrap:anywhere}
+#graphic:empty{display:none}
+#controls{padding:clamp(20px,3vw,40px);color:#c6d4e2;font-size:14px;align-self:center;min-width:0;overflow-wrap:anywhere}
+#controls small,.specimen small{color:#89d8c6;letter-spacing:.06em}
+#controls h2{font:600 clamp(22px,2vw,28px)/1.4 var(--serif);margin:8px 0 19px;color:#fff;padding:0}
+#controls label{font-size:13px;display:block;margin:14px 0}
+#controls input,#controls select{display:block;width:100%;accent-color:var(--gold);margin:6px 0}
+#controls input[type=search],#controls select{font-size:14px;color:white;background:#152b40;border:1px solid #34516a;border-radius:8px;padding:8px}
+#controls button,.specimen button{font-size:13px;border-radius:18px;padding:7px 13px;background:#1d3348;color:#cfe2ed}
+#controls button:hover,#controls button.active,.specimen button:hover{color:#10192a;background:#f3cd92}
+.choice{flex-wrap:wrap;margin:15px 0}
+.labNote,.specimen p{line-height:1.8;font-size:13px}
+.labNote:last-child{color:var(--dim);margin-bottom:0;font-size:12px}
+#reading,#seaValues b{display:block;color:var(--gold);font-size:20px;margin:15px 0}
+#seaValues{justify-content:space-between;margin:16px 0}
+#seaValues b{margin:2px 0}
+.ramp{vertical-align:middle;width:53%;margin:0 5px;border-radius:6px;height:9px;background:linear-gradient(90deg,#202771,#2570b1 16%,#41c6ca 38%,#d5e088 54%,#fba953 70%,#d0433d 89%,#851a36)}
+.diff{background:linear-gradient(90deg,#23206d,#2059ad 25%,#45aed3 50%,#9bd9d9 67%,#fbf0c1 83%,#ef673a)}
+.trace,.stripes{width:100%;cursor:crosshair;touch-action:none;overflow:visible}
+.scale{justify-content:space-between;color:#9eb9ce;font:13px/2.4 var(--mono)}
+.specimen{padding:15px 5px;font-size:13px}
+.specimen+.specimen{border-top:1px solid var(--line)}
+.specimen h3{font-size:18px;margin:5px 0}
+.specimen em{font-size:14px;color:#b8ccdc;font-weight:400}
+.specimen p{margin:5px 0 10px}
+.rockName{text-align:center;font:24px var(--serif)}
+.rock{width:60%;aspect-ratio:1.35;margin:auto;clip-path:polygon(0 55%,19% 17%,52% 0,85% 12%,100% 59%,84% 88%,31% 100%,8% 84%);box-shadow:inset -40px -75px 60px #15101a66}
+.material0{background:repeating-radial-gradient(ellipse at 40% 60%,#faac41,#d03917 18px,#6f1f11 26px,#fe7911 35px)}
+.material1,.material2,.material3{background:radial-gradient(ellipse at 30% 45%,#87909b 8%,transparent 24%),radial-gradient(ellipse at 70% 80%,#bbb8ae 16%,transparent 40%),#404552;background-size:7px 6px}
+.material2{background-size:24px 29px}
+.material3{background-size:16px 15px;background-color:transparent;box-shadow:none}
+.material4{background:repeating-linear-gradient(174deg,#c59776,#e9be91 18px,#916651 21px)}
+.material5{background:repeating-radial-gradient(ellipse at 140% 250%,#787078,#c3b19f 7px,#594950 11px)}
+@media(max-width:960px){
+ [data-lab]{padding:7px 8px}
+ .labHead,#labTabs{gap:1px}
+ .labHead{padding:9px}
+}
+@media(max-width:760px){
+ #labBar{width:96%;padding:2px 3px;justify-content:space-around;gap:0}
+ [data-lab]{font-size:clamp(10px,2.9vw,13px);padding:6px 3px;gap:0}
+ [data-lab] i{display:none}
+ #labTabs{flex:1;justify-content:space-evenly}
+ #labClose{width:28px;height:28px;font-size:20px}
+ #labGrid{grid-template-columns:100%}
+ #lab{width:98%;max-width:98%;border-radius:14px}
+ #stage{min-height:240px;padding:16px 0 42px}
+ #orb{width:min(68%,32svh)}
+ #caption{bottom:12px;font-size:11px}
+ #controls{padding:14px 18px}
+ #controls h2{font-size:21px;margin:4px 0 10px}
+ #reading,.choice,#controls label{margin:9px 0}
+ #controls button,.specimen button{font-size:12px;padding:7px 10px}
+ .specimen{padding:7px 0}
+ .specimen h3{font-size:16px}
+ .specimen p{line-height:1.45}
+ #labBar{margin-bottom:0}
+}
+@media(min-width:761px) and (max-height:760px){
+ header{height:66px}
+ #story{margin-top:10px}
+ h1{font-size:clamp(36px,5.2vw,62px);margin:6px 0}
+ #summary{line-height:1.5;margin-bottom:6px}
+ #age{font-size:16px}
+}
+/* WKWebView uses env(), Capacitor Android also publishes explicit insets. */
+body{
+ padding-top:var(--safe-area-inset-top,env(safe-area-inset-top,0px));
+ padding-bottom:var(--safe-area-inset-bottom,env(safe-area-inset-bottom,0px));
+ padding-left:var(--safe-area-inset-left,env(safe-area-inset-left,0px));
+ padding-right:var(--safe-area-inset-right,env(safe-area-inset-right,0px));
+}
+dialog,#lab{max-height:calc(94svh - var(--safe-area-inset-top,env(safe-area-inset-top,0px)) - var(--safe-area-inset-bottom,env(safe-area-inset-bottom,0px)))}
+html[data-native] #share{display:none}
+@media(orientation:landscape) and (max-height:510px){
+ body{min-height:370px;height:100dvh}
+ header{height:38px}
+ .brand img{height:27px}
+ .brand b{font-size:14px}
+ .brand small,nav kbd,.hint,#summary,#story .tag,#share{display:none}
+ #labBar{margin:1px auto;padding:0 6px}
+ #labBar button{padding:3px 8px;font-size:11px}
+ #labBar i{display:none}
+ main{display:block}
+ #scene{height:100%;--cx:64%;--cy:50%}
+ #sphere{width:min(40vw,92cqh)}
+ article{display:block;left:3%;top:50%;transform:translateY(-50%);width:36%;bottom:auto}
+ h1,h1.long{font-size:27px;margin:0}
+ #age,#age strong{font-size:15px;margin:0}
+ #story,#rangeInfo,h2{font-size:12px;margin:2px 0;padding:0}
+ #evidence{position:static;font-size:11px}
+ #tools{top:50%;gap:2px}
+ #tools button{height:28px;width:28px}
+ #rangePanel{width:42%;height:100%;min-height:0;left:1%;top:0;padding:6px;overflow:auto}
+ #periodList{min-height:70px}
+ main:has(#rangePanel:not([hidden])) #scene{height:100%;--cx:67%}
+ main:has(#rangePanel:not([hidden])) #tools{top:50%}
+ footer{padding:3px var(--pad)}
+ #frameNote,#legend,.tip{display:none}
+ #play{width:28px;height:28px}
+ #axis{margin-top:2px;height:60px}
+ #bands,#brush{top:38px;height:20px}
+ #time{height:36px}
+ #density{bottom:38px;height:8px}
+ #marks{top:23px}
+ #needle{height:44px;top:12px}
+ .footnotes{margin:2px}
+ #place,#layer{bottom:0;left:62%}
+}

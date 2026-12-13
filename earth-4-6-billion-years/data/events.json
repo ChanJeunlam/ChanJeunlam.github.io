@@ -1,0 +1,1002 @@
+[
+  {
+    "id": "accretion",
+    "ma": 4600,
+    "title": "尘埃聚成地球",
+    "category": "地质",
+    "summary": "围绕年轻太阳的岩石和尘埃不断碰撞、聚合。地球在这些碰撞中逐渐长大。",
+    "source": "https://www.nps.gov/subjects/geology/geotime.htm",
+    "timeLabel": "约46亿年前",
+    "note": "46亿年是取整的叙事起点。行星吸积经历漫长过程。"
+  },
+  {
+    "id": "zircon",
+    "ma": 4400,
+    "title": "一颗锆石的记忆",
+    "category": "地质",
+    "summary": "岩石可以熔化、破碎，细小的锆石却能留存下来。晶体中的铀和铅记录了早期地壳的历史。",
+    "source": "https://doi.org/10.1038/ngeo2075",
+    "timeLabel": "约44亿年前",
+    "note": "标记的是一颗古老锆石的结晶时代，无法据此复原全球地表。"
+  },
+  {
+    "id": "carbon-in-zircon",
+    "ma": 4100,
+    "title": "锆石深处的一点碳",
+    "category": "岩石",
+    "summary": "澳大利亚杰克山的一颗古老锆石包裹着石墨。研究者测量碳同位素，想知道当时的碳经过了哪些过程。",
+    "source": "https://doi.org/10.1073/pnas.1517557112",
+    "timeLabel": "约41亿年前",
+    "note": "锆石定年与石墨来源是两个问题。偏轻的碳可以提示生物过程，单一包裹体还不足以证明当时已有生命。"
+  },
+  {
+    "id": "isua-cones",
+    "ma": 3700,
+    "title": "格陵兰的锥形纹理之争",
+    "category": "生命",
+    "summary": "伊苏阿古老岩层里的锥形纹理曾被解释为微生物形成的叠层石。换个切面观察，研究者看到了另一种可能。",
+    "source": "https://doi.org/10.1038/s41586-018-0610-4",
+    "timeLabel": "约37亿年前",
+    "note": "原始研究发表于 2016 年（doi 10.1038/nature19355）。后续三维研究提出构造变形也能形成这种纹理。图中用岩层年代定位，成因仍有争议。"
+  },
+  {
+    "id": "pilbara-evaporites",
+    "ma": 3500,
+    "title": "远古水体蒸发的痕迹",
+    "category": "气候",
+    "summary": "西澳皮尔巴拉地区保存着古老的蒸发岩。水分蒸发后溶液越来越浓，矿物逐渐析出并留在沉积层里。",
+    "source": "https://www.britannica.com/science/Precambrian",
+    "timeLabel": "约35亿年前",
+    "note": "蒸发岩能帮助判断一个地区水分收支的状况。与现代蒸发环境的类比有局限，无法单独给出当时的温度或精确纬度。"
+  },
+  {
+    "id": "pilbara",
+    "ma": 3480,
+    "title": "古温泉里的生命线索",
+    "category": "生命",
+    "summary": "西澳大利亚皮尔巴拉的古温泉沉积物里，研究人员发现叠层石和可能由微生物留下的细小结构。",
+    "source": "https://doi.org/10.1038/ncomms15263",
+    "timeLabel": "约34.8亿年前",
+    "note": "这是特定地层保存的生命证据，生命可能更早出现。"
+  },
+  {
+    "id": "iron-bands",
+    "ma": 2800,
+    "title": "海水里的铁沉进岩层",
+    "category": "岩石",
+    "summary": "太古宙晚期留下大量条带状铁建造，富铁层和富硅层交替出现。它们记录了海洋化学环境的变化。",
+    "source": "https://www.britannica.com/science/Precambrian",
+    "timeLabel": "约28亿年前",
+    "note": "这里选取约 31 亿至 25 亿年前沉积阶段中的一个代表年代。铁的氧化途径有多种解释，不能由一层铁矿直接推算全球大气氧含量。"
+  },
+  {
+    "id": "oxygen",
+    "ma": 2430,
+    "title": "空气中开始积累氧气",
+    "category": "地质",
+    "summary": "地层中的硫同位素记录显示，大气中的氧逐渐增多。早期的氧含量曾多次回落。",
+    "source": "https://doi.org/10.1038/s41586-021-03393-7",
+    "timeLabel": "约24.3亿年前起",
+    "note": "不同地球化学指标对持续氧化的起点给出不同估计。"
+  },
+  {
+    "id": "yarrabubba",
+    "ma": 2229,
+    "title": "陨石撞上今天的西澳大利亚",
+    "category": "地质",
+    "summary": "亚拉布巴的撞击构造经历了漫长的侵蚀。岩石里遭到冲击而重新结晶的矿物，仍保留着撞击的时间信息。",
+    "source": "https://doi.org/10.1038/s41467-019-13985-7",
+    "timeLabel": "约22.29亿年前",
+    "note": "独居石铀铅定年为 2229 ± 5 Ma。撞击与古冰期的时间关系值得研究，目前没有足够证据认定它结束了冰期。"
+  },
+  {
+    "id": "blocks-1800",
+    "ma": 1800,
+    "title": "努纳的大陆拼图",
+    "category": "大陆",
+    "summary": "进入大陆块专题，寻找古老的大陆核心。地质学家用古地磁方向和造山带的对应关系约束努纳的拼合。",
+    "source": "https://www.britannica.com/science/supercontinent",
+    "timeLabel": "约18亿年前",
+    "note": "选取的是观察模型的代表时刻，不能当作拼合或裂解的精确日期。大陆块专题使用 Cao 等（2024）的重建假说。"
+  },
+  {
+    "id": "rock-1750",
+    "ma": 1750,
+    "title": "大峡谷基底经历变质",
+    "category": "岩石",
+    "summary": "古老岩石在地壳深处经历变质。后来侵入的岩浆缓慢冷却，结晶出花岗岩。",
+    "source": "https://www.nps.gov/grca/learn/nature/geologicformations.htm",
+    "timeLabel": "约17.5亿年前",
+    "note": "这里展示区域地质史。所列年代为约数，各地的岩石循环并不同步。"
+  },
+  {
+    "id": "riphean-waters",
+    "ma": 1650,
+    "title": "暖水中的层状白云岩",
+    "category": "岩石",
+    "summary": "东欧和西伯利亚古老地块保存着含叠层石的白云岩。微生物席生长与沉积物堆积都可能参与塑造纹层。",
+    "source": "https://www.britannica.com/science/Precambrian",
+    "timeLabel": "约16.5亿年前",
+    "note": "约 16.5 亿至 8 亿年前的里菲岩系记录了很长的沉积历史。此处用该岩系较老的一端定位，不能据此给每一块岩石定年。"
+  },
+  {
+    "id": "protosteroids",
+    "ma": 1640,
+    "title": "页岩留下的分子化石",
+    "category": "生命",
+    "summary": "古老沉积岩里保存着原始甾体的分子痕迹。这些化合物为研究早期真核生物及其生态提供了线索。",
+    "source": "https://doi.org/10.1038/s41586-023-06170-w",
+    "timeLabel": "约16.4亿年前",
+    "note": "生物标志物依赖对合成途径和保存过程的解释。现在还不能把每个信号逐一对应到确切的产出物种。"
+  },
+  {
+    "id": "blocks-1400",
+    "ma": 1400,
+    "title": "古大陆的两种线索",
+    "category": "大陆",
+    "summary": "比较这幅大陆块模型与 18 亿年前的重建。岩石留下的磁倾角能帮助约束纬度，经度还需其他证据。",
+    "source": "https://doi.org/10.5281/zenodo.13628813",
+    "timeLabel": "约14亿年前",
+    "note": "选取的是观察模型的代表时刻，不能当作拼合或裂解的精确日期。大陆块专题使用 Cao 等（2024）的重建假说。"
+  },
+  {
+    "id": "rock-1200",
+    "ma": 1200,
+    "title": "熔岩与浅海沉积交替",
+    "category": "岩石",
+    "summary": "在今天的大峡谷一带，海岸和浅海接收沉积物，熔岩也加入了这套岩层。",
+    "source": "https://www.nps.gov/grca/learn/nature/geologicformations.htm",
+    "timeLabel": "约12亿年前",
+    "note": "这里展示区域地质史。所列年代为约数，各地的岩石循环并不同步。"
+  },
+  {
+    "id": "blocks-1100",
+    "ma": 1100,
+    "title": "罗迪尼亚逐步聚合",
+    "category": "大陆",
+    "summary": "多条造山带记录了大陆碰撞。地块在不同时间贴合，重建时要同时考虑年代和方向。",
+    "source": "https://www.britannica.com/science/supercontinent",
+    "timeLabel": "约11亿年前",
+    "note": "选取的是观察模型的代表时刻，不能当作拼合或裂解的精确日期。大陆块专题使用 Cao 等（2024）的重建假说。"
+  },
+  {
+    "id": "blocks-900",
+    "ma": 900,
+    "title": "寻找罗迪尼亚的邻居",
+    "category": "大陆",
+    "summary": "从大陆块专题转动地球，看看彼此相邻的古陆块。不同模型对它们的方位仍有分歧。",
+    "source": "https://www.britannica.com/science/supercontinent",
+    "timeLabel": "约9亿年前",
+    "note": "选取的是观察模型的代表时刻，不能当作拼合或裂解的精确日期。大陆块专题使用 Cao 等（2024）的重建假说。"
+  },
+  {
+    "id": "blocks-750",
+    "ma": 750,
+    "title": "超大陆边缘出现裂谷",
+    "category": "大陆",
+    "summary": "罗迪尼亚裂解是分阶段的。拉伸使地壳变薄，一些裂谷继续演化成大洋，另一些则停止扩张。",
+    "source": "https://www.britannica.com/science/supercontinent",
+    "timeLabel": "约7.5亿年前",
+    "note": "选取的是观察模型的代表时刻，不能当作拼合或裂解的精确日期。大陆块专题使用 Cao 等（2024）的重建假说。"
+  },
+  {
+    "id": "rock-725",
+    "ma": 725,
+    "title": "地层被抬起和倾斜",
+    "category": "岩石",
+    "summary": "造山作用令大峡谷的古老地层倾斜。侵蚀切去上部，留下可以识别时间缺口的界面。",
+    "source": "https://www.nps.gov/grca/learn/nature/geologicformations.htm",
+    "timeLabel": "约7.25亿年前",
+    "note": "这里展示区域地质史。所列年代为约数，各地的岩石循环并不同步。"
+  },
+  {
+    "id": "rodinia",
+    "ma": 720,
+    "title": "罗迪尼亚大陆裂开",
+    "category": "地质",
+    "summary": "张力把古老的大陆拉开。很多地方的冰川沉积与裂谷形成的时期重叠。",
+    "source": "https://doi.org/10.1126/sciadv.1600983",
+    "timeLabel": "约7.2亿年前",
+    "note": "取成冰纪早期的一幅代表性画面，裂解各阶段并不同步。"
+  },
+  {
+    "id": "sturtian",
+    "ma": 717,
+    "title": "冰层延伸到低纬度",
+    "category": "冰期",
+    "summary": "斯图尔特冰期留下的岩层说明，即使在低纬度地区，大片陆地冰盖也曾到达海边。",
+    "source": "https://doi.org/10.1126/sciadv.1600983",
+    "timeLabel": "约7.17亿至6.59亿年前",
+    "note": "古纬度依赖古地磁和重建模型，海面结冰范围存在争议。"
+  },
+  {
+    "id": "marinoan",
+    "ma": 635,
+    "title": "雪球地球解冻",
+    "category": "冰期",
+    "summary": "马里诺冰期接近尾声。许多地方的冰川沉积上方，紧接着出现一层特殊的碳酸盐岩。",
+    "source": "https://doi.org/10.1126/sciadv.1600983",
+    "timeLabel": "约6.35亿年前",
+    "note": "这里标记冰期结束。起始时间的约束较弱。"
+  },
+  {
+    "id": "blocks-600",
+    "ma": 600,
+    "title": "短暂的潘诺西亚？",
+    "category": "大陆",
+    "summary": "部分重建提出前寒武纪末存在短暂的超大陆。将南方地块转到正面，观察还有哪些陆块分散在外。",
+    "source": "https://www.britannica.com/science/supercontinent",
+    "timeLabel": "约6亿年前",
+    "note": "选取的是观察模型的代表时刻，不能当作拼合或裂解的精确日期。大陆块专题使用 Cao 等（2024）的重建假说。"
+  },
+  {
+    "id": "dickinsonia",
+    "ma": 558,
+    "title": "海底的狄更逊水母",
+    "category": "生命",
+    "summary": "这种扁平的生物像一片带条纹的叶子。化石里保存的脂类分子支持它属于早期动物。",
+    "source": "https://doi.org/10.1126/science.aat7228",
+    "timeLabel": "约5.58亿年前",
+    "note": "中文俗名中的“水母”不代表它是现代水母的近亲。"
+  },
+  {
+    "id": "cambrian",
+    "ma": 538.8,
+    "title": "寒武纪的海洋",
+    "category": "生命",
+    "summary": "进入寒武纪，动物的身体结构迅速多样化。带硬壳和骨骼的生物在化石中越来越常见。",
+    "source": "https://www.nps.gov/subjects/geology/geotime.htm",
+    "timeLabel": "约5.39亿年前起",
+    "note": "以寒武纪底界 538.8 ± 0.6 Ma 为定位点，动物多样化经历了数千万年。"
+  },
+  {
+    "id": "life-anomalocaris",
+    "ma": 514.05,
+    "title": "奇虾类的化石线索",
+    "category": "生命",
+    "summary": "前附肢与发达的眼睛展示了寒武纪海洋中感知和捕食方式的多样化。",
+    "source": "https://paleobiodb.org/data1.2/occs/single.json?id=occ:1373384&show=refattr",
+    "timeLabel": "约5.1405亿年前",
+    "note": "PBDB occ:1373384，定年范围 516–512.1 Ma。取区间中点供定位，不代表首次出现或灭绝年龄。形态说明为类群概述。"
+  },
+  {
+    "id": "life-olenellus",
+    "ma": 507.5,
+    "title": "奥伦虫的化石线索",
+    "category": "生命",
+    "summary": "分节的外骨骼提供保护，蜕皮留下的壳也可能成为化石。",
+    "source": "https://paleobiodb.org/data1.2/occs/single.json?id=occ:1277&show=refattr",
+    "timeLabel": "约5.075亿年前",
+    "note": "PBDB occ:1277，定年范围 509.7–505.3 Ma。取区间中点供定位，不代表首次出现或灭绝年龄。形态说明为类群概述。"
+  },
+  {
+    "id": "blocks-500",
+    "ma": 500,
+    "title": "冈瓦纳占据南方",
+    "category": "大陆",
+    "summary": "把南半球转到正面，比较主体大陆与分散的其他陆块，留意地块轮廓与浅海之间的差别。",
+    "source": "https://doi.org/10.5281/zenodo.13628813",
+    "timeLabel": "约5亿年前",
+    "note": "选取的是观察模型的代表时刻，不能当作拼合或裂解的精确日期。大陆块专题使用 Cao 等（2024）的重建假说。"
+  },
+  {
+    "id": "plants",
+    "ma": 480,
+    "title": "绿色植物登陆",
+    "category": "生命",
+    "summary": "科学家把植物亲缘关系和化石年代结合起来，推算早期陆生植物可能在寒武纪中期至奥陶纪早期出现。",
+    "source": "https://doi.org/10.1073/pnas.1719588115",
+    "timeLabel": "约4.8亿年前",
+    "note": "480 Ma 是演示节点。分子钟推断与现存最早的直接化石证据应区分。"
+  },
+  {
+    "id": "life-arandaspis",
+    "ma": 472.55,
+    "title": "阿兰达鱼的化石线索",
+    "category": "生命",
+    "summary": "早期无颌脊椎动物身披骨质甲片，还没有今天许多鱼类用来咬合的颌。",
+    "source": "https://paleobiodb.org/data1.2/occs/single.json?id=occ:821331&show=refattr",
+    "timeLabel": "约4.7255亿年前",
+    "note": "PBDB occ:821331，定年范围 477.1–468 Ma。取区间中点供定位，不代表首次出现或灭绝年龄。形态说明为类群概述。"
+  },
+  {
+    "id": "ordovician",
+    "ma": 443.1,
+    "title": "奥陶纪末大灭绝",
+    "category": "灭绝",
+    "summary": "大规模冰川扩张，海平面下降，浅海栖息地收缩。随后的升温再次改变海洋环境。",
+    "source": "https://www.nhm.ac.uk/discover/what-is-mass-extinction-and-are-we-facing-a-sixth-one.html",
+    "timeLabel": "约4.43亿年前",
+    "note": "用奥陶纪末界线附近定位。灭绝分多幕发生，界线年龄为 443.1 ± 0.9 Ma。"
+  },
+  {
+    "id": "life-eurypterus",
+    "ma": 427.65,
+    "title": "广翅鲎的化石线索",
+    "category": "生命",
+    "summary": "桨状附肢用于游泳。它与蝎子和鲎同属螯肢动物这一大支。",
+    "source": "https://paleobiodb.org/data1.2/occs/single.json?id=occ:282993&show=refattr",
+    "timeLabel": "约4.2765亿年前",
+    "note": "PBDB occ:282993，定年范围 428.6–426.7 Ma。取区间中点供定位，不代表首次出现或灭绝年龄。形态说明为类群概述。"
+  },
+  {
+    "id": "life-cooksonia",
+    "ma": 425.85,
+    "title": "库克逊植物的化石线索",
+    "category": "生命",
+    "summary": "简单的分叉轴顶端长有孢子囊。早期陆生植物依靠孢子繁殖。",
+    "source": "https://paleobiodb.org/data1.2/occs/single.json?id=occ:129272&show=refattr",
+    "timeLabel": "约4.2585亿年前",
+    "note": "PBDB occ:129272，定年范围 426.7–425 Ma。取区间中点供定位，不代表首次出现或灭绝年龄。形态说明为类群概述。"
+  },
+  {
+    "id": "rock-400",
+    "ma": 400,
+    "title": "海水多次漫过大陆",
+    "category": "岩石",
+    "summary": "大峡谷古生代地层含砂岩、页岩和石灰岩。颗粒大小和成分的变化帮助辨认海岸和浅海环境。",
+    "source": "https://www.nps.gov/grca/learn/nature/geologicformations.htm",
+    "timeLabel": "约4亿年前",
+    "note": "这里展示区域地质史。取约 550 至 250 Ma 沉积时段中的一个观察时刻。"
+  },
+  {
+    "id": "tetrapod-traces",
+    "ma": 395,
+    "title": "海岸边留下的四足动物足迹",
+    "category": "生命",
+    "summary": "波兰中泥盆世早期的岩层中发现了成串的足迹。脚印和身体化石记录的演化时间并不完全相同。",
+    "source": "https://doi.org/10.1038/nature08623",
+    "timeLabel": "约3.95亿年前",
+    "note": "取论文所述中泥盆世早期的约数。足迹对运动方式有约束，却不能单独确认造迹动物的物种，或证明它完全脱离了水。"
+  },
+  {
+    "id": "life-tiktaalik",
+    "ma": 380.655,
+    "title": "提塔利克鱼的化石线索",
+    "category": "生命",
+    "summary": "胸鳍中有类似腕部的骨骼，头部与肩带分离，仍保留鳞和鳍条。",
+    "source": "https://paleobiodb.org/data1.2/occs/single.json?id=occ:1687105&show=refattr",
+    "timeLabel": "约3.80655亿年前",
+    "note": "PBDB occ:1687105，定年范围 382.31–379 Ma。取区间中点供定位，不代表首次出现或灭绝年龄。形态说明为类群概述。"
+  },
+  {
+    "id": "life-dunkleosteus",
+    "ma": 373.675,
+    "title": "邓氏鱼的化石线索",
+    "category": "生命",
+    "summary": "颌部锐利的骨板可以切割食物。泥盆纪海洋里出现了多种大型有颌脊椎动物。",
+    "source": "https://paleobiodb.org/data1.2/occs/single.json?id=occ:1687231&show=refattr",
+    "timeLabel": "约3.73675亿年前",
+    "note": "PBDB occ:1687231，定年范围 375.2–372.15 Ma。取区间中点供定位，不代表首次出现或灭绝年龄。形态说明为类群概述。"
+  },
+  {
+    "id": "devonian",
+    "ma": 372.15,
+    "title": "晚泥盆世生物危机",
+    "category": "灭绝",
+    "summary": "海洋接连经历多轮生物危机，海底无脊椎动物受到重创。海水缺氧可能是其中一个因素。",
+    "source": "https://www.nhm.ac.uk/discover/what-is-mass-extinction-and-are-we-facing-a-sixth-one.html",
+    "timeLabel": "约3.72亿年前及其后",
+    "note": "取法门期底界 372.15 ± 0.46 Ma 作为参照，不能代表全部脉冲。"
+  },
+  {
+    "id": "blocks-320",
+    "ma": 320,
+    "title": "盘古大陆的拼合前夜",
+    "category": "大陆",
+    "summary": "在大陆块专题中向现代推进，追踪劳亚大陆的前身与冈瓦纳之间的海域如何逐渐缩小。",
+    "source": "https://doi.org/10.5281/zenodo.13628813",
+    "timeLabel": "约3.2亿年前",
+    "note": "选取的是观察模型的代表时刻，不能当作拼合或裂解的精确日期。大陆块专题使用 Cao 等（2024）的重建假说。"
+  },
+  {
+    "id": "life-lepidodendron",
+    "ma": 308.6,
+    "title": "鳞木的化石线索",
+    "category": "生命",
+    "summary": "高大的石松类曾参与形成沼泽森林，树皮上的叶座留下菱形纹路。",
+    "source": "https://paleobiodb.org/data1.2/occs/single.json?id=occ:129884&show=refattr",
+    "timeLabel": "约3.086亿年前",
+    "note": "PBDB occ:129884，定年范围 309.8–307.4 Ma。取区间中点供定位，不代表首次出现或灭绝年龄。形态说明为类群概述。"
+  },
+  {
+    "id": "life-meganeura",
+    "ma": 301.3,
+    "title": "巨脉蜻蜓的化石线索",
+    "category": "生命",
+    "summary": "巨型飞行昆虫的翅脉保存了早期飞行结构。它属于现代蜻蜓的远亲。",
+    "source": "https://paleobiodb.org/data1.2/occs/single.json?id=occ:913877&show=refattr",
+    "timeLabel": "约3.013亿年前",
+    "note": "PBDB occ:913877，定年范围 303.7–298.9 Ma。取区间中点供定位，不代表首次出现或灭绝年龄。形态说明为类群概述。"
+  },
+  {
+    "id": "life-dimetrodon",
+    "ma": 291.81,
+    "title": "异齿龙的化石线索",
+    "category": "生命",
+    "summary": "背部高长的神经棘构成帆状结构。它所在的合弓类支系也包括哺乳动物。",
+    "source": "https://paleobiodb.org/data1.2/occs/single.json?id=occ:295888&show=refattr",
+    "timeLabel": "约2.9181亿年前",
+    "note": "PBDB occ:295888，定年范围 293.52–290.1 Ma。取区间中点供定位，不代表首次出现或灭绝年龄。形态说明为类群概述。"
+  },
+  {
+    "id": "pangaea",
+    "ma": 280,
+    "title": "盘古大陆连成一片",
+    "category": "地质",
+    "summary": "从今天的南美洲走到非洲，那时无需横渡南大西洋。地球上大部分陆地连在一起，外围是泛大洋。",
+    "source": "https://www.britannica.com/place/Pangea",
+    "timeLabel": "约2.8亿年前",
+    "note": "取早二叠世的代表性时刻，超大陆的拼合早已开始。"
+  },
+  {
+    "id": "siberia",
+    "ma": 252.24,
+    "title": "西伯利亚熔岩铺展",
+    "category": "火山",
+    "summary": "今天的西伯利亚一带发生大规模喷发。随后，岩浆沿沉积岩层侵入，加热围岩，可能释放出大量温室气体。",
+    "source": "https://doi.org/10.1038/s41467-017-00083-9",
+    "timeLabel": "约2.52亿年前",
+    "note": "首阶段始于约 252.24 ± 0.1 Ma 之前，火成活动持续多期。"
+  },
+  {
+    "id": "permian",
+    "ma": 251.941,
+    "title": "二叠纪末大灭绝",
+    "category": "灭绝",
+    "summary": "海洋和陆地生态系统都受到重创。一次大范围岩浆侵入与这场生物危机的开端在时间上十分接近。",
+    "source": "https://doi.org/10.1038/s41467-017-00083-9",
+    "timeLabel": "约2.52亿年前",
+    "note": "研究给出的灭绝开始年龄为 251.941 ± 0.037 Ma，略早于二叠纪末界线。"
+  },
+  {
+    "id": "life-lystrosaurus",
+    "ma": 251.351,
+    "title": "水龙兽的化石线索",
+    "category": "生命",
+    "summary": "喙状口部和獠牙是辨认线索。它的化石记录跨越二叠纪末生物危机。",
+    "source": "https://paleobiodb.org/data1.2/occs/single.json?id=occ:922711&show=refattr",
+    "timeLabel": "约2.51351亿年前",
+    "note": "PBDB occ:922711，定年范围 251.902–250.8 Ma。取区间中点供定位，不代表首次出现或灭绝年龄。形态说明为类群概述。"
+  },
+  {
+    "id": "spearfish",
+    "ma": 210,
+    "title": "三叠纪沉积物为何变红",
+    "category": "岩石",
+    "summary": "今天美国魔鬼塔附近的红层由砂、粉砂和黏土等沉积形成。含铁矿物让岩层呈现醒目的红色。",
+    "source": "https://www.nps.gov/deto/learn/nature/geologicformations.htm",
+    "timeLabel": "约2.1亿年前",
+    "note": "用晚三叠世的代表时间展示当地斯皮尔菲什组的沉积环境。红层形成和后来塔体岩浆侵入是不同过程。"
+  },
+  {
+    "id": "triassic",
+    "ma": 201.4,
+    "title": "三叠纪末大灭绝",
+    "category": "灭绝",
+    "summary": "陆地和海洋中的许多生物消失了。今天北美和摩洛哥的岩石保存了同期大规模火山活动的记录。",
+    "source": "https://doi.org/10.1126/science.1234204",
+    "timeLabel": "约2.01亿年前",
+    "note": "以三叠纪末界线 201.4 ± 0.2 Ma 定位，喷发与灭绝各有持续时间。"
+  },
+  {
+    "id": "camp",
+    "ma": 201,
+    "title": "大西洋两岸的熔岩",
+    "category": "火山",
+    "summary": "在大西洋还没有今天这么宽时，中大西洋岩浆省经历多轮喷发。如今，相关岩层分布在大洋两侧。",
+    "source": "https://doi.org/10.1126/science.1234204",
+    "timeLabel": "约2.01亿年前后",
+    "note": "取整的火山活动代表值，不能据此断定与灭绝相差 40 万年。"
+  },
+  {
+    "id": "life-coelophysis",
+    "ma": 200.45,
+    "title": "腔骨龙的化石线索",
+    "category": "生命",
+    "summary": "轻巧的身体和长后肢展示了早期兽脚类恐龙的一种体型。",
+    "source": "https://paleobiodb.org/data1.2/occs/single.json?id=occ:477082&show=refattr",
+    "timeLabel": "约2.0045亿年前",
+    "note": "PBDB occ:477082，定年范围 201.4–199.5 Ma。取区间中点供定位，不代表首次出现或灭绝年龄。形态说明为类群概述。"
+  },
+  {
+    "id": "breakup",
+    "ma": 200,
+    "title": "盘古大陆开始分家",
+    "category": "地质",
+    "summary": "沿着未来的大西洋寻找裂谷。北美洲与非洲之间的大陆地壳被拉伸，新的海盆逐渐形成。",
+    "source": "https://www.britannica.com/place/Pangea",
+    "timeLabel": "约2亿年前",
+    "note": "裂谷形成和洋底扩张有先后，各地启动时间不同。"
+  },
+  {
+    "id": "life-ichthyosaurus",
+    "ma": 183.55,
+    "title": "鱼龙类的化石线索",
+    "category": "生命",
+    "summary": "流线身体与鳍状肢适合水中生活，显示陆生脊椎动物后代重新适应海洋的过程。",
+    "source": "https://paleobiodb.org/data1.2/occs/single.json?id=occ:821646&show=refattr",
+    "timeLabel": "约1.8355亿年前",
+    "note": "PBDB occ:821646，定年范围 184.2–182.9 Ma。取区间中点供定位，不代表首次出现或灭绝年龄。形态说明为类群概述。"
+  },
+  {
+    "id": "gypsum-springs",
+    "ma": 170,
+    "title": "海水退去，石膏留下",
+    "category": "岩石",
+    "summary": "侏罗纪的北美内陆经历海水进退。水蒸发后，石膏晶体从浓缩的水体中析出，形成浅色沉积。",
+    "source": "https://www.nps.gov/deto/learn/nature/geologicformations.htm",
+    "timeLabel": "约1.7亿年前",
+    "note": "取侏罗纪的一个时间点讲解区域沉积。石膏层可能经历多轮沉积，它的年代不能直接套用到全球。"
+  },
+  {
+    "id": "archaeopteryx",
+    "ma": 150,
+    "title": "始祖鸟振翅",
+    "category": "生命",
+    "summary": "晚侏罗世的始祖鸟长着羽毛，也保留着长骨尾。翅骨内部的结构提示它可能会短距离振翅飞行。",
+    "source": "https://doi.org/10.1038/s41467-018-03296-8",
+    "timeLabel": "约1.5亿年前",
+    "note": "时间为晚侏罗世化石的大致年代，飞行方式来自骨骼推断。"
+  },
+  {
+    "id": "life-stegosaurus",
+    "ma": 147.13,
+    "title": "剑龙的化石线索",
+    "category": "生命",
+    "summary": "背板和尾刺由骨骼组成。背板可能有展示等功能，单凭形状很难确定用途。",
+    "source": "https://paleobiodb.org/data1.2/occs/single.json?id=occ:225585&show=refattr",
+    "timeLabel": "约1.4713亿年前",
+    "note": "PBDB occ:225585，定年范围 149.2–145.06 Ma。取区间中点供定位，不代表首次出现或灭绝年龄。形态说明为类群概述。"
+  },
+  {
+    "id": "atlantic",
+    "ma": 140,
+    "title": "南大西洋打开",
+    "category": "地质",
+    "summary": "南美洲和非洲逐渐分离。把目光移向赤道以南，今天大西洋两岸的陆块正在拉开距离。",
+    "source": "https://www.britannica.com/place/Pangea",
+    "timeLabel": "约1.4亿年前",
+    "note": "南北各段的分离不同步，节点表示渐进过程。"
+  },
+  {
+    "id": "life-confuciusornis",
+    "ma": 123.585,
+    "title": "孔子鸟的化石线索",
+    "category": "生命",
+    "summary": "无齿喙和带爪的前肢共同出现，说明鸟类各项特征的演化并不同步。",
+    "source": "https://paleobiodb.org/data1.2/occs/single.json?id=occ:1303907&show=refattr",
+    "timeLabel": "约1.23585亿年前",
+    "note": "PBDB occ:1303907，定年范围 125.77–121.4 Ma。取区间中点供定位，不代表首次出现或灭绝年龄。形态说明为类群概述。"
+  },
+  {
+    "id": "blocks-100",
+    "ma": 100,
+    "title": "南大西洋继续拓宽",
+    "category": "大陆",
+    "summary": "比较 1.4 亿年和 1 亿年前的南美与非洲。新形成的洋壳记录了两侧大陆的相对运动。",
+    "source": "https://doi.org/10.5281/zenodo.13628813",
+    "timeLabel": "约1亿年前",
+    "note": "选取的是观察模型的代表时刻，不能当作拼合或裂解的精确日期。大陆块专题使用 Cao 等（2024）的重建假说。"
+  },
+  {
+    "id": "polarity-187",
+    "ma": 79.9,
+    "title": "白垩纪长反极性区间结束",
+    "category": "地磁",
+    "summary": "沿时间向今天走，主场转为正极性。打开地磁专题，观察接下来约 569.9 万年在海底留下多宽的条带。",
+    "source": "https://github.com/PmagPy/PmagPy/blob/7baa449ea12b57f116e4003e32d7ffbcaa0b3e86/pmagpy/pmag.py#L11382-L11408",
+    "timeLabel": "约7990万年前",
+    "note": "GTS2020 年代表边界。这里只表示极性状态的转换，倒转过程有持续时间，方向也可能比理想偶极场复杂。"
+  },
+  {
+    "id": "life-triceratops",
+    "ma": 69.1,
+    "title": "三角龙的化石线索",
+    "category": "生命",
+    "summary": "角和颈盾背后还有成排的牙齿，能够切碎坚韧的植物组织。",
+    "source": "https://paleobiodb.org/data1.2/occs/single.json?id=occ:256118&show=refattr",
+    "timeLabel": "约6910万年前",
+    "note": "PBDB occ:256118，定年范围 72.2–66 Ma。取区间中点供定位，不代表首次出现或灭绝年龄。形态说明为类群概述。"
+  },
+  {
+    "id": "deccan",
+    "ma": 66.1,
+    "title": "德干高原的熔岩洪流",
+    "category": "火山",
+    "summary": "今天的印度西部，玄武岩熔岩多次大面积铺展。喷发跨越了白垩纪与古近纪的分界。",
+    "source": "https://doi.org/10.1126/science.aau2422",
+    "timeLabel": "约6600万年前后",
+    "note": "取边界附近代表点。不同测年研究对各期喷发强度仍有不同解释。"
+  },
+  {
+    "id": "cretaceous",
+    "ma": 66,
+    "title": "白垩纪末大灭绝",
+    "category": "灭绝",
+    "summary": "一颗小行星撞击今天的墨西哥尤卡坦半岛附近。抛入大气的颗粒遮挡阳光，非鸟恐龙在这场危机中消失。",
+    "source": "https://doi.org/10.1126/science.1177265",
+    "timeLabel": "约6600万年前",
+    "note": "使用 ICS 2024/12 的 66.00 Ma 界线年龄。"
+  },
+  {
+    "id": "rock-65",
+    "ma": 65,
+    "title": "砂岩拱门还埋在地下",
+    "category": "岩石",
+    "summary": "犹他州拱门国家公园所在区域的砂岩仍深埋地下。后来褶皱、节理、抬升和侵蚀共同塑造拱门。",
+    "source": "https://www.nps.gov/arch/learn/nature/geologicformations.htm",
+    "timeLabel": "约6500万年前",
+    "note": "这里展示区域地质史。所列年代为约数，各地的岩石循环并不同步。"
+  },
+  {
+    "id": "climate-60",
+    "ma": 60,
+    "title": "古新世的深海底泥",
+    "category": "气候",
+    "summary": "底栖有孔虫在海底形成碳酸盐壳，埋藏后为长期气候研究提供了记录。 此处 δ¹⁸O 约为 0.387‰。",
+    "source": "https://doi.org/10.1594/PANGAEA.917717",
+    "timeLabel": "约6000万年前",
+    "note": "取 CENOGRID 平滑曲线的一个样本，不能将同位素值直接换算成全球气温。"
+  },
+  {
+    "id": "petm",
+    "ma": 56,
+    "title": "深海记录的骤暖",
+    "category": "地质",
+    "summary": "大量碳在地质上很短的时间内进入海洋和大气。许多生物的分布范围随气温变化而移动。",
+    "source": "https://doi.org/10.1146/annurev-earth-040610-133431",
+    "timeLabel": "约5600万年前",
+    "note": "古新世—始新世极热事件持续约 20 万年，释放碳的时间更短。"
+  },
+  {
+    "id": "life-hyracotherium",
+    "ma": 53.55,
+    "title": "始祖马类的化石线索",
+    "category": "生命",
+    "summary": "早期奇蹄类体型小、足趾多，后来不同支系发展出不同的奔跑和取食方式。",
+    "source": "https://paleobiodb.org/data1.2/occs/single.json?id=occ:167767&show=refattr",
+    "timeLabel": "约5355万年前",
+    "note": "PBDB occ:167767，定年范围 56–51.1 Ma。取区间中点供定位，不代表首次出现或灭绝年龄。形态说明为类群概述。"
+  },
+  {
+    "id": "climate-52",
+    "ma": 52,
+    "title": "早始新世暖期",
+    "category": "气候",
+    "summary": "把早始新世和 3400 万年前相比。温暖的深海和较少的大陆冰通常对应较低的氧同位素值。 此处 δ¹⁸O 约为 -0.167‰。",
+    "source": "https://doi.org/10.1594/PANGAEA.917717",
+    "timeLabel": "约5200万年前",
+    "note": "取 CENOGRID 平滑曲线的一个样本，不能将同位素值直接换算成全球气温。"
+  },
+  {
+    "id": "volcano-50",
+    "ma": 50,
+    "title": "阿布萨罗卡的火山群",
+    "category": "火山",
+    "summary": "在今天的黄石地区，一系列喷发堆积了厚厚的火山岩和火山碎屑。",
+    "source": "https://www.nps.gov/yell/learn/nature/volcano.htm",
+    "timeLabel": "约5000万年前",
+    "note": "美国国家公园管理局给出的区域年代。喷发间隔不固定，不能用于预报下一次喷发。"
+  },
+  {
+    "id": "blocks-40",
+    "ma": 40,
+    "title": "印度与亚洲的相遇",
+    "category": "大陆",
+    "summary": "将印度所在陆块转到正面，对比白垩纪的位置。碰撞后的缩短和地壳增厚参与塑造了喜马拉雅山脉。",
+    "source": "https://doi.org/10.5281/zenodo.13628813",
+    "timeLabel": "约4000万年前",
+    "note": "选取的是观察模型的代表时刻，不能当作拼合或裂解的精确日期。大陆块专题使用 Cao 等（2024）的重建假说。"
+  },
+  {
+    "id": "life-basilosaurus",
+    "ma": 39.37,
+    "title": "龙王鲸的化石线索",
+    "category": "生命",
+    "summary": "细小的后肢已无法承重，前肢成鳍状，记录鲸类完全适应水生生活的一条支系。",
+    "source": "https://paleobiodb.org/data1.2/occs/single.json?id=occ:545295&show=refattr",
+    "timeLabel": "约3937万年前",
+    "note": "PBDB occ:545295，定年范围 41.03–37.71 Ma。取区间中点供定位，不代表首次出现或灭绝年龄。形态说明为类群概述。"
+  },
+  {
+    "id": "climate-34",
+    "ma": 34,
+    "title": "寻找南极冰盖增长的信号",
+    "category": "气候",
+    "summary": "在曲线上比较界线两侧。变化同时包含海水温度和陆地冰量的影响。 此处 δ¹⁸O 约为 1.705‰。",
+    "source": "https://doi.org/10.1594/PANGAEA.917717",
+    "timeLabel": "约3400万年前",
+    "note": "取 CENOGRID 平滑曲线的一个样本，不能将同位素值直接换算成全球气温。"
+  },
+  {
+    "id": "antarctica",
+    "ma": 33.9,
+    "title": "南极冰盖大规模扩张",
+    "category": "冰期",
+    "summary": "全球气候转冷，南极洲开始发育大规模冰盖。深海微体化石的氧同位素记录下了这次转变。",
+    "source": "https://doi.org/10.5194/cp-17-269-2021",
+    "timeLabel": "约3400万年前",
+    "note": "以始新世末界线定位。冰量变化与深海降温都会影响氧同位素。"
+  },
+  {
+    "id": "rock-30",
+    "ma": 30,
+    "title": "伸展中的美国西部",
+    "category": "岩石",
+    "summary": "地壳东西向伸展，断层将岩块分割。相对升降的岩块逐渐构成盆地和山岭。",
+    "source": "https://www.nps.gov/yell/learn/nature/volcano.htm",
+    "timeLabel": "约3000万年前",
+    "note": "这里展示区域地质史。所列年代为约数，各地的岩石循环并不同步。"
+  },
+  {
+    "id": "climate-23",
+    "ma": 23,
+    "title": "渐新世与中新世之交",
+    "category": "气候",
+    "summary": "短期冰量变化叠加在长期气候趋势上。将曲线放在相邻时段比较，比单看一个数更有意义。 此处 δ¹⁸O 约为 2.241‰。",
+    "source": "https://doi.org/10.1594/PANGAEA.917717",
+    "timeLabel": "约2300万年前",
+    "note": "取 CENOGRID 平滑曲线的一个样本，不能将同位素值直接换算成全球气温。"
+  },
+  {
+    "id": "volcano-16.5",
+    "ma": 16.5,
+    "title": "追踪黄石热点",
+    "category": "火山",
+    "summary": "美国西北部大范围火山活动留下沿蛇河平原延伸的记录。板块相对深部热源移动，喷发中心随之迁移。",
+    "source": "https://www.nps.gov/yell/learn/nature/volcano.htm",
+    "timeLabel": "约1650万年前",
+    "note": "美国国家公园管理局给出的区域年代。喷发间隔不固定，不能用于预报下一次喷发。"
+  },
+  {
+    "id": "climate-15",
+    "ma": 15,
+    "title": "中新世暖期的余波",
+    "category": "气候",
+    "summary": "比较 1700 万年与 1300 万年前的深海记录，寻找暖期过后氧同位素值增高的趋势。 此处 δ¹⁸O 约为 2.072‰。",
+    "source": "https://doi.org/10.1594/PANGAEA.917717",
+    "timeLabel": "约1500万年前",
+    "note": "取 CENOGRID 平滑曲线的一个样本，不能将同位素值直接换算成全球气温。"
+  },
+  {
+    "id": "rock-6",
+    "ma": 6,
+    "title": "熔岩流进峡谷地区",
+    "category": "岩石",
+    "summary": "大峡谷地区近代火山活动开始。地表熔岩迅速散热，晶粒一般比深处慢慢结晶的岩石更细。",
+    "source": "https://www.nps.gov/grca/learn/nature/geologicformations.htm",
+    "timeLabel": "约600万年前",
+    "note": "这里展示区域地质史。所列年代为约数，各地的岩石循环并不同步。"
+  },
+  {
+    "id": "polarity-23",
+    "ma": 5.235,
+    "title": "吉尔伯特期的一次倒转",
+    "category": "地磁",
+    "summary": "沿时间向今天走，主场转为正极性。打开地磁专题，观察接下来约 23.8 万年在海底留下多宽的条带。",
+    "source": "https://github.com/PmagPy/PmagPy/blob/7baa449ea12b57f116e4003e32d7ffbcaa0b3e86/pmagpy/pmag.py#L11382-L11408",
+    "timeLabel": "约523.5万年前",
+    "note": "GTS2020 年代表边界。这里只表示极性状态的转换，倒转过程有持续时间，方向也可能比理想偶极场复杂。"
+  },
+  {
+    "id": "polarity-15",
+    "ma": 3.596,
+    "title": "高斯正极性期开始",
+    "category": "地磁",
+    "summary": "沿时间向今天走，主场转为正极性。打开地磁专题，观察接下来约 26.6 万年在海底留下多宽的条带。",
+    "source": "https://github.com/PmagPy/PmagPy/blob/7baa449ea12b57f116e4003e32d7ffbcaa0b3e86/pmagpy/pmag.py#L11382-L11408",
+    "timeLabel": "约359.6万年前",
+    "note": "GTS2020 年代表边界。这里只表示极性状态的转换，倒转过程有持续时间，方向也可能比理想偶极场复杂。"
+  },
+  {
+    "id": "climate-3",
+    "ma": 3,
+    "title": "上新世的海洋",
+    "category": "气候",
+    "summary": "上新世后期的记录逐渐向第四纪过渡。深海降温和北半球冰量变化都能影响这条曲线。 此处 δ¹⁸O 约为 3.744‰。",
+    "source": "https://doi.org/10.1594/PANGAEA.917717",
+    "timeLabel": "约300万年前",
+    "note": "取 CENOGRID 平滑曲线的一个样本，不能将同位素值直接换算成全球气温。"
+  },
+  {
+    "id": "polarity-10",
+    "ma": 2.595,
+    "title": "松山反极性期开始",
+    "category": "地磁",
+    "summary": "沿时间向今天走，主场转为反极性。打开地磁专题，观察接下来约 45.5 万年在海底留下多宽的条带。",
+    "source": "https://github.com/PmagPy/PmagPy/blob/7baa449ea12b57f116e4003e32d7ffbcaa0b3e86/pmagpy/pmag.py#L11382-L11408",
+    "timeLabel": "约259.5万年前",
+    "note": "GTS2020 年代表边界。这里只表示极性状态的转换，倒转过程有持续时间，方向也可能比理想偶极场复杂。"
+  },
+  {
+    "id": "life-smilodon",
+    "ma": 2.19,
+    "title": "剑齿虎的化石线索",
+    "category": "生命",
+    "summary": "细长的上犬齿与强壮的前肢相配合，展示大型猫科捕食者的一种特化。",
+    "source": "https://paleobiodb.org/data1.2/occs/single.json?id=occ:193779&show=refattr",
+    "timeLabel": "约219万年前",
+    "note": "PBDB occ:193779，定年范围 2.58–1.8 Ma。取区间中点供定位，不代表首次出现或灭绝年龄。形态说明为类群概述。"
+  },
+  {
+    "id": "volcano-2.1",
+    "ma": 2.1,
+    "title": "黄石第一次大型破火山口喷发",
+    "category": "火山",
+    "summary": "大量岩浆喷出后，上方岩层失去支撑并塌陷。火山灰流冷却后可形成凝灰岩。",
+    "source": "https://www.nps.gov/yell/learn/nature/volcano.htm",
+    "timeLabel": "约210万年前",
+    "note": "美国国家公园管理局给出的区域年代。喷发间隔不固定，不能用于预报下一次喷发。"
+  },
+  {
+    "id": "polarity-7",
+    "ma": 1.934,
+    "title": "奥尔杜瓦伊正极性亚期开始",
+    "category": "地磁",
+    "summary": "沿时间向今天走，主场转为正极性。打开地磁专题，观察接下来约 15.9 万年在海底留下多宽的条带。",
+    "source": "https://github.com/PmagPy/PmagPy/blob/7baa449ea12b57f116e4003e32d7ffbcaa0b3e86/pmagpy/pmag.py#L11382-L11408",
+    "timeLabel": "约193.4万年前",
+    "note": "GTS2020 年代表边界。这里只表示极性状态的转换，倒转过程有持续时间，方向也可能比理想偶极场复杂。"
+  },
+  {
+    "id": "polarity-6",
+    "ma": 1.775,
+    "title": "奥尔杜瓦伊正极性亚期结束",
+    "category": "地磁",
+    "summary": "沿时间向今天走，主场转为反极性。打开地磁专题，观察接下来约 56 万年在海底留下多宽的条带。",
+    "source": "https://github.com/PmagPy/PmagPy/blob/7baa449ea12b57f116e4003e32d7ffbcaa0b3e86/pmagpy/pmag.py#L11382-L11408",
+    "timeLabel": "约177.5万年前",
+    "note": "GTS2020 年代表边界。这里只表示极性状态的转换，倒转过程有持续时间，方向也可能比理想偶极场复杂。"
+  },
+  {
+    "id": "volcano-1.3",
+    "ma": 1.3,
+    "title": "黄石第二次大喷发",
+    "category": "火山",
+    "summary": "第二次大规模喷发在此前破火山口的边缘形成新构造，多个喷发中心留下重叠的记录。",
+    "source": "https://www.nps.gov/yell/learn/nature/volcano.htm",
+    "timeLabel": "约130万年前",
+    "note": "美国国家公园管理局给出的区域年代。喷发间隔不固定，不能用于预报下一次喷发。"
+  },
+  {
+    "id": "polarity-5",
+    "ma": 1.215,
+    "title": "短暂的正极性时段开始",
+    "category": "地磁",
+    "summary": "沿时间向今天走，主场转为正极性。打开地磁专题，观察接下来约 3.5 万年在海底留下多宽的条带。",
+    "source": "https://github.com/PmagPy/PmagPy/blob/7baa449ea12b57f116e4003e32d7ffbcaa0b3e86/pmagpy/pmag.py#L11382-L11408",
+    "timeLabel": "约121.5万年前",
+    "note": "GTS2020 年代表边界。这里只表示极性状态的转换，倒转过程有持续时间，方向也可能比理想偶极场复杂。"
+  },
+  {
+    "id": "polarity-4",
+    "ma": 1.18,
+    "title": "短暂的正极性时段结束",
+    "category": "地磁",
+    "summary": "沿时间向今天走，主场转为反极性。打开地磁专题，观察接下来约 11 万年在海底留下多宽的条带。",
+    "source": "https://github.com/PmagPy/PmagPy/blob/7baa449ea12b57f116e4003e32d7ffbcaa0b3e86/pmagpy/pmag.py#L11382-L11408",
+    "timeLabel": "约118万年前",
+    "note": "GTS2020 年代表边界。这里只表示极性状态的转换，倒转过程有持续时间，方向也可能比理想偶极场复杂。"
+  },
+  {
+    "id": "polarity-3",
+    "ma": 1.07,
+    "title": "贾拉米洛正极性亚期开始",
+    "category": "地磁",
+    "summary": "沿时间向今天走，主场转为正极性。打开地磁专题，观察接下来约 8 万年在海底留下多宽的条带。",
+    "source": "https://github.com/PmagPy/PmagPy/blob/7baa449ea12b57f116e4003e32d7ffbcaa0b3e86/pmagpy/pmag.py#L11382-L11408",
+    "timeLabel": "约107万年前",
+    "note": "GTS2020 年代表边界。这里只表示极性状态的转换，倒转过程有持续时间，方向也可能比理想偶极场复杂。"
+  },
+  {
+    "id": "polarity-2",
+    "ma": 0.99,
+    "title": "贾拉米洛正极性亚期结束",
+    "category": "地磁",
+    "summary": "沿时间向今天走，主场转为反极性。打开地磁专题，观察接下来约 21.7 万年在海底留下多宽的条带。",
+    "source": "https://github.com/PmagPy/PmagPy/blob/7baa449ea12b57f116e4003e32d7ffbcaa0b3e86/pmagpy/pmag.py#L11382-L11408",
+    "timeLabel": "约99万年前",
+    "note": "GTS2020 年代表边界。这里只表示极性状态的转换，倒转过程有持续时间，方向也可能比理想偶极场复杂。"
+  },
+  {
+    "id": "cycles",
+    "ma": 0.8,
+    "title": "冰期反复来去",
+    "category": "冰期",
+    "summary": "过去约 80 万年里，冰盖反复扩张和消退。冰芯保存着这些气候起伏的线索。",
+    "source": "https://science.nasa.gov/climate-change/evidence/",
+    "timeLabel": "过去约80万年",
+    "note": "这是观察窗口的起点，更早也有冰期。"
+  },
+  {
+    "id": "polarity-1",
+    "ma": 0.773,
+    "title": "布容正极性期开始",
+    "category": "地磁",
+    "summary": "沿时间向今天走，主场转为正极性。打开地磁专题，观察接下来约 77.3 万年在海底留下多宽的条带。",
+    "source": "https://github.com/PmagPy/PmagPy/blob/7baa449ea12b57f116e4003e32d7ffbcaa0b3e86/pmagpy/pmag.py#L11382-L11408",
+    "timeLabel": "约77.3万年前",
+    "note": "GTS2020 年代表边界。这里只表示极性状态的转换，倒转过程有持续时间，方向也可能比理想偶极场复杂。"
+  },
+  {
+    "id": "volcano-0.631",
+    "ma": 0.631,
+    "title": "黄石破火山口成形",
+    "category": "火山",
+    "summary": "一次巨大喷发形成了今天黄石破火山口的主要轮廓。后来流出的熔岩填平了部分低地。",
+    "source": "https://www.nps.gov/yell/learn/nature/volcano.htm",
+    "timeLabel": "约63.1万年前",
+    "note": "美国国家公园管理局给出的区域年代。喷发间隔不固定，不能用于预报下一次喷发。"
+  },
+  {
+    "id": "humans",
+    "ma": 0.3,
+    "title": "早期智人在非洲生活",
+    "category": "生命",
+    "summary": "在气候起伏的非洲，早期智人通过采集和狩猎获取食物。今天所有人都属于这个物种。",
+    "source": "https://doi.org/10.1038/nature22336",
+    "timeLabel": "约30万年前",
+    "note": "化石约束的是已知记录，物种形成是渐进的。"
+  },
+  {
+    "id": "volcano-0.174",
+    "ma": 0.174,
+    "title": "黄石湖西拇指湾",
+    "category": "火山",
+    "summary": "较小的喷发和塌陷形成局部洼地，后来成为黄石湖西部的海湾。",
+    "source": "https://www.nps.gov/yell/learn/nature/volcano.htm",
+    "timeLabel": "约17.4万年前",
+    "note": "美国国家公园管理局给出的区域年代。喷发间隔不固定，不能用于预报下一次喷发。"
+  },
+  {
+    "id": "life-megatherium",
+    "ma": 0.07035,
+    "title": "大地懒的化石线索",
+    "category": "生命",
+    "summary": "巨大的地栖树懒以植物为食，长爪和强健四肢与今天的树栖亲属大不相同。",
+    "source": "https://paleobiodb.org/data1.2/occs/single.json?id=occ:297521&show=refattr",
+    "timeLabel": "约7.035万年前",
+    "note": "PBDB occ:297521，定年范围 0.129–0.0117 Ma。取区间中点供定位，不代表首次出现或灭绝年龄。形态说明为类群概述。"
+  },
+  {
+    "id": "lgm",
+    "ma": 0.021,
+    "title": "末次冰盛期",
+    "category": "冰期",
+    "summary": "巨大的冰盖覆盖了北美洲和欧亚大陆北部。大量水储存在陆地冰层中，全球海平面比今天低。",
+    "source": "https://doi.org/10.1126/science.1172873",
+    "timeLabel": "约2.1万年前",
+    "note": "取常用的冰盛期代表切片，各地冰盖达到最大范围的时间有差异。"
+  },
+  {
+    "id": "holocene",
+    "ma": 0.0117,
+    "title": "全新世开始",
+    "category": "地质",
+    "summary": "末次冰期结束，地球进入较温暖的间冰期。人类有文字记载的历史只占这段时间的一部分。",
+    "source": "https://science.nasa.gov/climate-change/evidence/",
+    "timeLabel": "约1.17万年前",
+    "note": "依 ICS 全新世底界定位，具体界线采用距公元 2000 年的年数。"
+  },
+  {
+    "id": "late-holocene",
+    "ma": 0.002,
+    "title": "晚全新世的海温参照",
+    "category": "气候",
+    "summary": "把晚全新世和末次冰盛期的海表温度相减，观察不同海区的冷暖差异。",
+    "source": "https://doi.org/10.1594/PANGAEA.920596",
+    "timeLabel": "约0.2万年前",
+    "note": "0 至 4000 年前的整段作为参照，点位取时段中间。图层显示冰盛期减晚全新世。"
+  },
+  {
+    "id": "present",
+    "ma": 0,
+    "title": "今天的地球",
+    "category": "地质",
+    "summary": "海洋覆盖了地球表面的大部分。把时间向前回拨两亿年，看看大西洋两岸发生了怎样的变化。",
+    "source": "https://science.nasa.gov/earth/facts/",
+    "timeLabel": "现代",
+    "note": "现代是回溯坐标的参考时刻。"
+  }
+]
