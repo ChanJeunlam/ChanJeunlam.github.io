@@ -393,3 +393,179 @@ dialog form button {
     padding-bottom: 6px;
   }
 }
+.soundrow {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.soundrow .say {
+  flex: 1;
+  text-align: left;
+}
+.soundrow em {
+  color: white;
+}
+.soundrow button:last-child {
+  background: #e4eee9;
+  color: #145b50;
+}
+button.speaking {
+  background: #b34829 !important;
+  color: white !important;
+}
+#phraseStatus {
+  font-size: 13px;
+}
+.anthology {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 350px), 1fr));
+  gap: 15px;
+}
+.poem {
+  text-align: center;
+  background: linear-gradient(155deg, #fffef9 30%, #e5f0e8);
+}
+.poem h2 {
+  margin: 5px auto;
+  letter-spacing: 0.18em;
+  font-size: 28px;
+}
+.lines {
+  display: block;
+  width: 100%;
+  padding: 12px 0;
+  font: 24px/2 serif;
+  letter-spacing: 0.15em;
+}
+.lines span {
+  display: block;
+  transition: background 0.18s;
+  border-radius: 12px;
+}
+.lines span.active {
+  background: #f9e5cf;
+  color: #973619;
+}
+.transport {
+  display: flex;
+  justify-content: center;
+  gap: 4px;
+  margin-top: 14px;
+}
+.transport button {
+  font-size: 15px;
+  padding: 10px;
+  white-space: nowrap;
+}
+.poem progress {
+  height: 6px;
+  margin: 14px auto 6px;
+}
+.tempo[aria-pressed="true"] {
+  color: #973619;
+}
+ruby {
+  ruby-align: center;
+  display: inline ruby;
+  letter-spacing: 0;
+}
+rt {
+  font: normal 12px/1.4 system-ui;
+  color: #976041;
+}
+.lines {
+  letter-spacing: 0;
+  font-size: 23px;
+}
+.lines span {
+  padding: 10px 0;
+}
+.lines ruby,
+.verse ruby {
+  display: inline-block ruby;
+  min-width: 16%;
+  margin: 0 1px;
+}
+.noRuby rt {
+  display: none;
+}
+.verbs {
+  display: grid;
+  gap: 8px;
+  grid-template-columns: repeat(auto-fit, minmax(98px, 1fr));
+}
+.verbs button {
+  background: #fff;
+  border: 1px solid #e0e6df;
+}
+.verbs button.on {
+  background: #d9efe4;
+}
+#corpus input[type="checkbox"] {
+  display: inline;
+  width: auto;
+  margin-right: 8px;
+}
+#takes {
+  max-height: 300px;
+  overflow: auto;
+}
+#takes label {
+  display: block;
+  padding: 5px;
+}
+summary {
+  cursor: pointer;
+  font-weight: 600;
+}
+.box,
+.poem {
+  min-width: 0;
+}
+.box em {
+  overflow-wrap: anywhere;
+}
+@media (max-width: 440px) {
+  .lines ruby {
+    font-size: 21px;
+    margin: 0;
+  }
+  .lines rt {
+    font-size: 10px;
+  }
+  .poem {
+    padding: 12px;
+  }
+  .row h2 {
+    font-size: 18px;
+  }
+}
+#takes label,
+article h2 {
+  overflow-wrap: anywhere;
+}
+.lines span {
+  white-space: nowrap;
+}
+.lines ruby {
+  display: inline-block;
+  min-width: 0;
+}
+.lines ruby {
+  display: ruby;
+}
+.lines rt {
+  padding: 0 3px;
+}
+@media (max-width: 370px) {
+  .lines rt {
+    font-size: 9px;
+    padding: 0 1px;
+  }
+  .lines span {
+    font-size: 19px;
+  }
+  .verbs {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
