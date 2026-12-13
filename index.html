@@ -1,34 +1,145 @@
 ---
-layout: default
+layout: null
 ---
-
-<div class="main-post-list hidden">
-
-  <ol class="post-list">
-    {% for post in paginator.posts %}
-    <li>
-      <h2 class="post-list__post-title post-title"><a href="{{ post.url }}" title="访问 {{ post.title }}">{{ post.title }}</a></h2>
-      <p class="excerpt">{{ post.content | strip_html | strip_newlines | truncate: 250 }}&hellip;</p>
-      <div class="post-list__meta">        
-        <time datetime="{{post.date | date: date_to_xmlschema}}" class="post-list__meta--date date">
-          <img src="/images/calendar.png" width="20px" /> 
-          {{ post.date | date: "%F"}}</time> 
-        <div class = "tag-img-icon">
-          <img src="/images/tag-icon.svg" width="20px" /> 
-        </div>
-        <a href="/tags">
-          <div class = "post-list-icon-mate">
-            <span class="post-list__meta--tags-right">{{ post.tags }}</span>
-          </div>
-          <div class = "post-list-small-mate">
-          <a class="btn-border-small" href={{ post.url }}>阅读全文 » </a>
-          </div>
-      </div>
-      <hr class="post-list__divider" />
-    </li>
-    {% endfor %}
-  </ol>
-
-  {% include pagination.html %}
-
-</div>
+{% if paginator.page > 1 %}
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>文章归档 · 第 {{ paginator.page }} 页</title>
+<body style="max-width:44rem;margin:3rem auto;padding:1rem;font:18px/2 system-ui">
+<a href="/">首页</a> · <a href="/archive/">全部文章</a>
+<h1>文章归档 · 第 {{ paginator.page }} 页</h1>
+{% for post in paginator.posts %}<p>{{ post.date | date: "%Y-%m-%d" }}　<a href="{{ post.url }}">{{ post.title | escape }}</a></p>{% endfor %}
+{% if paginator.page == 2 %}<a href="/archive/">全部文章</a>{% else %}<a href="{{ paginator.previous_page_path }}">上一页</a>{% endif %}
+{% if paginator.next_page %}<a href="{{ paginator.next_page_path }}">下一页</a>{% endif %}
+</body></html>
+{% else %}
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>陈同学 · 地球与乡音</title>
+<meta name="description" content="预测历史台风路径，浏览全球地震和火山，学说雷州话，回看地球 46 亿年的演化。">
+<style>
+*{box-sizing:border-box}
+body{margin:auto;width:min(90%,1200px);background:#0b1015;color:#f3f5f5;font:16px/1.6 system-ui,"PingFang SC","Microsoft Yahei",sans-serif}
+header,footer,nav,h1{display:flex;align-items:center;gap:22px}
+header,footer{justify-content:space-between;padding:24px 0}
+header{border-bottom:1px solid #283139}
+h1{font-size:18px;margin:0;gap:12px}
+h1 svg{width:32px;color:#92e5db}
+a{color:inherit;text-decoration:none}
+nav,footer{font-size:14px;color:#abb8c2}
+nav a:hover{color:white}
+main{padding:clamp(28px,5vh,64px) 0}
+h2{font-size:clamp(34px,4vw,56px);letter-spacing:.04em;margin:0 0 28px;line-height:1.25}
+section{display:grid;grid-template-columns:repeat(6,1fr);gap:16px}
+section a{grid-column:span 2;position:relative;isolation:isolate;overflow:hidden;border-radius:18px;border:1px solid #ffffff20;padding:24px;display:flex;flex-direction:column;justify-content:end;min-height:clamp(265px,32vh,370px);background:radial-gradient(ellipse at 67% 28%,var(--bg),#121a22 85%);transition:.3s}
+section a:nth-child(n+4){grid-column:span 3}
+canvas{position:absolute;inset:0;width:100%;height:100%;z-index:-2;transition:.55s}
+section a:after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 39%,#0c1219e8 86%);z-index:-1}
+small{position:absolute;top:22px;left:24px;color:var(--ink);font:12px monospace;letter-spacing:.12em}
+b{position:absolute;right:20px;top:18px;font:22px/36px system-ui;width:38px;text-align:center;border:1px solid #ffffff40;border-radius:50%;background:#10182088}
+h3{margin:0 0 5px;font-size:26px}
+p{margin:0;color:#c2cdd6;font-size:15px}
+section a:is(:hover,:focus-visible){border-color:var(--ink)}
+a:is(:hover,:focus-visible) b{background:var(--ink);color:#101820}
+a:hover canvas{transform:scale(1.07)}
+footer{border-top:1px solid #283139;font:12px monospace;letter-spacing:.09em}
+@media(max-width:980px){section{grid-template-columns:1fr 1fr}section a:nth-child(n){grid-column:span 1}section a:last-child{grid-column:1/-1}}
+@media(max-width:650px){section{grid-template-columns:1fr}section a{min-height:250px;padding:20px}nav{gap:14px}header{padding:18px 0}h3{font-size:23px}p{font-size:14px}}
+@media(prefers-reduced-motion:reduce){section a,canvas{transition:none}a:hover canvas{transform:none}}
+</style>
+</head>
+<body>
+<header><h1><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="16" cy="16" r="14"/><g transform="rotate(25 16 16)"><ellipse cx="16" cy="16" rx="7" ry="14"/><path d="M2 16H30M5 8Q16 13 27 8M5 24Q16 19 27 24"/></g></svg>陈同学</h1>
+<nav><a href="/archive/">文章归档</a><a href="https://github.com/ChanJeunlam">GitHub ↗</a></nav></header>
+<main><h2>地球与乡音</h2>
+<section aria-label="项目">
+<a href="/typhoon-forecaster/" style="--bg:#154465;--ink:#86dfff">
+<small lang="en">01 / TYPHOON</small><b aria-hidden="true">↗</b>
+<h3>台风预测</h3><p>预测历史台风未来三天的路径，与实况对照。</p></a>
+<a href="/earthquake-atlas/" style="--bg:#24483f;--ink:#8fffd0">
+<small lang="en">02 / EARTHQUAKES</small><b aria-hidden="true">↗</b>
+<h3>全球地震</h3><p>按时间和震级，在三维地球上查找震中。</p></a>
+<a href="/volcano-atlas/" style="--bg:#642d26;--ink:#ff9d70">
+<small lang="en">03 / VOLCANOES</small><b aria-hidden="true">↗</b>
+<h3>火山图谱</h3><p>从一座火山出发，查看它的形态与照片。</p></a>
+<a href="/leizhou-hua/" style="--bg:#503c22;--ink:#ffd481">
+<small lang="en">04 / LEIZHOU</small><b aria-hidden="true">↗</b>
+<h3>雷州话</h3><p>查一个家乡词，听听读音，再跟着读一遍。</p></a>
+<a href="/earth-4-6-billion-years/" style="--bg:#35335d;--ink:#c7b4ff">
+<small lang="en">05 / DEEP TIME</small><b aria-hidden="true">↗</b>
+<h3>地球 46 亿年</h3><p>拖动地质时间轴，看看两亿年前的广州在哪里。</p></a>
+</section></main>
+<footer><span>© ChanJeunlam</span><span>21°N · 110°E</span></footer>
+<script>
+// Draw the five illustrations at the actual panel resolution.
+document.querySelectorAll('section a').forEach((panel,id)=>{
+ const canvas=document.createElement('canvas')
+ canvas.setAttribute('aria-hidden','true')
+ panel.prepend(canvas)
+ const c=canvas.getContext('2d'), ink=panel.style.getPropertyValue('--ink')
+ new ResizeObserver(()=>{
+  const w=panel.clientWidth,h=panel.clientHeight,d=Math.min(devicePixelRatio,2)
+  canvas.width=w*d;canvas.height=h*d
+  c.scale(d,d);c.translate(w*.59,h*.41)
+  c.strokeStyle=c.fillStyle=ink
+  const {sin,cos,exp,PI}=Math
+  let seed=735
+  const random=()=> (seed=seed*16807%2147483647)/2147483647
+  function line(count,point,alpha,width=1){
+   c.beginPath()
+   for(let j=0;j<=count;j++) c.lineTo(...point(j/count))
+   c.globalAlpha=alpha;c.lineWidth=width;c.stroke()
+  }
+  function dot(x,y,r,a){
+   c.globalAlpha=a;c.beginPath();c.arc(x,y,r,0,2*PI);c.fill()
+  }
+  for(let i=0;i<220;i++)dot((random()-.6)*w,(random()-.45)*h,random(),random()*.42)
+  if(id===0){
+   c.rotate(-.38);c.scale(1,.72)
+   for(let i=0;i<520;i++){
+    const angle=random()*6.28,r=12+random()**2*170
+    line(42,t=>{
+     const a=angle+t*1.4,rad=r*(1+.75*t)+4*sin(3*a+r*.03)
+     return [rad*cos(a),rad*sin(a)]
+    },random()*.48*(1-r/210),.3+random())
+   }
+  }else if(id===1){
+   for(let i=1;i<12;i++)line(144,t=>[i*12*cos(t*PI*2),i*12*sin(t*PI*2)],.42-i*.03)
+   for(let i=0;i<12;i++)line(800,t=>{
+    const x=(t-.59)*w
+    return [x,i*2-11+(sin(x*.66)+.56*sin(x*1.57)+.24*sin(x*2.71))*(2+56*exp(-Math.abs(x)/38))*(1-i*.046)]
+   },.85-i*.054)
+  }else if(id===2){
+   for(let i=0;i<86;i++)line(200,t=>{
+    const x=(t-.5)*650
+    return [x,-36+i*1.55+Math.max(0,Math.abs(x)-16)*(.72-i*.005)+sin(x*.12+i*.09)*3+sin(x*.32)*1.5]
+   },.7-i*.007)
+   for(let i=0;i<340;i++){
+    const y=random()**2*65
+    dot((random()-.5)*(36+y*1.3),-36-y,random()*1.7,random())
+   }
+  }else if(id===3){
+   for(let i=0;i<44;i++)line(320,t=>{
+    const x=(t-.59)*w
+    return [x,64*sin(.041*x+i*.095)*cos(.012*x+i*.018)*exp(-(x*x)/34000)+9*sin(.084*x+i*.1)]
+   },.35,.9)
+  }else{
+   c.rotate(-.3)
+   for(let i=0;i<25;i++)line(180,t=>[cos(t*6.28)*(126+i*5),sin(t*6.28)*(23+i*2)],.21)
+   c.fillStyle='#201f38';dot(0,0,90,1);c.fillStyle=ink
+   for(let i=0;i<18000;i++){
+    const x=random()*180-90,y=random()*180-90,z=Math.sqrt(8100-x*x-y*y)
+    if(!z)continue
+    const land=sin(x*.09+sin(y*.1))+sin(y*.07+z*.06)+.45*cos(x*.24+y*.15)
+    dot(x,y,land>.38?.95:.45,Math.min(1,.12+(90-z)/120+(90-y)/400))
+   }
+   line(180,t=>[90*cos(t*6.28),90*sin(t*6.28)],.9)
+  }
+ }).observe(panel)
+})
+</script>
+</body></html>
+{% endif %}
