@@ -43,7 +43,7 @@ h2{font-size:clamp(18px,1.62vw,30px);letter-spacing:.04em;margin:8px 0;font-weig
 #sphere.lava{box-shadow:0 0 10px #ff9344a0,0 0 55px #ff86394a}
 #sphere canvas{display:block;width:100%;height:100%;border-radius:50%;cursor:grab;touch-action:none}
 #sphere canvas:active{cursor:grabbing}
-#sphere.failed canvas,#sphere.loading canvas{opacity:.18}
+#sphere:not([data-frame]).loading canvas{opacity:.18}
 #wait{position:absolute;top:50%;left:var(--cx);transform:translate(-50%,-50%);font-size:14px;pointer-events:none}
 #sphere:not(.loading,.failed)+#wait{display:none}
 .hint{display:flex;align-items:center;gap:7px;position:absolute;left:var(--cx);bottom:0;transform:translateX(-50%);font-size:12px;color:var(--dim);white-space:nowrap;pointer-events:none}
@@ -164,7 +164,7 @@ dialog::backdrop{background:#02071199;backdrop-filter:blur(6px)}
 @media(max-width:385px){#search span{display:none}#search{border:none;padding:0}#search svg{width:20px}.ranges button{padding:4px 6px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 #ticks span{white-space:nowrap}
-#sphere.failed canvas{visibility:hidden}
+#sphere.failed canvas{opacity:.45}
 #story .tag{white-space:normal}
 @media(max-width:760px){
  #story .tag.related{display:flex;letter-spacing:0;font-size:10px;position:absolute;top:0;right:0}
@@ -215,3 +215,7 @@ dialog::backdrop{background:#02071199;backdrop-filter:blur(6px)}
 @media(max-width:760px) and (max-height:750px){#tourBadge{bottom:41%}}
 
 #eventQuery{background:#07111d;border:1px solid #536880;border-radius:10px;padding:9px 13px;width:100%;margin-bottom:12px}
+#sphere[data-frame].loading+#wait{display:none}
+#sphere.failed+#wait,#buffer{background:#091522e6;color:var(--gold);padding:6px 12px;border-radius:16px}
+#sphere.failed+#wait{pointer-events:auto}
+#buffer{position:absolute;top:7%;left:var(--cx);transform:translateX(-50%);font-size:12px;white-space:nowrap;pointer-events:none}
