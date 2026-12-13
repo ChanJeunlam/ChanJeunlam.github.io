@@ -1,0 +1,29 @@
+假如我是台风预报员 · 数据来源与加工说明
+历史演练专用。游戏未获下列机构背书，不提供实时预报、预警或防灾决策依据。
+
+1. 历史实况与多机构预报
+来自浙江省水利厅台风路径系统的历史记录。按台风编号读取以下地址末段对应的档案。
+https://typhoon.slt.zj.gov.cn/Api/TyphoonList/2026
+https://typhoon.slt.zj.gov.cn/Api/TyphoonInfo/201822
+浙江档案和经典题的圆点颜色按浙江存档同一时次的实况强度标记，风速单位为米每秒。
+经典题以日本气象厅最佳路径核验，浙江档案题使用浙江实况。强度和风速不参与位置评分。
+选取同一起报时间的 24、48、72 小时预报。来源中的机构标识按平台口径归类，
+起报时刻和各机构实际向公众发布公报的时间可能不同。
+
+2. 事后最佳路径
+来源为日本气象厅网站，RSMC Tokyo – Typhoon Center，Best Track Data (Text)。
+https://www.jma.go.jp/jma/jma-eng/jma-center/rsmc-hp-pub-eg/besttrack.html
+依据公开资料摘录、换算经纬度单位并按六小时采样，供游戏核验。图表与计分由本项目制作。
+JMA 独立题库保留原始路径时次，风速由节换算成米每秒，使用原始强度等级。缺测显示为灰色或横线。
+两个库按各自编号与年份独立收录，存在同一台风的两套资料。
+https://www.jma.go.jp/jma/jma-eng/jma-center/rsmc-hp-pub-eg/Besttracks/bst_all.zip
+使用说明与许可
+https://www.jma.go.jp/jma/en/copyright.html
+https://www.digital.go.jp/en/resources/open_data/public_data_license_v1.0
+
+3. 地形与海底地貌
+游戏地形晕渲由 NOAA NCEI 的 ETOPO1 全球地形数据加工生成。
+NOAA National Geophysical Data Center (2009). ETOPO1 1 Arc-Minute Global Relief Model.
+NOAA National Centers for Environmental Information. https://doi.org/10.7289/V5C8276M
+技术说明见 Amante, C. and B. W. Eakins (2009). ETOPO1 1 Arc-Minute Global Relief Model:
+Procedures, Data Sources and Analysis. NOAA Technical Memorandum NESDIS NGDC-24.

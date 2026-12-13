@@ -1,0 +1,16 @@
+{
+  "id": "./",
+  "name": "假如我是台风预报员",
+  "short_name": "台风预报员",
+  "description": "在三维地球上挑战 1945 年以来的历史台风，比较 24、48、72 小时的中心位置。",
+  "lang": "zh-CN",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#061427",
+  "theme_color": "#080f1f",
+  "icons": [
+    { "src": "./icon-192.png", "type": "image/png", "sizes": "192x192" },
+    { "src": "./icon-512.png", "type": "image/png", "sizes": "512x512" }
+  ]
+}
