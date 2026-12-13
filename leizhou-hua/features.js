@@ -109,6 +109,7 @@ function answer(input) {
       "<h2>" +
       ["我", "汝", "伊"][i] +
       "食饭。</h2>教学拟句，待审校。" +
+      readPhrase(i) +
       btn("练习组句", "render(1);sentence(" + i + ")", true);
     return;
   }

@@ -67,7 +67,7 @@ function list() {
     (page ? "我的收藏" : query ? "搜索结果" : "基础字词") +
     "</h2><small>" +
     found.length +
-    ' 条</small></div><div class="grid">' +
+    ' 条 · 点词听合成音</small></div><div class="grid">' +
     found
       .map(
         (w) =>
@@ -107,16 +107,20 @@ function detail(i) {
       .split(" / ")
       .map(
         (p, j) =>
-          "<div><em>" +
+          '<div class="soundrow"><button class="say" onclick="speak(\'' +
+          p +
+          "',this)\">▶ <em>" +
           p +
           "</em>　" +
           (w.pair ? ["白读 · 口语", "文读 · 书面"][j] : "") +
-          "</div>",
+          "</button><button onclick=\"speak('" +
+          p +
+          "',this,0.75)\">慢读</button></div>",
       )
       .join("") +
-    '<small>数字为来源调号。具体方言点及语境待复核。</small><div><button id="save">' +
+    '<small id="soundStatus" role="status">音标合成试读 · 待母语者校音</small><div><button id="save">' +
     (saved.includes(w.word) ? "取消收藏" : "加入收藏") +
-    '</button></div><hr><p>我的录音 · 仅存本机</p><div id="player">未附示范音</div><label>导入音频 <input type="file" accept="audio/*"></label><p id="msg"></p><small>请仅导入获许可的录音，单条限 8 MB。清理应用数据会移除录音。</small><hr><a target="_blank" rel="noopener" href="https://en.wiktionary.org/w/index.php?oldid=' +
+    '</button></div><hr><p>我的录音 · 仅存本机</p><div id="player"></div><label>导入音频 <input type="file" accept="audio/*"></label><p id="msg"></p><small>请仅导入获许可的录音，单条限 8 MB。清理应用数据会移除录音。</small><hr><a target="_blank" rel="noopener" href="https://en.wiktionary.org/w/index.php?oldid=' +
     w.rev +
     '">Wiktionary「' +
     w.orig +
@@ -136,6 +140,8 @@ function detail(i) {
   };
   studio(w);
   if (!modal.open) modal.showModal();
+  modal.scrollTop = 0;
+  speak(w.py.split(" / ")[0], $(".say"));
 }
 modal.onclose = () => {
   closeStudio();
@@ -146,6 +152,7 @@ function link(w) {
   return i < 0 ? w : btn(w, "detail(" + i + ")");
 }
 function sentence(i) {
+  silence();
   speaker = i;
   const options = ["我", "汝", "伊"];
   body.innerHTML =
@@ -156,11 +163,13 @@ function sentence(i) {
     link("食饭") +
     "。</div><p>普通话　" +
     ["我", "你", "他 / 她"][i] +
-    "吃饭。</p><hr><p>人称代词 ＋ 动宾短语</p><p>「食饭」整词记作 jia6 bui1。点上方词语查看单独读音。</p><br><small>教学拟句，待母语者审校。暂不推算连读变调。</small></section>";
+    "吃饭。</p>" +
+    readPhrase(i) +
+    "<hr><p>人称代词 ＋ 动宾短语</p><p>「食饭」整词记作 jia6 bui1。点上方词语查看单独读音。</p><br><small>教学拟句，待母语者审校。暂不推算连读变调。</small></section>";
 }
 function poems() {
   body.innerHTML =
-    "<h2>诗里查字</h2><p>点红色字查看字典读音。诗中实际诵读待核。</p>" +
+    "<h2>诗里查字</h2><p>点红色字听词典首个读音。诗中实际诵读待核。</p>" +
     [
       [
         "静夜思",

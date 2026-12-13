@@ -1,4 +1,4 @@
-const version = "leiyu-0.3.0-r1";
+const version = "leiyu-0.4.0-r1";
 const assets = [
   "./",
   "./index.html",
@@ -7,6 +7,8 @@ const assets = [
   "./config.js",
   "./features.js",
   "./studio.js",
+  "./sounds.js",
+  "./speech.js",
   "./app.js",
 ];
 self.oninstall = (e) =>

@@ -393,3 +393,26 @@ dialog form button {
     padding-bottom: 6px;
   }
 }
+.soundrow {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.soundrow .say {
+  flex: 1;
+  text-align: left;
+}
+.soundrow em {
+  color: white;
+}
+.soundrow button:last-child {
+  background: #e4eee9;
+  color: #145b50;
+}
+button.speaking {
+  background: #b34829 !important;
+  color: white !important;
+}
+#phraseStatus {
+  font-size: 13px;
+}

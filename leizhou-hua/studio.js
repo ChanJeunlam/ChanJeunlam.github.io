@@ -105,6 +105,7 @@ async function clipStore(op, key, value) {
 }
 let closeStudio = () => {};
 function stopAudio() {
+  silence();
   document.querySelectorAll("audio").forEach((a) => {
     a.pause();
     if (a.src.startsWith("blob:")) URL.revokeObjectURL(a.src);
@@ -151,10 +152,12 @@ function studio(w) {
     const a = document.createElement("audio");
     a.controls = true;
     a.src = URL.createObjectURL(blob);
-    a.onplay = () =>
+    a.onplay = () => (
+      silence(),
       document.querySelectorAll("audio").forEach((x) => {
         if (x !== a) x.pause();
-      });
+      })
+    );
     const speed = document.createElement("button");
     speed.textContent = "慢放";
     speed.onclick = () => {
@@ -256,6 +259,7 @@ function studio(w) {
     e.target.value = "";
   };
   mic.onclick = async () => {
+    silence();
     mic.disabled = true;
     if (!navigator.mediaDevices?.getUserMedia || !window.MediaRecorder) {
       msg.textContent = "请使用 HTTPS 或本机应用，亦可导入音频。";
