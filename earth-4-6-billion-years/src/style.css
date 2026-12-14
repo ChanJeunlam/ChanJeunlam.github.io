@@ -219,3 +219,38 @@ dialog::backdrop{background:#02071199;backdrop-filter:blur(6px)}
 #sphere.failed+#wait,#buffer{background:#091522e6;color:var(--gold);padding:6px 12px;border-radius:16px}
 #sphere.failed+#wait{pointer-events:auto}
 #buffer{position:absolute;top:7%;left:var(--cx);transform:translateX(-50%);font-size:12px;white-space:nowrap;pointer-events:none}
+
+/* Geographic evidence on the main sphere */
+#atlas,.vectors{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.loading #atlas,.failed #atlas{visibility:hidden}
+.sitePoint,.eventPoint{position:absolute;pointer-events:auto;transform:translate(-50%,-50%) scale(calc(1 / var(--zoom,1)));width:16px;height:16px;border-radius:50%}
+.sitePoint:before,.eventPoint:before,#onMap:before,#autoSites:before{content:"";width:6px;height:6px;border-radius:50%;background:#ffdc79;box-shadow:0 0 0 1px #583209bb,0 0 4px #071720}
+.sitePoint.many:before{width:9px;height:9px;border:1px solid #fff2b9;background:#ffb347}
+.eventPoint{width:26px;height:26px;z-index:1}
+.eventPoint:before,#onMap:before{background:#ff7059}
+.eventPoint:before{width:12px;height:12px;border:2px solid white;box-shadow:0 0 0 5px #ff644550,0 0 10px #401709}
+.eventPoint span{position:absolute;left:50%;bottom:28px;transform:translateX(-50%);background:#071524ec;border:1px solid #ffab89aa;color:#ffe5d9;padding:2px 9px;border-radius:7px;font-size:12px;max-width:155px;overflow:hidden;text-overflow:ellipsis}
+.eventPoint span.west{transform:translateX(-95%)}
+.eventPoint span.east{transform:translateX(-5%)}
+.eventPoint span.below{bottom:auto;top:28px}
+.sitePoint:hover:before,.eventPoint:hover:before{box-shadow:0 0 0 4px #fff6}
+.vectors{filter:drop-shadow(0 1px 1px #00101d);font-weight:bold}
+#mapBar,#mapReadout{position:absolute;left:var(--cx);transform:translateX(-50%);display:flex;align-items:center;white-space:nowrap;border:1px solid #a1d5ff38;border-radius:22px;background:#091727f2;padding:3px;font-size:13px;color:#c8d9e9;box-shadow:0 3px 12px #030b1577}
+#mapBar{bottom:1%}
+#mapReadout{top:1%;color:#fff}
+#mapBar button,#mapReadout button{border-radius:20px;padding:5px 12px;gap:6px}
+#mapBar button[aria-pressed=true]{background:#20384a;color:#fff}
+#mapBar #autoSites[aria-pressed=false]:before{background:#597086}
+#mapBar #field[aria-pressed=true],#mapBar #drifting[aria-pressed=true]{color:#8ce6dd}
+#scene:has(#mapBar:not([hidden])) #sphere{top:46%;width:min(54vw,82cqh)}
+@media(max-width:760px),(max-height:520px){
+ #mapBar,#mapReadout{font-size:11px;bottom:0;padding:2px}
+ #mapReadout{bottom:auto;top:0}
+ #mapBar button,#mapReadout button{padding:4px 8px;gap:4px}
+ #scene:has(#mapBar:not([hidden])) #sphere{top:calc(50% - 16px);width:min(76vw,100cqh - 40px)}
+ .eventPoint span{font-size:11px;max-width:115px}
+}
+@media(max-width:360px){#mapBar button{padding:4px 5px}}
+@media(max-height:520px) and (orientation:landscape){
+ #scene:has(#mapBar:not([hidden])) #sphere{width:min(38vw,100cqh - 36px)}
+}

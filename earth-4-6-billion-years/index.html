@@ -6,10 +6,10 @@
   <meta name="theme-color" content="#070e17">
   <title>地球四十六亿年 · 深时地球仪</title>
   <link rel="icon" href="./src/orbit.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="./src/style.css?v=play2">
+  <link rel="stylesheet" href="./src/style.css?v=atlas1">
   <link rel="stylesheet" href="./src/explorer.css">
   <link rel="stylesheet" href="./src/labs.css">
-  <script type="module" src="./src/earth.js?v=play3"></script>
+  <script type="module" src="./src/earth.js?v=atlas1"></script>
 </head>
 <body>
   <canvas id="stars" aria-hidden="true"></canvas>
@@ -28,12 +28,18 @@
     <section id="scene" aria-label="交互地球">
       <div id="sphere" class="loading">
         <canvas tabindex="0" aria-label="三维地球，可拖动、滚轮缩放或使用方向键旋转"></canvas>
-        <div id="dots"></div>
+        <div id="atlas" hidden></div><div id="dots"></div>
         <div id="pin" hidden><span></span></div>
       </div>
       <button id="wait" aria-live="polite">正在载入古地形…</button>
       <span id="buffer" role="status" hidden>正在缓冲下一帧…</span>
-      <span class="hint"><i data-icon="drag"></i> 拖动旋转 · 滚轮缩放</span>
+      <div id="mapReadout" hidden></div>
+      <div id="mapBar" hidden aria-label="地图图层">
+        <button id="onMap" title="轮流定位附近年代的事件地点"></button>
+        <button id="autoSites" title="显示或隐藏定年包含当前时刻的化石采集地"></button>
+        <button id="drifting">板块轨迹</button>
+        <button id="field">地磁</button>
+      </div>
     </section>
     <article>
       <div class="eyebrow" id="era"></div>

@@ -1,0 +1,654 @@
+{
+  "rock-1750": [
+    {
+      "name": "大峡谷",
+      "lon": -112,
+      "lat": 36,
+      "plate": 133,
+      "oldest": 540,
+      "youngest": 0
+    }
+  ],
+  "rock-1200": [
+    {
+      "name": "大峡谷",
+      "lon": -112,
+      "lat": 36,
+      "plate": 133,
+      "oldest": 540,
+      "youngest": 0
+    }
+  ],
+  "rock-725": [
+    {
+      "name": "大峡谷",
+      "lon": -112,
+      "lat": 36,
+      "plate": 133,
+      "oldest": 540,
+      "youngest": 0
+    }
+  ],
+  "rock-400": [
+    {
+      "name": "大峡谷",
+      "lon": -112,
+      "lat": 36,
+      "plate": 133,
+      "oldest": 540,
+      "youngest": 0
+    }
+  ],
+  "tetrapod-traces": [
+    {
+      "name": "波兰 · 扎赫乌米耶",
+      "lon": 20.7,
+      "lat": 51,
+      "plate": 305,
+      "oldest": 540,
+      "youngest": 0
+    }
+  ],
+  "siberia": [
+    {
+      "name": "西伯利亚 · 诺里尔斯克",
+      "lon": 88,
+      "lat": 69,
+      "plate": 401,
+      "oldest": 540,
+      "youngest": 0
+    }
+  ],
+  "permian": [
+    {
+      "name": "西伯利亚 · 诺里尔斯克",
+      "lon": 88,
+      "lat": 69,
+      "plate": 401,
+      "oldest": 540,
+      "youngest": 0
+    }
+  ],
+  "spearfish": [
+    {
+      "name": "魔鬼塔地区",
+      "lon": -104.7,
+      "lat": 44.6,
+      "plate": 101,
+      "oldest": 540,
+      "youngest": 0
+    }
+  ],
+  "gypsum-springs": [
+    {
+      "name": "魔鬼塔地区",
+      "lon": -104.7,
+      "lat": 44.6,
+      "plate": 101,
+      "oldest": 540,
+      "youngest": 0
+    }
+  ],
+  "camp": [
+    {
+      "name": "北美 · 纽瓦克盆地",
+      "lon": -74.5,
+      "lat": 40.5,
+      "plate": 101,
+      "oldest": 540,
+      "youngest": 0
+    },
+    {
+      "name": "摩洛哥 · 阿特拉斯",
+      "lon": -7.5,
+      "lat": 31.5,
+      "plate": 707,
+      "oldest": 540,
+      "youngest": 0
+    }
+  ],
+  "breakup": [
+    {
+      "name": "北美 · 纽瓦克盆地",
+      "lon": -74.5,
+      "lat": 40.5,
+      "plate": 101,
+      "oldest": 540,
+      "youngest": 0
+    },
+    {
+      "name": "摩洛哥 · 阿特拉斯",
+      "lon": -7.5,
+      "lat": 31.5,
+      "plate": 707,
+      "oldest": 540,
+      "youngest": 0
+    }
+  ],
+  "triassic": [
+    {
+      "name": "北美 · 纽瓦克盆地",
+      "lon": -74.5,
+      "lat": 40.5,
+      "plate": 101,
+      "oldest": 540,
+      "youngest": 0
+    },
+    {
+      "name": "摩洛哥 · 阿特拉斯",
+      "lon": -7.5,
+      "lat": 31.5,
+      "plate": 707,
+      "oldest": 540,
+      "youngest": 0
+    }
+  ],
+  "archaeopteryx": [
+    {
+      "name": "德国 · 索尔恩霍芬",
+      "lon": 11,
+      "lat": 48.9,
+      "plate": 305,
+      "oldest": 540,
+      "youngest": 0
+    }
+  ],
+  "atlantic": [
+    {
+      "name": "巴西 · 纳塔尔",
+      "lon": -35.2,
+      "lat": -5.8,
+      "plate": 201,
+      "oldest": 540,
+      "youngest": 0
+    },
+    {
+      "name": "非洲 · 加蓬海岸",
+      "lon": 9.5,
+      "lat": 0.4,
+      "plate": 701,
+      "oldest": 540,
+      "youngest": 0
+    }
+  ],
+  "deccan": [
+    {
+      "name": "印度 · 德干高原",
+      "lon": 74,
+      "lat": 19,
+      "plate": 501,
+      "oldest": 540,
+      "youngest": 0
+    }
+  ],
+  "cretaceous": [
+    {
+      "name": "希克苏鲁伯撞击区",
+      "lon": -89.5,
+      "lat": 21.3,
+      "plate": 205,
+      "oldest": 540,
+      "youngest": 0
+    }
+  ],
+  "rock-65": [
+    {
+      "name": "犹他州 · 拱门国家公园",
+      "lon": -109.6,
+      "lat": 38.7,
+      "plate": 133,
+      "oldest": 540,
+      "youngest": 0
+    }
+  ],
+  "volcano-50": [
+    {
+      "name": "阿布萨罗卡山脉",
+      "lon": -109.8,
+      "lat": 44.4,
+      "plate": 101,
+      "oldest": 540,
+      "youngest": 0
+    }
+  ],
+  "antarctica": [
+    {
+      "name": "南极大陆内陆",
+      "lon": 50,
+      "lat": -80,
+      "plate": 802,
+      "oldest": 540,
+      "youngest": 0
+    }
+  ],
+  "rock-30": [
+    {
+      "name": "盆岭省 · 内华达",
+      "lon": -116,
+      "lat": 39,
+      "plate": 131,
+      "oldest": 540,
+      "youngest": 0
+    }
+  ],
+  "volcano-16.5": [
+    {
+      "name": "麦克德米特火山区",
+      "lon": -117.7,
+      "lat": 42,
+      "plate": 131,
+      "oldest": 540,
+      "youngest": 0
+    }
+  ],
+  "rock-6": [
+    {
+      "name": "大峡谷西部",
+      "lon": -113.2,
+      "lat": 36.2,
+      "plate": 132,
+      "oldest": 540,
+      "youngest": 0
+    }
+  ],
+  "volcano-2.1": [
+    {
+      "name": "黄石 · 哈克贝里岭",
+      "lon": -111,
+      "lat": 44.5,
+      "plate": 133,
+      "oldest": 540,
+      "youngest": 0
+    }
+  ],
+  "volcano-1.3": [
+    {
+      "name": "黄石 · 亨利斯福克",
+      "lon": -111.4,
+      "lat": 44.4,
+      "plate": 133,
+      "oldest": 540,
+      "youngest": 0
+    }
+  ],
+  "volcano-0.631": [
+    {
+      "name": "黄石破火山口",
+      "lon": -110.6,
+      "lat": 44.4,
+      "plate": 133,
+      "oldest": 540,
+      "youngest": 0
+    }
+  ],
+  "volcano-0.174": [
+    {
+      "name": "黄石 · 西拇指湾",
+      "lon": -110.6,
+      "lat": 44.4,
+      "plate": 133,
+      "oldest": 540,
+      "youngest": 0
+    }
+  ],
+  "zircon": [
+    {
+      "name": "澳洲 · 杰克山",
+      "lon": 117,
+      "lat": -26,
+      "plate": 801,
+      "oldest": 540,
+      "youngest": 0
+    }
+  ],
+  "carbon-in-zircon": [
+    {
+      "name": "澳洲 · 杰克山",
+      "lon": 117,
+      "lat": -26,
+      "plate": 801,
+      "oldest": 540,
+      "youngest": 0
+    }
+  ],
+  "isua-cones": [
+    {
+      "name": "格陵兰 · 伊苏阿",
+      "lon": -50,
+      "lat": 65,
+      "plate": 102,
+      "oldest": 540,
+      "youngest": 0
+    }
+  ],
+  "pilbara": [
+    {
+      "name": "西澳 · 皮尔巴拉",
+      "lon": 119,
+      "lat": -21,
+      "plate": 801,
+      "oldest": 540,
+      "youngest": 0
+    }
+  ],
+  "pilbara-evaporites": [
+    {
+      "name": "西澳 · 皮尔巴拉",
+      "lon": 119,
+      "lat": -21,
+      "plate": 801,
+      "oldest": 540,
+      "youngest": 0
+    }
+  ],
+  "yarrabubba": [
+    {
+      "name": "西澳 · 亚拉布巴",
+      "lon": 118.8,
+      "lat": -27.2,
+      "plate": 801,
+      "oldest": 540,
+      "youngest": 0
+    }
+  ],
+  "life-olenellus": [
+    {
+      "name": "Olenellus",
+      "collection": 187,
+      "occ": 1277,
+      "lon": -119.0,
+      "lat": 53.0,
+      "plate": 124,
+      "oldest": 540.0,
+      "youngest": 0.0,
+      "start": 509.70001220703125,
+      "end": 505.29998779296875,
+      "count": 7
+    }
+  ],
+  "life-lystrosaurus": [
+    {
+      "name": "Lystrosaurus curvatus",
+      "collection": 80140,
+      "occ": 922711,
+      "lon": 26.0,
+      "lat": -30.5,
+      "plate": 701,
+      "oldest": 540.0,
+      "youngest": 0.0,
+      "start": 251.90199279785156,
+      "end": 250.8000030517578,
+      "count": 6
+    }
+  ],
+  "life-arandaspis": [
+    {
+      "name": "Arandaspis prionotolepis",
+      "collection": 90382,
+      "occ": 821331,
+      "lon": 134.0,
+      "lat": -25.5,
+      "plate": 801,
+      "oldest": 540.0,
+      "youngest": 0.0,
+      "start": 477.1000061035156,
+      "end": 468.0,
+      "count": 5
+    }
+  ],
+  "life-ichthyosaurus": [
+    {
+      "name": "Ichthyosaurus acutirostris",
+      "collection": 90448,
+      "occ": 821646,
+      "lon": -0.5,
+      "lat": 54.5,
+      "plate": 315,
+      "oldest": 540.0,
+      "youngest": 0.0,
+      "start": 184.1999969482422,
+      "end": 182.89999389648438,
+      "count": 4
+    }
+  ],
+  "life-cooksonia": [
+    {
+      "name": "Cooksonia pertoni",
+      "collection": 10661,
+      "occ": 129272,
+      "lon": -3.0,
+      "lat": 52.0,
+      "plate": 315,
+      "oldest": 540.0,
+      "youngest": 0.0,
+      "start": 426.70001220703125,
+      "end": 425.0,
+      "count": 11
+    }
+  ],
+  "life-lepidodendron": [
+    {
+      "name": "Lepidodendron aculeatum",
+      "collection": 10731,
+      "occ": 129884,
+      "lon": -87.0,
+      "lat": 38.0,
+      "plate": 101,
+      "oldest": 540.0,
+      "youngest": 0.0,
+      "start": 309.79998779296875,
+      "end": 307.3999938964844,
+      "count": 5
+    }
+  ],
+  "life-meganeura": [
+    {
+      "name": "Meganeura monyi",
+      "collection": 103635,
+      "occ": 913877,
+      "lon": 3.0,
+      "lat": 46.5,
+      "plate": 305,
+      "oldest": 540.0,
+      "youngest": 0.0,
+      "start": 303.70001220703125,
+      "end": 298.8999938964844,
+      "count": 152
+    }
+  ],
+  "life-confuciusornis": [
+    {
+      "name": "Confuciusornis",
+      "collection": 103654,
+      "occ": 1303907,
+      "lon": 119.0,
+      "lat": 41.5,
+      "plate": 604,
+      "oldest": 540.0,
+      "youngest": 0.0,
+      "start": 125.7699966430664,
+      "end": 121.4000015258789,
+      "count": 30
+    }
+  ],
+  "life-hyracotherium": [
+    {
+      "name": "Hyracotherium",
+      "collection": 15220,
+      "occ": 167767,
+      "lon": -108.0,
+      "lat": 40.0,
+      "plate": 133,
+      "oldest": 540.0,
+      "youngest": 0.0,
+      "start": 56.0,
+      "end": 51.099998474121094,
+      "count": 10
+    }
+  ],
+  "life-smilodon": [
+    {
+      "name": "Smilodon gracilis",
+      "collection": 19758,
+      "occ": 193779,
+      "lon": -82.5,
+      "lat": 29.0,
+      "plate": 109,
+      "oldest": 540.0,
+      "youngest": 0.0,
+      "start": 2.5799999237060547,
+      "end": 1.7999999523162842,
+      "count": 26
+    }
+  ],
+  "life-anomalocaris": [
+    {
+      "name": "Anomalocaris briggsi",
+      "collection": 187498,
+      "occ": 1373384,
+      "lon": 137.5,
+      "lat": -35.5,
+      "plate": 801,
+      "oldest": 540.0,
+      "youngest": 0.0,
+      "start": 516.0,
+      "end": 512.0999755859375,
+      "count": 31
+    }
+  ],
+  "life-stegosaurus": [
+    {
+      "name": "Stegosaurus",
+      "collection": 21852,
+      "occ": 225585,
+      "lon": -109.5,
+      "lat": 40.5,
+      "plate": 133,
+      "oldest": 540.0,
+      "youngest": 0.0,
+      "start": 149.1999969482422,
+      "end": 145.05999755859375,
+      "count": 31
+    }
+  ],
+  "life-triceratops": [
+    {
+      "name": "Triceratops prorsus",
+      "collection": 24851,
+      "occ": 256118,
+      "lon": -104.0,
+      "lat": 46.5,
+      "plate": 101,
+      "oldest": 540.0,
+      "youngest": 0.0,
+      "start": 72.19999694824219,
+      "end": 66.0,
+      "count": 1
+    }
+  ],
+  "life-dunkleosteus": [
+    {
+      "name": "Dunkleosteus amblyodoratus",
+      "collection": 226507,
+      "occ": 1687231,
+      "lon": -82.0,
+      "lat": 43.0,
+      "plate": 101,
+      "oldest": 540.0,
+      "youngest": 0.0,
+      "start": 375.20001220703125,
+      "end": 372.1499938964844,
+      "count": 3
+    }
+  ],
+  "life-tiktaalik": [
+    {
+      "name": "Tiktaalik roseae",
+      "collection": 238424,
+      "occ": 1687105,
+      "lon": -86.5,
+      "lat": 77.0,
+      "plate": 106,
+      "oldest": 540.0,
+      "youngest": 0.0,
+      "start": 382.30999755859375,
+      "end": 379.0,
+      "count": 5
+    }
+  ],
+  "life-eurypterus": [
+    {
+      "name": "Eurypterus tetragonophthalmus",
+      "collection": 26922,
+      "occ": 282993,
+      "lon": 22.5,
+      "lat": 58.5,
+      "plate": 301,
+      "oldest": 540.0,
+      "youngest": 0.0,
+      "start": 428.6000061035156,
+      "end": 426.70001220703125,
+      "count": 12
+    }
+  ],
+  "life-dimetrodon": [
+    {
+      "name": "Dimetrodon",
+      "collection": 28120,
+      "occ": 295888,
+      "lon": -98.5,
+      "lat": 33.5,
+      "plate": 101,
+      "oldest": 540.0,
+      "youngest": 0.0,
+      "start": 293.5199890136719,
+      "end": 290.1000061035156,
+      "count": 3
+    }
+  ],
+  "life-megatherium": [
+    {
+      "name": "Megatherium",
+      "collection": 28519,
+      "occ": 297521,
+      "lon": -56.5,
+      "lat": -30.5,
+      "plate": 202,
+      "oldest": 540.0,
+      "youngest": 0.0,
+      "start": 0.1289999932050705,
+      "end": 0.011699999682605267,
+      "count": 5
+    }
+  ],
+  "life-coelophysis": [
+    {
+      "name": "Coelophysis",
+      "collection": 47198,
+      "occ": 477082,
+      "lon": -73.0,
+      "lat": 41.5,
+      "plate": 101,
+      "oldest": 540.0,
+      "youngest": 0.0,
+      "start": 201.39999389648438,
+      "end": 199.5,
+      "count": 5
+    }
+  ],
+  "life-basilosaurus": [
+    {
+      "name": "Basilosaurus",
+      "collection": 49882,
+      "occ": 545295,
+      "lon": -82.5,
+      "lat": 29.0,
+      "plate": 109,
+      "oldest": 540.0,
+      "youngest": 0.0,
+      "start": 41.029998779296875,
+      "end": 37.709999084472656,
+      "count": 54
+    }
+  ]
+}
