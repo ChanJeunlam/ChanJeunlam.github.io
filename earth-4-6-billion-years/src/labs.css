@@ -123,3 +123,32 @@ html[data-native] #share{display:none}
  .footnotes{margin:2px}
  #place,#layer{bottom:0;left:62%}
 }
+
+/* Film projection and transport share the same live 3D canvas. */
+#stage.theatre{padding:24px 0 146px;background:radial-gradient(ellipse at 48% 42%,#152e43,transparent 61%),radial-gradient(#b5dcff59 .65px,transparent .95px) 0 0/71px 83px,radial-gradient(#b5dcff45 .6px,transparent .9px) 15px 8px/113px 57px,#020710}
+.theatre #orb{box-shadow:0 0 3px #99caff9c,-10px -5px 48px #287bb866}
+.theatre #orb[data-frame].loading canvas{opacity:1}
+#filmDeck{position:absolute;bottom:0;left:0;right:0;padding:26px 6% 20px;background:linear-gradient(transparent,#030a13 50%)}
+.subtitles{text-align:center;font-size:14px;line-height:1.65;color:#d0dfed;text-wrap:balance}
+.subtitles strong{display:block;color:#ffe0ac;letter-spacing:.06em;font-size:17px}
+.transportFilm{display:flex;align-items:center;gap:12px;margin-top:16px}
+.transportFilm input{flex:1;min-width:20px;accent-color:var(--gold);cursor:pointer}
+.transportFilm button{font-size:13px;border:1px solid #385169;border-radius:24px;min-height:34px;padding:4px 12px}
+#screenPlay{background:var(--gold);color:#152438;border-color:transparent;min-width:76px}
+#lab.wideFilm{width:100vw;height:100svh;max-width:100vw;max-height:100svh;border:none;border-radius:0;background:#020710}
+.wideFilm #labGrid{display:block}
+.wideFilm #controls,.wideFilm #labTabs{display:none}
+.wideFilm .labHead{position:absolute;right:0;top:0;background:none;border:0}
+.wideFilm #stage{height:100svh}
+.wideFilm #orb{width:min(90vw,100svh - 180px)}
+.wideFilm #filmDeck{padding-inline:max(5%,50% - 460px)}
+@media(max-width:760px),(max-height:500px){
+ #stage.theatre{padding:14px 0 138px}
+ .theatre #orb{width:min(70vw,36svh)}
+ #filmDeck{padding:15px 4% 13px}
+ .subtitles{font-size:12px}
+ .subtitles strong{font-size:14px}
+ .transportFilm{gap:6px;margin-top:10px}
+ .transportFilm button{font-size:12px;padding:3px 10px}
+ #lab.wideFilm #orb{width:min(89vw,100svh - 160px)}
+}
