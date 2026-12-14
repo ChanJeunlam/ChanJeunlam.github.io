@@ -12,13 +12,12 @@ let scores = read("scores", {}),
   drafts = read("drafts", []),
   session = null;
 function study() {
-  stopAudio();
   const today = Math.floor(Date.now() / 86400000);
   const due = words.filter((w) => (scores[w.word]?.due || 0) <= today);
   const errors = words.filter((w) => scores[w.word]?.level === 0);
   const pick = errors.find((w) => due.includes(w)) || due[0];
   body.innerHTML =
-    '<div class="row"><h2>每日练习</h2><button class="action" onclick="listening()">听音选词</button></div><section><small>今日一词</small><div class="verse">' +
+    '<div class="row"><h2>每日练习</h2></div><section><small>今日一词</small><div class="verse">' +
     link(words[today % words.length].word) +
     "</div><p>已练 " +
     Object.keys(scores).length +
@@ -71,10 +70,6 @@ function study() {
         " · " +
         pick.meaning +
         "</p>" +
-        btn(
-          "听读音",
-          "speak(words[" + words.indexOf(pick) + "].py.split(' / ')[0],this)",
-        ) +
         btn("查看读音", "detail(" + words.indexOf(pick) + ")") +
         btn("继续", "study()", true);
       try {
@@ -104,7 +99,6 @@ function assistant() {
   };
 }
 function answer(input) {
-  silence();
   const full = fullText(input);
   if (full) {
     $("#answer").innerHTML = full;
@@ -186,7 +180,6 @@ function community() {
  <section><h3>云端账户</h3>${session ? '<p id="email"></p><button id="backup">备份到云端</button><button id="restore">从云端恢复</button><button id="logout">退出</button><p>备份包含本机收藏和练习进度。退出后本机记录仍保留。</p>' : '<form id="login"><input type="email" required placeholder="邮箱"><input type="password" minlength="8" required placeholder="密码，至少 8 位"><button class="action">登录</button><button value="signup">注册</button></form>'}
  <p id="notice" role="status"></p></section><section><button id="feed" class="on">查看已审核投稿</button><div id="entries"></div></section>`;
   const notice = $("#notice");
-  mountCorpus();
   const run = async (fn) => {
     notice.textContent = "连接中…";
     try {
@@ -359,6 +352,82 @@ if (
   !window.Capacitor
 ) {
   navigator.serviceWorker
-    .register("./sw.js")
+    .register("./sw.js", { updateViaCache: "none" })
     .catch(() => console.warn("离线缓存不可用"));
+}
+function mountInbox() {
+  const panel = document.createElement("section");
+  panel.innerHTML =
+    '<button class="on">我的投稿</button><button hidden>待我审核</button><div role="status"></div>';
+  $("#notice").parentElement.after(panel);
+  panel.id = "inbox";
+  const [mine, queue] = panel.querySelectorAll("button"),
+    result = panel.querySelector("div");
+  async function load(review) {
+    mine.disabled = queue.disabled = true;
+    result.textContent = "正在查询…";
+    try {
+      const data = await api("/rest/v1/rpc/ly_inbox", { queue: review });
+      queue.hidden = !data.reviewer;
+      result.textContent = data.items.length
+        ? review
+          ? "先显示最早的 100 条待审稿。"
+          : "最近 100 条投稿。"
+        : "暂无记录";
+      for (const row of data.items) {
+        const entry = document.createElement("div"),
+          text = document.createElement("p"),
+          meta = document.createElement("small");
+        meta.textContent = [
+          row.locality,
+          row.kind,
+          new Date(row.created_at).toLocaleDateString(),
+          { pending: "待审核", approved: "已公开", rejected: "未通过" }[
+            row.status
+          ],
+        ].join(" · ");
+        text.textContent = row.content;
+        entry.className = "submission";
+        entry.append(meta, text);
+        result.append(entry);
+        if (review)
+          for (const [label, decision] of [
+            ["通过并公开", "approved"],
+            ["不通过", "rejected"],
+          ]) {
+            const button = document.createElement("button");
+            button.textContent = label;
+            button.onclick = async () => {
+              if (
+                !confirm(
+                  "请确认已复核方言内容、授权及隐私。确定" + label + "？",
+                )
+              )
+                return;
+              entry
+                .querySelectorAll("button")
+                .forEach((b) => (b.disabled = true));
+              try {
+                const ok = await api("/rest/v1/rpc/ly_decide", {
+                  item: row.id,
+                  decision,
+                });
+                entry.textContent = ok
+                  ? "已处理 · " + label
+                  : "稿件已处理或无审核权限，请刷新队列。";
+              } catch (e) {
+                entry.textContent = e.message + "，请重新查询。";
+              }
+            };
+            entry.append(button);
+          }
+      }
+    } catch (e) {
+      result.textContent = e.message;
+    } finally {
+      mine.disabled = queue.disabled = false;
+    }
+  }
+  mine.onclick = () => load(false);
+  queue.onclick = () => load(true);
 }

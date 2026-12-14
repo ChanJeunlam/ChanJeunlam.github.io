@@ -21,12 +21,7 @@ function btn(label, fn, active = false) {
     "</button>"
   );
 }
-if (window.indexedDB)
-  clipStore("getAllKeys")
-    .then((keys) => keys.forEach((k) => localKeys.add(k)))
-    .catch(() => {});
 function render(n) {
-  stopAudio();
   page = n;
   $("nav").innerHTML = pages
     .map((p, i) => btn(p, "render(" + i + ")", i === page))
@@ -45,7 +40,6 @@ function render(n) {
     const search = $("input");
     search.value = query;
     search.oninput = () => {
-      silence();
       query = search.value;
       group = "全部";
       list();
@@ -79,7 +73,7 @@ function list() {
     (page ? "我的收藏" : query ? "搜索结果" : "基础字词") +
     "</h2><small>" +
     found.length +
-    ' 条 · 点词听合成音</small></div><div class="grid">' +
+    ' 条</small></div><div class="grid">' +
     found
       .map(
         (w) =>
@@ -105,7 +99,6 @@ function list() {
         : "暂未收录。试试「水」或「我」。");
 }
 function detail(i) {
-  closeStudio();
   const w = words[i];
   $("article").innerHTML =
     "<small>" +
@@ -119,27 +112,16 @@ function detail(i) {
       .split(" / ")
       .map(
         (p, j) =>
-          '<div class="soundrow"><button class="say" onclick="speak(\'' +
+          "<p><em>" +
           p +
-          "',this)\">▶ <em>" +
-          p +
-          "</em>　" +
+          "</em> " +
           (w.pair ? ["白读 · 口语", "文读 · 书面"][j] : "") +
-          "</button><button onclick=\"speak('" +
-          p +
-          "',this,0.75)\">慢读</button></div>",
+          "</p>",
       )
       .join("") +
-    '<small id="soundStatus" role="status">神经合成试读 · 待母语者校音</small><div><button id="save">' +
+    '<button id="save">' +
     (saved.includes(w.word) ? "取消收藏" : "加入收藏") +
-    '</button></div><hr><p>我的录音 · 仅存本机</p><div id="player"></div><label>导入音频 <input type="file" accept="audio/*"></label><p id="msg"></p><small>请仅导入获许可的录音，单条限 8 MB。清理应用数据会移除录音。</small><hr>' +
-    (w.rev
-      ? '<a target="_blank" rel="noopener" href="https://en.wiktionary.org/w/index.php?oldid=' +
-        w.rev +
-        '">Wiktionary「' +
-        w.orig +
-        "」贡献者 ↗</a><br><small>读音资料改编 · CC BY-SA 4.0</small>"
-      : "<small>参考 MCPDict 雷州字表 · Kiattan 转写。选读仅供参考，多字词按单字组合，须复核语境与变调。</small>");
+    '</button><small id="msg" role="status"></small>';
   $("#save").onclick = () => {
     const next = saved.includes(w.word)
       ? saved.filter((x) => x !== w.word)
@@ -153,13 +135,10 @@ function detail(i) {
       $("#msg").textContent = "本机存储不可用";
     }
   };
-  studio(w);
   if (!modal.open) modal.showModal();
   modal.scrollTop = 0;
-  speak(w.py.split(" / ")[0], $(".say"));
 }
 modal.onclose = () => {
-  closeStudio();
   $("article").innerHTML = "";
 };
 function link(w) {
@@ -167,7 +146,6 @@ function link(w) {
   return i < 0 ? w : btn(w, "detail(" + i + ")");
 }
 function sentence(i) {
-  silence();
   speaker = i;
   const base = i - (i % 3);
   const [text, zh, py] = drills[i];
@@ -176,12 +154,11 @@ function sentence(i) {
     ["我", "汝", "伊"]
       .map((x, j) => btn(x, "sentence(" + (base + j) + ")", i % 3 === j))
       .join("") +
-    '<div><button class="verse" onclick="speak(phrases[speaker],this)">' +
+    '<div class="verse">' +
     rubyLine(text, py) +
-    "。</button></div><p>普通话　" +
+    "。</div><p>普通话　" +
     zh +
     "。</p>" +
-    readPhrase(i) +
     '<small>教学拟句，语法和连读待母语者审校。</small></section><h3>换个说法 · 20 组</h3><div class="verbs">' +
     drills
       .map(([t], k) =>
@@ -194,12 +171,11 @@ function sentence(i) {
 }
 function poems() {
   body.innerHTML =
-    "<h2>整诗朗读 · " +
+    "<h2>诗词注音 · " +
     anthology.length +
-    ' 首</h2><p>点击诗文播放或暂停。上方小字为候选读音，数字为调号，文白读法待核。</p><input type="search" placeholder="搜诗名、诗人或诗句" aria-label="搜诗词"><div class="anthology"></div>';
+    ' 首</h2><p>上方小字为候选读音，数字为调号，文白读法待核。</p><input type="search" placeholder="搜诗名、诗人或诗句" aria-label="搜诗词"><div class="anthology"></div>';
   const search = $("main input");
   search.oninput = () => {
-    silence();
     $(".anthology").innerHTML =
       anthology
         .map(([name, author, lines], i) =>
@@ -212,3 +188,23 @@ function poems() {
   search.oninput();
 }
 render(0);
+
+function credits() {
+  const refs = words
+    .filter((w) => w.rev)
+    .map(
+      (w) =>
+        '<a target="_blank" rel="noopener" href="https://en.wiktionary.org/w/index.php?oldid=' +
+        w.rev +
+        '">' +
+        w.orig +
+        "</a>",
+    )
+    .join(" · ");
+  $("article").innerHTML =
+    '<h2>资料来源</h2><p>部分读音改编自 Wiktionary 各词条贡献者的内容，拼写和字形经过整理，按 <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a> 共享。点击各字词查看原始版本。</p><p>' +
+    refs +
+    '</p><p>另参考 <a href="https://github.com/osfans/MCPDict" target="_blank" rel="noopener">MCPDict</a> 雷州字表，Kiattan 转写。多字词及诗句注音待核对文白异读和变调。</p>';
+  modal.showModal();
+  modal.scrollTop = 0;
+}
