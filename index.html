@@ -19,7 +19,7 @@ layout: null
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>陈同学 · 地球与乡音</title>
-<meta name="description" content="预测历史台风路径，浏览全球地震和火山，学说雷州话，回看地球 46 亿年的演化。">
+<meta name="description" content="预测历史台风路径，浏览全球地震和火山，学说雷州话，回看地球 46 亿年的演化，走进湛江市第十九小学的三维校园。">
 <style>
 *{box-sizing:border-box}
 body{margin:auto;width:min(90%,1200px);background:#0b1015;color:#f3f5f5;font:16px/1.6 system-ui,"PingFang SC","Microsoft Yahei",sans-serif}
@@ -35,7 +35,10 @@ main{padding:clamp(28px,5vh,64px) 0}
 h2{font-size:clamp(34px,4vw,56px);letter-spacing:.04em;margin:0 0 28px;line-height:1.25}
 section{display:grid;grid-template-columns:repeat(6,1fr);gap:16px}
 section a{grid-column:span 2;position:relative;isolation:isolate;overflow:hidden;border-radius:18px;border:1px solid #ffffff20;padding:24px;display:flex;flex-direction:column;justify-content:end;min-height:clamp(265px,32vh,370px);background:radial-gradient(ellipse at 67% 28%,var(--bg),#121a22 85%);transition:.3s}
-section a:nth-child(n+4){grid-column:span 3}
+.campus img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:46% 50%;z-index:-2;transition:transform .55s}
+.campus small{background:#101820cf;border-radius:5px;padding:4px 8px;left:18px;top:19px}
+section .campus:after{background:linear-gradient(180deg,#07162012 12%,#07162016 30%,#09131de8 81%,#09131dfc)}
+@media(prefers-reduced-motion:no-preference){.campus:hover img{transform:scale(1.06)}}
 canvas{position:absolute;inset:0;width:100%;height:100%;z-index:-2;transition:.55s}
 section a:after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 39%,#0c1219e8 86%);z-index:-1}
 small{position:absolute;top:22px;left:24px;color:var(--ink);font:12px monospace;letter-spacing:.12em}
@@ -46,7 +49,7 @@ section a:is(:hover,:focus-visible){border-color:var(--ink)}
 a:is(:hover,:focus-visible) b{background:var(--ink);color:#101820}
 a:hover canvas{transform:scale(1.07)}
 footer{border-top:1px solid #283139;font:12px monospace;letter-spacing:.09em}
-@media(max-width:980px){section{grid-template-columns:1fr 1fr}section a:nth-child(n){grid-column:span 1}section a:last-child{grid-column:1/-1}}
+@media(max-width:980px){section{grid-template-columns:1fr 1fr}section a:nth-child(n){grid-column:span 1}}
 @media(max-width:650px){section{grid-template-columns:1fr}section a{min-height:250px;padding:20px}nav{gap:14px}header{padding:18px 0}h3{font-size:23px}p{font-size:14px}}
 @media(prefers-reduced-motion:reduce){section a,canvas{transition:none}a:hover canvas{transform:none}}
 </style>
@@ -71,11 +74,15 @@ footer{border-top:1px solid #283139;font:12px monospace;letter-spacing:.09em}
 <a href="/earth-4-6-billion-years/" style="--bg:#35335d;--ink:#c7b4ff">
 <small lang="en">05 / DEEP TIME</small><b aria-hidden="true">↗</b>
 <h3>地球 46 亿年</h3><p>拖动地质时间轴，看看两亿年前的广州在哪里。</p></a>
+<a class="campus" href="/zj-19-xiaoxue/" style="--bg:#25544a;--ink:#acffcf">
+<img src="/zj-19-xiaoxue/gate.webp" alt="" width="1500" height="940">
+<small lang="en">06 / CAMPUS</small><b aria-hidden="true">↗</b>
+<h3>湛江市第十九小学</h3><p>走进光复路的校门，在三维沙盘里逛十九小。</p></a>
 </section></main>
 <footer><span>© ChanJeunlam</span><span>21°N · 110°E</span></footer>
 <script>
 // Draw the five illustrations at the actual panel resolution.
-document.querySelectorAll('section a').forEach((panel,id)=>{
+document.querySelectorAll('section a:not(.campus)').forEach((panel,id)=>{
  const canvas=document.createElement('canvas')
  canvas.setAttribute('aria-hidden','true')
  panel.prepend(canvas)
