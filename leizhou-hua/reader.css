@@ -676,3 +676,298 @@ dialog .nowPlaying {
   white-space: normal;
   overflow-wrap: anywhere;
 }
+/* 课中原声与合成按钮分开，真人入口使用播放图标，原片只在点击后挂载。 */
+svg.playMark {
+  position: static;
+  width: 17px;
+  height: 17px;
+  flex-shrink: 0;
+  vertical-align: middle;
+}
+.listenStrip {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  gap: 4px 20px;
+  margin: 14px 0 16px;
+  padding: 15px 22px;
+  background: #fffefa;
+  border: 1px solid #dae5db;
+  border-radius: 17px;
+}
+.listenStrip .row {
+  display: contents;
+}
+.listenStrip h2 {
+  font-size: 19px;
+  letter-spacing: 0.04em;
+  margin: 0;
+}
+.listenStrip .row button {
+  grid-column: 3;
+  grid-row: 1/3;
+  font-size: 14px;
+  color: var(--pine);
+  white-space: nowrap;
+  padding: 6px;
+}
+.listenStrip > div:nth-child(2) {
+  grid-area: 1/2/3/3;
+  display: flex;
+  gap: 9px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+.listenStrip small {
+  font-size: 12px;
+  grid-area: 2/1;
+}
+.cueBtn,
+article .cueBtn {
+  display: inline-flex;
+  gap: 5px;
+  align-items: center;
+  color: #125e50;
+  background: #e5f1e9;
+  font-size: 15px;
+  border-radius: 10px;
+  font-weight: 500;
+  padding: 8px 12px;
+}
+.cueBtn:hover,
+.cueCard:hover {
+  background: #d7ebdd;
+}
+.quickListen {
+  position: absolute;
+  right: 11px;
+  top: 15px;
+  font-size: 12px;
+  gap: 4px;
+  padding: 6px 7px;
+  border-radius: 8px;
+}
+.box span {
+  padding-right: 0;
+}
+.withClip .box span {
+  padding-right: 54px;
+}
+.cueLinks,
+article .cueLinks {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  margin: 10px 0 6px;
+}
+.cueLinks small {
+  font-size: 14px;
+  margin-right: 4px;
+}
+.cueLinks .cueBtn {
+  font-size: 14px;
+  padding: 6px 10px;
+}
+#lessonTabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  margin: 12px 0;
+  scroll-margin-top: 126px;
+}
+#lessonTabs button {
+  font-size: 15px;
+  padding: 6px 12px;
+}
+.cueGrid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  margin: 12px 0;
+}
+.cueCard {
+  padding: 16px 18px;
+  text-align: left;
+  background: #fffefa;
+  border: 1px solid #dae4d9;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 7px;
+}
+.cueCard span {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font:
+    21px/1.5 "Noto Serif CJK SC",
+    serif;
+}
+.cueCard small {
+  padding-left: 30px;
+  font-size: 13px;
+}
+.cueCard .playMark {
+  width: 21px;
+  height: 21px;
+  color: var(--pine);
+}
+#cueDialog {
+  width: min(94vw, 650px);
+  padding: 20px;
+  position: fixed;
+}
+#cueStage h2 {
+  margin: 5px 0;
+  font:
+    600 28px/1.4 "Noto Serif CJK SC",
+    serif;
+}
+#cueStage p,
+.sourceIntro {
+  margin: 4px 0 14px;
+  color: #426057;
+  font-size: 15px;
+}
+#clipFrame {
+  background: #142f2a;
+  aspect-ratio: 16/9;
+  display: grid;
+  place-items: center;
+  border-radius: 13px;
+  overflow: hidden;
+  width: 100%;
+  color: white;
+}
+#clipFrame iframe {
+  display: block;
+  width: 100%;
+  height: 100%;
+  min-height: 160px;
+  border: 0;
+}
+.clipControls {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin: 14px 0;
+}
+.clipControls a {
+  font-size: 14px;
+  color: var(--pine);
+}
+@media (max-width: 950px) {
+  .listenStrip {
+    display: flex;
+    flex-flow: column;
+    align-items: stretch;
+  }
+  .listenStrip .row {
+    display: flex;
+  }
+  .listenStrip > div:nth-child(2) {
+    justify-content: flex-start;
+  }
+  .cueGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (max-width: 730px) {
+  .listenStrip {
+    margin: 11px 0;
+    padding: 10px 13px;
+    gap: 6px;
+  }
+  .listenStrip h2 {
+    font-size: 17px;
+  }
+  .listenStrip .row button {
+    font-size: 13px;
+    padding: 1px;
+  }
+  .listenStrip > div:nth-child(2) {
+    display: flex;
+    gap: 5px;
+  }
+  .listenStrip .cueBtn {
+    font-size: 13px;
+    justify-content: center;
+    padding: 6px;
+    gap: 3px;
+    min-height: 34px;
+    flex: auto;
+  }
+  .listenStrip small {
+    font-size: 12px;
+  }
+  .quickListen {
+    font-size: 11px;
+    top: 12px;
+    right: 7px;
+    padding: 5px;
+    gap: 2px;
+    min-height: 29px;
+  }
+  .quickListen .playMark {
+    width: 14px;
+    height: 14px;
+  }
+  .withClip .box span {
+    padding-right: 41px;
+  }
+  .cueGrid {
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+  .cueCard {
+    padding: 12px 14px;
+    gap: 3px;
+  }
+  .cueCard span {
+    font-size: 19px;
+  }
+  #cueDialog {
+    width: 100%;
+    padding: 16px 15px;
+  }
+  #cueStage h2 {
+    font-size: 23px;
+  }
+  #cueStage p {
+    font-size: 14px;
+  }
+  #lessonTabs button {
+    padding: 5px 8px;
+    font-size: 14px;
+  }
+  .cueLinks .cueBtn {
+    font-size: 13px;
+    padding: 5px 7px;
+    min-height: 32px;
+  }
+}
+@media (max-width: 362px) {
+  .listenStrip > div:nth-child(2) {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+  .listenStrip .cueBtn {
+    font-size: 14px;
+  }
+  .withClip .box b {
+    font-size: 22px;
+  }
+}
+.selectedPron {
+  background: #ecf4e9;
+  border-radius: 9px;
+  padding-inline: 7px !important;
+}
+.searchCues {
+  padding-top: 6px;
+}
+.clipControls .action {
+  color: #fff;
+}

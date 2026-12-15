@@ -2,7 +2,7 @@ const $ = (s) => document.querySelector(s),
   body = $("#body"),
   modal = $("dialog");
 // 保留历史路由编号与本机数据。共建、助手暂不开放入口。
-const pages = ["字典", "组句", "诗词", "学习", null, null, "收藏"];
+const pages = ["字典", "组句", "诗词", "学习", null, null, "收藏", "听原声"];
 let page = 0,
   query = "",
   saved = read("saved", []),
@@ -44,21 +44,23 @@ function hero() {
   return `<section id="hero"><div class="landscape"></div><small>雷州半岛　·　乡音手册</small><h1>雷州话字典</h1>
  <p>${count(characters.size)} 个单字　${count(words.length - characters.size)} 个词组　${count(anthology.length)} 首诗词</p>
  <div class="searchbar">${searchIcon}<input id="search" type="search" aria-label="查词" placeholder="查字词、雷州拼音或普通话拼音" autocomplete="off" maxlength="120"><button class="action" onclick="runSearch()">查字</button></div>
- <div class="quick">试一试 ${["爸", "食饭", "雷州话", "zui4", "静夜思"].map((s) => btn(s, "searchFor('" + s + "')")).join("")}</div></section>`;
+ <div class="quick">试一试 ${["爸", "食饭", "汝好", "雷州市", "静夜思"].map((s) => btn(s, "searchFor('" + s + "')")).join("")}</div></section>`;
 }
 function render(n) {
   stopVoice();
   page = n;
-  $("nav").innerHTML = pages
-    .map((p, i) => (p ? btn(p, "render(" + i + ")", n === i) : ""))
+  $("nav").innerHTML = [0, 7, 1, 2, 3, 6]
+    .map((i) => btn(pages[i], "render(" + i + ")", n === i))
     .join("");
+  if (n === 7) return lessonHome();
   if (n === 1) return sentence(speaker);
   if (n === 2) return poems();
   if (n === 3) return study();
   if (n === 4) return community();
   if (n === 5) return assistant();
   body.innerHTML =
-    (!n ? hero() + '<div id="filters"></div>' : "") + '<div id="list"></div>';
+    (!n ? hero() + '<div id="cuePanel"></div><div id="filters"></div>' : "") +
+    '<div id="list"></div>';
   if (!n) {
     const s = $("#search");
     s.value = query;
@@ -191,12 +193,12 @@ function filterBar() {
  <select aria-label="拼音排序" onchange="choose('order',this.value)"><option value="lei" ${order === "lei" ? "selected" : ""}>雷州拼音 A–Z</option><option value="mandarin" ${order === "mandarin" ? "selected" : ""}>普通话拼音 A–Z</option></select></div>
  <div class="alphabet">${[..."ABCDEFGHIJKLMNOPQRSTUVWXYZ~"].map((a) => (available.has(a) ? btn(a === "~" ? "#" : a, "choose('initial','" + a + "')", a === initial) : "<button disabled>" + (a === "~" ? "#" : a) + "</button>")).join("")}</div>`;
 }
-function voiceButton(w, j = 0, full = false) {
+function voiceButton(w, j = 0) {
   if (!w.sounds.length) return "";
   return (
     '<button class="listen" title="实验拼读 · ' +
     w.sounds[j] +
-    '" aria-label="试读' +
+    '" aria-label="合成试读' +
     w.word +
     " " +
     w.sounds[j] +
@@ -206,7 +208,7 @@ function voiceButton(w, j = 0, full = false) {
     j +
     ',this)">' +
     icon +
-    (full ? "试读" : "") +
+    "合成" +
     "</button>"
   );
 }
@@ -231,11 +233,20 @@ function card(w) {
     w.kind === "单字"
       ? "普通话 " + (w.han?.slice(0, 2).join(" / ") || "待核")
       : w.meaning || w.origin;
-  return `<div class="wordCard"><button class="box" onclick="detail(${w.id})"><span><b>${w.word}</b>${glyph}${extra}${saved.includes(w.word) ? " ★" : ""}</span><em>${w.py || "雷州音待收录"}</em><small>${desc}${w.reference ? " · 参照「" + w.reference + "」" : ""}</small></button>${voiceButton(w, j)}</div>`;
+  const clip = lessonShortcut(w);
+  return `<div class="wordCard${clip ? " withClip" : ""}"><button class="box" onclick="detail(${w.id})"><span><b>${w.word}</b>${glyph}${extra}${saved.includes(w.word) ? " ★" : ""}</span><em>${j > 0 ? [w.sounds[j], ...w.sounds.filter((_, k) => j !== k)].join(" / ") : w.py || "雷州音待收录"}</em><small>${desc}${w.reference ? " · 参照「" + w.reference + "」" : ""}</small></button>${clip}</div>`;
 }
 function list() {
   stopVoice();
-  if (!page) filterBar();
+  if (!page) {
+    filterBar();
+    $("#cuePanel").innerHTML =
+      !query && !initial && !offset
+        ? featuredClips()
+        : query
+          ? cueRowMatches(query)
+          : "";
+  }
   const full = !page && query && fullText(query);
   if (full) {
     $("#list").innerHTML = full;
@@ -255,7 +266,7 @@ function list() {
           ? initial + " · 拼音索引"
           : "字词索引";
   const more = !page
-    ? '<button class="help" onclick="usage()">实验拼读说明</button>'
+    ? '<button class="help" onclick="usage()">听原声说明</button>'
     : "";
   const related =
     !page && query.trim().length > 1
@@ -279,7 +290,9 @@ function list() {
         : pager(results.length, offset, pageSize, "jumpWords")
       : page
         ? "在字词详情中点「加入收藏」，即可保存在本机。"
-        : "<section>没有匹配的字词。试试去掉调号，或切换拼音排序。</section>");
+        : matchLessons(query).length
+          ? ""
+          : "<section>没有匹配的字词。试试去掉调号，或切换拼音排序。</section>");
 }
 function pager(total, start, size, fn) {
   if (total <= size) return "";
@@ -342,24 +355,27 @@ function detail(i) {
     .map(([s], j) => (s.includes(w.word) ? j : -1))
     .filter((n) => n >= 0)
     .slice(0, 2);
+  const cues = cueLinks(w.word, 3);
+  const highlighted = !page ? w.search.indexOf(cueQuery(query)) : -1;
   const rows = w.sounds
     .map(
       (s, j) =>
-        `<div class="pron"><div><em>${s}</em><small>${s
+        `<div class="pron${highlighted === j ? " selectedPron" : ""}"><div><em>${s}</em><small>${s
           .split(" ")
           .map((p) => reader.ipa[p])
           .join(
             " ",
-          )}</small><p>${remarks[w.word]?.[s] || (w.lit === s ? "文读候选" : "")}</p></div>${voiceButton(w, j, true)}<button class="slow" onclick="pronounce(${i},${j},this,.72)">慢读</button></div>`,
+          )}</small><p>${remarks[w.word]?.[s] || (w.lit === s ? "文读候选" : "")}</p></div>${voiceButton(w, j)}<button class="slow" onclick="pronounce(${i},${j},this,.72)">慢读</button></div>`,
     )
     .join("");
   show(`<small>${w.kind} · ${single ? (w.rank ? "规范字表 " + w.rank : "方言及扩展字") : w.origin}</small>
  <h1>${w.word} <small>${w.variants || ""}</small></h1><p>普通话拼音　${single ? w.han.join(" / ") || "待核" : w.mpy}</p>
  ${w.meaning ? "<p>" + w.meaning + "</p>" : ""}
- <h3>雷州拼音 <small>字典本调 · 实验拼读</small></h3>
+ ${cues ? cues + "<small>点击在 B 站原片中听上下文，片中读法未逐音核定。</small>" : "<small>尚无对应的教学原声。</small>"}
+ <h3>雷州拼音 <small>${attestedForms.has(w.word) ? "词内变读" : "字典本调"} · 合成音待核</small></h3>
  ${w.reference ? "<p>参照「" + w.reference + "」字音，待核对。</p>" : ""}
  ${rows || "<p>字表暂无可核对的雷州音。</p>"}
- ${!single && w.origin !== "字表原例" ? "<small>按单字注音，词义与连读待核。</small>" : ""}
+ ${!single && !["字表原例", "字典变读"].includes(w.origin) ? "<small>按单字注音，词义与连读待核。</small>" : ""}
  ${
    related.length
      ? "<h3>" +
@@ -372,7 +388,7 @@ function detail(i) {
        "</div>"
      : ""
  }
- ${examples.length + matches.length ? "<h3>例句</h3>" + examples.map((j) => sentenceExample(j)).join("") + matches.map((j) => '<p class="mini">' + rubyLine(drills[j][0], drills[j][2]) + " " + btn("试读", "playLines([drills[" + j + "][2]],this)") + "</p>").join("") : ""}
+ ${examples.length + matches.length ? "<h3>例句</h3>" + examples.map((j) => sentenceExample(j)).join("") + matches.map((j) => '<p class="mini">' + rubyLine(drills[j][0], drills[j][2]) + " " + btn("合成试读", "playLines([drills[" + j + "][2]],this)") + "</p>").join("") : ""}
  <button id="save">${saved.includes(w.word) ? "取消收藏" : "加入收藏"}</button><small id="msg" role="status"></small>`);
   $("#save").onclick = () => {
     const next = saved.includes(w.word)
@@ -400,7 +416,7 @@ function sentenceExample(j) {
     ) +
     " " +
     btn(
-      icon + "试读",
+      icon + "合成试读",
       "playLines([sentenceBank[" + j + "][1].split(' ')],this)",
     ) +
     "</div>"
@@ -420,8 +436,10 @@ function sentence(i) {
     rubyLine(text, py) +
     "。</div><p>普通话　" +
     zh +
-    '。</p><div class="row">' +
-    btn(icon + "整句试读", "playLines([drills[" + i + "][2]],this)", true) +
+    "。</p>" +
+    cueLinks(text, 2, true) +
+    '<div class="row">' +
+    btn(icon + "整句合成试读", "playLines([drills[" + i + "][2]],this)") +
     '<small>教学拟句 · 本调试读</small></div></section><h3>换个说法 · 20 组</h3><div class="verbs">' +
     drills
       .map(([t], j) =>
@@ -453,7 +471,7 @@ function openPoem(i) {
   page = 2;
   document
     .querySelectorAll("nav button")
-    .forEach((b, k) => b.classList.toggle("on", k === 2));
+    .forEach((b) => b.classList.toggle("on", b.textContent === pages[2]));
   body.innerHTML = btn("‹ 诗词目录", "poems()") + poemCard(i);
   window.scrollTo(0, 0);
 }
@@ -519,9 +537,9 @@ function jumpPoems(n) {
   $("#ptabs").scrollIntoView({ block: "start" });
 }
 function usage() {
-  show(`<h2>怎么查读音</h2><p>试试「爸」「爸爸」「ba5」或「be6」。默认按雷州拼音排序，可切换到普通话拼音。带数字可指定声调，不带数字可跨调找字。# 列出缺音项。</p>
+  show(`<h2>听真人，查字音</h2><p>「原声」从教学视频的对应时间开始播放。「句中」播放含这个字的整句。「相关」提供意思相近的讲法。教学提示按画面整理，可能含借音字，尚待母语者复核。点播放时才联网加载 B 站，原片会继续播放。</p><p>试试「爸」「爸爸」「ba5」或「be6」。默认按雷州拼音排序，可切换到普通话拼音。带数字可指定声调，不带数字可跨调找字。# 列出缺音项。</p>
  <h3>区分拼音体系</h3><p>页面显示雷州字表原拼音，数字是调号。原来输入 zui2、jia6 bui1 仍能检索到水和食饭。切换普通话排序可按 bà、ba4 查找。</p>
- <h3>试读范围</h3><p>喇叭按国际音标和字典本调生成实验拼读，有机械感。组词、句子和诗歌可能读错多音字及连读变调。缺少依据的字保留普通话检索，不用其他语言代读。</p>
+ <h3>试读范围</h3><p>标有「合成」「慢读」的按钮才会使用设备内的模拟音。音色机械，不能当作标准示范。组词、句子和诗歌可能读错多音字及连读变调。缺少依据的字保留普通话检索，不用其他语言代读。</p>
  <p>收录 8,105 个规范字和方言扩展字，共 ${count(originStat)} 个字头有候选音。通用组词供查字，不保证是雷州话惯用说法。</p>`);
 }
 function credits() {

@@ -6,10 +6,11 @@
       name="viewport"
       content="width=device-width,initial-scale=1,viewport-fit=cover"
     />
+    <link rel="icon" href="coast.svg" type="image/svg+xml" />
     <title>雷语 · 雷州话字典</title>
     <meta name="theme-color" content="#f8f7f2" />
-    <link rel="stylesheet" href="style.css?v=08" />
-    <link rel="stylesheet" href="reader.css?v=08" />
+    <link rel="stylesheet" href="style.css?v=09" />
+    <link rel="stylesheet" href="reader.css?v=09" />
   </head>
   <body>
     <header>
@@ -19,7 +20,7 @@
     <main>
       <div id="body"></div>
       <footer>
-        雷语 · 0.8　<button onclick="credits()">资料来源</button>　<button
+        雷语 · 0.9　<button onclick="credits()">资料来源</button>　<button
           onclick="usage()"
         >
           读音说明
@@ -33,16 +34,22 @@
         <span></span><button onclick="stopVoice()">停止</button>
       </div>
     </dialog>
+    <dialog id="cueDialog" aria-label="听教学原声">
+      <form method="dialog"><button aria-label="关闭原声">×</button></form>
+      <div id="cueStage"></div>
+    </dialog>
     <div id="player" class="nowPlaying" role="status" hidden>
       <span></span><button onclick="stopVoice()">停止</button>
     </div>
-    <script src="data.js?v=08"></script>
-    <script src="library.js?v=08"></script>
-    <script src="reader.js?v=08"></script>
-    <script src="config.js?v=08"></script>
-    <script src="features.js?v=08"></script>
-    <script src="speech.js?v=08"></script>
-    <script src="phonation.js?v=08"></script>
-    <script src="app.js?v=08"></script>
+    <script src="data.js?v=09"></script>
+    <script src="library.js?v=09"></script>
+    <script src="reader.js?v=09"></script>
+    <script src="config.js?v=09"></script>
+    <script src="features.js?v=09"></script>
+    <script src="speech.js?v=09"></script>
+    <script src="phonation.js?v=09"></script>
+    <script src="lesson-index.js?v=09"></script>
+    <script src="lessons.js?v=09"></script>
+    <script src="app.js?v=09"></script>
   </body>
 </html>
