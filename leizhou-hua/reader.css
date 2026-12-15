@@ -1,0 +1,678 @@
+:root {
+  --pine: #125d50;
+  --ink: #173f39;
+  --rust: #a4482f;
+  --paper: #fffefa;
+}
+body {
+  background: #f7f7f1;
+  color: var(--ink);
+  margin: 0;
+  padding-bottom: 58px;
+}
+main,
+header {
+  max-width: 1160px;
+}
+header {
+  height: 76px;
+}
+strong {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 700;
+  letter-spacing: 0.09em;
+}
+strong i {
+  background: #ac4a30;
+  border: 2px solid #f7f7f1;
+  outline: 1px solid #ac4a30;
+  font: 700 21px/1 serif;
+  padding: 5px;
+  border-radius: 6px;
+}
+nav {
+  gap: 7px;
+}
+nav button {
+  font-size: 15px;
+  padding: 6px 16px;
+}
+nav button.on {
+  background: var(--pine);
+  color: white;
+}
+#hero {
+  background: #e5efe3;
+  isolation: isolate;
+  position: relative;
+  padding: 29px 42px;
+  margin: 0;
+  border-radius: 24px;
+}
+#hero .landscape {
+  width: 62%;
+  height: 100%;
+  position: absolute;
+  z-index: -1;
+  right: 0;
+  top: 0;
+  background: url("coast.svg") no-repeat right bottom / auto 100%;
+}
+#hero h1 {
+  font:
+    700 44px/1.24 "Noto Serif CJK SC",
+    "Songti SC",
+    serif;
+  letter-spacing: 0.06em;
+  margin: 7px 0;
+  color: #153f38;
+}
+#hero > small {
+  letter-spacing: 0.18em;
+  font-size: 12px;
+  color: #346958;
+  font-weight: 600;
+}
+#hero p {
+  font-size: 15px;
+}
+#hero .searchbar {
+  max-width: 570px;
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  border: 1px solid #c6d7ca;
+  background: #fffffced;
+  box-shadow: 0 5px 14px #2044360b;
+  border-radius: 14px;
+  padding: 6px 6px 6px 18px;
+  margin: 18px 0 10px;
+}
+.searchbar:focus-within {
+  outline: 2px solid var(--pine);
+}
+#hero svg,
+.volume {
+  position: static;
+  height: 21px;
+  width: 21px;
+  vertical-align: middle;
+  flex-shrink: 0;
+}
+#hero input {
+  background: transparent;
+  border: none;
+  padding: 0;
+  margin: 0;
+  min-width: 0;
+  outline: none;
+}
+#hero .action {
+  flex: 0 0 80px;
+  border-radius: 10px;
+  height: 42px;
+}
+.quick {
+  font-size: 13px;
+  color: #526d63;
+  display: flex;
+  gap: 7px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.quick button {
+  color: var(--pine);
+  padding: 2px 7px;
+  border-radius: 5px;
+  background: #ffffff85;
+}
+#filters {
+  display: block;
+  white-space: normal;
+  font-size: 15px;
+  overflow: visible;
+  scroll-margin-top: 100px;
+}
+.filters {
+  margin: 23px 0 13px;
+  gap: 8px;
+}
+.tabs {
+  display: flex;
+  gap: 5px;
+}
+.tabs button {
+  font-weight: 500;
+  border-radius: 8px;
+  padding: 6px 16px;
+}
+select {
+  border: 1px solid #d5e1d7;
+  border-radius: 9px;
+  font: inherit;
+  font-size: 14px;
+  background: #fffefa;
+  padding: 7px 10px;
+  color: #335c52;
+}
+.alphabet {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  background: #eef1e9;
+  padding: 6px 10px;
+  gap: 2px;
+  border-radius: 12px;
+}
+.alphabet button {
+  flex: 1;
+  padding: 3px 4px;
+  min-width: 22px;
+  border-radius: 7px;
+  font: 600 14px/24px system-ui;
+}
+.alphabet .on {
+  color: white;
+  background: var(--pine);
+}
+button:disabled {
+  opacity: 0.35;
+  cursor: default;
+}
+.count {
+  margin: 18px 1px 13px;
+}
+.count h2 {
+  font-size: 20px;
+  letter-spacing: 0.06em;
+  margin: 0;
+}
+.count h2 small {
+  font: 400 14px system-ui;
+  letter-spacing: 0;
+  padding-left: 7px;
+}
+.help {
+  padding: 1px;
+  font-size: 13px;
+  color: #55766e;
+}
+.grid {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 13px;
+}
+.wordCard {
+  position: relative;
+}
+.wordCard .box {
+  gap: 4px;
+  height: 100%;
+  width: 100%;
+  border-radius: 15px;
+  border-color: #dee4dc;
+  padding: 15px 18px 14px;
+  justify-content: center;
+  transition:
+    border-color 0.2s,
+    box-shadow 0.2s;
+}
+.wordCard .box:hover {
+  background: white;
+  box-shadow: 0 5px 18px #193a3011;
+  border-color: #8eb5a9;
+}
+.box span {
+  justify-content: flex-start;
+  flex-wrap: wrap;
+  gap: 7px;
+  padding-right: 27px;
+}
+.box b {
+  font:
+    600 28px/1.4 "Noto Serif CJK SC",
+    serif;
+}
+.box .multi {
+  font: 12px system-ui;
+  color: #946038;
+  border: 1px solid #ecdbc6;
+  border-radius: 4px;
+  padding: 1px 5px;
+}
+.box em {
+  font:
+    500 16px/1.5 ui-monospace,
+    monospace;
+  color: #a84c30;
+}
+.box > small {
+  font-size: 13px;
+}
+.listen,
+article .listen,
+.slow,
+article .slow {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  background: #e6f1ea;
+  color: var(--pine);
+  font-size: 14px;
+  padding: 9px 13px;
+  border-radius: 10px;
+}
+.wordCard > .listen {
+  width: 37px;
+  height: 37px;
+  position: absolute;
+  right: 12px;
+  top: 15px;
+  border-radius: 50%;
+}
+.listen:hover,
+.slow:hover,
+.related button:hover {
+  color: white;
+  background: var(--pine);
+}
+.volume {
+  margin: 0;
+  vertical-align: middle;
+  width: 19px;
+  height: 19px;
+}
+button > .volume:not(:only-child),
+.transport .volume,
+.mini .volume {
+  margin-right: 5px;
+}
+dialog {
+  max-height: 88dvh;
+  width: min(92vw, 560px);
+  max-width: 100%;
+  padding: 25px 28px;
+}
+dialog h1 {
+  margin: 6px 0;
+}
+dialog h3 {
+  margin: 16px 0 6px;
+  font-size: 17px;
+}
+dialog article {
+  clear: none;
+}
+article pre {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  font-size: 12px;
+}
+article .pron {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0;
+  border-bottom: 1px solid #e6ebe2;
+  padding: 9px 0;
+}
+.pron > div {
+  flex: 1;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.pron small {
+  display: block;
+}
+.pron p {
+  font-size: 14px;
+}
+.related {
+  display: flex;
+  gap: 7px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.related button,
+.mini button {
+  font-size: 14px;
+  padding: 6px 12px;
+  color: var(--pine);
+  background: #e8f1eb;
+}
+#save {
+  margin-top: 19px;
+}
+.verse ruby,
+.lines ruby,
+.mini ruby {
+  display: inline-block ruby;
+  min-width: 0;
+  letter-spacing: 0;
+  ruby-align: center;
+  margin: 0 2px;
+}
+.verse,
+.mini {
+  font: 23px/2.2 serif;
+  letter-spacing: 0;
+}
+.verse {
+  margin: 15px 0;
+}
+.mini {
+  font-size: 20px;
+  border-bottom: 1px solid #e4e8df;
+  padding: 12px 0;
+}
+.mini rt,
+.verse rt,
+.lines rt {
+  font: normal 13px/1.55 system-ui;
+  color: #9d4b2f;
+  padding: 0 3px;
+}
+.verse button {
+  background: none;
+  padding: 4px 8px;
+}
+.pager {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  align-items: center;
+  margin: 28px 0 10px;
+}
+.pager button {
+  border: 1px solid #d3dfd7;
+  background: var(--paper);
+}
+#ptabs {
+  margin-bottom: 15px;
+  display: flex;
+  gap: 5px;
+  flex-wrap: wrap;
+  scroll-margin-top: 110px;
+}
+.poemItem {
+  background: var(--paper);
+  border: 1px solid #dde3db;
+  border-radius: 16px;
+  text-align: left;
+  padding: 20px;
+  min-width: 0;
+}
+.poemItem h3 {
+  font: 600 22px/1.5 serif;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  margin: 7px 0;
+}
+.poemItem p {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.lines {
+  font: 25px/2.1 serif;
+}
+.lines span {
+  margin: 0 auto;
+  padding: 5px 0;
+  max-width: 840px;
+}
+.nowPlaying:not([hidden]) {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  border-radius: 12px;
+  background: #164f47;
+  color: #fff;
+  padding: 7px 14px;
+  font-size: 14px;
+  box-shadow: 0 8px 24px #102d2b20;
+}
+#player {
+  position: fixed;
+  bottom: max(16px, env(safe-area-inset-bottom));
+  z-index: 9;
+  left: 50%;
+  transform: translateX(-50%);
+  width: min(92%, 430px);
+}
+dialog .nowPlaying {
+  position: sticky;
+  bottom: 0;
+}
+.nowPlaying button {
+  background: #ffffff21;
+  padding: 6px 10px;
+}
+@media (max-width: 950px) {
+  .grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  nav {
+    gap: 3px;
+  }
+  nav button {
+    padding: 7px 12px;
+  }
+  #hero .searchbar {
+    width: 64%;
+  }
+  #hero .landscape {
+    width: 62%;
+    background-size: 100% 100%;
+    background-position: right bottom;
+  }
+  #hero {
+    padding: 27px 30px;
+  }
+}
+@media (max-width: 730px) {
+  header {
+    height: auto;
+    background: #f7f7f1;
+  }
+  nav button {
+    padding: 7px 0;
+    font-size: 14px;
+  }
+  strong {
+    font-size: 20px;
+  }
+  strong i {
+    font-size: 16px;
+  }
+  .grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+  #hero {
+    padding: 22px 18px 16px;
+    border-radius: 17px;
+  }
+  #hero .landscape {
+    width: 62%;
+    height: 138px;
+    top: 0;
+    right: 0;
+    background-size: auto 100%;
+  }
+  #hero h1 {
+    font-size: 32px;
+    margin: 6px 0 10px;
+    letter-spacing: 1px;
+  }
+  #hero > small {
+    letter-spacing: 0.08em;
+    font-size: 11px;
+  }
+  #hero .searchbar {
+    width: 100%;
+    max-width: none;
+    padding: 4px 4px 4px 10px;
+    gap: 6px;
+    margin-top: 15px;
+  }
+  #hero .action {
+    flex: 0 0 53px;
+    min-height: 38px;
+    height: 38px;
+    font-size: 14px;
+    padding: 5px;
+  }
+  #hero .searchbar input {
+    font-size: 16px;
+  }
+  #hero input::placeholder {
+    font-size: 13px;
+  }
+  #hero p {
+    font-size: 12px;
+    color: #264e43;
+    line-height: 1.5;
+    display: inline-block;
+    letter-spacing: -0.3px;
+    background: #e5efe3e3;
+    border-radius: 5px;
+  }
+  .quick {
+    gap: 4px;
+    font-size: 12px;
+  }
+  .quick button {
+    padding: 2px 5px;
+    min-height: 29px;
+  }
+  .alphabet {
+    padding: 6px;
+    display: grid;
+    grid-template-columns: repeat(9, 1fr);
+  }
+  .alphabet button {
+    font-size: 13px;
+    line-height: 22px;
+  }
+  .filters {
+    margin: 16px 0 8px;
+  }
+  .tabs {
+    gap: 2px;
+  }
+  .tabs button {
+    padding: 5px 9px;
+    font-size: 14px;
+  }
+  select {
+    font-size: 13px;
+    padding: 6px;
+  }
+  .wordCard .box {
+    padding: 13px 12px;
+    border-radius: 13px;
+  }
+  .box b {
+    font-size: 24px;
+  }
+  .box em {
+    font-size: 14px;
+  }
+  .box span {
+    gap: 3px;
+    padding-right: 22px;
+  }
+  .box span small {
+    font-size: 11px;
+  }
+  .box > small {
+    font-size: 12px;
+  }
+  .wordCard > .listen {
+    width: 32px;
+    height: 32px;
+    top: 11px;
+    right: 9px;
+  }
+  .count {
+    margin: 15px 0 10px;
+  }
+  .count h2 {
+    font-size: 17px;
+  }
+  dialog {
+    padding: 17px 19px;
+  }
+  article .listen,
+  article .slow {
+    padding: 7px 9px;
+  }
+  .lines {
+    font-size: 21px;
+  }
+  .lines rt,
+  .mini rt {
+    font-size: 11px;
+    padding: 0 1px;
+  }
+  .poem h2 {
+    font-size: 23px;
+  }
+  .poem {
+    padding: 18px 8px;
+  }
+  #ptabs button {
+    font-size: 13px;
+    padding: 5px 8px;
+  }
+  .anthology {
+    grid-template-columns: 1fr;
+  }
+}
+@media (max-width: 430px) {
+  #hero .landscape {
+    background-size: auto 118px;
+    width: 184px;
+    mask-image: linear-gradient(90deg, transparent, black 24%);
+  }
+  #hero .quick {
+    font-size: 11px;
+  }
+  #hero .quick button {
+    padding: 2px 4px;
+  }
+}
+
+.filters select {
+  width: auto;
+  max-width: 54%;
+}
+.filters .tabs {
+  flex-shrink: 0;
+  white-space: nowrap;
+}
+@media (max-width: 359px) {
+  .filters {
+    flex-wrap: wrap;
+  }
+  .filters .tabs button {
+    padding: 4px 6px;
+  }
+  .filters select {
+    font-size: 12px;
+    max-width: 100%;
+  }
+}
+
+.lines span,
+.verse,
+.mini {
+  white-space: normal;
+  overflow-wrap: anywhere;
+}

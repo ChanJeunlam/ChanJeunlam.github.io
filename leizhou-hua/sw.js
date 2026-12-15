@@ -1,14 +1,18 @@
-const version = "leiyu-0.7.0-r1";
+const version = "leiyu-0.8.0-r1";
 const assets = [
   "./",
   "./index.html",
-  "./style.css?v=07",
-  "./data.js?v=07",
-  "./library.js?v=07",
-  "./config.js?v=07",
-  "./features.js?v=07",
-  "./speech.js?v=07",
-  "./app.js?v=07",
+  "./style.css?v=08",
+  "./data.js?v=08",
+  "./library.js?v=08",
+  "./reader.css?v=08",
+  "./coast.svg",
+  "./reader.js?v=08",
+  "./phonation.js?v=08",
+  "./config.js?v=08",
+  "./features.js?v=08",
+  "./speech.js?v=08",
+  "./app.js?v=08",
 ];
 self.oninstall = (e) =>
   e.waitUntil(
@@ -22,8 +26,8 @@ self.oninstall = (e) =>
 self.onactivate = (e) =>
   e.waitUntil(
     (async () => {
-      const retiring = (await caches.keys()).some((k) =>
-        k.startsWith("leiyu-0.6"),
+      const retiring = (await caches.keys()).some(
+        (k) => k.startsWith("leiyu-") && k !== version,
       );
       await caches
         .keys()

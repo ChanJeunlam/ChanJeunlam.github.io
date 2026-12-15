@@ -13,30 +13,31 @@ let scores = read("scores", {}),
   session = null;
 function study() {
   const today = Math.floor(Date.now() / 86400000);
-  const due = words.filter((w) => (scores[w.word]?.due || 0) <= today);
-  const errors = words.filter((w) => scores[w.word]?.level === 0);
+  const eligible = words.filter((w) => w.py);
+  const due = eligible.filter((w) => (scores[w.word]?.due || 0) <= today);
+  const errors = eligible.filter((w) => scores[w.word]?.level === 0);
   const pick = errors.find((w) => due.includes(w)) || due[0];
   body.innerHTML =
     '<div class="row"><h2>每日练习</h2></div><section><small>今日一词</small><div class="verse">' +
-    link(words[today % words.length].word) +
+    link(eligible[today % eligible.length].word) +
     "</div><p>已练 " +
     Object.keys(scores).length +
     " / " +
-    words.length +
+    eligible.length +
     "　今日待练 " +
     due.length +
     "　待纠正 " +
     errors.length +
     '</p><progress max="' +
-    words.length +
+    eligible.length +
     '" value="' +
-    (words.length - due.length) +
+    (eligible.length - due.length) +
     '"></progress></section><section id="quiz"></section>';
   if (!pick) {
     $("#quiz").textContent = "今天的练习已完成。";
     return;
   }
-  const pool = words.filter(
+  const pool = eligible.filter(
     (x) => !x.py.split(" / ").some((p) => pick.py.split(" / ").includes(p)),
   );
   const opts = [
@@ -84,7 +85,7 @@ function study() {
 function assistant() {
   body.innerHTML =
     '<h2>雷语助手</h2><section><small>本地检索 · 仅依据已收录词条</small><form id="ask"><input type="search" maxlength="100" required placeholder="例如，水的文读是什么？"><button class="action">提问</button></form><div id="examples"></div><div id="answer" aria-live="polite"></div></section>';
-  for (const q of ["水的文读是什么", "你吃饭怎么说", "zui2", "月的白读"]) {
+  for (const q of ["水的文读是什么", "你吃饭怎么说", "zui4", "爸怎么读"]) {
     const b = document.createElement("button");
     b.textContent = q;
     b.onclick = () => {
@@ -108,17 +109,24 @@ function answer(input) {
     /雷州话|怎么说|怎么读|是什么|请问|拼音|的|文读|白读|读音|[?？。！]/g,
     "",
   );
-  let hits = words.filter((w) =>
-    [
-      w.word,
-      w.orig,
-      ...w.meaning.split(/ [·/] /),
-      ...w.py.split(" / "),
-      ...w.py.replace(/\d/g, "").split(" / "),
-    ]
-      .map(norm)
-      .includes(q),
-  );
+  let hits = q
+    ? words
+        .filter((w) =>
+          [
+            w.word,
+            w.orig,
+            ...w.meaning.split(/ [·/] /),
+            ...w.fallback,
+            ...w.alias,
+            ...w.mand,
+            ...w.py.split(" / "),
+            ...w.py.replace(/\d/g, "").split(" / "),
+          ]
+            .map(norm)
+            .includes(q),
+        )
+        .slice(0, 36)
+    : [];
   const intent = classify(input);
   if (!hits.length && intent) {
     const subject = input.replace(
@@ -144,9 +152,13 @@ function answer(input) {
           "</div><p>" +
           w.meaning +
           "</p><em>" +
-          (w.pair && /文读|白读/.test(mode)
-            ? mode + " · " + w.py.split(" / ")[+(mode === "文读")]
-            : w.py) +
+          (w.lit && /文读|白读/.test(mode)
+            ? mode +
+              "候选 · " +
+              (mode === "文读"
+                ? w.lit
+                : w.sounds.find((s) => s !== w.lit) || "待核")
+            : w.py || "雷州音待收录") +
           "</em>",
       )
       .join("") || "<p>还没有可靠的对应词。可以换个词，或到共建页补充。</p>";
