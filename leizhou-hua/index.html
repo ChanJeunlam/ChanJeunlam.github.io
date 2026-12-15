@@ -1,58 +1,48 @@
 <!doctype html>
 <html lang="zh-CN">
-  <meta charset="utf-8" /><meta
-    name="viewport"
-    content="width=device-width,initial-scale=1,viewport-fit=cover"
-  /><title>雷语 · 雷州话小词典</title>
-  <link rel="stylesheet" href="style.css?v=07" />
-  <header>
-    <strong><i>雷</i> 雷语</strong>
-    <nav></nav>
-  </header>
-  <main>
-    <section id="hero">
-      <svg viewBox="0 0 540 220" aria-hidden="true">
-        <circle cx="347" cy="89" r="51" fill="#ef9062" />
-        <path
-          fill="#a6c5b7"
-          d="M0 164Q110 149 180 121T324 140Q378 162 540 102V220H0"
-        />
-        <path fill="#649e95" d="M30 220Q110 189 207 166T342 158L540 143V220" />
-        <g fill="#215652">
-          <path d="M0 220Q140 217 278 191T419 151L540 130V220" />
-          <path d="M381 160L396 50H417L432 159Z" fill="#fff5db" />
-          <path d="M393 72h27l3 19h-33zm-6 41h39l3 19h-45z" fill="#cb5439" />
-          <path d="M389 53h35v5h-35zm3-20 15-14 15 14zm3 2h23v16h-23z" />
-          <path fill="#ffe4a0" d="M400 37h13v12h-13z" />
-        </g>
-        <path
-          stroke="#215652"
-          stroke-width="2"
-          fill="none"
-          d="M204 58q10-3 18 5 5-11 18-12m8 29q8-5 14 3 3-7 12-8"
-        />
-        <path
-          stroke="#fff"
-          opacity=".7"
-          d="M212 178h65m-101 14h54m46-20h30m-173 32h60"
-        />
-      </svg>
-      <small>雷州半岛　 /　 方言手帐</small>
-      <h1>读懂家乡话</h1>
-      <p>从一个字，读到一首诗。</p>
-    </section>
-    <div id="body"></div>
-    <footer>雷语 · 0.7　<button onclick="credits()">资料来源</button></footer>
-  </main>
-  <dialog>
-    <form method="dialog"><button aria-label="关闭">×</button></form>
-    <article></article>
-  </dialog>
-  <script src="data.js?v=07"></script>
-  <script src="library.js?v=07"></script>
-  <script src="config.js?v=07"></script>
-  <script src="features.js?v=07"></script>
-
-  <script src="speech.js?v=07"></script>
-  <script src="app.js?v=07"></script>
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width,initial-scale=1,viewport-fit=cover"
+    />
+    <title>雷语 · 雷州话字典</title>
+    <meta name="theme-color" content="#f8f7f2" />
+    <link rel="stylesheet" href="style.css?v=08" />
+    <link rel="stylesheet" href="reader.css?v=08" />
+  </head>
+  <body>
+    <header>
+      <strong><i>雷</i> 雷语</strong>
+      <nav aria-label="主要功能"></nav>
+    </header>
+    <main>
+      <div id="body"></div>
+      <footer>
+        雷语 · 0.8　<button onclick="credits()">资料来源</button>　<button
+          onclick="usage()"
+        >
+          读音说明
+        </button>
+      </footer>
+    </main>
+    <dialog>
+      <form method="dialog"><button aria-label="关闭">×</button></form>
+      <article></article>
+      <div class="nowPlaying" hidden>
+        <span></span><button onclick="stopVoice()">停止</button>
+      </div>
+    </dialog>
+    <div id="player" class="nowPlaying" role="status" hidden>
+      <span></span><button onclick="stopVoice()">停止</button>
+    </div>
+    <script src="data.js?v=08"></script>
+    <script src="library.js?v=08"></script>
+    <script src="reader.js?v=08"></script>
+    <script src="config.js?v=08"></script>
+    <script src="features.js?v=08"></script>
+    <script src="speech.js?v=08"></script>
+    <script src="phonation.js?v=08"></script>
+    <script src="app.js?v=08"></script>
+  </body>
 </html>

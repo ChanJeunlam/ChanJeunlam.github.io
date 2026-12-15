@@ -1,156 +1,418 @@
 const $ = (s) => document.querySelector(s),
   body = $("#body"),
   modal = $("dialog");
-const pages = ["查词", "组句", "诗词", "学习", "共建", "助手", "收藏"];
+// 保留历史路由编号与本机数据。共建、助手暂不开放入口。
+const pages = ["字典", "组句", "诗词", "学习", null, null, "收藏"];
 let page = 0,
-  group = "全部",
   query = "",
-  saved = [],
-  speaker = 0;
-try {
-  saved = JSON.parse(localStorage.getItem("saved") || "[]");
-} catch {}
-function btn(label, fn, active = false) {
-  return (
-    '<button class="' +
-    (active ? "on" : "") +
-    '" onclick="' +
-    fn +
-    '">' +
-    label +
-    "</button>"
-  );
+  saved = read("saved", []),
+  speaker = 0,
+  order = "lei",
+  kind = "全部",
+  initial = "",
+  offset = 0,
+  verseType = "全部",
+  poemQuery = "",
+  poemOffset = 0;
+const pageSize = 36,
+  poemSize = 12;
+const bottle = (s) =>
+  String(s)
+    .replace(/&/g, "&amp;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;");
+const btn = (label, fn, active = false) =>
+  '<button type="button" class="' +
+  (active ? "on" : "") +
+  '" onclick="' +
+  fn +
+  '">' +
+  label +
+  "</button>";
+const searchIcon =
+  '<svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg>';
+const count = (n) => n.toLocaleString("en-US");
+const poemCounts = Object.fromEntries(
+  ["唐诗", "宋词", "宋诗"].map((k) => [
+    k,
+    anthology.filter((a) => a[3] === k).length,
+  ]),
+);
+const originStat = words.filter((w) => w.kind === "单字" && w.py).length;
+function hero() {
+  return `<section id="hero"><div class="landscape"></div><small>雷州半岛　·　乡音手册</small><h1>雷州话字典</h1>
+ <p>${count(characters.size)} 个单字　${count(words.length - characters.size)} 个词组　${count(anthology.length)} 首诗词</p>
+ <div class="searchbar">${searchIcon}<input id="search" type="search" aria-label="查词" placeholder="查字词、雷州拼音或普通话拼音" autocomplete="off" maxlength="120"><button class="action" onclick="runSearch()">查字</button></div>
+ <div class="quick">试一试 ${["爸", "食饭", "雷州话", "zui4", "静夜思"].map((s) => btn(s, "searchFor('" + s + "')")).join("")}</div></section>`;
 }
 function render(n) {
+  stopVoice();
   page = n;
   $("nav").innerHTML = pages
-    .map((p, i) => btn(p, "render(" + i + ")", i === page))
+    .map((p, i) => (p ? btn(p, "render(" + i + ")", n === i) : ""))
     .join("");
-  $("#hero").hidden = !!page;
   if (n === 1) return sentence(speaker);
   if (n === 2) return poems();
   if (n === 3) return study();
   if (n === 4) return community();
   if (n === 5) return assistant();
   body.innerHTML =
-    (n === 0
-      ? '<input type="search" aria-label="查词" placeholder="查汉字、普通话释义或雷州拼音，如 吃饭、zui2"><div id="filters"></div>'
-      : "") + '<div id="list"></div>';
+    (!n ? hero() + '<div id="filters"></div>' : "") + '<div id="list"></div>';
   if (!n) {
-    const search = $("input");
-    search.value = query;
-    search.oninput = () => {
-      query = search.value;
-      group = "全部";
+    const s = $("#search");
+    s.value = query;
+    s.oninput = () => {
+      query = s.value;
+      initial = "";
+      kind = "全部";
+      offset = 0;
       list();
+    };
+    s.onkeydown = (e) => {
+      if (e.key === "Enter" && !e.isComposing) runSearch();
     };
   }
   list();
 }
-const norm = (s) => s.toLowerCase().replace(/\s/g, "");
+function runSearch() {
+  const value = $("#search").value.trim();
+  searchFor(value);
+  const exact = indexByText.get(canonical(value === "吃饭" ? "食饭" : value));
+  if (exact) detail(exact.id);
+}
+function searchFor(t) {
+  if (page) render(0);
+  $("#search").value = t;
+  $("#search").oninput();
+}
+function choose(setting, v) {
+  if (setting === "kind") kind = v;
+  if (setting === "order") order = v;
+  if (setting === "initial") {
+    initial = initial === v ? "" : v;
+    query = "";
+    $("#search").value = "";
+  } else initial = "";
+  offset = 0;
+  list();
+}
+const sorted = {};
+for (const w of words) {
+  w.mpy =
+    w.han?.[0] ||
+    [...w.word].map((c) => characters.get(c)?.han?.[0] || "").join(" ");
+  const head = w.sounds[0] || "";
+  w.leiKey = head
+    ? norm(head).replace(/([a-z]+)(\d)/g, "$1 $2")
+    : "~" + norm(w.mpy);
+  w.manKey = w.mpy ? norm(w.mpy) : "~";
+  w.first = {
+    lei: w.leiKey[0].toUpperCase(),
+    mandarin: w.manKey[0].toUpperCase(),
+  };
+}
+for (const key of ["lei", "mandarin"]) {
+  const value = (w) => (key === "lei" ? w.leiKey : w.manKey);
+  sorted[key] = words
+    .slice()
+    .sort((a, b) =>
+      value(a) < value(b)
+        ? -1
+        : value(a) > value(b)
+          ? 1
+          : (a.rank || 99999) - (b.rank || 99999) || a.id - b.id,
+    );
+}
+function match(w, q, accent) {
+  if (q === "吃饭") {
+    if (w.word === "食饭") return 0;
+    if (w.word === q) return 1;
+  }
+  if (accent && w.mand.includes(accent)) return 0;
+  if (w.word === q || w.orig === q || w.variants?.includes(q)) return 0;
+  if (w.word.startsWith(q) || w.orig.startsWith(q)) return 1;
+  if (w.meaning === q) return 2;
+  if (w.word.includes(q) || w.orig.includes(q)) return 3;
+  const a = w.search.includes(q) || w.plain.includes(q),
+    m = w.mand.includes(q) || w.manKey === q;
+  if (a || m) return (order === "lei" ? a : m) ? 1 : 3;
+  if (w.fallback.includes(q) || w.alias.includes(q)) return 4;
+  if (
+    w.search.some((p) => p.startsWith(q)) ||
+    w.plain.some((p) => p.startsWith(q)) ||
+    w.manKey.startsWith(q)
+  )
+    return 5;
+  if (w.meaning.includes(q)) return 6;
+  return 100;
+}
+function findWords(text) {
+  const q = norm(
+    canonical(
+      text
+        .trim()
+        .replace(
+          /^(?:雷州话怎么说|请问)|(?:的读音|怎么读|怎么说|的拼音)[？?]?$/g,
+          "",
+        ),
+    ),
+  );
+  const pool = sorted[order];
+  const accent = /[\u0300-\u0304\u030c]/.test(text.normalize("NFD"))
+    ? mandarinNumber(text.trim())
+    : "";
+  if (!q)
+    return pool.filter(
+      (w) =>
+        (kind === "全部" || w.kind === kind) &&
+        (!initial || w.first[order] === initial),
+    );
+  const groups = Array.from({ length: 7 }, () => []);
+  for (const w of pool) {
+    if (kind !== "全部" && w.kind !== kind) continue;
+    const score = match(w, q, accent);
+    if (score < 7) groups[score].push(w);
+  }
+  // 同音同调优先显示带有释义或用法的字头。
+  for (const group of groups.slice(0, 4))
+    if (/^[a-z]+[0-9]?$/.test(q))
+      group.sort((a, b) => Number(!!b.meaning) - Number(!!a.meaning));
+  return groups.flat();
+}
+function filterBar() {
+  const available = new Set(
+    sorted[order]
+      .filter((w) => kind === "全部" || kind === w.kind)
+      .map((w) => w.first[order]),
+  );
+  $("#filters").innerHTML =
+    `<div class="row filters"><div class="tabs">${["全部", "单字", "词组"].map((k) => btn(k, "choose('kind','" + k + "')", k === kind)).join("")}</div>
+ <select aria-label="拼音排序" onchange="choose('order',this.value)"><option value="lei" ${order === "lei" ? "selected" : ""}>雷州拼音 A–Z</option><option value="mandarin" ${order === "mandarin" ? "selected" : ""}>普通话拼音 A–Z</option></select></div>
+ <div class="alphabet">${[..."ABCDEFGHIJKLMNOPQRSTUVWXYZ~"].map((a) => (available.has(a) ? btn(a === "~" ? "#" : a, "choose('initial','" + a + "')", a === initial) : "<button disabled>" + (a === "~" ? "#" : a) + "</button>")).join("")}</div>`;
+}
+function voiceButton(w, j = 0, full = false) {
+  if (!w.sounds.length) return "";
+  return (
+    '<button class="listen" title="实验拼读 · ' +
+    w.sounds[j] +
+    '" aria-label="试读' +
+    w.word +
+    " " +
+    w.sounds[j] +
+    '" onclick="pronounce(' +
+    w.id +
+    "," +
+    j +
+    ',this)">' +
+    icon +
+    (full ? "试读" : "") +
+    "</button>"
+  );
+}
+function card(w) {
+  const q = page
+    ? ""
+    : norm(query.trim().replace(/(的读音|怎么读|怎么说|的拼音)[？?]?$/g, ""));
+  const j = Math.max(
+    0,
+    w.search.includes(q)
+      ? w.search.indexOf(q)
+      : w.plain.includes(q)
+        ? w.plain.indexOf(q)
+        : -1,
+  );
+  const glyph = w.variants ? " <small>" + w.variants + "</small>" : "";
+  const extra =
+    w.sounds.length > 1
+      ? ' <small class="multi">' + w.sounds.length + " 音</small>"
+      : "";
+  const desc =
+    w.kind === "单字"
+      ? "普通话 " + (w.han?.slice(0, 2).join(" / ") || "待核")
+      : w.meaning || w.origin;
+  return `<div class="wordCard"><button class="box" onclick="detail(${w.id})"><span><b>${w.word}</b>${glyph}${extra}${saved.includes(w.word) ? " ★" : ""}</span><em>${w.py || "雷州音待收录"}</em><small>${desc}${w.reference ? " · 参照「" + w.reference + "」" : ""}</small></button>${voiceButton(w, j)}</div>`;
+}
 function list() {
-  if (!page)
-    $("#filters").innerHTML = ["全部", ...new Set(words.map((w) => w.group))]
-      .map((g) => btn(g, "group='" + g + "';list()", g === group))
-      .join("");
-  const full = !page && fullText(query);
+  stopVoice();
+  if (!page) filterBar();
+  const full = !page && query && fullText(query);
   if (full) {
     $("#list").innerHTML = full;
     return;
   }
-  const found = words.filter((w) =>
-    page
-      ? saved.includes(w.word)
-      : (group === "全部" || w.group === group) &&
-        [w.word, w.orig, w.meaning, w.py, w.py.replace(/\d/g, "")].some((s) =>
-          norm(s).includes(norm(query)),
-        ),
-  );
-  if (query && !page)
-    found.sort((a, b) => Number(b.word === query) - Number(a.word === query));
+  const results = page
+    ? saved.map((t) => indexByText.get(t)).filter(Boolean)
+    : findWords(query);
+  const start = page ? 0 : offset;
+  const title = page
+    ? "我的收藏"
+    : query.trim()
+      ? "搜索结果"
+      : initial === "~"
+        ? "读音待补"
+        : initial
+          ? initial + " · 拼音索引"
+          : "字词索引";
+  const more = !page
+    ? '<button class="help" onclick="usage()">实验拼读说明</button>'
+    : "";
+  const related =
+    !page && query.trim().length > 1
+      ? anthology
+          .map((p, i) => [p, i])
+          .filter(([[t, a, l]]) =>
+            (t + a + l.join("")).includes(canonical(query.trim())),
+          )
+          .slice(0, 4)
+      : [];
   $("#list").innerHTML =
-    '<div class="row"><h2>' +
-    (page ? "我的收藏" : query ? "搜索结果" : "基础字词") +
-    "</h2><small>" +
-    found.length +
-    ' 条</small></div><div class="grid">' +
-    found
-      .map(
-        (w) =>
-          '<button class="box" onclick="detail(' +
-          words.indexOf(w) +
-          ')"><span><b>' +
-          w.word +
-          "</b><small>" +
-          (saved.includes(w.word) ? "★ " : "") +
-          w.group +
-          "</small></span><em>" +
-          w.py +
-          "</em><p>" +
-          w.meaning +
-          "</p></button>",
-      )
-      .join("") +
-    "</div>" +
-    (found.length
-      ? ""
+    `<div class="row count"><h2>${title} <small>${count(results.length)} 条</small></h2>${more}</div>
+ ${related.length ? '<div class="related">诗词 ' + related.map(([[t, a], i]) => btn(t + " · " + a, "openPoem(" + i + ")")).join("") + "</div>" : ""}
+ <div class="grid">${results
+   .slice(start, page ? undefined : start + pageSize)
+   .map(card)
+   .join("")}</div>` +
+    (results.length
+      ? page
+        ? ""
+        : pager(results.length, offset, pageSize, "jumpWords")
       : page
-        ? "打开词条，点「加入收藏」即可保存在本机。"
-        : "暂未收录。试试「水」或「我」。");
+        ? "在字词详情中点「加入收藏」，即可保存在本机。"
+        : "<section>没有匹配的字词。试试去掉调号，或切换拼音排序。</section>");
 }
+function pager(total, start, size, fn) {
+  if (total <= size) return "";
+  return (
+    '<div class="pager"><button ' +
+    (!start ? "disabled" : "") +
+    ' onclick="' +
+    fn +
+    "(" +
+    (start - size) +
+    ')">上一页</button><span>' +
+    (1 + start / size) +
+    " / " +
+    Math.ceil(total / size) +
+    "</span><button " +
+    (start + size >= total ? "disabled" : "") +
+    ' onclick="' +
+    fn +
+    "(" +
+    (start + size) +
+    ')">下一页</button></div>'
+  );
+}
+function jumpWords(n) {
+  offset = n;
+  list();
+  $("#filters").scrollIntoView({ block: "start" });
+}
+function link(t) {
+  const w = indexByText.get(t);
+  return w ? btn(t, "detail(" + w.id + ")") : t;
+}
+function show(html) {
+  stopVoice();
+  $("article").innerHTML = html;
+  if (!modal.open) modal.showModal();
+  modal.scrollTop = 0;
+}
+modal.onclose = () => {
+  stopVoice();
+  $("article").replaceChildren();
+};
 function detail(i) {
-  const w = words[i];
-  $("article").innerHTML =
-    "<small>" +
-    w.group +
-    "　/　雷州拼音</small><h1>" +
-    w.word +
-    "</h1><p>" +
-    w.meaning +
-    "</p>" +
-    w.py
-      .split(" / ")
-      .map(
-        (p, j) =>
-          "<p><em>" +
-          p +
-          "</em> " +
-          (w.pair ? ["白读 · 口语", "文读 · 书面"][j] : "") +
-          "</p>",
-      )
-      .join("") +
-    '<button id="save">' +
-    (saved.includes(w.word) ? "取消收藏" : "加入收藏") +
-    '</button><small id="msg" role="status"></small>';
+  const w = words[i],
+    single = w.kind === "单字";
+  let related = single
+    ? words
+        .filter((v) => v.kind === "词组" && v.word.includes(w.word))
+        .sort(
+          (a, b) =>
+            b.word.startsWith(w.word) - a.word.startsWith(w.word) ||
+            a.id - b.id,
+        )
+    : [...new Set([...w.word])].map((c) => characters.get(c)).filter(Boolean);
+  const examples = sentenceBank
+    .map(([s], j) => (s.includes(w.word) ? j : -1))
+    .filter((n) => n >= 0)
+    .slice(0, 3);
+  const matches = drills
+    .map(([s], j) => (s.includes(w.word) ? j : -1))
+    .filter((n) => n >= 0)
+    .slice(0, 2);
+  const rows = w.sounds
+    .map(
+      (s, j) =>
+        `<div class="pron"><div><em>${s}</em><small>${s
+          .split(" ")
+          .map((p) => reader.ipa[p])
+          .join(
+            " ",
+          )}</small><p>${remarks[w.word]?.[s] || (w.lit === s ? "文读候选" : "")}</p></div>${voiceButton(w, j, true)}<button class="slow" onclick="pronounce(${i},${j},this,.72)">慢读</button></div>`,
+    )
+    .join("");
+  show(`<small>${w.kind} · ${single ? (w.rank ? "规范字表 " + w.rank : "方言及扩展字") : w.origin}</small>
+ <h1>${w.word} <small>${w.variants || ""}</small></h1><p>普通话拼音　${single ? w.han.join(" / ") || "待核" : w.mpy}</p>
+ ${w.meaning ? "<p>" + w.meaning + "</p>" : ""}
+ <h3>雷州拼音 <small>字典本调 · 实验拼读</small></h3>
+ ${w.reference ? "<p>参照「" + w.reference + "」字音，待核对。</p>" : ""}
+ ${rows || "<p>字表暂无可核对的雷州音。</p>"}
+ ${!single && w.origin !== "字表原例" ? "<small>按单字注音，词义与连读待核。</small>" : ""}
+ ${
+   related.length
+     ? "<h3>" +
+       (single ? "常见组词" : "拆字查读音") +
+       '</h3><div class="related">' +
+       related
+         .slice(0, 12)
+         .map((x) => link(x.word))
+         .join("") +
+       "</div>"
+     : ""
+ }
+ ${examples.length + matches.length ? "<h3>例句</h3>" + examples.map((j) => sentenceExample(j)).join("") + matches.map((j) => '<p class="mini">' + rubyLine(drills[j][0], drills[j][2]) + " " + btn("试读", "playLines([drills[" + j + "][2]],this)") + "</p>").join("") : ""}
+ <button id="save">${saved.includes(w.word) ? "取消收藏" : "加入收藏"}</button><small id="msg" role="status"></small>`);
   $("#save").onclick = () => {
     const next = saved.includes(w.word)
       ? saved.filter((x) => x !== w.word)
       : [...saved, w.word];
     try {
-      localStorage.setItem("saved", JSON.stringify(next));
+      write("saved", next);
       saved = next;
       $("#save").textContent = saved.includes(w.word) ? "取消收藏" : "加入收藏";
-      if (!page || page === 6) list();
+      if (page === 0 || page === 6) list();
     } catch {
       $("#msg").textContent = "本机存储不可用";
     }
   };
-  if (!modal.open) modal.showModal();
-  modal.scrollTop = 0;
 }
-modal.onclose = () => {
-  $("article").innerHTML = "";
-};
-function link(w) {
-  const i = words.findIndex((x) => x.word === w);
-  return i < 0 ? w : btn(w, "detail(" + i + ")");
+function sentenceExample(j) {
+  const [s, py] = sentenceBank[j];
+  let n = 0;
+  const ps = py.split(" ");
+  return (
+    '<div class="mini">' +
+    rubyLine(
+      s,
+      [...s].map((c) => (clean(c) ? ps[n++] : "")),
+    ) +
+    " " +
+    btn(
+      icon + "试读",
+      "playLines([sentenceBank[" + j + "][1].split(' ')],this)",
+    ) +
+    "</div>"
+  );
 }
 function sentence(i) {
+  stopVoice();
   speaker = i;
-  const base = i - (i % 3);
-  const [text, zh, py] = drills[i];
+  const base = i - (i % 3),
+    [text, zh, py] = drills[i];
   body.innerHTML =
-    "<h2>日常组句</h2><section><p>换一个人称，再选下面的动作。</p>" +
+    "<h2>日常组句</h2><section><p>选人称，再换一个动作。</p>" +
     ["我", "汝", "伊"]
       .map((x, j) => btn(x, "sentence(" + (base + j) + ")", i % 3 === j))
       .join("") +
@@ -158,39 +420,112 @@ function sentence(i) {
     rubyLine(text, py) +
     "。</div><p>普通话　" +
     zh +
-    "。</p>" +
-    '<small>教学拟句，语法和连读待母语者审校。</small></section><h3>换个说法 · 20 组</h3><div class="verbs">' +
+    '。</p><div class="row">' +
+    btn(icon + "整句试读", "playLines([drills[" + i + "][2]],this)", true) +
+    '<small>教学拟句 · 本调试读</small></div></section><h3>换个说法 · 20 组</h3><div class="verbs">' +
     drills
-      .map(([t], k) =>
-        k % 3
+      .map(([t], j) =>
+        j % 3
           ? ""
-          : btn(t.slice(1), "sentence(" + (k + (i % 3)) + ")", k === base),
+          : btn(t.slice(1), "sentence(" + (j + (i % 3)) + ")", j === base),
       )
       .join("") +
-    "</div>";
-}
-function poems() {
-  body.innerHTML =
-    "<h2>诗词注音 · " +
-    anthology.length +
-    ' 首</h2><p>上方小字为候选读音，数字为调号，文白读法待核。</p><input type="search" placeholder="搜诗名、诗人或诗句" aria-label="搜诗词"><div class="anthology"></div>';
-  const search = $("main input");
+    "</div><h3>字典例句 · " +
+    sentenceBank.length +
+    ' 条</h3><input type="search" aria-label="查例句" placeholder="搜例句中的字词或拼音"><section id="samples"></section>';
+  const search = $("#body input");
   search.oninput = () => {
-    $(".anthology").innerHTML =
-      anthology
-        .map(([name, author, lines], i) =>
-          (name + author + lines.join("")).includes(search.value.trim())
-            ? poemCard(i)
+    $("#samples").innerHTML =
+      sentenceBank
+        .map(([s, p], j) =>
+          [norm(s + p), untoned(norm(p))].some((a) =>
+            a.includes(norm(canonical(search.value))),
+          )
+            ? sentenceExample(j)
             : "",
         )
-        .join("") || "没有匹配的诗词";
+        .join("") || "没有匹配的例句";
   };
   search.oninput();
 }
-render(0);
-
+function openPoem(i) {
+  stopVoice();
+  page = 2;
+  document
+    .querySelectorAll("nav button")
+    .forEach((b, k) => b.classList.toggle("on", k === 2));
+  body.innerHTML = btn("‹ 诗词目录", "poems()") + poemCard(i);
+  window.scrollTo(0, 0);
+}
+function poems() {
+  stopVoice();
+  body.innerHTML =
+    '<h2>诗词选读</h2><p>唐诗三百首选本与补选　·　宋词名篇　·　逐字注音</p><input aria-label="搜诗词" type="search" placeholder="搜诗名、词牌、作者或诗句"><div id="ptabs"></div><div class="anthology"></div><div id="ppage"></div>';
+  const s = $("main input");
+  s.value = poemQuery;
+  s.oninput = () => {
+    poemQuery = s.value;
+    poemOffset = 0;
+    findPoems();
+  };
+  findPoems();
+}
+function findPoems() {
+  $("#ptabs").innerHTML = ["全部", ...Object.keys(poemCounts)]
+    .map((k) =>
+      btn(
+        k + " " + (poemCounts[k] || anthology.length),
+        "verseType='" + k + "';poemOffset=0;findPoems()",
+        k === verseType,
+      ),
+    )
+    .join("");
+  const q = clean(canonical(poemQuery));
+  const results = anthology
+    .map((p, i) => [p, i])
+    .filter(
+      ([[t, a, l, kind, source]]) =>
+        (verseType === "全部" || kind === verseType) &&
+        clean(t + a + l.join("") + source).includes(q),
+    );
+  $(".anthology").innerHTML =
+    results
+      .slice(poemOffset, poemOffset + poemSize)
+      .map(
+        ([[t, a, l, k], i]) =>
+          '<button class="poemItem" onclick="openPoem(' +
+          i +
+          ')"><small>' +
+          k +
+          " · " +
+          a +
+          "</small><h3>" +
+          t +
+          "</h3><p>" +
+          l[0] +
+          "</p></button>",
+      )
+      .join("") || "没有匹配的诗词";
+  $("#ppage").innerHTML = pager(
+    results.length,
+    poemOffset,
+    poemSize,
+    "jumpPoems",
+  );
+}
+function jumpPoems(n) {
+  poemOffset = n;
+  findPoems();
+  $("#ptabs").scrollIntoView({ block: "start" });
+}
+function usage() {
+  show(`<h2>怎么查读音</h2><p>试试「爸」「爸爸」「ba5」或「be6」。默认按雷州拼音排序，可切换到普通话拼音。带数字可指定声调，不带数字可跨调找字。# 列出缺音项。</p>
+ <h3>区分拼音体系</h3><p>页面显示雷州字表原拼音，数字是调号。原来输入 zui2、jia6 bui1 仍能检索到水和食饭。切换普通话排序可按 bà、ba4 查找。</p>
+ <h3>试读范围</h3><p>喇叭按国际音标和字典本调生成实验拼读，有机械感。组词、句子和诗歌可能读错多音字及连读变调。缺少依据的字保留普通话检索，不用其他语言代读。</p>
+ <p>收录 8,105 个规范字和方言扩展字，共 ${count(originStat)} 个字头有候选音。通用组词供查字，不保证是雷州话惯用说法。</p>`);
+}
 function credits() {
-  const refs = words
+  const refs = [...legacy.values()]
     .filter((w) => w.rev)
     .map(
       (w) =>
@@ -201,10 +536,12 @@ function credits() {
         "</a>",
     )
     .join(" · ");
-  $("article").innerHTML =
-    '<h2>资料来源</h2><p>部分读音改编自 Wiktionary 各词条贡献者的内容，拼写和字形经过整理，按 <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a> 共享。点击各字词查看原始版本。</p><p>' +
-    refs +
-    '</p><p>另参考 <a href="https://github.com/osfans/MCPDict" target="_blank" rel="noopener">MCPDict</a> 雷州字表，Kiattan 转写。多字词及诗句注音待核对文白异读和变调。</p>';
-  modal.showModal();
-  modal.scrollTop = 0;
+  show(
+    '<h2>资料来源</h2><p>雷州原拼音与国际音标参考《雷州音字典》及 <a href="https://github.com/osfans/MCPDict" target="_blank" rel="noopener">MCPDict</a> 的 Kiattan 转写。字形、索引和例句按页面需要整理。</p><p>通用规范汉字表、pinyin-data、HSK 词形及 chinese-poetry 所收唐诗宋词。诗词合并部分异本，另有补选。字典旧拼写检索参考 Wiktionary 贡献者，按 <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> 共享。</p><p>' +
+      refs +
+      "</p><details><summary>开源许可与项目链接</summary><pre>" +
+      bottle(reader.credits) +
+      "</pre></details>",
+  );
 }
+render(0);
