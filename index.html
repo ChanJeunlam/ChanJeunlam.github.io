@@ -19,7 +19,7 @@ layout: null
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>陈同学 · 地球与乡音</title>
-<meta name="description" content="预测历史台风路径，浏览全球地震和火山，学说雷州话，回看地球 46 亿年的演化，走进湛江市第十九小学的三维校园。">
+<meta name="description" content="预测历史台风路径，浏览全球地震和火山，学说雷州话，回看地球 46 亿年的演化，走进湛江市第十九小学的三维校园，拆解风电机组。">
 <style>
 *{box-sizing:border-box}
 body{margin:auto;width:min(90%,1200px);background:#0b1015;color:#f3f5f5;font:16px/1.6 system-ui,"PingFang SC","Microsoft Yahei",sans-serif}
@@ -52,6 +52,7 @@ footer{border-top:1px solid #283139;font:12px monospace;letter-spacing:.09em}
 @media(max-width:980px){section{grid-template-columns:1fr 1fr}section a:nth-child(n){grid-column:span 1}}
 @media(max-width:650px){section{grid-template-columns:1fr}section a{min-height:250px;padding:20px}nav{gap:14px}header{padding:18px 0}h3{font-size:23px}p{font-size:14px}}
 @media(prefers-reduced-motion:reduce){section a,canvas{transition:none}a:hover canvas{transform:none}}
+section a.wind:last-child{grid-column:1/-1}
 </style>
 </head>
 <body>
@@ -78,10 +79,13 @@ footer{border-top:1px solid #283139;font:12px monospace;letter-spacing:.09em}
 <img src="/zj-19-xiaoxue/gate.webp" alt="" width="1500" height="940">
 <small lang="en">06 / CAMPUS</small><b aria-hidden="true">↗</b>
 <h3>湛江市第十九小学</h3><p>走进光复路的校门，在三维沙盘里逛十九小。</p></a>
+<a class="wind" href="/3d-wind-turbine/" style="--bg:#143c74;--ink:#79ceff">
+<small lang="en">07 / WIND TURBINE</small><b aria-hidden="true">↗</b>
+<h3>风电机组</h3><p>拆解三维风机，查看部件与传感器测点。</p></a>
 </section></main>
 <footer><span>© ChanJeunlam</span><span>21°N · 110°E</span></footer>
 <script>
-// Draw the five illustrations at the actual panel resolution.
+// Draw the project illustrations at the actual panel resolution.
 document.querySelectorAll('section a:not(.campus)').forEach((panel,id)=>{
  const canvas=document.createElement('canvas')
  canvas.setAttribute('aria-hidden','true')
@@ -133,7 +137,7 @@ document.querySelectorAll('section a:not(.campus)').forEach((panel,id)=>{
     const x=(t-.59)*w
     return [x,64*sin(.041*x+i*.095)*cos(.012*x+i*.018)*exp(-(x*x)/34000)+9*sin(.084*x+i*.1)]
    },.35,.9)
-  }else{
+  }else if(id===4){
    c.rotate(-.3)
    for(let i=0;i<25;i++)line(180,t=>[cos(t*6.28)*(126+i*5),sin(t*6.28)*(23+i*2)],.21)
    c.fillStyle='#201f38';dot(0,0,90,1);c.fillStyle=ink
@@ -144,6 +148,24 @@ document.querySelectorAll('section a:not(.campus)').forEach((panel,id)=>{
     dot(x,y,land>.38?.95:.45,Math.min(1,.12+(90-z)/120+(90-y)/400))
    }
    line(180,t=>[90*cos(t*6.28),90*sin(t*6.28)],.9)
+  }else if(panel.classList.contains("wind")){
+   c.translate(w>580?w*.08:-w*.01,0)
+   const r=Math.min(w*.37,h*.4)
+   c.scale(r/100,r/100)
+   for(let i=0;i<36;i++)line(320,t=>{
+    const x=(t-.68)*w*115/r
+    return [x,(i-17)*3+23*sin(x*.022+i*.10)+17*sin(x*.012+i*.12)]
+   },.22,.75)
+   for(let i=0;i<4;i++)line(220,t=>[(100+i*5)*cos(2*PI*t),(100+i*5)*sin(2*PI*t)],.28-i*.055)
+   for(let i=-5;i<=5;i++)line(2,t=>[i*(.72+t*1.35),180*t+5],.5,.85)
+   c.rotate(.1)
+   for(let arm=0;arm<3;arm++){
+    c.rotate(PI*2/3)
+    for(let i=-9;i<=9;i++)line(72,t=>[
+     (i/9)*(.7+7*(1-t)*(1-exp(-t*14)))+8*sin(PI*t)-3*t,-6-94*t
+    ],.65,.85)
+   }
+   dot(0,0,6,1)
   }
  }).observe(panel)
 })
