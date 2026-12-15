@@ -4,8 +4,8 @@
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>风电机组 · 三维拆解图谱</title>
 <link rel="icon" href="./assets/mark-C9qmf3sp.svg">
-  <script type="module" crossorigin src="./assets/index-G2NxHlir.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-7vTEEzKs.css">
+  <script type="module" crossorigin src="./assets/index-DY1Emkvl.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-fNwnBodj.css">
 </head>
 <body>
 <div id="scene"></div>
@@ -46,6 +46,11 @@
   <button id="reset" title="复位视角 (R)"><i data-lucide="Focus"></i></button>
  </div>
  <div id="guide" class="bar" hidden></div>
+ <div id="orbit" class="bar">
+  <button title="向左旋转" data-dir="1,0">←</button><button title="向上旋转" data-dir="0,1">↑</button><button title="向下旋转" data-dir="0,-1">↓</button><button title="向右旋转" data-dir="-1,0">→</button>
+  <button id="spin">自动环绕</button>
+ </div>
+ <div id="section" class="bar" hidden><button id="back">← 返回</button><label for="cut"></label><input id="cut" type="range" min="0" max="100" value="65"><span id="depth"></span></div>
  <svg id="axes" viewBox="-42 -42 84 84"></svg>
  <div id="slider" class="bar">
    <button id="play" title="播放拆解动画"><i data-lucide="Play"></i></button>
@@ -63,7 +68,7 @@
 <section>
 <h3>探索机组</h3><p>左键拖动旋转，右键拖动平移，滚轮缩放。单击选中，双击聚焦。点击目录的系统名称查看子系统，再点击部件查看细节。按 R 恢复当前模式的默认视角。</p>
 <h3>拆解与透视</h3><p>整机视图展示整座风机。拆解视图默认聚焦机舱，拖动滑块控制间距。透视视图淡化机舱罩和塔筒。点击播放可连续拆开或合拢。</p>
-<h3>标签与测点</h3><p>L 开关部件标签，S 显示所选部件的测点。传感器筛选显示各部件的代表测点。点击脉冲标记或右侧测点可查看安装位置与参数含义。窄屏可收起侧栏。</p>
+<h3>部件探索</h3><p>拖动模型或使用方向键调整视角，自动环绕可连续旋转。点击详情中的独立查看，拖动剖切滑块查看截面。齿轮箱、发电机和主轴承另有内部教学模型，支持分层展开。按 Esc 返回。</p><h3>标签与测点</h3><p>L 开关部件标签，S 显示所选部件的测点。传感器筛选显示各部件的代表测点。点击脉冲标记或右侧测点可查看安装位置与参数含义。窄屏可收起侧栏。</p>
 <h3>模型与数据边界</h3><p>本图谱采用 5 MW 齿轮增速、永磁同步、全功率变流教学方案。尺寸、布置和锚点经过简化，曲线与状态均为演示，不可用于施工、操作或故障判定。</p>
 </section></dialog>
 </body></html>
