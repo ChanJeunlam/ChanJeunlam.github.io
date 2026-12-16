@@ -1,0 +1,10 @@
+iea15.bin is a modified triangulation of Generator_detail.STEP, from IEA Wind Task 37,
+IEA-15-240-RWT, CAD/Generator_detail.zip, Git blob 3a59902b6fb60ffe0832c041ee997f47079c79ac
+https://github.com/IEAWindSystems/IEA-15-240-RWT/tree/master/CAD
+Source distributed under Apache-2.0. See IEA-LICENSE.txt.
+Modifications: OCCT tessellation, face classification, axis transform, coordinate quantization.
+Colors and display offsets added in browser. Not for manufacturing.
+
+Blade section data derived from WT_Ontology/IEA-15-240-RWT.yaml in the same repository
+Git blob 64d7f0e4dbdfceaf23e386a2f077b894dd3994c2. Extracted airfoil coordinates at 10
+stations, rounded, interpolated chord, twist, position and 18 regional thickness fields.
