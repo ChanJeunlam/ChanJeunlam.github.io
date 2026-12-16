@@ -1484,3 +1484,46 @@ header nav button.on {
     margin: 0 1px;
   }
 }
+.packBox {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 16px;
+  border-radius: 13px;
+  background: #e4efe7;
+}
+.packBox small {
+  display: block;
+  margin-top: 4px;
+}
+.packBox .action,
+.packBox button {
+  flex: none;
+  cursor: pointer;
+  border-radius: 9px;
+  padding: 8px 12px;
+  font-size: 14px;
+}
+.packBox input[hidden] {
+  display: none;
+}
+.moreListen summary {
+  cursor: pointer;
+  color: var(--rust);
+  padding: 8px 0;
+  border-top: 1px solid var(--rule);
+}
+.moreListen button {
+  font-size: 15px;
+  text-align: left;
+}
+#clipFrame:has(audio) {
+  aspect-ratio: auto;
+  padding: 24px 12px;
+  background: #e6ede5;
+}
+#clipFrame audio {
+  width: 100%;
+  min-width: 0;
+}

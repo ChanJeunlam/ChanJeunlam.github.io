@@ -130,14 +130,16 @@ function restoreLessons() {
 function lessonHome() {
   body.innerHTML =
     stageHeading("听原声", "从一个词听到一整句话") +
+    localTools() +
     contrastPanel() +
     quickClips() +
+    moreListening() +
     '<p class="sourceIntro">' +
     lessonIndex.sources.length +
     " 部雷州话教学视频 · " +
     cueRows.length +
     ' 个时间点。点击后联网加载 B 站原片，听完整语境。文字按画面整理，尚待听审。</p><input aria-label="搜原声" type="search" maxlength="100" placeholder="搜爸、食饭、汝好、雷州市或拼音"><div id="lessonTabs"></div><div id="cueResults"></div>';
-  const s = $("#body input");
+  const s = $("#body input[type=search]");
   s.value = lessonText;
   s.oninput = () => {
     lessonText = s.value;
@@ -218,7 +220,8 @@ function lessonShortcut(w) {
       )
     : "";
 }
-function hearLesson(i) {
+function hearLesson(i, video = false) {
+  clearClip();
   const c = cueRows[i];
   if (!c) return;
   stopVoice();
@@ -250,6 +253,27 @@ function hearLesson(i) {
     " 附近的示范。原片会继续播放，关闭即停。若未自动播放，请点视频中的播放键。</p><small>文字按教学画面整理，口音和读法待核。原片包含普通话讲解，非逐字审音。</small>";
   if (!cueDialog.open) cueDialog.showModal();
   cueDialog.scrollTop = 0;
+  if (localPack && !video) {
+    const [pos, n] = localPack.clips[c.code];
+    clipURL = URL.createObjectURL(
+      localPack.file.slice(pos, pos + n, "audio/wav"),
+    );
+    const player = document.createElement("audio");
+    player.src = clipURL;
+    player.controls = true;
+    player.preload = "auto";
+    $("#clipFrame").replaceChildren(player);
+    stage.querySelector("p:last-of-type").textContent =
+      "本机原声 · " + stamp(c.start) + " 附近。可拖动、重听或循环。";
+    const controls = stage.querySelector(".clipControls");
+    controls.insertAdjacentHTML(
+      "beforeend",
+      btn("循环", "loopClip(this)") +
+        btn("看原片", "hearLesson(" + i + ",true)"),
+    );
+    player.play().catch(() => {});
+    return;
+  }
   if (navigator.onLine === false) {
     $("#clipFrame").textContent = "当前离线。联网后点「重听」加载教学原片。";
     return;
@@ -368,4 +392,126 @@ function featuredClips() {
     cueButton(c, "听原句") +
     '</div></section><button class="dailyPoem" onclick="openPoem(0)"><small>诗词选读　／　李白</small><h3>床前明月光，<br>疑是地上霜。</h3><span>读《静夜思》 ›</span></button></div>'
   );
+}
+
+// 私人听力包只在本标签页中打开，不上传、不存入公共缓存。
+let localPack = null,
+  clipURL = "";
+function clearClip() {
+  const a = cueDialog.querySelector("audio");
+  if (a) a.pause();
+  if (clipURL) URL.revokeObjectURL(clipURL);
+  clipURL = "";
+}
+cueDialog.addEventListener("close", clearClip);
+window.addEventListener("pagehide", clearClip);
+function loopClip(b) {
+  const a = cueDialog.querySelector("audio");
+  a.loop = !a.loop;
+  b.classList.toggle("on", a.loop);
+  b.textContent = a.loop ? "取消循环" : "循环";
+  if (a.loop && a.paused) a.play().catch(() => {});
+}
+function localTools() {
+  return (
+    '<div class="packBox"><div><b>离线听原声</b><small id="packStatus">' +
+    (localPack
+      ? "已打开 809 段 · 点词句先听本机录音"
+      : "已有私人 .pack 文件可在此打开，仅本页使用。未打开时播放原视频。") +
+    "</small></div>" +
+    (localPack
+      ? btn("关闭听力包", "localPack=null;lessonHome()")
+      : '<label class="action">打开听力包<input hidden type="file" accept=".pack" onchange="loadPack(this)"></label>') +
+    "</div>"
+  );
+}
+async function loadPack(input) {
+  const f = input.files[0];
+  if (!f) return;
+  const msg = $("#packStatus");
+  try {
+    if (f.size > 32 * 1024 * 1024 || f.size < 8) throw Error();
+    const buffer = await f.arrayBuffer();
+    const hash = Array.from(
+      new Uint8Array(await crypto.subtle.digest("SHA-256", buffer)),
+      (v) => v.toString(16).padStart(2, "0"),
+    ).join("");
+    if (
+      hash !==
+      "043d9411a8c323a87c52e41fb348b990d1cd4b6f6ea1f9b523ea8472b8a6e79d"
+    )
+      throw Error();
+    const len = new DataView(buffer).getUint32(f.size - 8, true);
+    const meta = JSON.parse(
+      new TextDecoder().decode(buffer.slice(-8 - len, -8)),
+    );
+    if (JSON.stringify(meta.index) !== JSON.stringify(lessonIndex))
+      throw Error();
+    localPack = { file: new Blob([buffer]), clips: meta.clips };
+    if (page === 7) lessonHome();
+  } catch {
+    msg.textContent = "听力包损坏或版本不符，请使用本版 809 段听力包。";
+    input.value = "";
+  }
+}
+const listeningVideos = [
+  ["口语", "雷城和遂溪的说法", "BV18D8ez3E96"],
+  ["口语", "以「我」开头的简单句", "BV1UwgKzrEbF"],
+  ["口语", "数字一到十", "BV1mj3EzCExs"],
+  ["口语", "日常用语练习", "BV1pyuxzDEgE"],
+  ["口语", "菠萝蜜", "BV1qdgpzzE9i"],
+  ["诗文", "黄鹤楼送孟浩然之广陵", "BV1QDgczYETP"],
+  ["诗文", "如何是好", "BV1qtuezeE6F"],
+  ["故事", "南天娘娘与灶王爷", "BV18n4y1R7Uf"],
+  ["故事", "尼黎担靴去考状", "BV1rn4y1R7v8"],
+  ["故事", "车大炮人无药医", "BV1v4421X73p"],
+  ["故事", "去京回来都是牛", "BV1Kw4m1q77h"],
+  ["故事", "赶去跟月亮吃月屎", "BV1pt421K7fh"],
+  ["故事", "善恶有报", "BV1Wi33zmENQ"],
+];
+function moreListening() {
+  return (
+    '<section class="moreListen"><div class="row"><h3>原片选听</h3><small>13 部 · 联网播放，口音待核</small></div>' +
+    ["口语", "诗文", "故事"]
+      .map(
+        (t) =>
+          "<details " +
+          (t === "口语" ? "open" : "") +
+          "><summary>" +
+          t +
+          "</summary>" +
+          listeningVideos
+            .map(([k, title], i) =>
+              k === t
+                ? btn(playIcon + " " + title, "watchOriginal(" + i + ")")
+                : "",
+            )
+            .join("") +
+          "</details>",
+      )
+      .join("") +
+    "</section>"
+  );
+}
+function watchOriginal(i) {
+  stopVoice();
+  clearClip();
+  const [kind, title, bvid] = listeningVideos[i];
+  $("#cueStage").innerHTML =
+    "<small>" +
+    kind +
+    " · B 站原片</small><h2>" +
+    title +
+    '</h2><div id="clipFrame">' +
+    (navigator.onLine === false
+      ? "当前离线，联网后可播放原片。"
+      : '<iframe title="' +
+        title +
+        '" allow="autoplay; fullscreen" src="https://player.bilibili.com/player.html?bvid=' +
+        bvid +
+        '&p=1&autoplay=1&muted=0&danmaku=0"></iframe>') +
+    '</div><div class="clipControls"><a target="_blank" rel="noopener noreferrer" href="https://www.bilibili.com/video/' +
+    bvid +
+    '/">在 B 站打开 ↗</a></div>';
+  cueDialog.showModal();
 }
