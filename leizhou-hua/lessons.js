@@ -129,7 +129,10 @@ function restoreLessons() {
 }
 function lessonHome() {
   body.innerHTML =
-    '<h2>听原声</h2><p class="sourceIntro">' +
+    stageHeading("听原声", "从一个词听到一整句话") +
+    contrastPanel() +
+    quickClips() +
+    '<p class="sourceIntro">' +
     lessonIndex.sources.length +
     " 部雷州话教学视频 · " +
     cueRows.length +
@@ -264,7 +267,7 @@ window.addEventListener("pagehide", () => {
   if (cueDialog.open) cueDialog.close();
   $("#cueStage").replaceChildren();
 });
-function featuredClips() {
+function quickClips() {
   const picks = ["BZ01", "D0202", "D0356", "D1095"].map((k) =>
     cueByCode.get(k),
   );
@@ -274,5 +277,95 @@ function featuredClips() {
     " 段　›</button></div><div>" +
     picks.map((c) => cueButton(c, c.text)).join("") +
     "</div><small>点按加载 B 站教学原片，听真人怎么说。</small></section>"
+  );
+}
+
+// 词语和句子都来自同一部原课。索引只写时间码，播放仍由原站提供。
+const listeningSets = [
+  ["便宜", "购物", "D0948", "D0958", "D0976", "D0977"],
+  ["扫地", "家务", "D0750", "D0779"],
+  ["拖地", "家务", "D0752", "D0780"],
+  ["超市", "出行", "D0928", "D0916", "D0957"],
+  ["买单", "点餐", "D0942", "D0970"],
+  ["下课", "学校", "D0697", "D0723"],
+  ["煲汤", "厨房", "D0769", "D0792"],
+  ["小明", "称呼", "D0783", "D0129", "D0252", "D0447"],
+];
+let pairChoice = 0;
+function contrastPanel() {
+  const [word, topic, ...ids] = listeningSets[pairChoice];
+  return (
+    '<section class="contrast"><div class="row"><h3>连读对照</h3><small>听同一个词在句子里的变化</small></div><div class="switches">' +
+    listeningSets
+      .map(([w], i) => btn(w, "changePair(" + i + ")", pairChoice === i))
+      .join("") +
+    '</div><div class="compare">' +
+    ids
+      .map((id, j) => {
+        const c = cueByCode.get(id),
+          i = c.text.indexOf(word);
+        const label = c.text.replace(word, "<mark>" + word + "</mark>");
+        return (
+          "<div><small>" +
+          (j === 0
+            ? "单独说"
+            : i === 0
+              ? "放句首"
+              : i + word.length === c.text.length
+                ? "放句尾"
+                : "放句中") +
+          "</small>" +
+          cueButton(c, label) +
+          "</div>"
+        );
+      })
+      .join("") +
+    "</div><small>点按听 B 站原课。字稿待核，重音与语气也会改变音高。</small></section>"
+  );
+}
+function changePair(i) {
+  pairChoice = i;
+  $(".contrast").outerHTML = contrastPanel();
+}
+const dailyWords = [
+  ["食饭", "吃饭", "D0356"],
+  ["汝好", "你好", "D0202"],
+  ["雷州市", "雷州半岛上的城市", "D1095"],
+  ["爸", "父亲", "BZ01"],
+];
+let dailyIndex = 0;
+function daily() {
+  const [name, gloss, id] = dailyWords[dailyIndex],
+    w = indexByText.get(name);
+  return (
+    '<section class="daily"><div class="row"><small>乡音一词</small>' +
+    btn("换一个 ↻", "nextDaily()") +
+    '</div><div class="bigTerm">' +
+    btn(name, "detail(" + w.id + ")") +
+    "<em>" +
+    w.py +
+    '</em></div><div class="row"><p>' +
+    gloss +
+    "</p>" +
+    cueButton(cueByCode.get(id), "听原声") +
+    "</div></section>"
+  );
+}
+function nextDaily() {
+  dailyIndex = (dailyIndex + 1) % dailyWords.length;
+  $(".daily").outerHTML = daily();
+}
+function featuredClips() {
+  const c = cueByCode.get("D0958");
+  return (
+    '<div class="shelf">' +
+    daily() +
+    '<section class="dailyLine"><div class="row"><small>一句家常话</small>' +
+    btn("去组句 ›", "render(1)") +
+    '</div><div class="verse">' +
+    rubyLine(c.text, reading(c.text)) +
+    '</div><div class="row"><p>买菜很便宜</p>' +
+    cueButton(c, "听原句") +
+    '</div></section><button class="dailyPoem" onclick="openPoem(0)"><small>诗词选读　／　李白</small><h3>床前明月光，<br>疑是地上霜。</h3><span>读《静夜思》 ›</span></button></div>'
   );
 }

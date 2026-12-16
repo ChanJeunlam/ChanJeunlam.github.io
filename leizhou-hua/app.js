@@ -241,7 +241,7 @@ function list() {
   if (!page) {
     filterBar();
     $("#cuePanel").innerHTML =
-      !query && !initial && !offset
+      !query && !initial && !offset && kind === "全部"
         ? featuredClips()
         : query
           ? cueRowMatches(query)
@@ -323,7 +323,17 @@ function jumpWords(n) {
 }
 function link(t) {
   const w = indexByText.get(t);
-  return w ? btn(t, "detail(" + w.id + ")") : t;
+  return w
+    ? '<button class="relatedWord" aria-label="' +
+        t +
+        '" onclick="detail(' +
+        w.id +
+        ')">' +
+        t +
+        "<small>" +
+        (w.py || "待核") +
+        "</small></button>"
+    : t;
 }
 function show(html) {
   stopVoice();
@@ -428,7 +438,8 @@ function sentence(i) {
   const base = i - (i % 3),
     [text, zh, py] = drills[i];
   body.innerHTML =
-    "<h2>日常组句</h2><section><p>选人称，再换一个动作。</p>" +
+    stageHeading("日常组句", "选一个人称和动作，看看雷州话怎么说。") +
+    '<div class="builder"><section class="practice"><h3>谁在说</h3>' +
     ["我", "汝", "伊"]
       .map((x, j) => btn(x, "sentence(" + (base + j) + ")", i % 3 === j))
       .join("") +
@@ -440,7 +451,7 @@ function sentence(i) {
     cueLinks(text, 2, true) +
     '<div class="row">' +
     btn(icon + "整句合成试读", "playLines([drills[" + i + "][2]],this)") +
-    '<small>教学拟句 · 本调试读</small></div></section><h3>换个说法 · 20 组</h3><div class="verbs">' +
+    '<small>教学拟句 · 本调试读</small></div></section><section class="actions"><h3>换个说法 <small>20 组</small></h3><div class="verbs">' +
     drills
       .map(([t], j) =>
         j % 3
@@ -448,7 +459,9 @@ function sentence(i) {
           : btn(t.slice(1), "sentence(" + (j + (i % 3)) + ")", j === base),
       )
       .join("") +
-    "</div><h3>字典例句 · " +
+    "</div></section></div>" +
+    contrastPanel() +
+    "<h3>字典例句 · " +
     sentenceBank.length +
     ' 条</h3><input type="search" aria-label="查例句" placeholder="搜例句中的字词或拼音"><section id="samples"></section>';
   const search = $("#body input");
@@ -466,22 +479,67 @@ function sentence(i) {
   };
   search.oninput();
 }
+let poemSelection = [],
+  authorFilter = "";
 function openPoem(i) {
+  const selected = page === 2 && poemSelection.includes(i);
+  if (!selected) {
+    poemQuery = authorFilter = "";
+    verseType = "全部";
+    poemSelection = anthology.map((_, j) => j);
+  }
+  const at = poemSelection.indexOf(i);
+  poemOffset = Math.floor(at / poemSize) * poemSize;
+
   stopVoice();
   page = 2;
   document
     .querySelectorAll("nav button")
     .forEach((b) => b.classList.toggle("on", b.textContent === pages[2]));
-  body.innerHTML = btn("‹ 诗词目录", "poems()") + poemCard(i);
+  body.innerHTML =
+    btn("‹ 诗词目录", "poems()") +
+    poemCard(i) +
+    '<div class="pager">' +
+    (at ? btn("‹ 上一首", "openPoem(" + poemSelection[at - 1] + ")") : "") +
+    (at + 1 < poemSelection.length
+      ? btn("下一首 ›", "openPoem(" + poemSelection[at + 1] + ")")
+      : "") +
+    "</div>";
   window.scrollTo(0, 0);
+}
+function stageHeading(title, subtitle) {
+  return (
+    '<div class="chapter chapter' +
+    page +
+    '"><h2>' +
+    title +
+    "</h2><p>" +
+    subtitle +
+    "</p></div>"
+  );
+}
+function poet(name) {
+  poemOffset = 0;
+  verseType = "全部";
+  authorFilter = poemQuery = name;
+  poems();
 }
 function poems() {
   stopVoice();
   body.innerHTML =
-    '<h2>诗词选读</h2><p>唐诗三百首选本与补选　·　宋词名篇　·　逐字注音</p><input aria-label="搜诗词" type="search" placeholder="搜诗名、词牌、作者或诗句"><div id="ptabs"></div><div class="anthology"></div><div id="ppage"></div>';
+    stageHeading("诗词选读", "唐诗三百首与补选　／　宋词八百首") +
+    '<input aria-label="搜诗词" type="search" placeholder="搜诗名、词牌、作者或诗句"><div class="poetryTools"><div id="ptabs"></div><div class="poets">作者 ' +
+    ["李白", "杜甫", "王维", "苏轼", "李清照", "辛弃疾"]
+      .map((a) => btn(a, "poet(\'" + a + "\')", a === authorFilter))
+      .join("") +
+    '</div></div><div id="poemTotal"></div><div class="anthology"></div><div id="ppage"></div>';
   const s = $("main input");
   s.value = poemQuery;
   s.oninput = () => {
+    authorFilter = "";
+    document
+      .querySelectorAll(".poets button")
+      .forEach((b) => b.classList.remove("on"));
     poemQuery = s.value;
     poemOffset = 0;
     findPoems();
@@ -504,8 +562,16 @@ function findPoems() {
     .filter(
       ([[t, a, l, kind, source]]) =>
         (verseType === "全部" || kind === verseType) &&
-        clean(t + a + l.join("") + source).includes(q),
+        (authorFilter
+          ? a === authorFilter
+          : clean(t + a + l.join("") + source).includes(q)),
     );
+  poemSelection = results.map((x) => x[1]);
+  $("#poemTotal").innerHTML =
+    "<small>" +
+    results.length +
+    " 首</small>" +
+    (poemQuery ? btn("清除搜索", "poet('')") : "");
   $(".anthology").innerHTML =
     results
       .slice(poemOffset, poemOffset + poemSize)
@@ -520,7 +586,7 @@ function findPoems() {
           "</small><h3>" +
           t +
           "</h3><p>" +
-          l[0] +
+          l.slice(0, 2).join("") +
           "</p></button>",
       )
       .join("") || "没有匹配的诗词";

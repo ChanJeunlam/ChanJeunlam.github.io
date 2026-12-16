@@ -347,6 +347,10 @@ function rubyLine(t, syllables) {
     )
     .join("");
 }
+function playPoemLine(i, j, b) {
+  const l = anthology[i][2][j];
+  playLines([reading(l, true)], b, [b.closest("span")]);
+}
 function poemCard(i) {
   const [title, author, lines, kind, source] = anthology[i];
   const readings = lines.map((l) => reading(l, true));
@@ -357,7 +361,7 @@ function poemCard(i) {
   ];
   return `<section class="poem" data-index="${i}"><small>${kind}　·　${author}　/　${source}</small><h2>${title}</h2>
  <div class="transport">${gaps.length ? "" : '<button class="action" onclick="readPoem(' + i + ',this)">' + icon + "整首合成试读</button>"}<button onclick="toggleRuby(this)">隐藏注音</button></div>
- <div class="lines">${lines.map((l, j) => "<span>" + rubyLine(l, readings[j]) + "</span>").join("")}</div>
+ <div class="lines">${lines.map((l, j) => "<span>" + rubyLine(l, readings[j]) + (readings[j].includes("?") ? "" : '<button class="linePlay" aria-label="合成试读第' + (j + 1) + '句" title="单句合成试读" onclick="playPoemLine(' + i + "," + j + ',this)">' + playIcon + "</button>") + "</span>").join("")}</div>
  <small>${gaps.length ? "「" + gaps.join("、") + "」缺读音，整首试读待补全。" : "本篇暂无真人朗诵。合成音仅作实验，文读与变调待核。"}</small></section>`;
 }
 function toggleRuby(button) {
