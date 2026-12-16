@@ -56,12 +56,21 @@ jobs:
           apk="release/ZJ19-android-debug.apk"
           test -s "$apk"
           unzip -l "$apk" | grep -q 'assets/public/index.html'
-          unzip -p "$apk" assets/public/index.html > "$RUNNER_TEMP/zj19-android-index.html"
-          grep -q 'data:model/gltf-binary;base64,' "$RUNNER_TEMP/zj19-android-index.html"
-          grep -q 'data:image/webp;base64,' "$RUNNER_TEMP/zj19-android-index.html"
-          count=$(grep -o 'data:image/webp;base64,' "$RUNNER_TEMP/zj19-android-index.html" | wc -l)
+          unzip -l "$apk" | grep -q 'assets/public/offline.html'
+          unzip -l "$apk" | grep -q 'assets/public/guide.glb'
+          unzip -l "$apk" | grep -q 'assets/public/assets/index-CHLaIoZ0-autofallback.js'
+          unzip -l "$apk" | grep -q 'assets/public/assets/index-BmOV_7Lz.css'
+          for image in gate hero flag court west garden overview lane sweet fish tree badminton; do
+            unzip -l "$apk" | grep -q "assets/public/$image.webp"
+          done
+          unzip -p "$apk" assets/public/index.html > "$RUNNER_TEMP/zj19-android-original.html"
+          unzip -p "$apk" assets/public/offline.html > "$RUNNER_TEMP/zj19-android-offline.html"
+          grep -q 'offline.html' "$RUNNER_TEMP/zj19-android-original.html"
+          grep -q 'zj19:model-failed' "$RUNNER_TEMP/zj19-android-original.html"
+          grep -q 'data:model/gltf-binary;base64,' "$RUNNER_TEMP/zj19-android-offline.html"
+          count=$(grep -o 'data:image/webp;base64,' "$RUNNER_TEMP/zj19-android-offline.html" | wc -l)
           test "$count" -ge 12
-          echo "APK verified: self-contained HTML, GLB and $count embedded WebP image data URLs."
+          echo "APK verified: original page and local assets are packaged; embedded single-file fallback contains GLB and $count WebP images."
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
         with:
           name: zj19-android
@@ -102,7 +111,7 @@ jobs:
             if (-not ($entries | Where-Object { $_.FullName -match '(^|/)ZJ19\.exe$' })) { throw "ZJ19.exe missing" }
             $asar = $entries | Where-Object { $_.FullName -match '(^|/)resources/app\.asar$' } | Select-Object -First 1
             if (-not $asar) { throw "resources/app.asar missing" }
-            if ($asar.Length -lt 10000000) { throw "app.asar is unexpectedly small; embedded campus HTML may be missing" }
+            if ($asar.Length -lt 18000000) { throw "app.asar is unexpectedly small; embedded campus HTML may be missing" }
           } finally {
             $archive.Dispose()
           }
@@ -142,5 +151,5 @@ jobs:
             release/ZJ19-desktop-win-x64.zip \
             --repo "$GITHUB_REPOSITORY" \
             --title "湛江市第十九小校园导航 · $tag" \
-            --notes "两个安装包均以 GitHub Pages 单文件备用版为唯一内容源。校园 HTML、Three.js 程序、GLB 模型及 12 张 WebP 图片已内嵌到本地应用，安装后不需要 GitHub、CDN 或其他网络资源。Android 为可安装测试 APK；Windows 为解压即用 ZIP，未进行代码签名。" \
+            --notes "两个安装包均先启动原版多文件三维校园页面，优先从应用包内加载原版 JS、CSS、GLB 和 12 张校园图片；如果原版脚本、样式或模型加载失败，或 45 秒仍未完成，则自动切换到同样内置的 offline.html 单文件备用版。两套资源均随应用打包，安装后运行不需要 GitHub、CDN 或其他网络资源。Android 为可安装测试 APK；Windows 为解压即用 ZIP，未进行代码签名。" \
             --prerelease
