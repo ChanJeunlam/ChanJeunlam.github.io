@@ -1,40 +1,75 @@
-import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
+import {
+  copyFileSync,
+  existsSync,
+  mkdirSync,
+  readFileSync,
+  writeFileSync,
+} from "node:fs";
 import { dirname, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 
 const here = dirname(fileURLToPath(import.meta.url));
-const sourcePath = resolve(here, "../offline.html");
-const targetDir = resolve(here, "www");
-const targetPath = resolve(targetDir, "index.html");
+const site = resolve(here, "..");
+const target = resolve(here, "www");
+const imageNames = [
+  "gate", "hero", "flag", "court", "west", "garden",
+  "overview", "lane", "sweet", "fish", "tree", "badminton",
+];
 
-// The native packages must use the same one-file fallback as the Web site.
-const html = readFileSync(sourcePath, "utf8");
+// The original multi-file site is attempted first. The single-file page is
+// packaged beside it and is the automatic fallback if any original asset fails.
+const originalHtml = readFileSync(resolve(site, "index.html"), "utf8");
+const offlineHtml = readFileSync(resolve(site, "offline.html"), "utf8");
 
-if (!html.includes("data:model/gltf-binary;base64,")) {
-  throw new Error("The single-file page does not contain the campus GLB model.");
+if (!originalHtml.includes('new Event("zj19:model-ready")')) {
+  throw new Error("Original page does not signal successful model loading.");
 }
-
-const embeddedImages = (html.match(/data:image\/webp;base64,/g) || []).length;
+if (!originalHtml.includes('new Event("zj19:model-failed")')) {
+  throw new Error("Original page does not signal failed model loading.");
+}
+if (!originalHtml.includes("./offline.html")) {
+  throw new Error("Original page has no automatic single-file fallback target.");
+}
+if (!offlineHtml.includes("data:model/gltf-binary;base64,")) {
+  throw new Error("Single-file fallback does not contain the GLB model.");
+}
+const embeddedImages = (offlineHtml.match(/data:image\/webp;base64,/g) || []).length;
 if (embeddedImages < 12) {
   throw new Error(`Expected at least 12 embedded WebP images; found ${embeddedImages}.`);
 }
 
-// Fail the build if the page has a relative runtime asset dependency.
-const refs = [...html.matchAll(/(?:src|href)=["']([^"']+)["']/g)].map((match) => match[1]);
-const relativeRefs = refs.filter(
-  (value) =>
-    !value.startsWith("data:") &&
-    !value.startsWith("https://") &&
-    !value.startsWith("http://") &&
-    !value.startsWith("#"),
-);
-if (relativeRefs.length > 0) {
-  throw new Error("Offline page still has external file dependencies: " + relativeRefs.join(", "));
+mkdirSync(target, { recursive: true });
+mkdirSync(resolve(target, "assets"), { recursive: true });
+writeFileSync(resolve(target, "index.html"), originalHtml, "utf8");
+writeFileSync(resolve(target, "offline.html"), offlineHtml, "utf8");
+
+for (const name of ["guide.glb", "diagnose.html"]) {
+  copyFileSync(resolve(site, name), resolve(target, name));
+}
+for (const name of imageNames) {
+  copyFileSync(resolve(site, name + ".webp"), resolve(target, name + ".webp"));
 }
 
-mkdirSync(targetDir, { recursive: true });
-writeFileSync(targetPath, html, "utf8");
+const localRefs = [...originalHtml.matchAll(/(?:src|href)=["']([^"']+)["']/g)]
+  .map((match) => match[1])
+  .filter((value) => value.startsWith("./"));
+
+for (const reference of localRefs) {
+  const localPath = resolve(target, reference.slice(2));
+  if (reference.startsWith("./assets/")) {
+    const assetPath = resolve(site, reference.slice(2));
+    if (!existsSync(assetPath)) throw new Error("Missing original JS/CSS asset: " + reference);
+    copyFileSync(assetPath, localPath);
+  } else if (!existsSync(localPath)) {
+    throw new Error("Original page references an asset that was not packaged: " + reference);
+  }
+}
+
+if (!existsSync(resolve(target, "assets"))) {
+  throw new Error("Original page asset directory was not packaged.");
+}
 
 console.log(
-  `Prepared ${targetPath}: ${Buffer.byteLength(html)} bytes, GLB embedded, ${embeddedImages} WebP data URLs, no relative runtime assets.`,
+  `Prepared original-first hybrid app: original HTML + local GLB + 12 WebP + ${embeddedImages} embedded fallback image data URLs.`,
 );
+console.log("The app starts from index.html; a failed original load redirects to offline.html.");
