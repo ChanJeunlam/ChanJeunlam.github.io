@@ -21,10 +21,10 @@ const imageNames = [
 const originalHtml = readFileSync(resolve(site, "index.html"), "utf8");
 const offlineHtml = readFileSync(resolve(site, "offline.html"), "utf8");
 
-if (!originalHtml.includes('new Event("zj19:model-ready")')) {
+if (!originalHtml.includes('"zj19:model-ready"')) {
   throw new Error("Original page does not signal successful model loading.");
 }
-if (!originalHtml.includes('new Event("zj19:model-failed")')) {
+if (!originalHtml.includes('"zj19:model-failed"')) {
   throw new Error("Original page does not signal failed model loading.");
 }
 if (!originalHtml.includes("./offline.html")) {
