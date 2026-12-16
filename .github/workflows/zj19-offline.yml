@@ -15,6 +15,7 @@ on:
 
 permissions:
   contents: write
+  pull-requests: write
 
 concurrency:
   group: zj19-offline
@@ -31,14 +32,27 @@ jobs:
           node-version: 24
       - name: Build one-file campus page
         run: node zj-19-xiaoxue/build-offline.mjs
-      - name: Commit generated offline page
+      - name: Push generated page to a pull request
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -B bot/zj19-offline-page
           git add zj-19-xiaoxue/offline.html
           if git diff --cached --quiet; then
             echo "Offline page is already up to date."
+            exit 0
+          fi
+          git commit -m "Build ZJ19 single-file offline page"
+          git push --force origin HEAD:refs/heads/bot/zj19-offline-page
+          pr_number=$(gh pr list --state open --head bot/zj19-offline-page --base master --json number --jq '.[0].number // empty')
+          if [ -z "$pr_number" ]; then
+            gh pr create \
+              --base master \
+              --head bot/zj19-offline-page \
+              --title "Publish ZJ19 single-file offline page" \
+              --body "This PR adds the generated self-contained campus guide. The HTML embeds the published JavaScript, CSS, GLB model and all 12 WebP images so the page does not request separate runtime assets."
           else
-            git commit -m "Build ZJ19 single-file offline page"
-            git push
+            echo "Updated existing offline page PR #$pr_number"
           fi
