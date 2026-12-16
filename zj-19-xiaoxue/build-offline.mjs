@@ -35,6 +35,7 @@ for (const name of imageNames) {
 
 output = output.replace("正在载入校园模型…", "正在载入本地校园模型（无需联网）…");
 output = output.replace(/\s*·\s*<a href=["']\.\/diagnose\.html["']>网络诊断<\/a>/, " · 单文件离线版");
+output = output.replace(/\s*·\s*<a href=["']\.\/offline\.html["']>国内网络备用版（单文件）<\/a>/, "");
 output = output.replace('<a href="https://www.openstreetmap.org/copyright">© OpenStreetMap 贡献者</a>', "© OpenStreetMap 贡献者");
 
 const relativeRefs = [...new Set([...output.matchAll(/\.\/[A-Za-z0-9_./-]+/g)].map((m) => m[0]))];
