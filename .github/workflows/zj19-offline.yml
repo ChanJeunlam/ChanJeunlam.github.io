@@ -1,0 +1,44 @@
+name: Build ZJ19 single-file offline page
+
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - master
+    paths:
+      - "zj-19-xiaoxue/index.html"
+      - "zj-19-xiaoxue/assets/**"
+      - "zj-19-xiaoxue/guide.glb"
+      - "zj-19-xiaoxue/*.webp"
+      - "zj-19-xiaoxue/build-offline.mjs"
+      - ".github/workflows/zj19-offline.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: zj19-offline
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+      - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38 # v6
+        with:
+          node-version: 24
+      - name: Build one-file campus page
+        run: node zj-19-xiaoxue/build-offline.mjs
+      - name: Commit generated offline page
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add zj-19-xiaoxue/offline.html
+          if git diff --cached --quiet; then
+            echo "Offline page is already up to date."
+          else
+            git commit -m "Build ZJ19 single-file offline page"
+            git push
+          fi
