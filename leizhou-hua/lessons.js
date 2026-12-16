@@ -131,6 +131,7 @@ function lessonHome() {
   body.innerHTML =
     stageHeading("听原声", "从一个词听到一整句话") +
     localTools() +
+    privateShelf() +
     contrastPanel() +
     quickClips() +
     moreListening() +
@@ -139,6 +140,7 @@ function lessonHome() {
     " 部雷州话教学视频 · " +
     cueRows.length +
     ' 个时间点。点击后联网加载 B 站原片，听完整语境。文字按画面整理，尚待听审。</p><input aria-label="搜原声" type="search" maxlength="100" placeholder="搜爸、食饭、汝好、雷州市或拼音"><div id="lessonTabs"></div><div id="cueResults"></div>';
+  showTracks();
   const s = $("#body input[type=search]");
   s.value = lessonText;
   s.oninput = () => {
@@ -515,3 +517,311 @@ function watchOriginal(i) {
     '/">在 B 站打开 ↗</a></div>';
   cueDialog.showModal();
 }
+
+// 文件对象只存在当前页面，不向服务器发送本机路径或媒体。
+const myTracks = new Map();
+function privateShelf() {
+  return (
+    '<details class="moreListen" id="privateShelf" ' +
+    (myTracks.size ? "open" : "") +
+    "><summary>本机音轨 · " +
+    myTracks.size +
+    ' 部</summary><small>选择私人档案中 audio 文件夹内的 M4A，可多选。仅当前页面可用。</small><input type="file" accept=".m4a,audio/mp4" multiple aria-label="选择本机音轨" onchange="addTracks(this)"><div id="trackList"></div></details>'
+  );
+}
+function addTracks(input) {
+  let missed = 0;
+  for (const f of input.files) {
+    const id = audioTitles.findIndex(([key]) => key + ".m4a" === f.name);
+    if (id >= 0 && f.size) myTracks.set(id, f);
+    else missed++;
+  }
+  input.value = "";
+  showTracks(missed);
+}
+function showTracks(missed = 0) {
+  const list = $("#trackList");
+  if (!list) return;
+  $("#privateShelf summary").textContent =
+    "本机音轨 · " + myTracks.size + " 部";
+  list.replaceChildren();
+  if (missed)
+    list.textContent = missed + " 个文件无法识别，请保留原 BV 文件名。";
+  if (!myTracks.size) return;
+  const reset = document.createElement("button");
+  reset.textContent = "移除本页音轨";
+  reset.onclick = () => {
+    myTracks.clear();
+    showTracks();
+  };
+  list.append(reset);
+  for (const i of myTracks.keys()) {
+    const [, t, a] = audioTitles[i],
+      b = document.createElement("button");
+    b.style.display = "block";
+    b.textContent = "▶ " + a + " · " + t;
+    b.onclick = () => playTrack(i);
+    list.append(b);
+  }
+}
+function playTrack(i) {
+  stopVoice();
+  clearClip();
+  const [id, title, author] = audioTitles[i],
+    stage = $("#cueStage");
+  stage.innerHTML =
+    '<small></small><h2></h2><div id="clipFrame"><audio controls></audio></div><div class="clipControls"><button onclick="loopClip(this)">循环</button><a target="_blank" rel="noopener noreferrer">在 B 站打开 ↗</a></div>';
+  stage.querySelector("small").textContent = "本机音轨 · " + author;
+  stage.querySelector("h2").textContent = title;
+  stage.querySelector("a").href = "https://www.bilibili.com/video/" + id + "/";
+  const a = stage.querySelector("audio");
+  clipURL = URL.createObjectURL(myTracks.get(i));
+  a.src = clipURL;
+  cueDialog.showModal();
+  a.play().catch(() => {
+    stage.querySelector("small").textContent = "请点击播放，或检查文件格式。";
+  });
+}
+// GENERATED PUBLIC TITLES
+const audioTitles = [
+  ["BV114411P7JQ", "雷州小伙最霸气", "小轩必胜"],
+  [
+    "BV115411H72G",
+    "【符龙飞】雷州人雷州魂 别怪瓦哥普通话烫嘴及雷州美景及喜欢你",
+    "ARRTTT_",
+  ],
+  ["BV13Wgnz9ERX", "#雷州话教程#雷州方言《蜡笔小新》", "心悦翔帆"],
+  ["BV17H4y1L7T9", "雷州半岛华南虎兴亡史", "小林喢西风"],
+  [
+    "BV17TEizFEAR",
+    "雷州：被误解的「南蛮之地」，藏着多少文明密码？",
+    "历史研究员_",
+  ],
+  ["BV17ugEzxEna", "#雷州话教程#雷州方言《数青蛙》", "心悦翔帆"],
+  ["BV1834y1E7se", "我是广东的——雷州话版", "高雷公子"],
+  [
+    "BV18D8ez3E96",
+    "#广东湛江#雷州话教程#雷州方言,宝子们，今天更新这5句常用口语。我现当就回。（雷城口音）我现当就回。（湛江、遂溪口音）我好快就回到",
+    "心悦翔帆",
+  ],
+  [
+    "BV18n4y1R7Uf",
+    "#雷州话睡前故事 001“南天娘娘”与“灶王爷”",
+    "大隆雷乡方言故事",
+  ],
+  ["BV19W4y1B7JV", "雷州大学生方言演讲-18岁的选择", "武山讲雷州话"],
+  ["BV1B7411972Y", "湛江电台《红土乡音》雷州话俗语介绍", "再忙都要饮啖水"],
+  [
+    "BV1BGH167EgP",
+    "海陆丰福佬话和湛江雷州话词汇读音差异有多大",
+    "海陆小黄刘connie",
+  ],
+  ["BV1Ba411A7AA", "【I Love Languages】闽语-雷州话", "ILL宝"],
+  [
+    "BV1BbT1eKEVj",
+    "全网首款雷州话学习小程序重磅推出字音查询功能！！！",
+    "小林喢西风",
+  ],
+  [
+    "BV1CHgyzGEZC",
+    "#雷州话教程 #雷州方言 今天是教大家学习雷州话的第3天，希望感兴趣的朋友点赞关注哦[爱心]",
+    "心悦翔帆",
+  ],
+  ["BV1Cr4y1S7Zp", "不正经雷州话 阿七教学（11~20集）", "伱旳爷爷2025"],
+  ["BV1D2WmzfEFc", "闽南语雷州话中的壮语词汇", "北极狐84497797"],
+  [
+    "BV1DS4y1i7rH",
+    "湛江柯松青老师雷州话演唱《我是湛江城月人》，现场真是太好听了！",
+    "武山讲雷州话",
+  ],
+  [
+    "BV1E68LzKEey",
+    "#广东湛江#雷州话教程#雷州方言,宝子们，今天更新这10句常用口语。",
+    "心悦翔帆",
+  ],
+  ["BV1EwK2zFEmh", "#雷州话教学想学哪句哪句话可以评论区留言哦。", "心悦翔帆"],
+  [
+    "BV1FF4m157gC",
+    "1940年前后雷州半岛行政区划 之 遂溪痛失大量土地（3/3）",
+    "小林喢西风",
+  ],
+  [
+    "BV1GU4y1m7Vu",
+    "广东方言之湛江话：雷州话，白话，客家话三分天下，又互相影响！普通话则神兵天降！",
+    "趣方言",
+  ],
+  [
+    "BV1J14y197PW",
+    "央视一哥撒贝宁是湛江人吗？为什么他会说湛江雷州话",
+    "热门精选视频",
+  ],
+  ["BV1JQ4y1q7He", "雷州话教学1", "伱旳爷爷2025"],
+  ["BV1K3411k7Gy", "雷州话教学6", "伱旳爷爷2025"],
+  ["BV1KZ4y197p1", "不正经雷州话 阿七教学（21~30集）", "伱旳爷爷2025"],
+  ["BV1Kw4m1q77h", "《雷州话睡前故事》004去京回来都是牛", "大隆雷乡方言故事"],
+  [
+    "BV1Mcxse6EBu",
+    "友谊杯第三届雷州半岛大学生演讲比赛《我要做“东井模式”的传承人》",
+    "武山讲雷州话",
+  ],
+  ["BV1Nq34zAEgP", "#雷州话教程#雷州方言", "心悦翔帆"],
+  ["BV1QDgczYETP", "#雷州话教程#雷州方言《黄鹤楼送孟浩然之广陵》", "心悦翔帆"],
+  ["BV1QY411p7HY", "雷州话 日常交际（1~5集）阿七教学", "伱旳爷爷2025"],
+  [
+    "BV1RW4y1N79V",
+    "雷州话歌曲《兄弟兄弟》，雷琼一家亲，大家听听雷州话。",
+    "琼音明字",
+  ],
+  ["BV1SP4y1375N", "不正经雷州话 阿七教学（31~38集）", "伱旳爷爷2025"],
+  ["BV1SY411p7Hw", "雷州话 日常交际（6~10集）阿七教学", "伱旳爷爷2025"],
+  [
+    "BV1T5411s7SC",
+    "【雷琼文化】闽方言雷琼区·雷州话微电影合集（广东|雷州半岛及电白、海南|琼北及南部沿海、广西|散布于桂东桂南、海外|南洋等雷琼会馆）",
+    "雷琼文化",
+  ],
+  ["BV1TrNH6pE4u", "快！一起来用雷州话学汉语拼音！", "啊哦徐同学"],
+  ["BV1UwgKzrEbF", "#雷州话教程#雷州方言，关于“我开头的简单句子。", "心悦翔帆"],
+  ["BV1Wi33zmENQ", "《雷州话民间故事》007善恶有报", "大隆雷乡方言故事"],
+  ["BV1X6421T7F2", "闽南语：海南话、潮汕话和雷州话比较", "陆放0038"],
+  ["BV1YY411K7j1", "第三届雷州话演讲比赛宣传片", "武山讲雷州话"],
+  ["BV1Z6421c73w", "海南话和雷州话这么像！？可以无障碍沟通？？", "简四九呀"],
+  [
+    "BV1auuQz6Exh",
+    "#雷州话教程#雷州方言，拼音仅作参考哦～ 雷州话有八个声调，还分促音、长音，用普通话拼音只能尽量贴近，没法完全对应～ 大家别太较真对",
+    "心悦翔帆",
+  ],
+  ["BV1e2pwzuEad", "雷州话翻译功能测试版正式发布！", "小林喢西风"],
+  [
+    "BV1eZ8kzBEFD",
+    "#广东湛江#雷州话教程#雷州方言宝子们，今天更新的雷话教学内容如下，想去湛江找对象的一定要认真跟读哦~",
+    "心悦翔帆",
+  ],
+  ["BV1ecqqYtE5U", "广东闽语区方言大比拼（潮阳/陆丰/电白/雷州）", "角银-"],
+  ["BV1fRxCeLEtK", "大学生雷州话方言演讲《雷剧情》", "武山讲雷州话"],
+  [
+    "BV1gogxziEB6",
+    "#雷州话教程#雷州方言评论区褒贬各半，说不困惑是假的。雷州地域广，“十里不同音，百里不同俗”，雷话使用者需求各异。我们尽力做到最好，",
+    "心悦翔帆",
+  ],
+  [
+    "BV1hB4y1S7oa",
+    "《远去是为了更好的归来》2022年大学生雷州话方言演讲二等奖",
+    "武山讲雷州话",
+  ],
+  [
+    "BV1hLs6eHEg9",
+    "想学雷州话的朋友建议你熬夜也要体验完这款雷州话教程小程序，雷州话方言在线教学",
+    "武山讲雷州话",
+  ],
+  ["BV1hM411z7QU", "【电白黎话·水东口音8】湛江雷州话声调对比", "武安君李虑远"],
+  ["BV1hP4y1b7Qw", "雷州话教学2", "伱旳爷爷2025"],
+  ["BV1hi421X7T3", "雷州半岛古代行政区划变迁（先秦-清朝）", "小林喢西风"],
+  [
+    "BV1hq8tzdEwd",
+    "#雷州话教学#雷州方言生活中超级常用的生活语，带你融入雷州生活我回去了。你回不回？我开车送你回去。你回到家没有？我回到家里了。你快回",
+    "心悦翔帆",
+  ],
+  [
+    "BV1iy4y1G7JQ",
+    "湛江雷州塑料普通话采访视频（高清完整版）",
+    "再忙都要饮啖水",
+  ],
+  [
+    "BV1jWGQeaEZm",
+    "雷祖陈文玉既是徐闻人，也是雷州人，还是遂溪人",
+    "小林喢西风",
+  ],
+  ["BV1kiGB6LENV", "《给阿嬷的情书》吾妻淑柔→雷州话版", "小林喢西风"],
+  ["BV1mAxseMEcp", "广州大学周大新雷州话演讲《重塑元宵节》", "武山讲雷州话"],
+  ["BV1mQ4y1q7bc", "雷州话教学7", "伱旳爷爷2025"],
+  ["BV1mj3EzCExs", "#雷州话教程 #雷州方言 数字1-10", "心悦翔帆"],
+  ["BV1ny4y1q7TP", "只有雷州的朋友才懂", "突然鏢"],
+  ["BV1o4u86BEG5", "小猪佩奇 但是雷州方言 剪辑版", "军迷太梅"],
+  [
+    "BV1ofxCekESj",
+    "雷州话方言演讲比赛视频 《尽全力，只为雷州》",
+    "武山讲雷州话",
+  ],
+  [
+    "BV1ox8DzaERG",
+    "#广东湛江#雷州话教程#雷州方言#八一建军节，向军人致敬!!!我们今天的安逸，就是因为有您们在替我们负重前行!!!",
+    "心悦翔帆",
+  ],
+  [
+    "BV1p24BegE6U",
+    "只有湛江人才听得明白的第十级雷州话。 假如湛江雷州话有十级，或者这就是第十级雷州话了吧。#雷州话 #雷州话教学 #湛江 #十级雷州话",
+    "武山讲雷州话",
+  ],
+  ["BV1pH4y1G7bW", "雷州话教程", "hvgnfhvfxg"],
+  ["BV1pYdGByE5S", "在湛江生活，你听得懂这些雷州话吗？", "啊哦徐同学"],
+  ["BV1ph41187QY", "雷州话教学3", "伱旳爷爷2025"],
+  ["BV1pq4y1R7vQ", "雷州话教学4", "伱旳爷爷2025"],
+  ["BV1pr421p7DA", "雷州半岛抗日简史", "小林喢西风"],
+  ["BV1pt421K7fh", "《雷州话睡前故事》005赶去跟月亮吃月屎", "大隆雷乡方言故事"],
+  [
+    "BV1pyuxzDEgE",
+    "#雷州话教程#雷州方言，雷话教程第18天，日常生活用语。",
+    "心悦翔帆",
+  ],
+  ["BV1qdgpzzE9i", "#雷州话教程#雷州方言《菠萝蜜》", "心悦翔帆"],
+  ["BV1qtuezeE6F", "#雷州话教程#雷州方言，朗读文章《如何是好》", "心悦翔帆"],
+  [
+    "BV1qzxYe1Emb",
+    "2024年雷州国庆欢乐周丨浪漫与烟火相望✨艺术与历史同框",
+    "小林喢西风",
+  ],
+  ["BV1rSxCeUEod", "雷州话方言演讲比赛《十八岁的选择》", "武山讲雷州话"],
+  ["BV1rn4y1R7v8", "（雷州话睡前故事）002尼黎担靴去考状", "大隆雷乡方言故事"],
+  ["BV1sF411V7tB", "雷州话版", "bili_82863873407"],
+  [
+    "BV1suxseNEtU",
+    "疫情无情人有情，大学生雷州话方言演讲《守护龙门》",
+    "武山讲雷州话",
+  ],
+  [
+    "BV1t2x4e2ExG",
+    "因为读书才能改变命运《做雷州学子的引路人》",
+    "武山讲雷州话",
+  ],
+  [
+    "BV1te411N7RE",
+    "【广播电视】广东湛江雷州市电视台《雷州新闻》片段（2010s）",
+    "TV搬运工-BaWan",
+  ],
+  ["BV1tg411P79p", "雷州话 日常交际（11~13集）阿七教学", "伱旳爷爷2025"],
+  ["BV1uFgBzPEiP", "#雷州话教程#雷州方言第23", "心悦翔帆"],
+  ["BV1v4421X73p", "《雷州话睡前故事》003车大炮人无药医", "大隆雷乡方言故事"],
+  ["BV1v9uyz4Eck", "#雷州话 #雷州话教程 生活常用数字教学。", "心悦翔帆"],
+  [
+    "BV1vD4y1S7rv",
+    "两广方言：湛江雷州这边渔民说的话我真是一句没听懂，求家人翻译",
+    "两广方言",
+  ],
+  [
+    "BV1wS4y1q7di",
+    "雷州话演讲比赛亚军-用另一种方式与故乡紧紧相连",
+    "武山讲雷州话",
+  ],
+  ["BV1xKxseTEvK", "大学生雷州话方言演讲《起跑线，跑向未来》", "武山讲雷州话"],
+  [
+    "BV1xz421Q7vS",
+    "1940年前后雷州半岛行政区划 之 海康获得西湖水库（2/3）",
+    "小林喢西风",
+  ],
+  [
+    "BV1yY8MzoEYw",
+    "#雷州话教程#雷州方言，零食——小麻花外婆给了我一大袋变质的零食我问妈妈是过期了吗妈妈红了眼睛说不是是我们回来晚了",
+    "心悦翔帆",
+  ],
+  [
+    "BV1yv4y157ad",
+    "探访这座广东西部的雷州市，这可能是被抹黑最惨的城市",
+    "林风君大",
+  ],
+  ["BV1zRxCeLE5N", "第三届雷州话方言演讲比赛视频《家》", "武山讲雷州话"],
+  [
+    "BV1zZ42187o6",
+    "1940年前后雷州半岛行政区划 之 徐闻置换龙门英利（1/3）",
+    "小林喢西风",
+  ],
+];
