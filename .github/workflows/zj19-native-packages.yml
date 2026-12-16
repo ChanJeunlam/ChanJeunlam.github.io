@@ -1,0 +1,146 @@
+name: ZJ19 native offline packages
+
+on:
+  push:
+    branches:
+      - master
+    paths:
+      - "zj-19-xiaoxue/offline.html"
+      - "zj-19-xiaoxue/native-wrapper/**"
+      - ".github/workflows/zj19-native-packages.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: zj19-native-packages
+  cancel-in-progress: false
+
+jobs:
+  android:
+    name: Build Android offline APK
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+      - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38 # v6
+        with:
+          node-version: 24
+      - uses: actions/setup-java@b6effb05e454b25005698d916606bdc6ffcbf961 # v5
+        with:
+          distribution: temurin
+          java-version: "21"
+      - name: Install Capacitor build dependencies
+        working-directory: zj-19-xiaoxue/native-wrapper
+        run: npm install --no-audit --no-fund --ignore-scripts
+      - name: Embed the current single-file campus guide
+        working-directory: zj-19-xiaoxue/native-wrapper
+        run: node prepare.mjs
+      - name: Build Android debug APK
+        working-directory: zj-19-xiaoxue/native-wrapper
+        shell: bash
+        run: |
+          set -euo pipefail
+          npx cap add android
+          npx cap sync android
+          cd android
+          bash gradlew --no-daemon :app:assembleDebug
+          mkdir -p ../release
+          cp app/build/outputs/apk/debug/app-debug.apk ../release/ZJ19-android-debug.apk
+      - name: Verify APK contains the complete offline guide
+        working-directory: zj-19-xiaoxue/native-wrapper
+        shell: bash
+        run: |
+          set -euo pipefail
+          apk="release/ZJ19-android-debug.apk"
+          test -s "$apk"
+          unzip -l "$apk" | grep -q 'assets/public/index.html'
+          unzip -p "$apk" assets/public/index.html > "$RUNNER_TEMP/zj19-android-index.html"
+          grep -q 'data:model/gltf-binary;base64,' "$RUNNER_TEMP/zj19-android-index.html"
+          grep -q 'data:image/webp;base64,' "$RUNNER_TEMP/zj19-android-index.html"
+          count=$(grep -o 'data:image/webp;base64,' "$RUNNER_TEMP/zj19-android-index.html" | wc -l)
+          test "$count" -ge 12
+          echo "APK verified: self-contained HTML, GLB and $count embedded WebP image data URLs."
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
+        with:
+          name: zj19-android
+          path: zj-19-xiaoxue/native-wrapper/release/ZJ19-android-debug.apk
+          if-no-files-found: error
+          compression-level: 0
+
+  windows:
+    name: Build Windows offline desktop ZIP
+    runs-on: windows-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+      - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38 # v6
+        with:
+          node-version: 24
+      - name: Install Electron build dependencies
+        working-directory: zj-19-xiaoxue/native-wrapper
+        run: npm install --no-audit --no-fund
+      - name: Embed the current single-file campus guide
+        working-directory: zj-19-xiaoxue/native-wrapper
+        run: node prepare.mjs
+      - name: Package Windows desktop application
+        working-directory: zj-19-xiaoxue/native-wrapper
+        env:
+          CSC_IDENTITY_AUTO_DISCOVERY: "false"
+        run: npm run desktop:package
+      - name: Verify Windows ZIP contains Electron and the offline campus guide
+        working-directory: zj-19-xiaoxue/native-wrapper
+        shell: pwsh
+        run: |
+          $zip = Get-ChildItem release -Filter "ZJ19-desktop-win32-x64.zip" | Select-Object -First 1
+          if (-not $zip) { throw "Windows desktop ZIP not found" }
+          Add-Type -AssemblyName System.IO.Compression.FileSystem
+          $archive = [System.IO.Compression.ZipFile]::OpenRead($zip.FullName)
+          try {
+            $entries = @($archive.Entries)
+            if (-not ($entries | Where-Object { $_.FullName -match '(^|/)ZJ19\.exe$' })) { throw "ZJ19.exe missing" }
+            $asar = $entries | Where-Object { $_.FullName -match '(^|/)resources/app\.asar$' } | Select-Object -First 1
+            if (-not $asar) { throw "resources/app.asar missing" }
+            if ($asar.Length -lt 10000000) { throw "app.asar is unexpectedly small; embedded campus HTML may be missing" }
+          } finally {
+            $archive.Dispose()
+          }
+          Write-Host "Windows ZIP verified: Electron executable and bundled app.asar are present."
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
+        with:
+          name: zj19-windows
+          path: zj-19-xiaoxue/native-wrapper/release/ZJ19-desktop-win32-x64.zip
+          if-no-files-found: error
+          compression-level: 0
+
+  publish:
+    if: github.event_name == 'push'
+    needs:
+      - android
+      - windows
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8
+        with:
+          pattern: zj19-*
+          path: release
+          merge-multiple: true
+      - name: Publish tested Android and Windows packages
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          test -s release/ZJ19-android-debug.apk
+          test -s release/ZJ19-desktop-win32-x64.zip
+          tag="zj19-offline-$GITHUB_RUN_NUMBER"
+          gh release create "$tag" \
+            release/ZJ19-android-debug.apk \
+            release/ZJ19-desktop-win32-x64.zip \
+            --repo "$GITHUB_REPOSITORY" \
+            --title "湛江市第十九小校园导航 · $tag" \
+            --notes "两个安装包均以 GitHub Pages 单文件备用版为唯一内容源。校园 HTML、Three.js 程序、GLB 模型及 12 张 WebP 图片已内嵌到本地应用，安装后不需要 GitHub、CDN 或其他网络资源。Android 为可安装测试 APK；Windows 为解压即用 ZIP，未进行代码签名。" \
+            --prerelease
