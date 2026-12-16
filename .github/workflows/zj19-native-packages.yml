@@ -93,7 +93,7 @@ jobs:
         working-directory: zj-19-xiaoxue/native-wrapper
         shell: pwsh
         run: |
-          $zip = Get-ChildItem release -Filter "ZJ19-desktop-win32-x64.zip" | Select-Object -First 1
+          $zip = Get-ChildItem release -Filter "ZJ19-desktop-win-x64.zip" | Select-Object -First 1
           if (-not $zip) { throw "Windows desktop ZIP not found" }
           Add-Type -AssemblyName System.IO.Compression.FileSystem
           $archive = [System.IO.Compression.ZipFile]::OpenRead($zip.FullName)
@@ -110,7 +110,7 @@ jobs:
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
         with:
           name: zj19-windows
-          path: zj-19-xiaoxue/native-wrapper/release/ZJ19-desktop-win32-x64.zip
+          path: zj-19-xiaoxue/native-wrapper/release/ZJ19-desktop-win-x64.zip
           if-no-files-found: error
           compression-level: 0
 
@@ -135,11 +135,11 @@ jobs:
         run: |
           set -euo pipefail
           test -s release/ZJ19-android-debug.apk
-          test -s release/ZJ19-desktop-win32-x64.zip
+          test -s release/ZJ19-desktop-win-x64.zip
           tag="zj19-offline-$GITHUB_RUN_NUMBER"
           gh release create "$tag" \
             release/ZJ19-android-debug.apk \
-            release/ZJ19-desktop-win32-x64.zip \
+            release/ZJ19-desktop-win-x64.zip \
             --repo "$GITHUB_REPOSITORY" \
             --title "湛江市第十九小校园导航 · $tag" \
             --notes "两个安装包均以 GitHub Pages 单文件备用版为唯一内容源。校园 HTML、Three.js 程序、GLB 模型及 12 张 WebP 图片已内嵌到本地应用，安装后不需要 GitHub、CDN 或其他网络资源。Android 为可安装测试 APK；Windows 为解压即用 ZIP，未进行代码签名。" \
