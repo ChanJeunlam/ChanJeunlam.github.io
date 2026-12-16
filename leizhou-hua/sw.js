@@ -1,20 +1,20 @@
-const version = "leiyu-0.10.1-r1";
+const version = "leiyu-0.10.2-r1";
 const assets = [
   "./",
   "./index.html",
-  "./style.css?v=101",
-  "./data.js?v=101",
-  "./library.js?v=101",
-  "./reader.css?v=101",
+  "./style.css?v=102",
+  "./data.js?v=102",
+  "./library.js?v=102",
+  "./reader.css?v=102",
   "./coast.svg",
-  "./reader.js?v=101",
-  "./phonation.js?v=101",
-  "./config.js?v=101",
-  "./features.js?v=101",
-  "./speech.js?v=101",
-  "./lesson-index.js?v=101",
-  "./lessons.js?v=101",
-  "./app.js?v=101",
+  "./reader.js?v=102",
+  "./phonation.js?v=102",
+  "./config.js?v=102",
+  "./features.js?v=102",
+  "./speech.js?v=102",
+  "./lesson-index.js?v=102",
+  "./lessons.js?v=102",
+  "./app.js?v=102",
 ];
 self.oninstall = (e) =>
   e.waitUntil(
