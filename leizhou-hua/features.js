@@ -13,7 +13,13 @@ let scores = read("scores", {}),
   session = null;
 function study() {
   const today = Math.floor(Date.now() / 86400000);
-  const eligible = words.filter((w) => w.py);
+  // 有歧义的单字和通用组词的推断结果不能用作强制判分答案。
+  const eligible = words.filter(
+    (w) =>
+      w.py &&
+      ((w.kind === "单字" && w.sounds.length === 1 && !w.reference) ||
+        ["字表原例", "字典变读"].includes(w.origin)),
+  );
   const due = eligible.filter((w) => (scores[w.word]?.due || 0) <= today);
   const errors = eligible.filter((w) => scores[w.word]?.level === 0);
   const pick = errors.find((w) => due.includes(w)) || due[0];
@@ -21,7 +27,7 @@ function study() {
     '<div class="row"><h2>每日练习</h2></div><section><small>今日一词</small><div class="verse">' +
     link(eligible[today % eligible.length].word) +
     "</div><p>已练 " +
-    Object.keys(scores).length +
+    eligible.filter((w) => scores[w.word]).length +
     " / " +
     eligible.length +
     "　今日待练 " +

@@ -68,6 +68,12 @@ const remarks = {
   水: { zui4: "口语候选", sui4: "文读候选" },
 };
 const localTerms = {
+  和尚: ["hue5 sio2", "字典注明「和」在此词的常见变读"],
+  尼姑: ["ni5 gu2", "字典注明「尼」在此词的特定变读"],
+  雷霆: ["lui1 ting1", "雷声，按字典本调注音"],
+  雷鸣: ["lui1 ming1", "雷声轰鸣"],
+  雷电: ["lui1 dieng6", "雷与闪电"],
+  雷雨: ["lui1 heu6", "伴有雷声的雨"],
   爸爸: ["ba5 ba5", "当面称呼父亲"],
   爸母: ["be6 mai4", "父母"],
   爸妈: ["be6 ma5", "爸爸和妈妈"],
@@ -189,19 +195,114 @@ function trainReadings(examples) {
   };
 }
 const inferReading = trainReadings(Object.entries(reader.examples));
+// 字典明确记录的词内变读优先。其它同音或同调组合不能套用这两条。
+const attestedForms = new Map([
+  ["和尚", "hue5 sio2"],
+  ["尼姑", "ni5 gu2"],
+]);
+// 常见词义决定的字音候选。每条只约束对应字，保留其余字的原有判别。
+// 文读模式只在有对应词义的读音时切换，避免把“少年”的少误作数量少。
+const bySense = [
+  [
+    "长大 成长 生长 长辈 长子 长兄 队长 校长 班长 厂长 市长 家长",
+    "长",
+    "dio4",
+    "ziang4",
+  ],
+  [
+    "长江 长度 长短 长久 长年 长安 长风 长路 长街 长天 长河",
+    "长",
+    "do1",
+    "ciang1",
+  ],
+  [
+    "重复 重新 重来 重逢 重见 重游 重做 重叠 重温 重阳 重重",
+    "重",
+    "diang1",
+    "cong1",
+  ],
+  ["重量 轻重 沉重 笨重", "重", "dang6", "zong6"],
+  ["年少 少年 少女 少时 少壮 少小 少爷 青少", "少", "siau5"],
+  ["多少 很少 缺少 少量 减少", "少", "zio4"],
+  ["爱好 喜好 好学 好奇 好客", "好", "hau3"],
+  ["银行 行业 行列 行家 行当 各行 排行", "行", "o1", "hang1"],
+  [
+    "行走 流行 旅行 行动 进行 可行 出行 行人 行舟 行云 运行",
+    "行",
+    "gia1",
+    "hing1",
+  ],
+  ["品行 德行 操行", "行", "hing6"],
+  ["睡觉 午觉 懒觉", "觉", "giau3"],
+  ["发觉 觉得 自觉 感觉 觉醒", "觉", "kiog5"],
+  ["不会 会说 会读 会写 会做 会去", "会", "oi6"],
+  ["花谢 凋谢", "谢", "sia6", "se6"],
+  ["谢谢 多谢 感谢", "谢", "sia2"],
+];
+const senses = new Map();
+for (const [terms, focus, normal, literary] of bySense) {
+  for (const phrase of terms.split(" ")) {
+    const w = characters.get(focus);
+    if (
+      !w?.sounds.includes(normal) ||
+      (literary && !w.sounds.includes(literary))
+    )
+      throw Error("读音不在字表 " + phrase);
+    senses.set(phrase, { focus, normal, literary });
+  }
+}
+const phraseBook = new Map();
+for (const [s, p] of Object.entries(reader.examples)) {
+  const cs = [...s],
+    ps = p.split(" ");
+  if (
+    cs.length > 1 &&
+    cs.length === ps.length &&
+    cs.every((c, j) => characters.get(c)?.sounds.includes(ps[j]))
+  )
+    phraseBook.set(s, ps);
+}
+for (const [t, [p]] of Object.entries(localTerms))
+  if (p && !phraseBook.has(t)) phraseBook.set(t, p.split(" "));
+for (const [s, p] of attestedForms) phraseBook.set(s, p.split(" "));
+const maxSpan = Math.max(
+  2,
+  ...[...phraseBook.keys()].map((s) => [...s].length),
+);
 function reading(text, poetic = false) {
-  const canonicalText = canonical(text);
-  const cs = [...canonicalText];
-  if (!poetic && localTerms[canonicalText]?.[0])
-    return localTerms[canonicalText][0].split(" ");
-  return cs.map((c, i) => {
+  const cs = [...canonical(text)];
+  const out = cs.map((c, i) => {
     const w = characters.get(c);
     if (!w) return /\p{Script=Han}/u.test(c) ? "?" : "";
     if (!w.sounds.length) return "?";
     if (poetic && w.lit) return w.lit;
-    if (w.sounds.length > 1) return inferReading(cs, i, w.sounds);
+    if (cs.length > 1 && w.sounds.length > 1)
+      return inferReading(cs, i, w.sounds);
     return w.sounds[0];
   });
+  // 贪心最长词匹配，标点是硬边界。诗词不强行使用口语例词。
+  for (let i = 0; i < cs.length; i++) {
+    for (let n = Math.min(maxSpan, cs.length - i); n >= 2; n--) {
+      const span = cs.slice(i, i + n),
+        s = span.join("");
+      if ((!poetic && phraseBook.has(s)) || attestedForms.has(s)) {
+        const codes = phraseBook.get(s);
+        codes.forEach((p, k) => (out[i + k] = p));
+        i += n - 1;
+        break;
+      }
+      const rule = senses.get(s);
+      if (rule) {
+        span.forEach((c, k) => {
+          if (c === rule.focus)
+            out[i + k] = (poetic && rule.literary) || rule.normal;
+        });
+        i += n - 1;
+        break;
+      }
+    }
+  }
+  return out;
 }
 function addTerm(word, py, meaning, origin) {
   const pron = py || reading(word).filter(Boolean).join(" ");
@@ -217,7 +318,7 @@ function addTerm(word, py, meaning, origin) {
     sounds: [units.join(" ")],
     kind: "词组",
     meaning,
-    origin: source ? "字表原例" : origin,
+    origin: attestedForms.has(word) ? "字典变读" : source ? "字表原例" : origin,
   });
 }
 for (const [t, [p, m]] of Object.entries(localTerms))
@@ -246,6 +347,10 @@ function rubyLine(t, syllables) {
     )
     .join("");
 }
+function playPoemLine(i, j, b) {
+  const l = anthology[i][2][j];
+  playLines([reading(l, true)], b, [b.closest("span")]);
+}
 function poemCard(i) {
   const [title, author, lines, kind, source] = anthology[i];
   const readings = lines.map((l) => reading(l, true));
@@ -255,9 +360,9 @@ function poemCard(i) {
     ),
   ];
   return `<section class="poem" data-index="${i}"><small>${kind}　·　${author}　/　${source}</small><h2>${title}</h2>
- <div class="transport">${gaps.length ? "" : '<button class="action" onclick="readPoem(' + i + ',this)">' + icon + "整首试读</button>"}<button onclick="toggleRuby(this)">隐藏注音</button></div>
- <div class="lines">${lines.map((l, j) => "<span>" + rubyLine(l, readings[j]) + "</span>").join("")}</div>
- <small>${gaps.length ? "「" + gaps.join("、") + "」缺读音，整首试读待补全。" : "字典本调试读，文白异读和连读待核。"}</small></section>`;
+ <div class="transport">${gaps.length ? "" : '<button class="action" onclick="readPoem(' + i + ',this)">' + icon + "整首合成试读</button>"}<button onclick="toggleRuby(this)">隐藏注音</button></div>
+ <div class="lines">${lines.map((l, j) => "<span>" + rubyLine(l, readings[j]) + (readings[j].includes("?") ? "" : '<button class="linePlay" aria-label="合成试读第' + (j + 1) + '句" title="单句合成试读" onclick="playPoemLine(' + i + "," + j + ',this)">' + playIcon + "</button>") + "</span>").join("")}</div>
+ <small>${gaps.length ? "「" + gaps.join("、") + "」缺读音，整首试读待补全。" : "本篇暂无真人朗诵。合成音仅作实验，文读与变调待核。"}</small></section>`;
 }
 function toggleRuby(button) {
   const hidden = button.closest(".poem").classList.toggle("noRuby");
@@ -297,7 +402,8 @@ function fullText(input) {
     : "<section><h2>" +
         rubyLine(drills[i][0], drills[i][2]) +
         "</h2>" +
-        btn(icon + "整句试读", "playLines([drills[" + i + "][2]],this)", true) +
+        cueLinks(drills[i][0], 2, true) +
+        btn(icon + "整句合成试读", "playLines([drills[" + i + "][2]],this)") +
         btn("练习组句", "render(1);sentence(" + i + ")") +
         "</section>";
 }

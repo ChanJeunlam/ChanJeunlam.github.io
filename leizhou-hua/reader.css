@@ -676,3 +676,811 @@ dialog .nowPlaying {
   white-space: normal;
   overflow-wrap: anywhere;
 }
+/* 课中原声与合成按钮分开，真人入口使用播放图标，原片只在点击后挂载。 */
+svg.playMark {
+  position: static;
+  width: 17px;
+  height: 17px;
+  flex-shrink: 0;
+  vertical-align: middle;
+}
+.listenStrip {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  gap: 4px 20px;
+  margin: 14px 0 16px;
+  padding: 15px 22px;
+  background: #fffefa;
+  border: 1px solid #dae5db;
+  border-radius: 17px;
+}
+.listenStrip .row {
+  display: contents;
+}
+.listenStrip h2 {
+  font-size: 19px;
+  letter-spacing: 0.04em;
+  margin: 0;
+}
+.listenStrip .row button {
+  grid-column: 3;
+  grid-row: 1/3;
+  font-size: 14px;
+  color: var(--pine);
+  white-space: nowrap;
+  padding: 6px;
+}
+.listenStrip > div:nth-child(2) {
+  grid-area: 1/2/3/3;
+  display: flex;
+  gap: 9px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+.listenStrip small {
+  font-size: 12px;
+  grid-area: 2/1;
+}
+.cueBtn,
+article .cueBtn {
+  display: inline-flex;
+  gap: 5px;
+  align-items: center;
+  color: #125e50;
+  background: #e5f1e9;
+  font-size: 15px;
+  border-radius: 10px;
+  font-weight: 500;
+  padding: 8px 12px;
+}
+.cueBtn:hover,
+.cueCard:hover {
+  background: #d7ebdd;
+}
+.quickListen {
+  position: absolute;
+  right: 11px;
+  top: 15px;
+  font-size: 12px;
+  gap: 4px;
+  padding: 6px 7px;
+  border-radius: 8px;
+}
+.box span {
+  padding-right: 0;
+}
+.withClip .box span {
+  padding-right: 54px;
+}
+.cueLinks,
+article .cueLinks {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  margin: 10px 0 6px;
+}
+.cueLinks small {
+  font-size: 14px;
+  margin-right: 4px;
+}
+.cueLinks .cueBtn {
+  font-size: 14px;
+  padding: 6px 10px;
+}
+#lessonTabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  margin: 12px 0;
+  scroll-margin-top: 126px;
+}
+#lessonTabs button {
+  font-size: 15px;
+  padding: 6px 12px;
+}
+.cueGrid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  margin: 12px 0;
+}
+.cueCard {
+  padding: 16px 18px;
+  text-align: left;
+  background: #fffefa;
+  border: 1px solid #dae4d9;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 7px;
+}
+.cueCard span {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font:
+    21px/1.5 "Noto Serif CJK SC",
+    serif;
+}
+.cueCard small {
+  padding-left: 30px;
+  font-size: 13px;
+}
+.cueCard .playMark {
+  width: 21px;
+  height: 21px;
+  color: var(--pine);
+}
+#cueDialog {
+  width: min(94vw, 650px);
+  padding: 20px;
+  position: fixed;
+}
+#cueStage h2 {
+  margin: 5px 0;
+  font:
+    600 28px/1.4 "Noto Serif CJK SC",
+    serif;
+}
+#cueStage p,
+.sourceIntro {
+  margin: 4px 0 14px;
+  color: #426057;
+  font-size: 15px;
+}
+#clipFrame {
+  background: #142f2a;
+  aspect-ratio: 16/9;
+  display: grid;
+  place-items: center;
+  border-radius: 13px;
+  overflow: hidden;
+  width: 100%;
+  color: white;
+}
+#clipFrame iframe {
+  display: block;
+  width: 100%;
+  height: 100%;
+  min-height: 160px;
+  border: 0;
+}
+.clipControls {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin: 14px 0;
+}
+.clipControls a {
+  font-size: 14px;
+  color: var(--pine);
+}
+@media (max-width: 950px) {
+  .listenStrip {
+    display: flex;
+    flex-flow: column;
+    align-items: stretch;
+  }
+  .listenStrip .row {
+    display: flex;
+  }
+  .listenStrip > div:nth-child(2) {
+    justify-content: flex-start;
+  }
+  .cueGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (max-width: 730px) {
+  .listenStrip {
+    margin: 11px 0;
+    padding: 10px 13px;
+    gap: 6px;
+  }
+  .listenStrip h2 {
+    font-size: 17px;
+  }
+  .listenStrip .row button {
+    font-size: 13px;
+    padding: 1px;
+  }
+  .listenStrip > div:nth-child(2) {
+    display: flex;
+    gap: 5px;
+  }
+  .listenStrip .cueBtn {
+    font-size: 13px;
+    justify-content: center;
+    padding: 6px;
+    gap: 3px;
+    min-height: 34px;
+    flex: auto;
+  }
+  .listenStrip small {
+    font-size: 12px;
+  }
+  .quickListen {
+    font-size: 11px;
+    top: 12px;
+    right: 7px;
+    padding: 5px;
+    gap: 2px;
+    min-height: 29px;
+  }
+  .quickListen .playMark {
+    width: 14px;
+    height: 14px;
+  }
+  .withClip .box span {
+    padding-right: 41px;
+  }
+  .cueGrid {
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+  .cueCard {
+    padding: 12px 14px;
+    gap: 3px;
+  }
+  .cueCard span {
+    font-size: 19px;
+  }
+  #cueDialog {
+    width: 100%;
+    padding: 16px 15px;
+  }
+  #cueStage h2 {
+    font-size: 23px;
+  }
+  #cueStage p {
+    font-size: 14px;
+  }
+  #lessonTabs button {
+    padding: 5px 8px;
+    font-size: 14px;
+  }
+  .cueLinks .cueBtn {
+    font-size: 13px;
+    padding: 5px 7px;
+    min-height: 32px;
+  }
+}
+@media (max-width: 362px) {
+  .listenStrip > div:nth-child(2) {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+  .listenStrip .cueBtn {
+    font-size: 14px;
+  }
+  .withClip .box b {
+    font-size: 22px;
+  }
+}
+.selectedPron {
+  background: #ecf4e9;
+  border-radius: 9px;
+  padding-inline: 7px !important;
+}
+.searchCues {
+  padding-top: 6px;
+}
+.clipControls .action {
+  color: #fff;
+}
+/* 词典、会话和选本共用的阅读版式 */
+:root {
+  --song: "Noto Serif CJK SC", "Songti SC", serif;
+  --rule: #d9e0d7;
+}
+body {
+  background: #f7f7f2;
+}
+header strong {
+  font-family: var(--song);
+}
+header nav button {
+  border-radius: 0;
+  color: #49695f;
+  border-bottom: 2px solid transparent;
+}
+header nav button.on {
+  background: none;
+  color: var(--pine);
+  border-color: var(--pine);
+  font-weight: 700;
+}
+#hero {
+  border-radius: 16px;
+  padding: 26px 36px;
+}
+#hero .searchbar {
+  border-radius: 10px;
+}
+.shelf,
+.builder,
+.compare,
+.poetryTools {
+  display: grid;
+  gap: 16px;
+}
+.shelf {
+  grid-template-columns: 1fr 1.15fr 0.85fr;
+  margin: 20px 0 26px;
+}
+.shelf > *,
+.chapter,
+.builder > section,
+.contrast {
+  border: 1px solid var(--rule);
+  border-radius: 14px;
+  padding: 21px 24px;
+  margin: 0;
+  min-width: 0;
+}
+.shelf > * {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: stretch;
+  background: var(--paper);
+  text-align: left;
+}
+.shelf .row > small,
+.dailyPoem small {
+  letter-spacing: 0.15em;
+  color: #487266;
+  font-size: 13px;
+  font-weight: 600;
+}
+.shelf .row > button:not(.cueBtn) {
+  padding: 0;
+  color: var(--pine);
+  font-size: 14px;
+}
+.shelf .verse,
+.bigTerm {
+  margin: 16px 0;
+  font-family: var(--song);
+}
+.shelf .verse {
+  font-size: 27px;
+  line-height: 1.8;
+}
+.bigTerm button {
+  font: 600 38px var(--song);
+  padding: 0 10px 0 0;
+}
+.bigTerm em {
+  font: 16px monospace;
+  color: var(--rust);
+}
+.shelf p {
+  margin: 0;
+  color: #597267;
+  font-size: 14px;
+}
+.shelf .dailyPoem {
+  background:
+    radial-gradient(circle at 87% 21%, #e8bb80 0 21px, transparent 22px),
+    repeating-radial-gradient(
+      ellipse at 124% 150%,
+      transparent 0 10px,
+      #c6dbbd15 11px 12px
+    ),
+    #174e45;
+  color: #fffae9;
+  border-color: #174e45;
+}
+.dailyPoem small,
+.dailyPoem span {
+  color: #e8ddbb;
+  font-size: 13px;
+}
+.dailyPoem h3 {
+  font: 500 23px/1.65 var(--song);
+  margin: 10px 0;
+  letter-spacing: 0.1em;
+}
+.shelf .dailyPoem:hover {
+  background-color: #23695b;
+}
+.grid {
+  gap: 0 24px;
+  border-top: 1px solid var(--rule);
+}
+.wordCard .box,
+.wordCard .box:hover {
+  background: transparent;
+  box-shadow: none;
+  border: 0;
+  border-bottom: 1px solid var(--rule);
+  border-radius: 0;
+  padding: 14px 4px;
+}
+.wordCard .box:hover {
+  background: #ebf1e9;
+}
+.wordCard .box b {
+  font-size: 25px;
+}
+.wordCard .box em {
+  font-size: 15px;
+}
+.chapter {
+  background: #e5efe3 url("coast.svg") right center/auto 100% no-repeat;
+  border: none;
+  padding: 24px 32px;
+  margin: 0 0 20px;
+}
+.chapter h2 {
+  font: 600 34px/1.4 var(--song);
+  letter-spacing: 0.08em;
+  margin: 0 0 5px;
+}
+.chapter p {
+  font-size: 14px;
+  margin: 0;
+  color: #3f695b;
+}
+.builder {
+  grid-template-columns: 1fr 1.1fr;
+}
+.builder h3,
+.contrast h3 {
+  margin: 0 0 10px;
+  font: 600 21px var(--song);
+}
+.builder .practice {
+  background: #edf2e9;
+  display: block;
+}
+.builder .practice .verse {
+  font: 600 32px/2.2 var(--song);
+}
+.actions .verbs {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 6px;
+  margin: 12px 0 0;
+}
+.verbs button {
+  padding: 7px 2px;
+  font-size: 14px;
+  border-radius: 6px;
+}
+.switches,
+.poets {
+  display: flex;
+  gap: 4px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.switches button,
+.poets button {
+  padding: 5px 12px;
+  font-size: 14px;
+}
+.contrast {
+  margin: 20px 0;
+  background: #fffefa;
+}
+.compare {
+  grid-template-columns: repeat(auto-fit, minmax(min(190px, 100%), 1fr));
+  margin: 18px 0;
+}
+.compare > div {
+  background: #f4f6ef;
+  padding: 14px;
+  border-radius: 10px;
+}
+.compare .cueBtn {
+  display: block;
+  text-align: left;
+  background: transparent;
+  font: 600 20px/1.7 var(--song);
+  padding: 6px 0;
+  white-space: normal;
+}
+.compare .cueBtn:hover {
+  color: var(--rust);
+}
+.compare mark {
+  color: #ab4627;
+  background: none;
+}
+.compare svg {
+  margin-right: 7px;
+}
+.poetryTools {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  margin: 12px 0;
+}
+.poets {
+  color: #597267;
+  font-size: 14px;
+}
+#ptabs {
+  margin: 0;
+}
+.anthology {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  margin-top: 12px;
+}
+.poemItem {
+  display: block;
+  position: relative;
+  border-radius: 10px;
+  padding: 22px;
+  background: var(--paper);
+}
+.poemItem small {
+  color: var(--rust);
+  letter-spacing: 0.1em;
+}
+.poemItem h3 {
+  font-family: var(--song);
+  margin: 10px 0;
+}
+.poemItem p {
+  display: -webkit-box;
+  white-space: normal;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  font: 17px/1.8 var(--song);
+  color: #536c62;
+}
+.poem {
+  background: #fffef8;
+  border-top: 3px solid var(--pine);
+  max-width: 860px;
+  margin: 14px auto;
+}
+.poem .lines {
+  margin: 25px auto;
+  font-family: var(--song);
+}
+.lines span {
+  display: block;
+  padding: 10px 30px;
+  position: relative;
+}
+.lines span:hover {
+  background: #edf4eb;
+}
+.lines .linePlay {
+  position: absolute;
+  right: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  padding: 5px;
+  color: var(--pine);
+  line-height: 1;
+}
+@media (max-width: 850px) {
+  .shelf {
+    grid-template-columns: 1fr 1fr;
+  }
+  .shelf .dailyPoem {
+    grid-column: 1/-1;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    background: #184f44;
+  }
+  .dailyPoem h3 {
+    font-size: 19px;
+    margin: 0;
+  }
+  .dailyPoem br {
+    display: none;
+  }
+  .builder {
+    grid-template-columns: 1fr;
+  }
+  .anthology {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .chapter {
+    background-size: auto 85%;
+    background-position: right bottom;
+  }
+}
+@media (max-width: 620px) {
+  #hero {
+    padding: 21px 16px;
+  }
+  .shelf {
+    gap: 10px;
+    margin: 12px 0 16px;
+  }
+  .shelf > *,
+  .builder > section,
+  .contrast {
+    padding: 14px;
+  }
+  .shelf .row {
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 4px;
+  }
+  .shelf .row > small {
+    font-size: 12px;
+    letter-spacing: 0;
+  }
+  .shelf .row > button:not(.cueBtn) {
+    font-size: 12px;
+  }
+  .shelf .row:last-child {
+    display: grid;
+    gap: 6px;
+  }
+  .shelf .verse,
+  .bigTerm {
+    margin: 12px 0;
+    font-size: 20px;
+  }
+  .bigTerm button {
+    font-size: 27px;
+  }
+  .bigTerm em {
+    display: block;
+    font-size: 14px;
+  }
+  .shelf .verse rt {
+    font-size: 10px;
+    padding: 0 1px;
+  }
+  .dailyPoem br {
+    display: initial;
+  }
+  .dailyPoem h3 {
+    font-size: 16px;
+  }
+  .dailyPoem small,
+  .dailyPoem span {
+    font-size: 11px;
+    max-width: 5em;
+  }
+  .grid {
+    gap: 0 12px;
+  }
+  .chapter {
+    padding: 18px;
+    background-image:
+      linear-gradient(90deg, #e5efe3 30%, #e5efe370 70%, transparent),
+      url("coast.svg");
+    background-size:
+      cover,
+      auto 80%;
+  }
+  .chapter h2 {
+    font-size: 27px;
+  }
+  .chapter p {
+    font-size: 13px;
+    max-width: 15em;
+  }
+  .compare {
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+  }
+  .compare > div {
+    padding: 10px;
+  }
+  .compare .cueBtn {
+    font-size: 17px;
+  }
+  .contrast .row {
+    flex-wrap: wrap;
+  }
+  .switches button,
+  .poets button {
+    padding: 5px 8px;
+  }
+  .anthology {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+  .poemItem {
+    padding: 15px 18px;
+  }
+  .poemItem h3 {
+    margin: 4px 0;
+  }
+  .poemItem p {
+    margin: 4px 0;
+  }
+  .poem .lines span {
+    padding: 8px 23px 8px 0;
+  }
+  .poem .lines ruby {
+    margin: 0 1px;
+  }
+  .poem .lines rt {
+    padding: 0 1px;
+    font-size: 11px;
+  }
+}
+.related .relatedWord {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 2px;
+  background: #f1f4ed;
+  border-radius: 8px;
+  padding: 8px 12px;
+}
+.relatedWord small {
+  font: 13px monospace;
+  color: var(--rust);
+  white-space: normal;
+}
+.related .relatedWord:hover {
+  background: #dae9dc;
+}
+.chapter2 {
+  background:
+    radial-gradient(circle at 86% 37%, #f1cf96 0 27px, transparent 28px),
+    repeating-radial-gradient(
+      ellipse at 108% 198%,
+      transparent 0 14px,
+      #e8dbb21a 15px 16px
+    ),
+    #174e45;
+  color: #fff9df;
+}
+.chapter2 p,
+.chapter2 h2 {
+  color: inherit;
+}
+.chapter7 {
+  background:
+    repeating-radial-gradient(
+      circle at 91% 55%,
+      transparent 0 12px,
+      #a95d3326 13px 14px
+    ),
+    #f8ebd9;
+}
+.chapter7 h2 {
+  color: #863e26;
+}
+@media (max-width: 620px) {
+  .chapter h2 {
+    font-size: 25px;
+  }
+  .chapter p {
+    max-width: 14em;
+  }
+  .chapter7 {
+    background:
+      linear-gradient(90deg, #f8ebd9 58%, transparent),
+      repeating-radial-gradient(
+        circle at 91% 55%,
+        transparent 0 12px,
+        #a95d3326 13px 14px
+      ),
+      #f8ebd9;
+  }
+  .dailyPoem span {
+    max-width: none;
+    font-size: 12px;
+  }
+  .shelf .dailyPoem small {
+    max-width: 4.5em;
+  }
+  .shelf .verse {
+    font-size: 18px;
+  }
+  .shelf .verse ruby {
+    margin: 0 1px;
+  }
+}
