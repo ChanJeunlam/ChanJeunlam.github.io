@@ -1,6 +1,39 @@
 <!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="icon" href="data:,"><title>光复路上的十九小 · 三维校园</title>  <script type="module" crossorigin src="./assets/index-CHLaIoZ0.js"></script>
+<link rel="icon" href="data:,"><title>光复路上的十九小 · 三维校园</title>  <script>
+(() => {
+  let completed = false;
+  const fallback = (reason) => {
+    if (completed || window.__ZJ19_AUTO_FALLBACK__) return;
+    window.__ZJ19_AUTO_FALLBACK__ = true;
+    const target = new URL("./offline.html", window.location.href);
+    target.searchParams.set("fallback", "1");
+    target.searchParams.set("reason", reason);
+    window.location.replace(target.href);
+  };
+  const timeout = window.setTimeout(() => fallback("original-page-timeout"), 45000);
+  window.addEventListener("zj19:model-ready", () => {
+    completed = true;
+    window.clearTimeout(timeout);
+  }, { once: true });
+  window.addEventListener("zj19:model-failed", () => fallback("campus-model-failed"), { once: true });
+  window.addEventListener("error", (event) => {
+    const resource = event.target;
+    if (resource && resource.tagName === "SCRIPT" && resource.src && resource.src.includes("/assets/")) {
+      fallback("javascript-file-unavailable");
+      return;
+    }
+    if (resource && resource.tagName === "LINK" && resource.rel === "stylesheet") {
+      fallback("stylesheet-unavailable");
+      return;
+    }
+    if (event.filename && /\/assets\/index-[^/]+\.js(?:$|\?)/.test(event.filename)) {
+      fallback("javascript-execution-failed");
+    }
+  }, true);
+})();
+</script>
+<script type="module" crossorigin src="./assets/index-CHLaIoZ0-autofallback.js"></script>
   <link rel="stylesheet" crossorigin href="./assets/index-BmOV_7Lz.css">
 </head>
 <body>
