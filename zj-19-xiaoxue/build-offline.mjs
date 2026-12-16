@@ -21,8 +21,8 @@ if (glbMatches.length !== 1) throw new Error("Expected exactly one guide.glb run
 js = js.replace(glbMatches[0], JSON.stringify(glbUri));
 
 let output = html;
-output = output.replace(scriptTag[0], '<script type="module">\n' + js + '\n</script>');
-output = output.replace(styleTag[0], '<style>\n' + css + '\n</style>');
+output = output.replace(scriptTag[0], () => '<script type="module">\n' + js + '\n</script>');
+output = output.replace(styleTag[0], () => '<style>\n' + css + '\n</style>');
 
 const imageNames = [...new Set([...output.matchAll(/(?:src|href)=["']\.\/([a-z0-9_-]+\.webp)["']/gi)].map((m) => m[1]))];
 if (imageNames.length !== 12) throw new Error("Expected 12 campus WebP images; found " + imageNames.length);
