@@ -1,4 +1,4 @@
-const version = "leiyu-0.10.2-culture4";
+const version = "leiyu-0.10.2-culture5";
 const assets = [
   "./",
   "./index.html",
@@ -17,8 +17,8 @@ const assets = [
   "./app.js?v=102-culture3",
   "./culture.html",
   "./culture.css?v=4",
-  "./culture-data.js?v=3",
-  "./culture.js?v=4",
+  "./culture-data.js?v=4",
+  "./culture.js?v=5",
 ];
 self.oninstall = (e) =>
   e.waitUntil(
