@@ -49,8 +49,9 @@ window.showCulture = function(host) {
  function learningAndSlang(q,pl,cr,d,m){
  const panel=el("cultureHighlights");panel.replaceChildren();
  if(category==="全部"&&!q.length&&!pl&&!cr&&!d&&!m){
- 
+ const featured=window.CULTURE_DATA.creatorCollections?.aqiu;if(featured){const row=make("div","","culture-topics");const button=make("button","阿秋在湛江 · 美食与市场");button.type="button";button.onclick=()=>{category="全部";mediaSub="";sub="";page=0;el("creatorFilter").value=featured.name;render();};row.append(button);panel.append(row);}
  }
+ const featured=window.CULTURE_DATA.creatorCollections?.aqiu;if(featured&&cr===featured.name){const row=make("div","","culture-topics");row.append(link({url:featured.url},"作者主页 · 更多原作 ↗"));panel.append(row);}
  if(category==="雷州话教学"&&!pl&&!cr&&!d&&!m&&typeof cueRows!=="undefined"){
  const section=make("div","","culture-learn");section.append(make("h3","跟原声学雷州话"));
  const topics=make("div","","culture-topics");for(const [v,label]of [["","全部例句"],...lessonIndex.sources.map((s,i)=>[String(i),s[1]])]){const b=make("button",label);b.setAttribute("aria-pressed",String(sub===v));b.onclick=()=>{sub=v;cuePage=0;render();};topics.append(b);}section.append(topics);
