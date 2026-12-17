@@ -1,4 +1,4 @@
-const version = "leiyu-0.10.2-culture20";
+const version = "leiyu-0.10.2-culture21";
 const assets = [
   "./",
   "./index.html",
@@ -17,8 +17,8 @@ const assets = [
   "./app.js?v=102-culture3",
   "./culture.html",
   "./culture.css?v=10",
-  "./culture-data.js?v=19",
-  "./culture.js?v=13",
+  "./culture-data.js?v=21",
+  "./culture.js?v=14",
   "./culture-covers.js?v=8",
 ];
 self.oninstall = (e) =>
@@ -47,6 +47,27 @@ self.onactivate = (e) =>
     })(),
   );
 self.onfetch = (e) => {
+  const url = new URL(e.request.url);
+  const scope = new URL(self.registration.scope);
+  const local = url.origin === scope.origin && url.pathname.startsWith(scope.pathname);
+  const relative = url.pathname.slice(scope.pathname.length);
+  // Mutable culture catalog and entry page must refresh online; retain the last good response offline.
+  if (e.request.method === "GET" && local && (["culture-data.js", "culture-covers.js", "culture.js"].includes(relative) || (e.request.mode === "navigate" && ["", "index.html", "culture.html"].includes(relative)))) {
+    e.respondWith((async () => {
+      const cache = await caches.open(version);
+      try {
+        const response = await fetch(e.request, { cache: "no-cache" });
+        if (response.ok) { await cache.put(e.request, response.clone()); return response; }
+        const saved = await cache.match(e.request);
+        return saved || response;
+      } catch (err) {
+        const saved = await cache.match(e.request) || (e.request.mode === "navigate" ? await cache.match("./index.html") : null);
+        if (saved) return saved;
+        throw err;
+      }
+    })());
+    return;
+  }
   if (
     e.request.method === "GET" &&
     assets.some(
