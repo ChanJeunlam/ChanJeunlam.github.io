@@ -1,4 +1,4 @@
-const version = "leiyu-0.10.2-culture15";
+const version = "leiyu-0.10.2-culture16";
 const assets = [
   "./",
   "./index.html",
@@ -16,10 +16,10 @@ const assets = [
   "./lessons.js?v=102",
   "./app.js?v=102-culture3",
   "./culture.html",
-  "./culture.css?v=9",
-  "./culture-data.js?v=14",
-  "./culture.js?v=10",
-  "./culture-covers.js?v=6",
+  "./culture.css?v=10",
+  "./culture-data.js?v=15",
+  "./culture.js?v=11",
+  "./culture-covers.js?v=7",
 ];
 self.oninstall = (e) =>
   e.waitUntil(
@@ -33,9 +33,6 @@ self.oninstall = (e) =>
 self.onactivate = (e) =>
   e.waitUntil(
     (async () => {
-      const retiring = (await caches.keys()).some(
-        (k) => k.startsWith("leiyu-") && k !== version,
-      );
       await caches
         .keys()
         .then((keys) =>
@@ -46,14 +43,7 @@ self.onactivate = (e) =>
           ),
         )
         .then(() => clients.claim());
-      if (retiring) {
-        const tabs = await clients.matchAll({ type: "window" });
-        await Promise.allSettled(
-          tabs
-            .filter((t) => t.url.startsWith(self.registration.scope))
-            .map((t) => t.navigate(t.url)),
-        );
-      }
+      // Do not forcibly navigate tabs while a user is watching media. Reload on the next normal visit.
     })(),
   );
 self.onfetch = (e) => {
