@@ -1,4 +1,4 @@
-const version = "leiyu-0.10.2-culture23";
+const version = "leiyu-0.10.2-culture24";
 const assets = [
   "./",
   "./index.html",
