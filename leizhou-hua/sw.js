@@ -1,4 +1,4 @@
-const version = "leiyu-0.10.2-culture17";
+const version = "leiyu-0.10.2-culture18";
 const assets = [
   "./",
   "./index.html",
@@ -17,8 +17,8 @@ const assets = [
   "./app.js?v=102-culture3",
   "./culture.html",
   "./culture.css?v=10",
-  "./culture-data.js?v=16",
-  "./culture.js?v=12",
+  "./culture-data.js?v=17",
+  "./culture.js?v=13",
   "./culture-covers.js?v=8",
 ];
 self.oninstall = (e) =>
