@@ -51,7 +51,7 @@ function render(n) {
   page = n;
   $("nav").innerHTML = [0, 7, 1, 2, 3, 6]
     .map((i) => btn(pages[i], "render(" + i + ")", n === i))
-    .join("");
+    .join("") + '<a class="culture-nav" href="culture.html">雷州文化</a>';
   if (n === 7) return lessonHome();
   if (n === 1) return sentence(speaker);
   if (n === 2) return poems();
@@ -628,4 +628,4 @@ function credits() {
       "</pre></details>",
   );
 }
-render(0);
+render(location.hash === "#listen" ? 7 : 0);
