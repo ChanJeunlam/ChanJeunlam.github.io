@@ -11,7 +11,7 @@
     <meta name="theme-color" content="#f8f7f2" />
     <link rel="stylesheet" href="style.css?v=102" />
     <link rel="stylesheet" href="reader.css?v=102" />
-    <link rel="stylesheet" href="culture.css?v=4" />
+    <link rel="stylesheet" href="culture.css?v=6" />
     <style>header nav{min-width:0;overflow-x:auto;justify-content:flex-start;scrollbar-width:thin}header nav button{white-space:nowrap;flex-shrink:0}header strong{flex-shrink:0}</style>
   </head>
   <body>
@@ -43,6 +43,7 @@
     <template id="cultureTemplate"><div id="cultureView">
 <div class="culture-heading"><div><h1>雷州文化</h1><p>乡音、雷歌、雷剧与生活故事</p></div><input id="query" type="search" aria-label="搜索文化" placeholder="搜索雷州歌、雷剧、故事…"></div>
 <div id="categories" class="culture-tabs"></div>
+<div id="cultureSub" class="culture-topics"></div><div id="cultureHighlights"></div>
 <div class="culture-toolbar"><h2 id="sectionTitle">精选推荐</h2><div class="culture-selects"><select id="platform" aria-label="平台"></select><select id="creatorFilter" aria-label="创作者"></select><select id="dialect" aria-label="方言点"></select><select id="mode" aria-label="播放方式"><option value="">全部方式</option><option value="embed">站内观看</option><option value="pdf">阅读</option><option value="link">原站</option></select><select id="sort" aria-label="排序"><option value="default">推荐</option><option value="date">最新</option><option value="duration">长视频</option></select></div></div>
 <div id="cards" class="cards"></div><div id="paging" class="paging"></div>
 <div class="culture-more"><h3>发现更多乡音</h3><a href="https://search.bilibili.com/all?keyword=雷州话" target="_blank" rel="noopener">B站 · 雷州话 ↗</a><a href="https://www.douyin.com/search/雷州话" target="_blank" rel="noopener">抖音 · 雷州话 ↗</a><a href="https://zhongguoyuyan.cn/" target="_blank" rel="noopener">中国语言资源采录展示平台 ↗</a></div>
@@ -60,8 +61,9 @@
     <script src="phonation.js?v=102"></script>
     <script src="lesson-index.js?v=102"></script>
     <script src="lessons.js?v=102"></script>
-    <script src="culture-data.js?v=4"></script>
-    <script src="culture.js?v=5"></script>
+    <script src="culture-data.js?v=6"></script>
+    <script src="culture-covers.js?v=1"></script>
+    <script src="culture.js?v=7"></script>
     <script src="app.js?v=102-culture3"></script>
   </body>
 </html>
