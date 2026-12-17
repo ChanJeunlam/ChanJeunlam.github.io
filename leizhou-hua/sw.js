@@ -1,4 +1,4 @@
-const version = "leiyu-0.10.2-culture21";
+const version = "leiyu-0.10.2-culture22";
 const assets = [
   "./",
   "./index.html",
@@ -14,11 +14,11 @@ const assets = [
   "./speech.js?v=102",
   "./lesson-index.js?v=102",
   "./lessons.js?v=102",
-  "./app.js?v=102-culture3",
+  "./app.js?v=102-culture4",
   "./culture.html",
   "./culture.css?v=10",
   "./culture-data.js?v=21",
-  "./culture.js?v=14",
+  "./culture.js?v=15",
   "./culture-covers.js?v=8",
 ];
 self.oninstall = (e) =>
@@ -51,6 +51,8 @@ self.onfetch = (e) => {
   const scope = new URL(self.registration.scope);
   const local = url.origin === scope.origin && url.pathname.startsWith(scope.pathname);
   const relative = url.pathname.slice(scope.pathname.length);
+  // Fresh catalog requests bypass the service-worker cache entirely.
+  if (local && relative === "culture-data.js" && url.searchParams.has("fresh")) return;
   // Mutable culture catalog and entry page must refresh online; retain the last good response offline.
   if (e.request.method === "GET" && local && (["culture-data.js", "culture-covers.js", "culture.js"].includes(relative) || (e.request.mode === "navigate" && ["", "index.html", "culture.html"].includes(relative)))) {
     e.respondWith((async () => {

@@ -46,6 +46,36 @@ function hero() {
  <div class="searchbar">${searchIcon}<input id="search" type="search" aria-label="查词" placeholder="查字词、雷州拼音或普通话拼音" autocomplete="off" maxlength="120"><button class="action" onclick="runSearch()">查字</button></div>
  <div class="quick">试一试 ${["爸", "食饭", "汝好", "雷州市", "静夜思"].map((s) => btn(s, "searchFor('" + s + "')")).join("")}</div></section>`;
 }
+let cultureRequestSerial = 0;
+async function openFreshCulture() {
+  const serial = ++cultureRequestSerial;
+  if (typeof window.closeCulture === "function") window.closeCulture();
+  body.textContent = "正在获取最新文化目录…";
+  let online = false;
+  const controller = new AbortController();
+  const timeout = setTimeout(() => controller.abort(), 12000);
+  try {
+    const url = new URL("culture-data.js", location.href);
+    url.searchParams.set("fresh", String(Date.now()));
+    const response = await fetch(url, {cache:"no-store", signal:controller.signal});
+    if (!response.ok) throw new Error("HTTP " + response.status);
+    const raw = (await response.text()).trim();
+    const match = /^window\.CULTURE_DATA\s*=\s*([\s\S]+);$/.exec(raw);
+    if (!match) throw new Error("Invalid catalog format");
+    const data = JSON.parse(match[1]);
+    if (!Array.isArray(data.items) || !data.items.length || !data.items.every(r=>r.id && Array.isArray(r.categories))) throw new Error("Invalid catalog");
+    if (serial !== cultureRequestSerial || page !== 8) return;
+    window.CULTURE_DATA = data;
+    online = true;
+  } catch (error) {
+    console.warn("Fresh culture catalog unavailable", error);
+  } finally {clearTimeout(timeout);}
+  if (serial !== cultureRequestSerial || page !== 8) return;
+  if (typeof window.showCulture !== "function") {body.textContent = "文化目录暂未加载，请刷新。"; return;}
+  window.showCulture(body);
+  const status = body.querySelector(".culture-heading p");
+  if (status) status.textContent = "乡音、雷歌、雷剧与生活故事 · "+(window.CULTURE_DATA?.items?.length||0)+" 条 · "+(online?"已联网重新获取":"网络请求失败，显示上次可用目录");
+}
 function render(n) {
   stopVoice();
   if (page === 8 && n !== 8 && typeof window.closeCulture === "function") window.closeCulture();
@@ -56,7 +86,7 @@ function render(n) {
   $("nav").innerHTML = [0, 7, 1, 2, 8]
     .map((i) => btn(pages[i], "render(" + i + ")", n === i))
     .join("");
-  if (n === 8) return typeof window.showCulture === "function" ? window.showCulture(body) : (body.textContent = "文化目录暂未加载，请刷新。");
+  if (n === 8) return openFreshCulture();
   if (n === 7) return lessonHome();
   if (n === 1) return sentence(speaker);
   if (n === 2) return poems();
