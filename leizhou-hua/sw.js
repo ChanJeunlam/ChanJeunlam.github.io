@@ -1,4 +1,4 @@
-const version = "leiyu-0.10.2-culture19";
+const version = "leiyu-0.10.2-culture20";
 const assets = [
   "./",
   "./index.html",
@@ -17,7 +17,7 @@ const assets = [
   "./app.js?v=102-culture3",
   "./culture.html",
   "./culture.css?v=10",
-  "./culture-data.js?v=18",
+  "./culture-data.js?v=19",
   "./culture.js?v=13",
   "./culture-covers.js?v=8",
 ];
