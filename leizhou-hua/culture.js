@@ -1,6 +1,9 @@
 "use strict";
-(() => {
- const D=window.CULTURE_DATA, el=id=>document.getElementById(id);
+window.showCulture = function(host) {
+ if (typeof window.closeCulture === "function") window.closeCulture();
+ host.replaceChildren(document.getElementById("cultureTemplate").content.cloneNode(true));
+ const root=host.querySelector("#cultureView"), detail=document.getElementById("cultureDetail");
+ const D=window.CULTURE_DATA, el=id=>id==="detail"?detail:root.querySelector("#"+id)||detail.querySelector("#"+id);
  if(!D || !Array.isArray(D.items)){el("stats").textContent="文化目录未加载，请刷新或重新打开网页。";return;}
  const items=D.items, cats=["全部","雷州歌","学雷州话","雷州俚语","短视频","雷剧与戏曲","故事与乡音","词典与文献","方言与文化","待核素材"], size=24;
  let category="全部",page=0,onlySaved=false,activeUrl="";
@@ -25,7 +28,7 @@
  // Replace the initial loading text without removing the statistics just built.
  if(el("stats").firstChild?.nodeType===3)el("stats").firstChild.remove();
  const tabButtons=new Map();for(const c of cats){const b=make("button",c+" "+(c==="全部"?items.length:items.filter(r=>r.categories.includes(c)).length));b.type="button";b.onclick=()=>{category=c;page=0;render();};tabButtons.set(c,b);el("categories").append(b);}
- function card(r){const a=make("article","","card"),head=make("div","","cardhead");head.append(make("span",r.categories.join(" · ")));const star=make("button",saved.has(r.id)?"★":"☆");star.type="button";star.setAttribute("aria-label",saved.has(r.id)?"取消收藏 "+r.title:"收藏 "+r.title);star.setAttribute("aria-pressed",String(saved.has(r.id)));star.onclick=()=>toggle(r.id);head.append(star);
+ function card(r){const a=make("div","","card"),head=make("div","","cardhead");head.append(make("span",r.categories.join(" · ")));const star=make("button",saved.has(r.id)?"★":"☆");star.type="button";star.setAttribute("aria-label",saved.has(r.id)?"取消收藏 "+r.title:"收藏 "+r.title);star.setAttribute("aria-pressed",String(saved.has(r.id)));star.onclick=()=>toggle(r.id);head.append(star);
  a.append(head,make("h3",r.title),make("p",[r.platform,r.creator||"创作者待核",r.date||"日期待核",r.seconds?duration(r.seconds):""].filter(Boolean).join(" · "),"meta"),make("p",r.summary||"来源已登记，内容待核。"),make("p",(r.dialect||"方言点待核")+" · "+review(r)+(r.related.length?" · 含 "+r.related.length+" 条关联记录":""),"meta"));
  const actions=make("div","","actions"),b=make("button",player(r)?"查看／播放":"资料详情","primary");b.type="button";b.onclick=()=>open(r);actions.append(b,link(r.url));a.append(actions);return a;}
  function render(){for(const [c,b]of tabButtons)b.setAttribute("aria-pressed",String(c===category));el("favorites").setAttribute("aria-pressed",String(onlySaved));el("favorites").textContent=(onlySaved?"★":"☆")+" 只看收藏";
@@ -45,7 +48,8 @@
  if(r.related.length){const rel=panel("同一来源下的关联作品／记录");for(const x of r.related){rel.append(make("h4",x.title),make("p",x.summary||"内容待核。"));}box.append(rel);}
  const local=panel("本机已有音频或视频（可选）");local.append(make("p","选择你已有的文件即可在本站界面试听或观看；不上传、不自动归档、不绑定为已核验素材。"));const input=make("input");input.type="file";input.accept="audio/*,video/*";const stage=make("div");input.onchange=()=>{if(activeUrl)URL.revokeObjectURL(activeUrl);activeUrl="";stage.replaceChildren();const f=input.files[0];if(!f)return;if(!/^(audio|video)\//.test(f.type)&&!/\.(mp3|wav|m4a|ogg|flac|aac|mp4|webm|mov)$/i.test(f.name)){stage.textContent="请选择音频或视频。";return;}activeUrl=URL.createObjectURL(f);const media=make(/^video\//.test(f.type)||/\.(mp4|webm|mov)$/i.test(f.name)?"video":"audio");media.controls=true;media.src=activeUrl;media.onerror=()=>{stage.append(make("p","浏览器无法解码此文件。"));};stage.append(make("p",f.name),media);};local.append(input,stage);box.append(local);
  const feedback=panel("出处引用与纠错／下架");const field=make("textarea");field.rows=4;field.style.width="100%";field.readOnly=true;field.value=r.title+"\n档案编号："+r.recordIds.join(" / ")+"\n来源："+r.url+"\n纠错／权利问题：";const copy=make("button","复制出处与纠错模板");copy.onclick=async()=>{try{await navigator.clipboard.writeText(field.value);copy.textContent="已复制";}catch{field.focus();field.select();copy.textContent="请手动复制";}};feedback.append(field,copy,make("p","复制后交给项目维护者；本站暂未接入在线举报后台。","small"));box.append(feedback);const dialog=el("detail");if(!dialog.open)dialog.showModal();dialog.scrollTop=0;}
- el("close").onclick=()=>el("detail").close();el("detail").addEventListener("close",release);
+ el("close").onclick=()=>el("detail").close();el("detail").onclose=release;
+ window.closeCulture=()=>{if(detail.open)detail.close();release();};
  for(const id of ["query","platform","dialect","mode","sort"])el(id).addEventListener(id==="query"?"input":"change",()=>{page=0;render();});
  el("favorites").onclick=()=>{onlySaved=!onlySaved;page=0;render();};el("reset").onclick=()=>{category="全部";onlySaved=false;page=0;for(const id of ["query","platform","dialect","mode"])el(id).value="";el("sort").value="default";render();};render();
-})();
+};

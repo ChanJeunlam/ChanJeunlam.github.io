@@ -11,7 +11,8 @@
     <meta name="theme-color" content="#f8f7f2" />
     <link rel="stylesheet" href="style.css?v=102" />
     <link rel="stylesheet" href="reader.css?v=102" />
-    <style>nav .culture-nav{font-size:inherit;white-space:nowrap;padding:7px 9px;text-decoration:none;color:#145b50;font-weight:650}header nav{min-width:0;overflow-x:auto;justify-content:flex-start;scrollbar-width:thin}header nav button{white-space:nowrap;flex-shrink:0}</style>
+    <link rel="stylesheet" href="culture.css?v=3" />
+    <style>header nav{min-width:0;overflow-x:auto;justify-content:flex-start;scrollbar-width:thin}header nav button{white-space:nowrap;flex-shrink:0}header strong{flex-shrink:0}</style>
   </head>
   <body>
     <header>
@@ -39,6 +40,11 @@
       <form method="dialog"><button aria-label="关闭原声">×</button></form>
       <div id="cueStage"></div>
     </dialog>
+    <template id="cultureTemplate"><div id="cultureView"><section class="hero"><div class="eyebrow">雷州半岛 · 海内外乡音</div><h1>雷州文化档案馆</h1><p>听乡音，看雷剧，读歌谣，找回代代相传的雷州话。</p><div id="stats" class="stats" aria-live="polite">正在读取文化目录…</div><p class="notice">本站保存公开来源目录。原片由原平台提供；未听审素材不是标准教材，不代表已经下载。外部播放受网络及平台权限限制。</p></section>
+<section class="filters" aria-label="查找文化资料"><label for="query">搜索文化档案</label><input id="query" type="search" placeholder="搜红土乡音、童谣、作者、方言点…"><div id="categories" class="tabs"></div><div class="filtergrid"><label>平台<select id="platform"></select></label><label>方言点<select id="dialect"></select></label><label>浏览方式<select id="mode"><option value="">全部</option><option value="embed">可尝试站内观看</option><option value="pdf">可尝试站内阅读</option><option value="link">原站浏览</option></select></label><label>排序<select id="sort"><option value="default">目录顺序</option><option value="date">日期较新优先</option><option value="duration">时长较长优先</option></select></label></div><button id="favorites" type="button" aria-pressed="false">☆ 只看收藏</button> <button id="reset" type="button">清除筛选</button></section>
+<div class="heading"><h2 id="sectionTitle">全部文化素材</h2><span id="count" role="status"></span></div><div id="cards" class="cards"></div><div id="paging" class="paging"></div>
+</div></template>
+    <dialog id="cultureDetail"><div class="dialoghead"><span>文化档案详情</span><button id="close" type="button" aria-label="关闭详情">关闭 ×</button></div><div id="detailBody"></div></dialog>
     <div id="player" class="nowPlaying" role="status" hidden>
       <span></span><button onclick="stopVoice()">停止</button>
     </div>
@@ -51,6 +57,8 @@
     <script src="phonation.js?v=102"></script>
     <script src="lesson-index.js?v=102"></script>
     <script src="lessons.js?v=102"></script>
-    <script src="app.js?v=102-culture1"></script>
+    <script src="culture-data.js?v=2"></script>
+    <script src="culture.js?v=3"></script>
+    <script src="app.js?v=102-culture3"></script>
   </body>
 </html>

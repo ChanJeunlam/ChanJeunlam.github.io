@@ -2,7 +2,7 @@ const $ = (s) => document.querySelector(s),
   body = $("#body"),
   modal = $("dialog");
 // 保留历史路由编号与本机数据。共建、助手暂不开放入口。
-const pages = ["字典", "组句", "诗词", "学习", null, null, "收藏", "听原声"];
+const pages = ["字典", "组句", "诗词", "学习", null, null, "收藏", "听原声", "雷州文化"];
 let page = 0,
   query = "",
   saved = read("saved", []),
@@ -48,10 +48,15 @@ function hero() {
 }
 function render(n) {
   stopVoice();
+  if (page === 8 && n !== 8 && typeof window.closeCulture === "function") window.closeCulture();
   page = n;
-  $("nav").innerHTML = [0, 7, 1, 2, 3, 6]
+  // Same homepage; hash is only a bookmark, never a new page.
+  if (n === 8 && location.hash !== "#culture") history.replaceState(null, "", "#culture");
+  else if (n !== 8 && location.hash === "#culture") history.replaceState(null, "", location.pathname + location.search);
+  $("nav").innerHTML = [0, 7, 1, 2, 8]
     .map((i) => btn(pages[i], "render(" + i + ")", n === i))
-    .join("") + '<a class="culture-nav" href="culture.html">雷州文化</a>';
+    .join("");
+  if (n === 8) return typeof window.showCulture === "function" ? window.showCulture(body) : (body.textContent = "文化目录暂未加载，请刷新。");
   if (n === 7) return lessonHome();
   if (n === 1) return sentence(speaker);
   if (n === 2) return poems();
@@ -628,4 +633,4 @@ function credits() {
       "</pre></details>",
   );
 }
-render(location.hash === "#listen" ? 7 : 0);
+render(location.hash === "#culture" ? 8 : location.hash === "#listen" ? 7 : 0);
