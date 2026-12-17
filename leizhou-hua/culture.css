@@ -21,3 +21,5 @@
 #cultureView .culture-preview-shell.provider-cover .culture-thumb{position:absolute;inset:0;width:100%;height:100%;aspect-ratio:auto;z-index:2;background:transparent;border:0}
 #cultureView .culture-preview-shell.provider-cover .culture-thumb:before,#cultureView .culture-preview-shell.provider-cover .culture-thumb:after{display:none}
 #cultureView .culture-preview-shell.provider-cover .culture-cover-label,#cultureView .culture-preview-shell.provider-cover .culture-preview-action{display:none}
+
+#cultureView .culture-preview-shell.provider-cover .culture-glyph{display:none}
