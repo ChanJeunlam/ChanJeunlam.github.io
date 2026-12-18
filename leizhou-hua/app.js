@@ -50,7 +50,9 @@ let cultureRequestSerial = 0;
 async function openFreshCulture() {
   const serial = ++cultureRequestSerial;
   if (typeof window.closeCulture === "function") window.closeCulture();
-  body.textContent = "正在获取最新文化目录…";
+  const cached=window.CULTURE_DATA;
+  if(cached?.items?.length) window.showCulture(body);
+  else body.textContent="正在读取目录…";
   let online = false;
   const controller = new AbortController();
   const timeout = setTimeout(() => controller.abort(), 12000);
@@ -72,11 +74,19 @@ async function openFreshCulture() {
   } finally {clearTimeout(timeout);}
   if (serial !== cultureRequestSerial || page !== 8) return;
   if (typeof window.showCulture !== "function") {body.textContent = "文化目录暂未加载，请刷新。"; return;}
-  window.showCulture(body);
+  if(!cached?.items?.length)window.showCulture(body);
+  else if(online && JSON.stringify(cached.items)!==JSON.stringify(window.CULTURE_DATA.items)){
+    const update=document.createElement("button");
+    update.textContent="有新内容 · 更新列表";
+    update.onclick=()=>{window.closeCulture();window.showCulture(body);};
+    body.querySelector(".culture-heading").append(update);
+    return;
+  }
   const status = body.querySelector(".culture-heading p");
   if (status) status.textContent = "乡音、雷歌、雷剧与生活故事 · "+(window.CULTURE_DATA?.items?.length||0)+" 条 · "+(online?"已联网重新获取":"网络请求失败，显示上次可用目录");
 }
 function render(n) {
+  leavePractice();
   stopVoice();
   if (page === 8 && n !== 8 && typeof window.closeCulture === "function") window.closeCulture();
   page = n;
@@ -94,7 +104,7 @@ function render(n) {
   if (n === 4) return community();
   if (n === 5) return assistant();
   body.innerHTML =
-    (!n ? hero() + '<div id="cuePanel"></div><div id="filters"></div>' : "") +
+    (!n ? hero() + learningPath() + '<div id="cuePanel"></div><div id="filters"></div>' : "") +
     '<div id="list"></div>';
   if (!n) {
     const s = $("#search");
@@ -400,7 +410,7 @@ function detail(i) {
     .map(([s], j) => (s.includes(w.word) ? j : -1))
     .filter((n) => n >= 0)
     .slice(0, 2);
-  const cues = cueLinks(w.word, 3);
+  const cues = contextExamples(w.word) || cueLinks(w.word, 3);
   const highlighted = !page ? w.search.indexOf(cueQuery(query)) : -1;
   const rows = w.sounds
     .map(
@@ -468,6 +478,7 @@ function sentenceExample(j) {
   );
 }
 function sentence(i) {
+  leavePractice();
   stopVoice();
   speaker = i;
   const base = i - (i % 3),
@@ -483,10 +494,10 @@ function sentence(i) {
     "。</div><p>普通话　" +
     zh +
     "。</p>" +
-    cueLinks(text, 2, true) +
+    contextExamples(text) + practiceTools(i) +
     '<div class="row">' +
     btn(icon + "整句合成试读", "playLines([drills[" + i + "][2]],this)") +
-    '<small>教学拟句 · 本调试读</small></div></section><section class="actions"><h3>换个说法 <small>20 组</small></h3><div class="verbs">' +
+    '<small>教学拟句 · 连读实验</small></div></section><section class="actions"><h3>换个说法 <small>20 组</small></h3><div class="verbs">' +
     drills
       .map(([t], j) =>
         j % 3
@@ -533,7 +544,7 @@ function openPoem(i) {
     .forEach((b) => b.classList.toggle("on", b.textContent === pages[2]));
   body.innerHTML =
     btn("‹ 诗词目录", "poems()") +
-    poemCard(i) +
+    poemCard(i) + verseWorkshop(i) +
     '<div class="pager">' +
     (at ? btn("‹ 上一首", "openPoem(" + poemSelection[at - 1] + ")") : "") +
     (at + 1 < poemSelection.length
@@ -662,5 +673,85 @@ function credits() {
       bottle(reader.credits) +
       "</pre></details>",
   );
+}
+
+function learningPath(){
+  const picks=[["查字","爸","detail(indexByText.get('爸').id)"],["听连读","便宜","pairChoice=0;render(7)"],["换人称","我 · 汝 · 伊","render(1)"],["读诗","静夜思","openPoem(anthology.findIndex(p=>p[0]==='静夜思'))"]];
+  return '<section class="pathway" aria-label="学习入口">'+picks.map(([title,ex,action],i)=>
+    '<button onclick="'+action+'"><small>0'+(i+1)+'　'+title+'</small><strong>'+ex+'　›</strong></button>').join("")+'</section>';
+}
+function contextExamples(text){
+  const same=cueRows.filter(c=>c.text===text);
+  const longer=cueRows.filter(c=>c.text!==text&&c.text.includes(text)).sort((a,b)=>Number(b.source===same[0]?.source)-Number(a.source===same[0]?.source)||a.text.length-b.text.length);
+  const rows=[...same.slice(0,1),...longer.slice(0,3)];
+  if(!rows.length)return "";
+  return '<section class="ear"><b>原课听辨</b>'+rows.map(c=>{
+    const pos=c.text===text?"原词句":c.text.startsWith(text)?"句首":c.text.endsWith(text)?"句尾":"句中";
+    return '<div><small>'+pos+'</small>'+cueButton(c,c.text.replace(text,"<mark>"+text+"</mark>"))+'<small>'+stamp(c.start)+'</small></div>';
+  }).join("")+'</section>';
+}
+function charButtons(text){
+  return [...new Set([...text])].map(c=>characters.get(c)).filter(Boolean)
+    .map(w=>btn(w.word,"detail("+w.id+")")).join("");
+}
+function practiceTools(i){
+  const [text,,sounds]=drills[i];
+  return '<section class="ear"><b>拆开听，再连起来</b><div>'+charButtons(text)+'</div>'+
+    (sounds.every(x=>x&&x!=="?")?btn("逐字试读","playLines(drills["+i+"][2].map(x=>[x]),this)"):"")+
+    btn("慢速连读","playLines([drills["+i+"][2]],this,null,.78)")+
+    '<details><summary>录一遍，对照听</summary><p>仅保存在当前页面，离开前可下载。请只录制本人或已获同意的声音。</p><button onclick="recordDrill(this,'+i+')">开始录音</button><div class="take"></div></details></section>';
+}
+let currentTake=null;
+function stopTake(){
+  const t=currentTake;
+  if(!t)return;
+  currentTake=null;
+  clearTimeout(t.timer);
+  if(t.rec?.state==="recording")t.rec.stop();
+  t.stream?.getTracks().forEach(track=>track.stop());
+  t.button.textContent="开始录音";
+}
+async function recordDrill(button,i){
+  if(currentTake){stopTake();return;}
+  stopVoice();
+  const box=button.nextElementSibling;
+  const t=currentTake={button};
+  try{
+    button.textContent="取消";
+    const stream=await navigator.mediaDevices.getUserMedia({audio:true});
+    if(t!==currentTake||!button.isConnected){stream.getTracks().forEach(track=>track.stop());return;}
+    t.stream=stream;
+    const rec=t.rec=new MediaRecorder(stream), parts=[];
+    rec.ondataavailable=e=>{if(e.data.size)parts.push(e.data)};
+    rec.onstop=()=>{
+      if(!box.isConnected||!parts.length)return;
+      const a=document.createElement("audio"),save=document.createElement("a");
+      a.controls=true;
+      a.src=save.href=URL.createObjectURL(new Blob(parts,{type:rec.mimeType}));
+      save.download=drills[i][0]+(/mp4/.test(rec.mimeType)?".m4a":/ogg/.test(rec.mimeType)?".ogg":".webm");
+      save.textContent="下载本次录音";
+      URL.revokeObjectURL(box.querySelector("audio")?.src||"");
+      box.replaceChildren(a,save);
+    };
+    rec.onerror=()=>{if(currentTake===t)stopTake()};
+    rec.start();button.textContent="停止录音";t.timer=setTimeout(stopTake,30000);
+  }catch{
+    if(currentTake===t){stopTake();box.textContent="录音不可用，请检查麦克风权限及浏览器支持。";}
+  }
+}
+function leavePractice(){
+  stopTake();
+  for(const a of body.querySelectorAll(".take audio")){a.pause();URL.revokeObjectURL(a.src);}
+}
+window.addEventListener("pagehide",leavePractice);
+document.addEventListener("visibilitychange",()=>{if(document.hidden)stopTake()});
+function verseWorkshop(i){
+  const [title,,lines]=anthology[i];
+  const original=listeningVideos.findIndex(([kind,name])=>kind==="诗文"&&name===title);
+  return '<section class="ear"><b>逐句研读</b>　'+(original>=0?btn("听同题原片","watchOriginal("+original+")"):"")+
+    '<p>展开诗句，点字查读音。先听慢读，再尝试背诵。文读和连读均待核。</p>'+
+    lines.map((line,j)=>'<details><summary>'+line+'</summary><div>'+charButtons(line)+'</div>'+
+      (reading(line,true).includes("?")?"缺音待补":btn("慢读本句","playLines([reading(anthology["+i+"][2]["+j+"],true)],this,null,.72)"))+
+      (lines[j+1]?'<details><summary>下一句是什么？</summary><p>'+lines[j+1]+'</p></details>':"")+'</details>').join("")+'</section>';
 }
 render(location.hash === "#culture" ? 8 : location.hash === "#listen" ? 7 : 0);

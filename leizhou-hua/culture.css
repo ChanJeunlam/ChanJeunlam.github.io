@@ -23,3 +23,18 @@
 #cultureView .culture-preview-shell.provider-cover .culture-cover-label,#cultureView .culture-preview-shell.provider-cover .culture-preview-action{display:none}
 
 #cultureView .culture-preview-shell.provider-cover .culture-glyph{display:none}
+.pathway{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:16px 0 24px}
+.pathway button,.ear{padding:16px 18px;text-align:left;background:#fffdf7;border:1px solid #dcded2;border-radius:14px;color:#204d41}
+.pathway button:hover,.pathway button:focus-visible{background:#e3eee5;border-color:#55806a}
+.pathway strong{display:block;margin-top:6px;font:600 19px/1.6 serif}
+.pathway small,.ear small{color:#597269}
+.ear{margin:14px auto;max-width:840px;overflow-wrap:anywhere}
+.ear>div{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:8px 0}
+.ear summary{cursor:pointer;padding:10px 0;border-top:1px solid #e1e6dc;margin-top:8px}
+.ear audio{display:block;max-width:100%;margin:10px 0}
+.ear mark,.contrast mark{background:#f7dfad;color:#633e13}
+#cultureView .culture-preview-shell.no-cover:not(.has-preview){height:auto;aspect-ratio:16/9}
+#cultureView .culture-preview-shell.no-cover:not(.has-preview) .culture-cover-label{top:12%;left:6%;max-width:72%;overflow:hidden;text-overflow:ellipsis;transform:none;background:none;color:var(--cover-dark);padding:0}
+#cultureView .tileTitle{position:absolute;left:6%;right:7%;top:32%;text-align:left;font:700 clamp(15px,1.5vw,20px)/1.4 serif;color:var(--cover-dark);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+#cultureView .has-image .tileTitle{display:none}
+@media(max-width:680px){.pathway{grid-template-columns:1fr 1fr}.pathway button,.ear{padding:12px}.pathway strong{font-size:16px}.ear button{max-width:100%}}

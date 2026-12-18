@@ -16,7 +16,25 @@ window.showCulture = function(host) {
  function player(r){const u=safe(r.url);if(!u)return null;const b=/^\/video\/(BV[0-9A-Za-z]{10})\/?$/.exec(u.pathname);if(u.hostname==="www.bilibili.com"&&b&&/embed|official_player/.test(r.mode))return {type:"embed",url:"https://player.bilibili.com/player.html?bvid="+b[1]+"&p="+(u.searchParams.get("p")||1)+"&autoplay=1&muted=0&danmaku=0"};const dy=/^\/(?:m\/)?video\/(\d{19})\/?$/.exec(u.pathname);if(["www.douyin.com","jingxuan.douyin.com"].includes(u.hostname)&&dy)return {type:"embed",url:"https://open.douyin.com/player/video?vid="+dy[1]+"&autoplay=0",platform:"douyin"};const v=u.searchParams.get("v");if(u.hostname==="www.youtube.com"&&/^[A-Za-z0-9_-]{11}$/.test(v||"")&&/official_player/.test(r.mode))return {type:"embed",url:"https://www.youtube-nocookie.com/embed/"+v+"?autoplay=1"};if(/\.pdf$/i.test(u.pathname)&&/publisher_pdf|open_access_paper/.test(r.mode)&&/^(pdf\.hanspub\.org|www\.ling\.sinica\.edu\.tw)$/.test(u.hostname))return {type:"pdf",url:u.href};return null;}
  // No automatic iframe requests on initial render or scroll. Original images first.
  const covers=window.CULTURE_COVERS||{};
- const coverObserver=typeof IntersectionObserver==="function"?new IntersectionObserver(entries=>{for(const entry of entries){if(!entry.isIntersecting)continue;const frame=entry.target.querySelector("iframe.culture-provider-cover[data-src]");if(frame){frame.src=frame.dataset.src;delete frame.dataset.src;}coverObserver.unobserve(entry.target);}},{rootMargin:"320px 0px"}):null;
+ const queue=[];
+ let active=0,offline=false;
+ function pump(){
+   while(active<3&&queue.length){
+     const {id,shell,apply}=queue.shift();
+     if(!shell.isConnected||offline)continue;
+     active++;
+     const controller=new AbortController();
+     const timer=setTimeout(()=>controller.abort(),3200);
+     fetch("https://leizhou-hua.vercel.app/api/cover?id="+encodeURIComponent(id),
+       {credentials:"omit",referrerPolicy:"no-referrer",signal:controller.signal})
+       .then(async res=>{
+         if(!res.ok){if(res.status===404&&!res.headers.get("cache-control")?.includes("s-maxage=1800"))offline=true;return;}
+         const u=safe((await res.json()).url);
+         if(u&&imageHost.test(u.hostname)&&shell.isConnected)apply(u.href);
+       }).catch(()=>{offline=true;}).finally(()=>{clearTimeout(timer);active--;pump();});
+   }
+ }
+ const coverObserver=window.IntersectionObserver?new IntersectionObserver(entries=>{for(const e of entries)if(e.isIntersecting){coverObserver.unobserve(e.target);e.target.loadCover?.();}},{rootMargin:"240px"}):null;
  const imageHost=/(^|\.)(hdslb\.com|ytimg\.com|omnycontent\.com|douyinpic\.com|douyincdn\.com|byteimg\.com|itc\.cn|zjwtv\.com|nfapp\.southcn\.com)$/;
  let preview=null,hoverTimer=null;
  function clearPreview(){clearTimeout(hoverTimer);hoverTimer=null;if(preview){preview.frame.remove();preview.shell.classList.remove("has-preview");preview=null;}}
@@ -24,21 +42,50 @@ window.showCulture = function(host) {
  const visibility=()=>{if(document.hidden)clearPreview();};document.addEventListener("visibilitychange",visibility);
  function picture(r,box,shell,position=0){
  const p=palette[category]||palette[r.category]||palette["其他乡音"];box.style.setProperty("--cover-dark",p[1]);box.style.setProperty("--cover-light",p[0]);const original=safe(r.url),source=player(r);
- function providerFallback(){
-  if(source?.type!=="embed")return false;
-  let u;try{u=new URL(source.url);}catch{return false;}
-  u.searchParams.set("autoplay","0");
-  if(u.hostname==="player.bilibili.com"){u.searchParams.set("muted","1");u.searchParams.set("danmaku","0");}
-  const frame=make("iframe","","culture-provider-cover");frame.title="视频封面："+r.title;frame.loading="lazy";frame.tabIndex=-1;frame.setAttribute("aria-hidden","true");frame.referrerPolicy="strict-origin-when-cross-origin";frame.allow="encrypted-media; picture-in-picture";frame.dataset.src=u.href;frame.onload=()=>{shell.dataset.coverStatus="provider-loaded";};shell.insertBefore(frame,box);shell.classList.remove("no-cover","cover-pending");shell.classList.add("provider-cover");shell.dataset.coverStatus="provider-pending";
-  if(coverObserver)coverObserver.observe(shell);else{frame.src=frame.dataset.src;delete frame.dataset.src;}
-  return true;
- }
- const label=make("span",source?.type==="embed"?"播放原片":"打开原文","culture-cover-label");box.append(label);
+ // Never use players as thumbnails. Keep a readable title visible throughout a slow load.
+ const title=make("span",r.title.replace(/#[^# ]+#/g," ").trim().slice(0,32)||r.title,"tileTitle");
+ box.append(title);
+ const label=make("span",r.platform+" · "+(r.creator||r.category||"乡音"),"culture-cover-label");box.append(label);
  // Do not leave a large blank rectangle if the source has no image or a CDN refuses the request.
  shell.classList.add("no-cover");shell.dataset.coverStatus="missing";
  const possible=[covers[r.id],r.cover,...(Array.isArray(r.coverAlternates)?r.coverAlternates:[]),original?.hostname==="www.youtube.com"&&/^[A-Za-z0-9_-]{11}$/.test(original.searchParams.get("v")||"")?"https://i.ytimg.com/vi/"+original.searchParams.get("v")+"/hqdefault.jpg":null];
  const urls=[...new Set(possible.filter(x=>typeof x==="string"&&x))].filter(x=>{if(/^culture-thumbs\/[A-Za-z0-9_-]+\.(?:webp|jpg|png)$/.test(x))return true;const u=safe(x);return u&&imageHost.test(u.hostname);});
- if(urls.length){shell.classList.remove("no-cover");shell.classList.add("cover-pending");shell.dataset.coverStatus="pending";const img=make("img");img.alt="";img.loading=position<4?"eager":"lazy";img.fetchPriority=position<2?"high":"auto";img.decoding="async";img.referrerPolicy="no-referrer";let i=0;img.onload=()=>{shell.classList.remove("no-cover","cover-pending");box.classList.add("has-image");shell.dataset.coverStatus="loaded";if(preview?.shell===shell)clearPreview();};img.onerror=()=>{if(++i<urls.length){img.src=urls[i];return;}img.remove();if(!providerFallback()){shell.classList.remove("cover-pending");shell.classList.add("no-cover");shell.dataset.coverStatus="failed";}};img.src=urls[0];box.prepend(img);}else{providerFallback();}
+ const videoId=original?.pathname.match(/^\/(?:m\/)?video\/(BV[0-9A-Za-z]{10}|[0-9]{19})\/?$/)?.[1];
+ const canDiscover=videoId&&["chanjeunlam.github.io","leizhou-hua.vercel.app"].includes(location.hostname);
+ if(urls.length||canDiscover){
+   shell.loadCover=()=>{
+     let index=0,lookedUp=false;
+     function attempt(){
+       if(!shell.isConnected)return;
+       if(index===urls.length){
+         shell.dataset.coverStatus="missing";
+         if(canDiscover&&!lookedUp){
+           lookedUp=true;
+           queue.push({id:videoId,shell,apply:url=>{if(!urls.includes(url)){urls.push(url);attempt();}}});
+           pump();
+         }
+         return;
+       }
+       const img=make("img"),url=urls[index++];
+       img.alt="";img.referrerPolicy="no-referrer";img.decoding="async";
+       img.fetchPriority=position<2?"high":"low";
+       shell.dataset.coverStatus="loading";
+       const timeout=setTimeout(fail,3500);
+       function done(){clearTimeout(timeout);img.onload=img.onerror=null;}
+       function fail(){done();img.removeAttribute("src");attempt();}
+       img.onerror=fail;
+       img.onload=()=>{
+         if(img.naturalWidth<32)return fail();
+         done();if(!shell.isConnected)return;
+         box.prepend(img);box.classList.add("has-image");shell.classList.remove("no-cover");
+         shell.dataset.coverStatus="loaded";
+       };
+       img.src=url;
+     }
+     attempt();
+   };
+   if(coverObserver)coverObserver.observe(shell);else setTimeout(shell.loadCover,0);
+ }
  // A single explicit preview can be requested with a button, never automatically on scroll or mouse movement.
  if(source?.type==="embed"){const b=make("button","预览","culture-preview-action");b.type="button";b.setAttribute("aria-label","预览："+r.title);b.onclick=()=>{if(preview?.shell===shell){clearPreview();return;}showPreview(r,shell);};shell.append(b);}
  }
@@ -76,8 +123,8 @@ window.showCulture = function(host) {
  const subRow=el("cultureSub");subRow.replaceChildren();if(["雷歌与雷剧","雷州话教学"].includes(category)){const names=[...new Set(items.filter(r=>r.categories.includes(category)).map(r=>r.subcategory).filter(Boolean))];for(const v of ["",...names]){const b=make("button",v||"全部内容");b.setAttribute("aria-pressed",String(mediaSub===v));b.onclick=()=>{mediaSub=v;page=0;render();};subRow.append(b);}}
  let rows=items.filter(r=>(category==="全部"||r.categories.includes(category))&&(!mediaSub||r.subcategory===mediaSub)&&(!pl||r.platform===pl)&&(!cr||r.creator===cr)&&(!d||r.dialect===d)&&(!m||(player(r)?.type||"link")===m)&&q.every(k=>[r.title,r.id,r.creator,r.platform,r.dialect,r.summary,r.subcategory,...r.categories,...r.recordIds,...r.related.map(x=>x.title)].join(" ").toLowerCase().includes(k)));
  if(s==="covers")rows.sort((a,b)=>Number(Boolean(covers[b.id]||b.cover))-Number(Boolean(covers[a.id]||a.cover)));else if(s==="date")rows.sort((a,b)=>(b.date||"").localeCompare(a.date||""));else if(s==="duration")rows.sort((a,b)=>b.seconds-a.seconds);else if(!q.length&&category==="全部")rows.sort((a,b)=>priority(a)-priority(b));else if(!q.length&&["日常生活","文献与民俗"].includes(category))rows.sort((a,b)=>order.get(b.id)-order.get(a.id));
- const pageSize=category==="全部"?size:Math.max(1,rows.length);page=Math.max(0,Math.min(page,Math.ceil(rows.length/pageSize)-1));el("sectionTitle").textContent=(category==="全部"?(q.length?"搜索结果":"精选推荐"):category)+" · "+rows.length+" 条";clearPreview();el("cards").replaceChildren(...rows.slice(page*pageSize,(page+1)*pageSize).map(card));if(!rows.length)el("cards").append(make("p","暂无相关内容，试试其他关键词。","empty"));
- const prev=make("button","上一页"),next=make("button","下一页");prev.disabled=page===0;next.disabled=(page+1)*pageSize>=rows.length;prev.onclick=()=>{page--;render();el("sectionTitle").scrollIntoView();};next.onclick=()=>{page++;render();el("sectionTitle").scrollIntoView();};el("paging").hidden=category!=="全部";el("paging").replaceChildren(prev,make("span",rows.length?(page+1)+" / "+Math.ceil(rows.length/pageSize):"0 / 0"),next);}
+ const pageSize=size;page=Math.max(0,Math.min(page,Math.ceil(rows.length/pageSize)-1));el("sectionTitle").textContent=(category==="全部"?(q.length?"搜索结果":"精选推荐"):category)+" · "+rows.length+" 条";clearPreview();el("cards").replaceChildren(...rows.slice(page*pageSize,(page+1)*pageSize).map(card));if(!rows.length)el("cards").append(make("p","暂无相关内容，试试其他关键词。","empty"));
+ const prev=make("button","上一页"),next=make("button","下一页");prev.disabled=page===0;next.disabled=(page+1)*pageSize>=rows.length;prev.onclick=()=>{page--;render();el("sectionTitle").scrollIntoView();};next.onclick=()=>{page++;render();el("sectionTitle").scrollIntoView();};el("paging").hidden=rows.length<=pageSize;el("paging").replaceChildren(prev,make("span",rows.length?(page+1)+" / "+Math.ceil(rows.length/pageSize):"0 / 0"),next);}
  el("close").onclick=()=>detail.close();detail.onclose=release;window.closeCulture=()=>{clearPreview();if(coverObserver)coverObserver.disconnect();document.removeEventListener("visibilitychange",visibility);detail.onclose=null;if(detail.open)detail.close();release();};
  for(const id of ["query","platform","creatorFilter","dialect","mode","sort"])el(id).addEventListener(id==="query"?"input":"change",()=>{page=0;cuePage=0;render();});render();
 };

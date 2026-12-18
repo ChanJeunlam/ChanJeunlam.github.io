@@ -317,14 +317,19 @@ const listeningSets = [
   ["煲汤", "厨房", "D0769", "D0792"],
   ["小明", "称呼", "D0783", "D0129", "D0252", "D0447"],
 ];
+// Retain original cue IDs and distinguish positions; these are listening pairs, not verified tone labels.
+for(const c of cueRows){
+  if(!/^[\p{Script=Han}]{2,5}$/u.test(c.text)||listeningSets.some(a=>a[0]===c.text))continue;
+  const longer=cueRows.filter(x=>x.source===c.source&&x.text.length>c.text.length&&x.text.includes(c.text));
+  if(longer.length)listeningSets.push([c.text,c.topic,c.code,...longer.slice(0,4).map(x=>x.code)]);
+}
 let pairChoice = 0;
 function contrastPanel() {
   const [word, topic, ...ids] = listeningSets[pairChoice];
   return (
     '<section class="contrast"><div class="row"><h3>连读对照</h3><small>听同一个词在句子里的变化</small></div><div class="switches">' +
-    listeningSets
-      .map(([w], i) => btn(w, "changePair(" + i + ")", pairChoice === i))
-      .join("") +
+    listeningSets.slice(0,6).map(([w],i)=>btn(w,"changePair("+i+")",pairChoice===i)).join("")+
+    '<select aria-label="更多连读对照" onchange="changePair(Number(this.value))">'+listeningSets.map(([w],i)=>'<option value="'+i+'" '+(i===pairChoice?'selected':'')+'>'+w+'</option>').join("")+'</select>'  +
     '</div><div class="compare">' +
     ids
       .map((id, j) => {
@@ -457,6 +462,10 @@ async function loadPack(input) {
   }
 }
 const listeningVideos = [
+  ["口语","数字 · 一千到一万","BV1tVuLzwEqF"],
+  ["口语","亲属称谓","BV1jfmLYvEk6"],
+  ["故事","会捡不会学","BV17s421u7X6"],
+  ["诗文","演讲 · 那一刻，我的世界春暖花开","BV1inxCezE33"],
   ["口语", "雷城和遂溪的说法", "BV18D8ez3E96"],
   ["口语", "以「我」开头的简单句", "BV1UwgKzrEbF"],
   ["口语", "数字一到十", "BV1mj3EzCExs"],
@@ -473,7 +482,7 @@ const listeningVideos = [
 ];
 function moreListening() {
   return (
-    '<section class="moreListen"><div class="row"><h3>原片选听</h3><small>13 部 · 联网播放，口音待核</small></div>' +
+    '<section class="moreListen"><div class="row"><h3>原片选听</h3><small>' + listeningVideos.length + ' 部 · 联网播放，口音待核</small></div>' +
     ["口语", "诗文", "故事"]
       .map(
         (t) =>

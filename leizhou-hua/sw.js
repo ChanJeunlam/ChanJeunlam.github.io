@@ -1,4 +1,4 @@
-const version = "leiyu-0.10.2-culture24";
+const version = "leiyu-0.10.3-a";
 const assets = [
   "./",
   "./index.html",
@@ -8,17 +8,17 @@ const assets = [
   "./reader.css?v=102",
   "./coast.svg",
   "./reader.js?v=102",
-  "./phonation.js?v=102",
+  "./phonation.js?v=103a",
   "./config.js?v=102",
   "./features.js?v=102",
   "./speech.js?v=102",
   "./lesson-index.js?v=102",
-  "./lessons.js?v=102",
-  "./app.js?v=102-culture4",
+  "./lessons.js?v=103a",
+  "./app.js?v=103a",
   "./culture.html",
-  "./culture.css?v=11",
+  "./culture.css?v=103a",
   "./culture-data.js?v=21",
-  "./culture.js?v=16",
+  "./culture.js?v=103a",
   "./culture-covers.js?v=8",
 ];
 self.oninstall = (e) =>
