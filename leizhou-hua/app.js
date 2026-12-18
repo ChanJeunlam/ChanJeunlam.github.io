@@ -92,10 +92,12 @@ function render(n) {
   page = n;
   // Same homepage; hash is only a bookmark, never a new page.
   if (n === 8 && location.hash !== "#culture") history.replaceState(null, "", "#culture");
-  else if (n !== 8 && location.hash === "#culture") history.replaceState(null, "", location.pathname + location.search);
-  $("nav").innerHTML = [0, 7, 1, 2, 8]
-    .map((i) => btn(pages[i], "render(" + i + ")", n === i))
+  else if (n === 9 && location.hash !== "#history") history.replaceState(null, "", "#history");
+  else if (n !== 8 && n !== 9 && ["#culture","#history"].includes(location.hash)) history.replaceState(null, "", location.pathname + location.search);
+  $("nav").innerHTML = [0, 7, 1, 2, 8, 9]
+    .map((i) => btn(i === 9 ? "雷州历史" : pages[i], "render(" + i + ")", n === i))
     .join("");
+  if (n === 9) { body.replaceChildren(document.getElementById("historyTemplate").content.cloneNode(true)); return; }
   if (n === 8) return openFreshCulture();
   if (n === 7) return lessonHome();
   if (n === 1) return sentence(speaker);
@@ -824,4 +826,4 @@ function phraseLab(n=0,offset=0){
     [-6,6].map(d=>offset+d>=0&&offset+d<rows.length?btn(d<0?"上一组":"下一组","document.getElementById('phraseLab').innerHTML=phraseLab("+n+","+(offset+d)+")"):"").join("");
 }
 
-render(location.hash === "#culture" ? 8 : location.hash === "#listen" ? 7 : 0);
+render(location.hash === "#history" ? 9 : location.hash === "#culture" ? 8 : location.hash === "#listen" ? 7 : 0);
