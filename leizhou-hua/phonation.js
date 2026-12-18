@@ -39,6 +39,14 @@ function toneAt(curve, t) {
     i = Math.min(Math.floor(t * n), n);
   return curve[i] + ((curve[i + 1] || curve[i]) - curve[i]) * (t * n - i);
 }
+const cadence = {"6:m":[240,0.95,0.49,0.33],"m":[240.0,0.26,-0.0,-0.13],"bug5:m":[230,0.01,-0.01,-0.82],"5:m":[235.0,0.76,0.93,0.17],"zo5:m":[240.0,0.41,0.9,0.48],"4:e":[360,0.39,-3.35,-5.4],"e":[320.0,-0.58,-1.16,-0.15],"3:b":[280,2.68,0.92,1.81],"b":[300,0.58,0.69,0.6],"6:e":[360,0.01,-0.13,-0.14],"2:b":[330,-0.13,-0.14,0.27],"vo1:b":[255.0,-0.92,-1.33,0.12],"1:b":[280,-0.38,-0.13,0.14],"5:e":[290,0.58,1.13,0.18],"3:e":[290,-2.49,-4.48,-4.94],"huang1:b":[240,null,-0.51,0.71],"vo1:m":[240,-0.23,-0.02,-0.07],"1:m":[255.0,-0.16,-0.13,-0.26],"ho4:b":[320,null,2.91,0.03],"4:b":[300,2.27,2.91,0.95],"lai1:e":[235.0,-2.17,-0.95,null],"1:e":[310.0,-0.97,-0.98,-0.08],"4:m":[240,0.98,0.34,-0.16],"5:b":[290,1.93,1.44,1.6],"dieg5:m":[200.0,1.06,1.2,1.44],"ho4:e":[350,-0.23,-3.52,null],"6:b":[305.0,0.27,0.35,0.36],"kui2:m":[300.0,0.07,1.4,-3.37],"2:m":[250.0,-0.24,-1.0,-1.2],"sim2:e":[250,-4.64,null,null],"2:e":[320.0,-3.16,-1.89,-0.27],"lai1:m":[260,0.09,0.41,0.77],"yie4:b":[320.0,-0.86,1.61,3.56],"lu4:b":[270,2.98,2.56,1.38],"lu4:e":[305.0,-0.35,-3.33,null],"sai4:m":[200,null,0.53,0.27],"ho4:m":[235.0,1.18,0.11,-0.11],"3:m":[240.0,-0.06,-0.73,-0.27],"si6:m":[250,1.11,1.34,1.86],"yie4:m":[220.0,0.98,2.58,2.34],"go3:e":[230,-2.73,-1.85,null],"diam4:m":[240,1.36,-0.23,-0.75],"ai3:m":[290,null,-0.65,-3.27],"dig5:m":[195.0,2.13,0.86,0.13],"lu4:m":[290.0,0.4,-0.03,-1.03],"i2:b":[330,-1.0,-2.01,-0.29],"u6:m":[240.0,1.28,1.11,1.46],"siau4:m":[300,null,null,null],"neng1:m":[280,-0.24,-0.13,null],"bang2:m":[260,-3.18,-3.88,-1.83],"nguang6:m":[215.0,-0.58,-0.3,2.37],"dig5:e":[230,0.32,null,null],"si1:m":[200.0,0.47,-0.92,-3.16],"zia6:m":[270.0,0.46,-0.11,-0.7],"go3:m":[240.0,0.08,-0.65,-0.21],"ti2:m":[235.0,-0.2,-2.24,-1.35],"huang1:m":[215.0,-0.37,-0.04,-0.48],"mung1:m":[240,-0.07,-0.12,-0.07],"vi6:m":[280,0.71,0.0,-0.04],"zim4:m":[250,0.72,0.64,1.98],"ku3:m":[190,-0.14,0.89,0.3],"ziu6:m":[215.0,null,0.51,null],"zo5:e":[310,0.09,null,null],"siau4:b":[280,null,3.11,1.49],"u6:b":[210,null,2.37,null],"do2:m":[210.0,0.36,-0.31,-2.49],"zia6:b":[295.0,null,0.55,-0.02],"voi4:b":[270.0,1.61,1.71,0.39],"voi4:m":[170,-0.38,-2.66,null],"zi1:e":[260,-0.86,null,null],"dieng6:b":[285.0,null,0.54,0.31],"soi4:b":[330,null,3.3,0.32],"dua2:b":[190,null,-0.76,0.13],"iu1:m":[210,1.24,-0.42,-0.86],"io6:e":[500,-0.11,null,null],"hung4:e":[370.0,0.78,-4.09,null],"nam1:m":[310,-0.09,0.28,-0.84]};
+// Weak alignment. Borrow phrase-position timing and blend measured pitch only for connected speech.
+function phraseContext(seq,j){
+  if(!seq[j-1]&&!seq[j+1])return null;
+  const pos=!seq[j-1]?"b":!seq[j+1]?"e":"m", code=seq[j];
+  const exact=cadence[code+":"+pos], tone=cadence[code.slice(-1)+":"+pos];
+  return [cadence[pos][0],...[1,2,3].map(k=>exact?.[k]??tone?.[k]??null)];
+}
 function makePhrase(seq, pace = 1) {
   if (!seq.length || seq.includes("?")) throw Error("这段有缺音字，暂不可试读");
   const units = seq.map((s) => (s ? phone(s) : null));
@@ -80,11 +88,13 @@ function makePhrase(seq, pace = 1) {
         : hiss
           ? 0.085
           : 0.062;
-    const length =
+    const context=phraseContext(seq,j);
+    const baseLength =
       (stop ? 0.155 : 0.215) +
       (end ? 0.09 : 0) +
       (v.length - 1) * 0.017 +
       (nasal ? 0.047 : 0);
+    const length=context&&!stop ? baseLength + Math.max(-.045,Math.min(.045,(context[0]/1000-lead-baseLength)*.55)) : baseLength;
     const count = Math.round(((lead + length) * rate) / pace);
     const nasalStart = vowels[o],
       from =
@@ -159,7 +169,9 @@ function makePhrase(seq, pace = 1) {
           poles[k] = 2 * radii[k] * Math.cos((2 * Math.PI * f) / rate);
         }
       }
-      const h = toneAt(pitch, clamp((t - 0.08) * 1.3));
+      const baseHz=toneAt(pitch,clamp((t-.08)*1.3));
+      const measured=context && context[2]!=null ? toneAt(context.slice(1).map(x=>x??context[2]),t) : null;
+      const h=measured==null?baseHz:baseHz*.68+.32*155*Math.pow(2,measured/12);
       const hz =
         (h + (lastHz - h) * 0.35 * (1 - clamp(t * 6))) *
         (1 -
@@ -284,7 +296,7 @@ async function playLines(lines, b, marks, pace = 1) {
       }
       if (status)
         status.querySelector("span").textContent =
-          "本调试读 · 实验拼读" +
+          (lines[i].filter(Boolean).length>1?"连读试读 · 非真人录音":"本调试读 · 实验拼读") +
           (lines.length > 1 ? "　" + (i + 1) + " / " + lines.length : "");
       marks?.forEach((l, k) => l.classList.toggle("active", i === k));
       const y = makePhrase(lines[i], pace);
