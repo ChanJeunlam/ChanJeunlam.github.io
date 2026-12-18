@@ -131,7 +131,7 @@ function lessonHome() {
   body.innerHTML =
     stageHeading("听原声", "从一个词听到一整句话") +
     localTools() +
-    privateShelf() +
+    continuousPanel() + privateShelf() +
     contrastPanel() +
     quickClips() +
     moreListening() +
@@ -140,7 +140,7 @@ function lessonHome() {
     " 部雷州话教学视频 · " +
     cueRows.length +
     ' 个时间点。点击后联网加载 B 站原片，听完整语境。文字按画面整理，尚待听审。</p><input aria-label="搜原声" type="search" maxlength="100" placeholder="搜爸、食饭、汝好、雷州市或拼音"><div id="lessonTabs"></div><div id="cueResults"></div>';
-  showTracks();
+  drawSegments();showTracks();
   const s = $("#body input[type=search]");
   s.value = lessonText;
   s.oninput = () => {
@@ -582,7 +582,7 @@ function playTrack(i) {
     '<small></small><h2></h2><div id="clipFrame"><audio controls></audio></div><div class="clipControls"><button onclick="loopClip(this)">循环</button><a target="_blank" rel="noopener noreferrer">在 B 站打开 ↗</a></div>';
   stage.querySelector("small").textContent = "本机音轨 · " + author;
   stage.querySelector("h2").textContent = title;
-  stage.querySelector("a").href = "https://www.bilibili.com/video/" + id + "/";
+  stage.querySelector("a").href = audioTitles[i][3]||"https://www.bilibili.com/video/" + id + "/";stage.querySelector("a").textContent="打开来源 ↗";
   const a = stage.querySelector("audio");
   clipURL = URL.createObjectURL(myTracks.get(i));
   a.src = clipURL;
@@ -833,4 +833,293 @@ const audioTitles = [
     "1940年前后雷州半岛行政区划 之 徐闻置换龙门英利（1/3）",
     "小林喢西风",
   ],
+  ["BV11q34zwEMA", "#雷州话教程#雷州方言", "心悦翔帆"],
+  ["BV13f4y137mq", "雷州话教学5", "伱旳爷爷2025"],
+  [
+    "BV15ZGgzqEBR",
+    "#雷州话教程#雷州方言，宝子们，继续第9个视频的内容，数字71到100的雷州话教学。我们团队已经做好了雷话系统课程5000句常用句，",
+    "心悦翔帆",
+  ],
+  ["BV15r421F77z", "还比不比 雷州方言", "阳光活力之星"],
+  ["BV16d4y1S7XE", "中国文化奇葩之雷州歌", "高雷公子"],
+  ["BV16t4y1D7Zh", "雷州话与普通话[徐同学帮爸妈出教程吧]", "啊哦徐同学"],
+  ["BV1725t61EsZ", "馋了，这个水果雷州话怎么说？", "啊哦徐同学"],
+  [
+    "BV18wRXBPEAn",
+    "明天周末休息啦！湛江赤坎这些景点，雷州话咋说呀",
+    "啊哦徐同学",
+  ],
+  ["BV1Ca4y1x7Dc", "雷州话", "腼腆少年001"],
+  [
+    "BV1HZ32zJEfF",
+    "#雷州话教程#雷州方言感谢大家对雷州话学习课程的关注和喜爱，后续我会继续坚持更新教程，也希望大家能多多点赞、转发，让更多人感受到雷州",
+    "心悦翔帆",
+  ],
+  [
+    "BV1HdMZzzEh8",
+    "#雷州话教程 #雷州方言 #雷州话 今天学整万数字的雷州话表达～ 这些和生活息息相关的数字，学好了不管是算账还是聊天都超实用！念几遍",
+    "心悦翔帆",
+  ],
+  ["BV1NsEt6vEuR", "今天分享如何用雷州话描述一张大脸的各个位置", "啊哦徐同学"],
+  ["BV1PQ4y1o7yC", "说一说雷州话", "啊哦徐同学"],
+  [
+    "BV1QJ3izvEaC",
+    "#雷州话教程#雷州方言，语言学习没有捷径，多听几遍、多跟读几次，保准能轻松拿捏！别犹豫，快跟着视频练起来，期待大家的进步，一起加油冲",
+    "心悦翔帆",
+  ],
+  ["BV1QVGw6sECw", "小猪佩奇用雷州话翻译", "情长不逊岁月"],
+  [
+    "BV1R5ADzdEfw",
+    "【雷琼文化】2026广东卫视湾区春晚广东雷剧《伦文叙传奇》（广东|雷州半岛及电白、海南|琼北及南部沿海、广西|散布于桂东桂南、海外|",
+    "雷琼文化",
+  ],
+  ["BV1Xk4y1B7hV", "徐同学帮爸妈出(雷州话与普通话)双语教程吧", "啊哦徐同学"],
+  [
+    "BV1emG4zEE8L",
+    "#雷州话教程#雷州方言，昨天刚教了大家去菜市场买菜，今天自然要接着学买肉啦。这部分内容会比较多，也比较难，建议大家边看边暂停，看看字",
+    "心悦翔帆",
+  ],
+  ["BV1fQ5u6bEwc", "用雷州话报告一下您今晚晚餐吃什么好吗？～", "啊哦徐同学"],
+  [
+    "BV1gA411E75y",
+    "美女老师全程纯雷州话主持晚会，掌声不断，外地的朋友能听懂几句",
+    "湛江纵横哥",
+  ],
+  ["BV1gb4y1f7cP", "雷州话版饮茶先啦", "处处逛"],
+  [
+    "BV1i6uKzQENV",
+    "#雷州话教程#雷州方言，想解锁雷州话里“整百数”的独特密码吗？从100到1000，视频里手把手教你念准每一个数，学会就能和本地人顺畅",
+    "心悦翔帆",
+  ],
+  ["BV1iY4y1976T", "【雷州话】红菜头和白菜头~", "啊哦徐同学"],
+  ["BV1j5411u7vr", "玩一玩雷州话", "啊哦徐同学"],
+  ["BV1mMgQzNERc", "#雷州话教程#雷州方言", "心悦翔帆"],
+  [
+    "BV1nV39zYEYL",
+    "#雷州话教程#雷州方言宝子们！宠粉第二弹来啦～上次教了雷州话1-10，今天加码教11-30！学会这波直接拿捏基础数数！[机智]",
+    "心悦翔帆",
+  ],
+  ["BV1o3nv65EJh", "海南和海北，方言很相似。 #海南话 #雷州话", "海南辉"],
+  ["BV1paLF6LER4", "我的昨天(>_<)雷州话分享", "啊哦徐同学"],
+  [
+    "BV1piGJzCEpj",
+    "#雷州话教程#雷州方言，应宝子们的要求，今天专门出了一期雷州话《买菜》教程～ 希望宝子们看完能学会怎么在菜市场用雷州话沟通，把学到的",
+    "心悦翔帆",
+  ],
+  [
+    "BV1tVuLzwEqF",
+    "#雷州话教程#雷州方言，今天来教大家雷州话里从1000到10000的整千数字怎么说～跟着视频里的发音多念几遍，很快就能掌握啦～",
+    "心悦翔帆",
+  ],
+  ["BV1uM411X7Km", "早期香港人学雷州话", "阳光活力之星"],
+  [
+    "BV1ue4y1o7zM",
+    "【雷琼文化】闽方言雷琼区·雷州话歌曲《老同学》（广东|雷州半岛及电白、海南|琼北及南部沿海、广西|散布于桂东桂南、海外|南洋等雷琼会",
+    "雷琼文化",
+  ],
+  [
+    "BV1vbrCBmENd",
+    "【雷琼文化】闽方言雷琼区·雷州话歌曲《雷州力量》（广东|雷州半岛及电白、海南|琼北及南部沿海、广西|散布于桂东桂南、海外|南洋等雷琼",
+    "雷琼文化",
+  ],
+  ["BV1xb4y177Ss", "雷州话你会听吗", "阳光活力之星"],
+  [
+    "BV1xe4y1g764",
+    "中国最难懂广东方言，粤语客家话声声悦耳，潮汕雷州话压根听不懂",
+    "爆笑枸杞君",
+  ],
+  ["BV1yb4y1f7mQ", "讲一讲雷州话", "啊哦徐同学"],
+  ["BV1yf4y1a7db", "唠一唠雷州话", "啊哦徐同学"],
+  ["BV1zZ4y157Qe", "雷州话疫情防控宣传", "再忙都要饮啖水"],
+  [
+    "B08-CCTV-CANAL-EP2",
+    "《国家记忆》雷州青年运河：开河济渠",
+    "央视网/中央广播电视总台",
+    "https://tv.cctv.com/2025/01/03/VIDEXnNlkPs0nnx84W9CSlhO250103.shtml",
+  ],
+  [
+    "B08-CCTV-CANAL-EP3",
+    "《国家记忆》雷州青年运河：建库开河换新天·见证",
+    "央视网/中央广播电视总台",
+    "https://tv.cctv.com/2025/04/20/VIDEUvh7EYGeJLxHpotwb0OB250420.shtml",
+  ],
+  [
+    "B08-BILI-PHONEMICA-29DIALECTS",
+    "乡音苑29种汉语方言原样本（含湛江闽语片段）",
+    "Bilibili",
+    "https://www.bilibili.com/video/BV1F9ktYfEPc/",
+  ],
+  [
+    "B08-BILI-WESTGUANGDONG-DIALECTS",
+    "粤西四市方言合集（含雷州片闽语）",
+    "Bilibili",
+    "https://www.bilibili.com/video/BV194411N7sF/",
+  ],
 ];
+
+// 连续原声和旧教学听力包的索引彼此独立。标题与听审稿只通过 textContent/value 显示。
+let continuousFile = null,
+  segmentChoice = 0;
+const reviewKey = "leiyu-segment-review-v1";
+function continuousPanel() {
+  const total = segmentGroups.reduce((n, g) => n + g[3].length, 0);
+  return (
+    '<details class="continuous"><summary>连续原声 · ' +
+    total +
+    ' 段</summary><p>按停顿自动分段，可能含普通话或配乐。尚未听审。点时间看原片，打开连续包后可逐段循环。</p><label class="action">打开连续包<input type="file" hidden onchange="loadContinuous(this)"></label> <span id="continuousStatus" role="status"></span><select aria-label="选择连续原声节目" onchange="segmentChoice=this.selectedIndex;drawSegments()" id="segmentShow"></select><div id="cutGrid"></div><button onclick="exportReviews()">导出本机听审稿</button></details>'
+  );
+}
+function drawSegments() {
+  const box = $("#segmentShow");
+  if (!box) return;
+  if (!box.options.length)
+    segmentGroups.forEach(([b, p, title, list], i) =>
+      box.add(
+        new Option(
+          list.length + " 段 · " + (p > 1 ? "第" + p + "集 · " : "") + title,
+          i,
+        ),
+      ),
+    );
+  box.selectedIndex = segmentChoice;
+  const grid = $("#cutGrid");
+  grid.replaceChildren();
+  $("#continuousStatus").textContent = continuousFile
+    ? "已打开 · 本机播放"
+    : "联网看原片";
+  segmentGroups[segmentChoice][3].forEach(([a, z], i) => {
+    const b = document.createElement("button");
+    b.textContent =
+      "▶ " + stamp(a / 10) + " · " + ((z - a) / 1000).toFixed(1) + "秒";
+    b.onclick = () => playCut(i);
+    grid.append(b);
+  });
+}
+async function loadContinuous(input) {
+  const f = input.files[0];
+  input.value = "";
+  if (!f) return;
+  const last = segmentGroups.at(-1)[3].at(-1);
+  if (
+    f.size !== last[2] + last[3] + 64 ||
+    (await f.slice(-64).text()) !== segmentTag ||
+    (await f.slice(0, 8).text()) !== "LEIYUC01"
+  ) {
+    alert("请选择与当前网站匹配的 leiyu-continuous.pack。");
+    return;
+  }
+  continuousFile = f;
+  drawSegments();
+}
+function reviews() {
+  return JSON.parse(localStorage.getItem(reviewKey) || "{}");
+}
+function exportReviews() {
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(
+    new Blob([JSON.stringify(reviews(), null, 2)], {
+      type: "application/json",
+    }),
+  );
+  a.download = "leiyu-reviews.json";
+  a.click();
+  setTimeout(() => URL.revokeObjectURL(a.href), 2000);
+}
+function playCut(i, video = false) {
+  stopVoice();
+  clearClip();
+  const [bv, p, title, list] = segmentGroups[segmentChoice],
+    [a, z, pos, len] = list[i],
+    t = Math.floor(a / 1000);
+  const stage = $("#cueStage"),
+    key = [bv, p, a].join("-");
+  stage.innerHTML =
+    '<small></small><h2></h2><div id="clipFrame"></div><div class="clipControls"></div><details class="continuous"><summary>听审笔记 · 仅本机</summary><textarea aria-label="逐字实录" placeholder="逐字实录，听不清的地方标 ?"></textarea><textarea aria-label="实际读音" placeholder="实际读音、连读和口音"></textarea><select aria-label="初审判断"><option>待核</option><option>雷州话候选</option><option>排除 · 混语或杂音</option></select><small role="status"></small></details>';
+  stage.querySelector("small").textContent =
+    "第 " +
+    (i + 1) +
+    " / " +
+    list.length +
+    " 段 · " +
+    stamp(a / 10) +
+    " · 自动分段";
+  stage.querySelector("h2").textContent = title;
+  const frame = $("#clipFrame"),
+    controls = stage.querySelector(".clipControls");
+  function action(text, fn) {
+    const b = document.createElement("button");
+    b.textContent = text;
+    b.onclick = fn;
+    controls.append(b);
+    return b;
+  }
+  if (i) action("上一段", () => playCut(i - 1));
+  if (continuousFile && !video) {
+    const audio = document.createElement("audio");
+    audio.controls = true;
+    audio.src = clipURL = URL.createObjectURL(
+      continuousFile.slice(pos, pos + len, "audio/wav"),
+    );
+    frame.append(audio);
+    action("循环", function () {
+      loopClip(this);
+    });
+    action("看原片", () => playCut(i, true));
+    audio.play().catch(() => {});
+  } else {
+    if (continuousFile) action("本机听", () => playCut(i));
+    if (!navigator.onLine) frame.textContent = "请联网或先打开连续包。";
+    else {
+      const f = document.createElement("iframe");
+      f.title = title;
+      f.allow = "autoplay; fullscreen";
+      f.src =
+        "https://player.bilibili.com/player.html?bvid=" +
+        bv +
+        "&p=" +
+        p +
+        "&t=" +
+        t +
+        "&autoplay=1&muted=0&danmaku=0";
+      frame.append(f);
+    }
+  }
+  if (i + 1 < list.length) action("下一段", () => playCut(i + 1));
+  const link = document.createElement("a");
+  link.target = "_blank";
+  link.rel = "noopener noreferrer";
+  link.textContent = "原片 ↗";
+  link.href = "https://www.bilibili.com/video/" + bv + "/?p=" + p + "&t=" + t;
+  controls.append(link);
+  const [text, sound, state] = stage.querySelectorAll("textarea,select"),
+    msg = stage.querySelector("[role=status]");
+  try {
+    const saved = reviews()[key];
+    if (saved) {
+      text.value = saved.text;
+      sound.value = saved.sound;
+      state.value = saved.state;
+    }
+  } catch {
+    msg.textContent = "无法读取本机笔记";
+  }
+  for (const el of [text, sound, state])
+    el.oninput = () => {
+      try {
+        const all = reviews();
+        all[key] = {
+          text: text.value,
+          sound: sound.value,
+          state: state.value,
+          start_ms: a,
+          end_ms: z,
+          training: "hold",
+        };
+        localStorage.setItem(reviewKey, JSON.stringify(all));
+        msg.textContent = "已存本机，记得导出备份";
+      } catch {
+        msg.textContent = "本机保存失败，请复制笔记";
+      }
+    };
+  if (!cueDialog.open) cueDialog.showModal();
+}

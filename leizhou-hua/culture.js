@@ -18,27 +18,32 @@ window.showCulture = function(host) {
  const covers=window.CULTURE_COVERS||{};
  const queue=[];
  let active=0,offline=false;
+ const missed=new Set(),discovered=new Map();
  function pump(){
    while(active<3&&queue.length){
      const {id,shell,apply}=queue.shift();
-     if(!shell.isConnected||offline)continue;
+     if(!shell.isConnected||offline||missed.has(id))continue;if(discovered.has(id)){apply(discovered.get(id));continue;}
      active++;
      const controller=new AbortController();
      const timer=setTimeout(()=>controller.abort(),3200);
      fetch("https://leizhou-hua.vercel.app/api/cover?id="+encodeURIComponent(id),
        {credentials:"omit",referrerPolicy:"no-referrer",signal:controller.signal})
        .then(async res=>{
-         if(!res.ok){if(res.status===404&&!res.headers.get("cache-control")?.includes("s-maxage=1800"))offline=true;return;}
+         if(!res.ok){missed.add(id);if(res.status===404&&!res.headers.get("cache-control")?.includes("s-maxage=1800"))offline=true;return;}
          const u=safe((await res.json()).url);
-         if(u&&imageHost.test(u.hostname)&&shell.isConnected)apply(u.href);
-       }).catch(()=>{offline=true;}).finally(()=>{clearTimeout(timer);active--;pump();});
+         if(u&&imageHost.test(u.hostname)&&shell.isConnected){discovered.set(id,u.href);apply(u.href)}
+       }).catch(()=>{missed.add(id);}).finally(()=>{clearTimeout(timer);active--;pump();});
    }
  }
  const coverObserver=window.IntersectionObserver?new IntersectionObserver(entries=>{for(const e of entries)if(e.isIntersecting){coverObserver.unobserve(e.target);e.target.loadCover?.();}},{rootMargin:"240px"}):null;
  const imageHost=/(^|\.)(hdslb\.com|ytimg\.com|omnycontent\.com|douyinpic\.com|douyincdn\.com|byteimg\.com|itc\.cn|zjwtv\.com|nfapp\.southcn\.com)$/;
  let preview=null,hoverTimer=null;
- function clearPreview(){clearTimeout(hoverTimer);hoverTimer=null;if(preview){preview.frame.remove();preview.shell.classList.remove("has-preview");preview=null;}}
- function showPreview(r,shell){clearPreview();if(!shell.isConnected||document.hidden||detail.open)return;const p=player(r);if(p?.type!=="embed")return;const u=new URL(p.url);u.searchParams.set("autoplay","0");if(u.hostname==="player.bilibili.com")u.searchParams.set("muted","1");if(u.hostname==="www.youtube-nocookie.com")u.searchParams.set("mute","1");const frame=make("iframe","","culture-preview-frame");frame.title="原片预览："+r.title;frame.tabIndex=-1;frame.setAttribute("aria-hidden","true");frame.allow="autoplay 'none'; fullscreen 'none'";frame.referrerPolicy="strict-origin-when-cross-origin";frame.src=u.href;frame.onload=()=>{if(preview?.frame===frame)shell.classList.add("has-preview");};preview={frame,shell};shell.classList.add("has-preview");shell.append(frame);}
+ function clearPreview(){clearTimeout(hoverTimer);hoverTimer=null;if(preview){clearTimeout(preview.timer);preview.frame.remove();preview.shell.removeAttribute("aria-busy");preview.shell.classList.remove("has-preview");preview=null;}}
+ function showPreview(r,shell){clearPreview();if(!shell.isConnected||document.hidden||detail.open)return;const p=player(r);if(p?.type!=="embed")return;const u=new URL(p.url);u.searchParams.set("autoplay","0");if(u.hostname==="player.bilibili.com")u.searchParams.set("muted","1");if(u.hostname==="www.youtube-nocookie.com")u.searchParams.set("mute","1");const frame=make("iframe","","culture-preview-frame");frame.title="原片预览："+r.title;frame.tabIndex=-1;frame.setAttribute("aria-hidden","true");frame.allow="autoplay 'none'; fullscreen 'none'";frame.referrerPolicy="strict-origin-when-cross-origin";frame.src=u.href;frame.style.opacity="0";
+ shell.setAttribute("aria-busy","true");
+ frame.onload=()=>{if(preview?.frame!==frame)return;clearTimeout(preview.timer);shell.removeAttribute("aria-busy");frame.style.opacity="1";shell.classList.add("has-preview");};
+ const timeout=()=>{if(preview?.frame!==frame)return;clearPreview();const button=shell.querySelector(".culture-preview-action");if(button)button.textContent="重试预览";};
+ frame.onerror=timeout;preview={frame,shell,timer:setTimeout(timeout,4500)};shell.append(frame);}
  const visibility=()=>{if(document.hidden)clearPreview();};document.addEventListener("visibilitychange",visibility);
  function picture(r,box,shell,position=0){
  const p=palette[category]||palette[r.category]||palette["其他乡音"];box.style.setProperty("--cover-dark",p[1]);box.style.setProperty("--cover-light",p[0]);const original=safe(r.url),source=player(r);
@@ -70,7 +75,7 @@ window.showCulture = function(host) {
        img.alt="";img.referrerPolicy="no-referrer";img.decoding="async";
        img.fetchPriority=position<2?"high":"low";
        shell.dataset.coverStatus="loading";
-       const timeout=setTimeout(fail,3500);
+       const timeout=setTimeout(fail,2100);
        function done(){clearTimeout(timeout);img.onload=img.onerror=null;}
        function fail(){done();img.removeAttribute("src");attempt();}
        img.onerror=fail;
@@ -99,7 +104,13 @@ window.showCulture = function(host) {
  function card(r,position=0){const a=make("div","","card"),p=player(r),thumb=make(p?"button":"a","","culture-thumb");if(p){thumb.type="button";thumb.onclick=()=>open(r);}else{const u=safe(r.url);if(u){thumb.href=u.href;thumb.target="_blank";thumb.rel="noopener noreferrer";}}thumb.setAttribute("aria-label",(p?.type==="pdf"?"阅读 ":"打开 ")+r.title);const shell=make("div","","culture-preview-shell");shell.append(thumb);picture(r,thumb,shell,position);
  thumb.append(make("span",p?.type==="pdf"?"阅":p?"▶":"↗","culture-play"),make("span",duration(r.seconds)||r.platform,"culture-duration"));
  const title=make(p?"button":"a",r.title,"culture-title");if(p){title.type="button";title.onclick=()=>open(r);}else{title.href=r.url;title.target="_blank";title.rel="noopener noreferrer";}
- const info=make("div","","culture-info");info.append(title,make("p",[r.creator||r.platform,r.creator?r.platform:"",r.date].filter(Boolean).join(" · "),"meta"));const foot=make("div","","culture-actions");foot.append(link(r,"原平台 ↗"));if(r.related?.length)foot.append(make("button","相关内容 "+r.related.length));if(r.related?.length)foot.lastChild.onclick=()=>open(r);info.append(foot);a.append(shell,info);return a;}
+ const info=make("div","","culture-info");info.append(title,make("p",[r.creator||r.platform,r.creator?r.platform:"",r.date].filter(Boolean).join(" · "),"meta"));const foot=make("div","","culture-actions");foot.append(link(r,"原平台 ↗"));if(r.related?.length)foot.append(make("button","相关内容 "+r.related.length));if(r.related?.length)foot.lastChild.onclick=()=>open(r);const bv=r.url.match(/BV[a-zA-Z0-9]{10}/)?.[0];
+ if(bv&&typeof segmentGroups!=="undefined"){
+ const ix=segmentGroups.findIndex(g=>g[0]===bv);
+ if(ix>=0){const listen=make("button","分段听");listen.onclick=()=>{segmentChoice=ix;window.render(7);const panel=document.querySelector(".continuous");panel.open=true;panel.scrollIntoView({block:"start"})};foot.append(listen);}
+ const track=audioTitles.findIndex(t=>t[0]===bv);
+ if(myTracks.has(track)){const local=make("button","听本机音轨");local.onclick=()=>playTrack(track);foot.append(local)}
+ } info.append(foot);a.append(shell,info);return a;}
  function select(id,values,label){const n=el(id);n.append(new Option(label,""));for(const v of values)n.append(new Option(id==="creatorFilter"?v+"（"+items.filter(r=>r.creator===v).length+"）":v,v));}
  select("platform",[...new Set(items.map(r=>r.platform))].sort(),"全部平台");select("creatorFilter",[...new Set(items.map(r=>r.creator).filter(Boolean))].sort((a,b)=>a.localeCompare(b,"zh")),"全部创作者");select("dialect",[...new Set(items.map(r=>r.dialect).filter(Boolean))].sort(),"全部方言点");
  const tabs=new Map();for(const c of cats){const b=make("button",c);b.type="button";b.onclick=()=>{if(category!==c){for(const id of ["query","platform","creatorFilter","dialect","mode"])el(id).value="";}category=c;page=0;cuePage=0;sub="";mediaSub="";render();};tabs.set(c,b);el("categories").append(b);}

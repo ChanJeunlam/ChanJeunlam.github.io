@@ -55,7 +55,7 @@ async function openFreshCulture() {
   else body.textContent="正在读取目录…";
   let online = false;
   const controller = new AbortController();
-  const timeout = setTimeout(() => controller.abort(), 12000);
+  const timeout = setTimeout(() => controller.abort(), 4000);
   try {
     const url = new URL("culture-data.js", location.href);
     url.searchParams.set("fresh", String(Date.now()));
@@ -427,6 +427,7 @@ function detail(i) {
  <h1>${w.word} <small>${w.variants || ""}</small></h1><p>普通话拼音　${single ? w.han.join(" / ") || "待核" : w.mpy}</p>
  ${w.meaning ? "<p>" + w.meaning + "</p>" : ""}
  ${cues ? cues + "<small>点击在 B 站原片中听上下文，片中读法未逐音核定。</small>" : "<small>尚无对应的教学原声。</small>"}
+ ${single&&w.sounds.length>1?'<div class="soundIndex">'+w.sounds.map((py,n)=>btn(py,"pronounce("+i+","+n+",this)")).join("")+'<small> 选音试读</small></div>':""}
  <h3>雷州拼音 <small>${attestedForms.has(w.word) ? "词内变读" : "字典本调"} · 合成音待核</small></h3>
  ${w.reference ? "<p>参照「" + w.reference + "」字音，待核对。</p>" : ""}
  ${rows || "<p>字表暂无可核对的雷州音。</p>"}
@@ -459,6 +460,10 @@ function detail(i) {
     }
   };
 }
+function realExample(text){
+ const clip=cueRows.find(c=>clean(c.text)===clean(text));
+ return clip?cueButton(clip,localPack?"听本机原声":"听原课"):"";
+}
 function sentenceExample(j) {
   const [s, py] = sentenceBank[j];
   let n = 0;
@@ -469,7 +474,7 @@ function sentenceExample(j) {
       s,
       [...s].map((c) => (clean(c) ? ps[n++] : "")),
     ) +
-    " " +
+    realExample(s) +
     btn(
       icon + "合成试读",
       "playLines([sentenceBank[" + j + "][1].split(' ')],this)",
@@ -494,6 +499,7 @@ function sentence(i) {
     "。</div><p>普通话　" +
     zh +
     "。</p>" +
+    '<div class="parallelRows"><b>换个人称听一听</b>'+drills.slice(base,base+3).map(([line],k)=>'<div><span>'+line+'</span>'+realExample(line)+btn("试读","playLines([drills["+(base+k)+"][2]],this)")+'</div>').join("")+'</div>'+
     contextExamples(text) + practiceTools(i) +
     '<div class="row">' +
     btn(icon + "整句合成试读", "playLines([drills[" + i + "][2]],this)") +
@@ -632,8 +638,7 @@ function findPoems() {
           "</small><h3>" +
           t +
           "</h3><p>" +
-          l.slice(0, 2).join("") +
-          "</p></button>",
+          l.slice(0, 2).join("<br>") + '</p><span class="poemCount">'+l.length+' 句 · '+(l.some(line=>reading(line,true).includes("?"))?"部分缺音":"可整首试读")+'</span></button>',
       )
       .join("") || "没有匹配的诗词";
   $("#ppage").innerHTML = pager(
