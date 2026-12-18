@@ -37,11 +37,27 @@ header nav .mainNavItem{width:100%;min-height:58px;flex-direction:column;gap:4px
 header nav .mainNavItem.on{background:#145b50;color:#fff;border-color:#145b50}
 header nav .mainNavItem svg{width:19px;height:19px}
 }
-</style><style>#historyView{max-width:850px;margin:auto}#historyView h1{font-size:30px}#historyView .historyTimeline,#historyView .historyCard{background:#fffefa;border:1px solid #dce3d9;border-radius:16px;padding:20px;margin:14px 0;scroll-margin-top:16px}#historyView .historyCard h2{font-size:21px;margin:8px 0}#historyView .historyCard p{line-height:1.85}#historyView .historyCard a{color:#145b50;overflow-wrap:anywhere}#historyView .historyIndex{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}#historyView .historyIndex a{padding:10px 4px;text-align:center;background:#e7eee5;border-radius:8px;color:#145b50;text-decoration:none;font-size:14px}@media(max-width:600px){#historyView .historyIndex{grid-template-columns:repeat(2,minmax(0,1fr))}#historyView .historyCard{padding:16px}}</style></head>
+</style><style>#historyView{max-width:850px;margin:auto}#historyView h1{font-size:30px}#historyView .historyTimeline,#historyView .historyCard{background:#fffefa;border:1px solid #dce3d9;border-radius:16px;padding:20px;margin:14px 0;scroll-margin-top:16px}#historyView .historyCard h2{font-size:21px;margin:8px 0}#historyView .historyCard p{line-height:1.85}#historyView .historyCard a{color:#145b50;overflow-wrap:anywhere}#historyView .historyIndex{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}#historyView .historyIndex a{padding:10px 4px;text-align:center;background:#e7eee5;border-radius:8px;color:#145b50;text-decoration:none;font-size:14px}@media(max-width:600px){#historyView .historyIndex{grid-template-columns:repeat(2,minmax(0,1fr))}#historyView .historyCard{padding:16px}}</style><style>
+#mobileMenu,#mobilePage,#drawerHeading,#menuShade{display:none}
+@media(max-width:860px){
+body header{display:flex;align-items:center;justify-content:flex-start;gap:10px;min-height:58px;padding:calc(8px + env(safe-area-inset-top)) 15px 8px}
+#mobileMenu{display:grid;place-items:center;width:44px;height:44px;flex:none;padding:0;border:0;background:#e7eee5;border-radius:10px;color:#145b50;font-size:23px}
+#mobilePage{display:block;margin-left:auto;color:#526c65;font-size:14px}
+header nav#mainNavigation{display:none;position:fixed;inset:calc(68px + env(safe-area-inset-top)) auto 0 0;width:min(82vw,300px);box-sizing:border-box;margin:0;padding:12px 14px 24px;overflow:auto;background:#fffefa;z-index:1002;grid-template-columns:1fr;align-content:start;gap:8px}
+header.menuOpen nav#mainNavigation{display:grid}
+header nav .mainNavItem{flex-direction:row;justify-content:flex-start;gap:12px;padding:12px;min-height:48px;font-size:15px}
+header.menuOpen #drawerHeading{display:flex;position:fixed;inset:0 auto auto 0;width:min(82vw,300px);height:calc(68px + env(safe-area-inset-top));box-sizing:border-box;padding:env(safe-area-inset-top) 14px 0;align-items:center;justify-content:space-between;background:#fffefa;z-index:1002}
+#menuClose{width:44px;height:44px;padding:0;border-radius:50%;font-size:27px;background:#edf1e9;color:#145b50}
+header.menuOpen #menuShade{display:block;position:fixed;inset:0;width:100%;height:100%;border:0;border-radius:0;background:#102d2b80;z-index:1001;padding:0}
+html:has(header.menuOpen){overflow:hidden}
+}
+</style></head>
   <body>
     <header>
-      <strong><i>雷</i> 雷语</strong>
-      <nav aria-label="主要功能"></nav>
+      <button type="button" id="mobileMenu" aria-label="展开功能菜单" aria-expanded="false" aria-controls="mainNavigation">☰</button><strong><i>雷</i> 雷语</strong><span id="mobilePage">字典</span>
+      <button type="button" id="menuShade" aria-label="关闭菜单" hidden></button>
+      <div id="drawerHeading"><strong>雷语 · 功能导航</strong><button type="button" id="menuClose" aria-label="关闭菜单">×</button></div>
+      <nav id="mainNavigation" aria-label="主要功能"></nav>
 
     </header>
     <main>
@@ -116,5 +132,11 @@ header nav .mainNavItem svg{width:19px;height:19px}
         });
       });
     </script>
-  </body>
+  <script>
+(()=>{const header=document.querySelector('header'),menu=document.getElementById('mobileMenu'),nav=document.getElementById('mainNavigation'),shade=document.getElementById('menuShade'),close=document.getElementById('menuClose'),label=document.getElementById('mobilePage');if(!menu||!nav)return;
+function toggle(open){header.classList.toggle('menuOpen',open);menu.setAttribute('aria-expanded',String(open));shade.hidden=!open;if(open)close.focus();else if(document.activeElement===close||nav.contains(document.activeElement))menu.focus();}
+function sync(){const active=nav.querySelector('[aria-current="page"]');if(active)label.textContent=active.textContent.trim();}
+menu.addEventListener('click',()=>toggle(!header.classList.contains('menuOpen')));close.addEventListener('click',()=>toggle(false));shade.addEventListener('click',()=>toggle(false));nav.addEventListener('click',e=>{if(e.target.closest('button')){sync();toggle(false);}});document.addEventListener('keydown',e=>{if(e.key==='Escape'&&header.classList.contains('menuOpen'))toggle(false);});new MutationObserver(sync).observe(nav,{childList:true,subtree:true});matchMedia('(max-width:860px)').addEventListener('change',()=>toggle(false));sync();
+})();
+</script></body>
 </html>
