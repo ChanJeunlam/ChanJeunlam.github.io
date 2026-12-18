@@ -20,7 +20,9 @@ const glbMatches = js.match(/["']\.\/guide\.glb["']/g) || [];
 if (glbMatches.length !== 1) throw new Error("Expected exactly one guide.glb runtime reference; found " + glbMatches.length);
 js = js.replace(glbMatches[0], JSON.stringify(glbUri));
 
-let output = html;
+// The recovery script belongs only to the network entry. Never redirect the
+// standalone file to itself on a GPU failure.
+let output = html.replace(/<script id="online-recovery">[\s\S]*?<\/script>/, "");
 output = output.replace(scriptTag[0], () => '<script type="module">\n' + js + '\n</script>');
 output = output.replace(styleTag[0], () => '<style>\n' + css + '\n</style>');
 
