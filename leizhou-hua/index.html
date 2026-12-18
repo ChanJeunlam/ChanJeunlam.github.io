@@ -24,6 +24,19 @@
 #wordDialog>.nowPlaying{flex:none;position:relative;bottom:auto}
 html:has(#wordDialog[open]){overflow:hidden}
 @media(max-width:730px){#wordDialog{width:calc(100% - 24px);max-width:calc(100% - 24px);margin:auto;max-height:84vh;max-height:84dvh;border-radius:20px}#wordDialog>article{padding:0 16px 18px}#wordDialog>form{padding:8px 10px 2px}}
+</style><style>
+header nav{display:flex;gap:8px;overflow:visible;align-items:stretch;justify-content:flex-end}
+header nav .mainNavItem{display:flex;align-items:center;justify-content:center;gap:6px;min-width:0;min-height:44px;padding:9px 12px;border:1px solid transparent;border-radius:10px;white-space:nowrap;font-size:14px;color:#315a50;background:transparent}
+header nav .mainNavItem svg{position:static;display:block;flex:none;width:20px;height:20px;max-width:20px;max-height:20px;transform:none}
+header nav .mainNavItem.on{background:#145b50;color:white;border-color:#145b50}
+header nav .mainNavItem:focus-visible{outline:2px solid #bd5032;outline-offset:2px}
+@media(max-width:860px){
+body header{display:block;height:auto;padding:calc(12px + env(safe-area-inset-top)) 15px 4px}
+header nav{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;width:100%;margin:12px 0 8px;overflow:visible}
+header nav .mainNavItem{width:100%;min-height:58px;flex-direction:column;gap:4px;padding:7px 2px;font-size:13px;line-height:1.3;background:#eeeee6;border-color:#e1e5dc}
+header nav .mainNavItem.on{background:#145b50;color:#fff;border-color:#145b50}
+header nav .mainNavItem svg{width:19px;height:19px}
+}
 </style></head>
   <body>
     <header>
@@ -94,7 +107,7 @@ html:has(#wordDialog[open]){overflow:hidden}
     <script defer src="culture-data.js?v=107"></script>
     <script defer src="culture-covers.js?v=107"></script>
     <script defer src="culture.js?v=107"></script>
-    <script defer src="app.js?v=108"></script>
+    <script defer src="app.js?v=109"></script>
       <script>
       window.addEventListener("DOMContentLoaded", function() {
         const body = document.getElementById("body");
