@@ -1,0 +1,2 @@
+f798b66cb2e94f156df3349d876101212978abacad11104a8e259a2ecbb4acea  leizhou-hua/release/Leiyu-0.10.5-Android.apk
+bd3e5409179a6ead8c5c239198194104a28fa67f5e42cd3b68441e93e0fb7228  leizhou-hua/release/desktop.zip
