@@ -410,7 +410,8 @@ function detail(i) {
     .map(([s], j) => (s.includes(w.word) ? j : -1))
     .filter((n) => n >= 0)
     .slice(0, 2);
-  const cues = contextExamples(w.word) || cueLinks(w.word, 3);
+  const own=reviewedMatch(w.word);
+  const cues = (own ? btn("听本机候选 · 未复核",own):"")+(contextExamples(w.word)||cueLinks(w.word,3));
   const highlighted = !page ? w.search.indexOf(cueQuery(query)) : -1;
   const rows = w.sounds
     .map(
@@ -420,13 +421,13 @@ function detail(i) {
           .map((p) => reader.ipa[p])
           .join(
             " ",
-          )}</small><p>${remarks[w.word]?.[s] || (w.lit === s ? "文读候选" : "")}</p></div>${voiceButton(w, j)}<button class="slow" onclick="pronounce(${i},${j},this,.72)">慢读</button></div>`,
+          )}</small><p>${remarks[w.word]?.[s] || (w.lit === s ? "文读候选" : "")}</p></div>${voiceButton(w, j)}<button class="slow" onclick="pronounce(${i},${j},this,.72)">合成慢读</button></div>`,
     )
     .join("");
   show(`<small>${w.kind} · ${single ? (w.rank ? "规范字表 " + w.rank : "方言及扩展字") : w.origin}</small>
  <h1>${w.word} <small>${w.variants || ""}</small></h1><p>普通话拼音　${single ? w.han.join(" / ") || "待核" : w.mpy}</p>
  ${w.meaning ? "<p>" + w.meaning + "</p>" : ""}
- ${cues ? cues + "<small>点击在 B 站原片中听上下文，片中读法未逐音核定。</small>" : "<small>尚无对应的教学原声。</small>"}
+ ${cues ? cues + "<small>原课按完整词句回放，片中读法未逐音核定。</small>" : "<small>尚无对应的教学原声。</small>"}
  ${single&&w.sounds.length>1?'<div class="soundIndex">'+w.sounds.map((py,n)=>btn(py,"pronounce("+i+","+n+",this)")).join("")+'<small> 选音试读</small></div>':""}
  <h3>雷州拼音 <small>${attestedForms.has(w.word) ? "词内变读" : "字典本调"} · 合成音待核</small></h3>
  ${w.reference ? "<p>参照「" + w.reference + "」字音，待核对。</p>" : ""}
@@ -502,7 +503,7 @@ function sentence(i) {
     '<div class="parallelRows"><b>换个人称听一听</b>'+drills.slice(base,base+3).map(([line],k)=>'<div><span>'+line+'</span>'+realExample(line)+btn("试读","playLines([drills["+(base+k)+"][2]],this)")+'</div>').join("")+'</div>'+
     contextExamples(text) + practiceTools(i) +
     '<div class="row">' +
-    btn(icon + "整句合成试读", "playLines([drills[" + i + "][2]],this)") +
+    realExample(text) + btn(icon + "整句合成试读", "playLines([drills[" + i + "][2]],this)") +
     '<small>教学拟句 · 连读实验</small></div></section><section class="actions"><h3>换个说法 <small>20 组</small></h3><div class="verbs">' +
     drills
       .map(([t], j) =>

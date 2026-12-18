@@ -1577,3 +1577,6 @@ header nav button.on {
 .poemItem .poemCount{color:#246752;font-size:12px;display:block;margin-top:10px}
 .poemItem p{line-height:1.75;display:block;white-space:normal;height:auto;max-height:none}
 .continuous select{min-width:0;overflow:hidden;text-overflow:ellipsis}
+#showFilter{display:block;width:100%;margin-top:12px;padding:11px;border:1px solid #acc8b8;background:#fff;border-radius:10px;font:inherit}
+#topicHint:not(:empty){display:block;margin:8px 0;line-height:1.8;color:#286052}
+.clipControls select{font:inherit;color:var(--pine);padding:7px;border-radius:9px;border:1px solid #abc7b9;background:#fff}

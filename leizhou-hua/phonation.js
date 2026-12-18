@@ -52,6 +52,7 @@ function phraseContext(seq,j){
   const delta=["L"+a,"R"+b,"L"+a+t,"R"+t+b,"N"+n+pos,"T"+t+pos].reduce((v,key)=>v+(timingResidual[key]||0),0);
   return [cadence[pos][0]+Math.max(-55,Math.min(55,delta)),...[1,2,3].map(k=>exact?.[k]??tone?.[k]??null)];
 }
+const smoothLinks = true;
 function makePhrase(seq, pace = 1) {
   if (!seq.length || seq.includes("?")) throw Error("这段有缺音字，暂不可试读");
   const units = seq.map((s) => (s ? phone(s) : null));
@@ -198,7 +199,7 @@ function makePhrase(seq, pace = 1) {
             : 0;
       const excitation = ((pulse - last) * 155) / hz;
       last = pulse;
-      const onsetVoice = bridgeIn && !o ? 0.7 : nasalStart ? 0.58 : 0;
+      const onsetVoice = smoothLinks && bridgeIn ? (!o ? 0.86 : 0.63) : bridgeIn && !o ? 0.7 : nasalStart ? 0.58 : 0;
       const voiced =
         onsetVoice + (1 - onsetVoice) * clamp((time - lead + 0.006) / 0.021);
       const mix =
@@ -238,9 +239,9 @@ function makePhrase(seq, pace = 1) {
               : breath;
       previousNoise = breath;
       const fade =
-        (bridgeIn ? 0.64 + 0.36 * clamp(time / 0.012) : clamp(time / 0.006)) *
+        (bridgeIn ? 1 - (smoothLinks ? 0.1 : 0.36) * (1 - clamp(time / 0.012)) : clamp(time / 0.006)) *
         (bridgeOut
-          ? 0.64 + 0.36 * clamp(tail / 0.012)
+          ? 1 - (smoothLinks ? 0.1 : 0.36) * (1 - clamp(tail / 0.012))
           : clamp(tail / (stop ? 0.009 : end ? 0.048 : 0.016)));
       wave[offset++] =
         Math.tanh((sample * level + frication * turbulence) * 2.55) * fade;
