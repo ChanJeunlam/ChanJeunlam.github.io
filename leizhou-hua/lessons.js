@@ -127,12 +127,13 @@ function restoreLessons() {
   lessonSource = -1;
   render(7);
 }
+const manageAudio = ["localhost","127.0.0.1"].includes(location.hostname) && location.hash === "#manage";
 function lessonHome() {
   body.innerHTML =
     stageHeading("听原声", "从一个词听到一整句话") +
-    localTools() +
+    (manageAudio ? localTools() +
     continuousPanel() +
-    privateShelf() +
+    privateShelf() : "") +
     contrastPanel() +
     quickClips() +
     moreListening() +
@@ -427,7 +428,7 @@ function contrastPanel() {
     "</div>" +
     (localPack
       ? btn("连听本组原声", "playSet(pairChoice)")
-      : "<small>打开 809 段教学包，可连听整组真人示范。</small>") +
+      : "") +
     '<div class="compare">' +
     ids
       .map((id, j) => {

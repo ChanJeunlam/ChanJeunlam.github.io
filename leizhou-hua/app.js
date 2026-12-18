@@ -42,9 +42,9 @@ const poemCounts = Object.fromEntries(
 const originStat = words.filter((w) => w.kind === "单字" && w.py).length;
 function hero() {
   return `<section id="hero"><div class="landscape"></div><small>雷州半岛　·　乡音手册</small><h1>雷州话字典</h1>
- <p>${count(characters.size)} 个单字　${count(words.length - characters.size)} 个词组　${count(anthology.length)} 首诗词</p>
+ <p>${count(characters.size)} 个单字（${count(voicedCount)} 个有读音）　${count(words.length - characters.size)} 个词组　${count(anthology.length)} 首诗词</p>
  <div class="searchbar">${searchIcon}<input id="search" type="search" aria-label="查词" placeholder="查字词、雷州拼音或普通话拼音" autocomplete="off" maxlength="120"><button class="action" onclick="runSearch()">查字</button></div>
- <div class="quick">试一试 ${["爸", "食饭", "汝好", "雷州市", "静夜思"].map((s) => btn(s, "searchFor('" + s + "')")).join("")}</div></section><section aria-label="雷语客户端下载" style="margin:18px auto 26px;max-width:860px;padding:18px;border:1px solid #dce5dc;border-radius:16px;background:#fffefa"><div style="display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap"><div><b style="font-size:18px;color:#183e39">不习惯网页？下载雷语客户端</b><p style="margin:5px 0;color:#65776d;font-size:13px">Windows 电脑解压即用 · Android 手机安装 APK</p></div><a href="https://github.com/ChanJeunlam/ChanJeunlam.github.io/releases/tag/leiyu-v0.10.5" target="_blank" rel="noopener" style="color:#145b50;font-size:13px">查看版本说明 ↗</a></div><div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:14px"><a href="https://github.com/ChanJeunlam/ChanJeunlam.github.io/releases/download/leiyu-v0.10.5/Leiyu-0.10.5-Windows-x64.zip" style="display:inline-block;padding:10px 16px;border-radius:10px;background:#e7f1e9;color:#145b50;text-decoration:none;font-weight:600">下载 Windows x64</a><a href="https://github.com/ChanJeunlam/ChanJeunlam.github.io/releases/download/leiyu-v0.10.5/Leiyu-0.10.5-Android.apk" style="display:inline-block;padding:10px 16px;border-radius:10px;background:#e7f1e9;color:#145b50;text-decoration:none;font-weight:600">下载 Android APK</a></div><small style="display:block;margin-top:10px;color:#78877e">Android 安装时可能需要允许浏览器安装应用；Windows 版目前未进行代码签名。</small></section>`;
+ <div class="quick"><button onclick="toneSheet()">同音异调表</button> 试一试 ${["爸", "食饭", "汝好", "雷州市", "静夜思"].map((s) => btn(s, "searchFor('" + s + "')")).join("")}</div></section><section aria-label="雷语客户端下载" style="margin:18px auto 26px;max-width:860px;padding:18px;border:1px solid #dce5dc;border-radius:16px;background:#fffefa"><div style="display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap"><div><b style="font-size:18px;color:#183e39">不习惯网页？下载雷语客户端</b><p style="margin:5px 0;color:#65776d;font-size:13px">Windows 电脑解压即用 · Android 手机安装 APK</p></div><a href="https://github.com/ChanJeunlam/ChanJeunlam.github.io/releases/tag/leiyu-v0.10.5" target="_blank" rel="noopener" style="color:#145b50;font-size:13px">查看版本说明 ↗</a></div><div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:14px"><a href="https://github.com/ChanJeunlam/ChanJeunlam.github.io/releases/download/leiyu-v0.10.5/Leiyu-0.10.5-Windows-x64.zip" style="display:inline-block;padding:10px 16px;border-radius:10px;background:#e7f1e9;color:#145b50;text-decoration:none;font-weight:600">下载 Windows x64</a><a href="https://github.com/ChanJeunlam/ChanJeunlam.github.io/releases/download/leiyu-v0.10.5/Leiyu-0.10.5-Android.apk" style="display:inline-block;padding:10px 16px;border-radius:10px;background:#e7f1e9;color:#145b50;text-decoration:none;font-weight:600">下载 Android APK</a></div><small style="display:block;margin-top:10px;color:#78877e">Android 安装时可能需要允许浏览器安装应用；Windows 版目前未进行代码签名。</small></section>`;
 }
 let cultureRequestSerial = 0;
 async function openFreshCulture() {
@@ -425,7 +425,7 @@ function detail(i) {
     )
     .join("");
   show(`<small>${w.kind} · ${single ? (w.rank ? "规范字表 " + w.rank : "方言及扩展字") : w.origin}</small>
- <h1>${w.word} <small>${w.variants || ""}</small></h1><p>普通话拼音　${single ? w.han.join(" / ") || "待核" : w.mpy}</p>
+ ${single?btn("同音异调表","toneSheet(words["+i+"].word)"):""}<h1>${w.word} <small>${w.variants || ""}</small></h1><p>普通话拼音　${single ? w.han.join(" / ") || "待核" : w.mpy}</p>
  ${w.meaning ? "<p>" + w.meaning + "</p>" : ""}
  ${cues ? cues + "<small>原课按完整词句回放，片中读法未逐音核定。</small>" : "<small>尚无对应的教学原声。</small>"}
  ${single&&w.sounds.length>1?'<div class="soundIndex">'+w.sounds.map((py,n)=>btn(py,"pronounce("+i+","+n+",this)")).join("")+'<small> 选音试读</small></div>':""}
@@ -513,7 +513,7 @@ function sentence(i) {
       )
       .join("") +
     "</div></section></div>" +
-    contrastPanel() +
+    '<section id="slotPractice">'+slotPractice()+'</section><section id="phraseLab">'+phraseLab()+'</section>'+contrastPanel() +
     "<h3>字典例句 · " +
     sentenceBank.length +
     ' 条</h3><input type="search" aria-label="查例句" placeholder="搜例句中的字词或拼音"><section id="samples"></section>';
@@ -760,4 +760,68 @@ function verseWorkshop(i){
       (reading(line,true).includes("?")?"缺音待补":btn("慢读本句","playLines([reading(anthology["+i+"][2]["+j+"],true)],this,null,.72)"))+
       (lines[j+1]?'<details><summary>下一句是什么？</summary><p>'+lines[j+1]+'</p></details>':"")+'</details>').join("")+'</section>';
 }
+// Index each attested reading separately. Tone numbers are dictionary codes.
+const toneMap = new Map();
+let voicedCount = 0;
+for (const w of characters.values()) {
+  if (w.sounds.length) voicedCount++;
+  w.sounds.forEach((s,j)=>{
+    const key=s.slice(0,-1);
+    if (!toneMap.has(key)) toneMap.set(key,Array.from({length:6},()=>[]));
+    toneMap.get(key)[Number(s.slice(-1))-1].push([w,j]);
+  });
+}
+function toneSheet(q="爸"){
+  show(`<h2>同音异调表</h2><p>输入单字或雷州拼音，多音字可切换音节，点字查看释义。</p>
+    <input id="toneQuery" type="search" aria-label="查同音异调" placeholder="爸、ba、ba5" maxlength="22" oninput="toneRows(this.value)">
+    <div id="toneRows"></div><small>按词典调号分组，空格表示暂未收录。试听为实验合成，实际连读可能变调。</small>`);
+  $("#toneQuery").value=q;
+  toneRows(q);
+}
+function toneRows(q,choice){
+  q=q.trim().toLowerCase();
+  const keys=characters.has(q)?[...new Set(characters.get(q).sounds.map(s=>s.slice(0,-1)))]:[q.replace(/[1-6]$/,"")].filter(k=>toneMap.has(k));
+  const key=choice||keys[0];
+  const tabs=keys.map(k=>btn(k,"toneRows(document.getElementById('toneQuery').value,'"+k+"')",k===key)).join("");
+  $("#toneRows").innerHTML=key?tabs+toneMap.get(key).map((list,i)=>{
+    const code=key+(i+1);
+    return '<div class="toneLine"><div><b>'+bottle(code)+'</b><br>'+(list.length?btn("试听","pronounce("+list[0][0].id+","+list[0][1]+",this)"):"")+'</div><div>'+
+    (list.map(([w])=>btn(w.word,"detail("+w.id+")",q===w.word)).join("")||"<small>暂无收字</small>")+"</div></div>";
+  }).join(""):"<p>暂无对应字音。试试这些音节</p>"+[...toneMap.keys()].filter(k=>k.startsWith(q)).sort().slice(0,30).map(k=>btn(k,"toneSheet('"+k+"')")).join("");
+}
+
+// Use complete teaching utterances instead of inventing combinations.
+const starts=["我到","我在","我是","我会","我有","我无","无使","汝是","汝做","大家","一个","一份","今天","等下","老板","我的","这是","我们","小明","中秋"];
+function slotPractice(n=0,j=0){
+  const prefix=starts[n];
+  const options=cueRows.filter(c=>c.text.startsWith(prefix)&&c.text.length>=4);
+  const c=options[j];
+  const change=(k,m)=>"document.getElementById('slotPractice').innerHTML=slotPractice("+k+","+m+")";
+  return "<h3>换半句，听整句</h3><small>先选开头，再换后半句。保留教学原字幕，部分含普通话。</small><div>"+
+    starts.map((s,k)=>btn(s+"…",change(k,0),k===n)).join("")+
+    '</div><p class="slotLine">'+prefix+"<strong>"+bottle(c.text.slice(2))+"</strong></p>"+
+    options.map((r,k)=>btn(bottle(r.text.slice(2)),change(n,k),k===j)).join("")+
+    '<p>'+cueButton(c,"听这一句")+' '+btn("下一句",change(n,(j+1)%options.length))+'</p>'+
+    [...c.text].map(ch=>characters.has(ch)?btn(ch,"detail("+characters.get(ch).id+")"):"").join("");
+}
+
+const patterns=[
+  ["提问","听句末怎样发问",/未|乜|几|何|怎|底|哪|吗|？/],
+  ["否定","找一找否定词放在动词前还是后",/无|莫|勿|不|唔|未/],
+  ["时间","比较时间词与主语的先后",/今|日|明|昨|早|晚|时|点|夜|年/],
+  ["出行","听目的地跟在哪个动词后面",/来|去|到|车|路|行|返/],
+  ["饮食","把食物和动作搭配起来记",/茶|食|饮|饭|水|菜|粥|肉|鱼/],
+  ["买卖","留意数词和量词怎样搭配",/买|卖|钱|贵|便宜|斤|块|蚊/],
+  ["人称","区分说话人、听话人和第三人",/我|汝|伊|你|他/],
+  ["全部","选整句听原声，再找到想替换的部分",/./]
+];
+function phraseLab(n=0,offset=0){
+  const [name,hint,rule]=patterns[n];
+  const rows=cueRows.filter(c=>[...c.text].length>=4 && rule.test(c.text));
+  const go=(i)=>"phraseLab("+i+");document.getElementById('phraseLab').scrollIntoView({block:'center'})";
+  return '<h3>从原话学组句</h3>'+patterns.map(([t],i)=>btn(t,"document.getElementById('phraseLab').innerHTML="+go(i),i===n)).join("")+
+    '<p>'+hint+' · '+rows.length+' 条教学片段</p><div class="cueGrid">'+rows.slice(offset,offset+6).map(cueCard).join("")+'</div>'+
+    [-6,6].map(d=>offset+d>=0&&offset+d<rows.length?btn(d<0?"上一组":"下一组","document.getElementById('phraseLab').innerHTML=phraseLab("+n+","+(offset+d)+")"):"").join("");
+}
+
 render(location.hash === "#culture" ? 8 : location.hash === "#listen" ? 7 : 0);
