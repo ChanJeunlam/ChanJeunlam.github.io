@@ -485,9 +485,6 @@ function sentenceExample(j) {
   );
 }
 
-const scenePrompts={"问候":"你好|早上好|晚上好|好久不见|你叫什么名字|你从哪里来|最近怎么样|明天见|谢谢你|不用客气","家庭":"你爸爸在家吗|妈妈去哪里了|孩子睡了吗|我回家了|一起吃饭吧|今天谁做饭|帮我开门|把灯关掉|早点休息|家里来了客人","饮食":"你吃饭了吗|我饿了|我想喝水|这是什么菜|今天吃鱼|多吃一点|不要放辣椒|这个很好吃|饭煮好了|我吃饱了","购物":"这个多少钱|能便宜一点吗|我要买两斤|有没有新鲜的|给我一个袋子|我没有零钱|可以扫码吗|这个太贵了|我再看看|谢谢老板","出行":"你去哪里|我去市场|怎么走|离这里远吗|车什么时候来|我要回家|在这里停车|走慢一点|我们一起去|到了告诉我","天气":"今天很热|外面下雨了|风很大|明天会下雨吗|带上雨伞|太阳出来了|今天很冷|台风要来了|海上浪大|衣服干了吗","时间":"现在几点|今天星期几|你什么时候回来|明天早上见|等我一下|已经很晚了|我马上到|昨天去了哪里|下午有空吗|不要迟到","求助":"请帮帮我|我听不懂|请再说一次|说慢一点|我找不到路|哪里有医院|我的手机没电了|我不舒服|可以借一下吗|不用担心","工作":"今天要上班|你忙完了吗|我们一起做|这个怎么用|先休息一下|还有多少工作|明天继续|小心一点|已经做好了|辛苦了","渔农":"今天出海吗|鱼多不多|什么时候退潮|把渔网收起来|今天去田里|甘蔗熟了吗|要给菜浇水|今年收成怎么样|风浪太大|船回来了","节庆":"新年好|过年回家吗|一起去看雷剧|今天村里很热闹|准备年货|给长辈拜年|祝你身体健康|一起吃团圆饭|今晚有表演|欢迎来做客","日常交流":"你在做什么|我不知道|我明白了|这个是什么|你觉得怎么样|我也想去|先不要走|我等你|没有关系|下次再聊"};
-function scenePractice(){return '<section class="scenePractice"><h3>场景组句 · 120条语义练习</h3><p>选择生活场景，尝试用家乡话表达。以下是普通话练习题，雷州话答案与原声尚待母语者核实。</p><div class="sceneTabs">'+Object.keys(scenePrompts).map((k,i)=>'<button type="button" onclick="showScene('+i+',this)">'+k+'</button>').join('')+'</div><div id="sceneItems"></div></section>'}
-function showScene(i,b){const k=Object.keys(scenePrompts)[i];document.querySelectorAll('.sceneTabs button').forEach(x=>x.classList.toggle('on',x===b));document.getElementById('sceneItems').innerHTML=scenePrompts[k].split('|').map((s,j)=>'<details><summary>'+ (j+1)+'. '+s+'</summary><p>请尝试用雷州话表达，并向母语者核对。</p><small>雷州话文本、拼音及真人原声：待采录核实</small></details>').join('')}
 function sentence(i) {
   leavePractice();
   stopVoice();
@@ -495,7 +492,7 @@ function sentence(i) {
   const base = i - (i % 3),
     [text, zh, py] = drills[i];
   body.innerHTML =
-    stageHeading("日常组句", "从真实生活场景学习雷州话。") + scenePractice() +
+    stageHeading("日常组句", "选一个人称和动作，看看雷州话怎么说。") +
     '<div class="builder"><section class="practice"><h3>谁在说</h3>' +
     ["我", "汝", "伊"]
       .map((x, j) => btn(x, "sentence(" + (base + j) + ")", i % 3 === j))
@@ -522,7 +519,7 @@ function sentence(i) {
     "<h3>字典例句 · " +
     sentenceBank.length +
     ' 条</h3><input type="search" aria-label="查例句" placeholder="搜例句中的字词或拼音"><section id="samples"></section>';
-  showScene(0,document.querySelector(".sceneTabs button"));
+
   const search = $("#body input");
   search.oninput = () => {
     $("#samples").innerHTML =
