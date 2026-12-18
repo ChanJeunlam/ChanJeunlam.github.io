@@ -1527,3 +1527,53 @@ header nav button.on {
   width: 100%;
   min-width: 0;
 }
+.continuous {
+  margin: 1rem 0;
+  padding: 1rem;
+  border: 1px solid #63938255;
+  border-radius: 16px;
+  min-width: 0;
+}
+.continuous summary {
+  cursor: pointer;
+  font-weight: 700;
+}
+.continuous textarea,
+.continuous select {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  margin: 12px 0;
+  padding: 10px;
+  font: inherit;
+  background: transparent;
+  color: inherit;
+  border: 1px solid #63938288;
+  border-radius: 10px;
+}
+.continuous label {
+  display: inline-block;
+  cursor: pointer;
+  margin: 0.5rem 0;
+}
+#cutGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(124px, 1fr));
+  gap: 6px;
+  max-height: 260px;
+  overflow: auto;
+  margin-bottom: 12px;
+}
+#cutGrid button {
+  font-size: 13px;
+  padding: 10px 2px;
+  font-variant-numeric: tabular-nums;
+}
+.parallelRows,.soundIndex{padding:12px;margin:14px 0;background:#f2f5ef;border-radius:12px}
+.parallelRows>div,.soundIndex{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+.parallelRows>div{border-top:1px solid #d5dfd9;padding:7px 0;margin-top:7px}
+.parallelRows span{margin-right:auto;font:18px var(--song)}
+.soundIndex button,.parallelRows button{background:white;border:1px solid #abc7b9;color:#145946}
+.poemItem .poemCount{color:#246752;font-size:12px;display:block;margin-top:10px}
+.poemItem p{line-height:1.75;display:block;white-space:normal;height:auto;max-height:none}
+.continuous select{min-width:0;overflow:hidden;text-overflow:ellipsis}
