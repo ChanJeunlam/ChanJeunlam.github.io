@@ -107,7 +107,7 @@ window.showCulture = function(host) {
  const info=make("div","","culture-info");info.append(title,make("p",[r.creator||r.platform,r.creator?r.platform:"",r.date].filter(Boolean).join(" · "),"meta"));const foot=make("div","","culture-actions");foot.append(link(r,"原平台 ↗"));if(r.related?.length)foot.append(make("button","相关内容 "+r.related.length));if(r.related?.length)foot.lastChild.onclick=()=>open(r);const bv=r.url.match(/BV[a-zA-Z0-9]{10}/)?.[0];
  if(bv&&typeof segmentGroups!=="undefined"){
  const ix=segmentGroups.findIndex(g=>g[0]===bv);
- if(ix>=0){const listen=make("button","分段听");listen.onclick=()=>{segmentChoice=ix;window.render(7);const panel=document.querySelector(".continuous");panel.open=true;panel.scrollIntoView({block:"start"})};foot.append(listen);}
+ if(ix>=0&&typeof manageAudio!=="undefined"&&manageAudio){const listen=make("button","分段听");listen.onclick=()=>{segmentChoice=ix;window.render(7);const panel=document.querySelector(".continuous");panel.open=true;panel.scrollIntoView({block:"start"})};foot.append(listen);}
  const track=audioTitles.findIndex(t=>t[0]===bv);
  if(myTracks.has(track)){const local=make("button","听本机音轨");local.onclick=()=>playTrack(track);foot.append(local)}
  } info.append(foot);a.append(shell,info);return a;}

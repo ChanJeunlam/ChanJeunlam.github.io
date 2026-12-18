@@ -40,3 +40,7 @@
 @media(max-width:680px){.pathway{grid-template-columns:1fr 1fr}.pathway button,.ear{padding:12px}.pathway strong{font-size:16px}.ear button{max-width:100%}}
 #cultureView .culture-preview-shell[aria-busy=true] .culture-preview-action:after{content:" · 加载中"}
 #cultureView .culture-preview-frame{transition:opacity .18s}
+.heritage{margin:12px 0;padding:14px 18px;border-radius:14px;background:#f7ebda;color:#67371e;line-height:1.8}
+.heritage+.heritage{background:#e6f1eb;color:#164d40}
+.heritage summary{cursor:pointer;font-weight:600}
+.heritage a{display:inline-block;padding:6px;color:#13584d}
