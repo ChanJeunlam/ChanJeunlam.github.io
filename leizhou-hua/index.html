@@ -31,8 +31,8 @@
         <details style="margin-top:12px"><summary style="cursor:pointer">客户端下载（可选）</summary>
       <div class="downloads" role="group" aria-label="客户端下载">
         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg>
-        <a href="https://github.com/ChanJeunlam/ChanJeunlam.github.io/releases/download/leiyu-v0.10.5/Leiyu-0.10.5-Windows-x64.zip" aria-label="下载 Windows x64 ZIP" title="Windows x64 · 未签名，解压后运行">Windows</a>
-        <a href="https://github.com/ChanJeunlam/ChanJeunlam.github.io/releases/download/leiyu-v0.10.5/Leiyu-0.10.5-Android.apk" aria-label="下载安卓 APK" title="Android 8 及以上">安卓</a>
+        <button type="button" data-client-url="https://github.com/ChanJeunlam/ChanJeunlam.github.io/releases/download/leiyu-v0.10.5/Leiyu-0.10.5-Windows-x64.zip" aria-label="下载 Windows x64 ZIP" title="Windows x64 · 未签名，解压后运行">Windows</button>
+        <button type="button" data-client-url="https://github.com/ChanJeunlam/ChanJeunlam.github.io/releases/download/leiyu-v0.10.5/Leiyu-0.10.5-Android.apk" aria-label="下载安卓 APK" title="Android 8 及以上">安卓</button>
       </div>
           <small>无需安装，网页可直接使用。</small>
         </details>
@@ -84,5 +84,14 @@
     <script src="culture-covers.js?v=107"></script>
     <script src="culture.js?v=107"></script>
     <script src="app.js?v=107"></script>
+      <script>
+      document.querySelectorAll("button[data-client-url]").forEach(function(button) {
+        button.addEventListener("click", function(event) {
+          if (!event.isTrusted) return;
+          if (navigator.userActivation && !navigator.userActivation.isActive) return;
+          window.location.assign(button.dataset.clientUrl);
+        });
+      });
+    </script>
   </body>
 </html>
