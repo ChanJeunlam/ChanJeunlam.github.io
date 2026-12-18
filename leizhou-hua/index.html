@@ -21,14 +21,14 @@
 
     </header>
     <main>
-      <div id="body"></div>
+      <div id="body"><section aria-label="雷语正在加载" style="padding:32px 16px;min-height:55vh"><h1>雷语 · 雷州话</h1><p>听乡音，学雷州话，发现雷州文化。</p><p role="status">正在加载字词与原声资料，请稍候。无需下载 APP。</p></section></div>
       <footer>
         雷语 · 0.10.7　<button onclick="credits()">资料来源</button>　<button
           onclick="usage()"
         >
           读音说明
         </button>
-        <details style="margin-top:12px"><summary style="cursor:pointer">客户端下载（可选）</summary>
+        <details id="clientDownloads" hidden style="margin-top:12px"><summary style="cursor:pointer">客户端下载（可选）</summary>
       <div class="downloads" role="group" aria-label="客户端下载">
         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg>
         <button type="button" data-client-url="https://github.com/ChanJeunlam/ChanJeunlam.github.io/releases/download/leiyu-v0.10.5/Leiyu-0.10.5-Windows-x64.zip" aria-label="下载 Windows x64 ZIP" title="Windows x64 · 未签名，解压后运行">Windows</button>
@@ -69,26 +69,31 @@
     <div id="player" class="nowPlaying" role="status" hidden>
       <span></span><button onclick="stopVoice()">停止</button>
     </div>
-    <script src="data.js?v=107"></script>
-    <script src="library.js?v=107"></script>
-    <script src="reader.js?v=107"></script>
-    <script src="config.js?v=107"></script>
-    <script src="features.js?v=107"></script>
-    <script src="speech.js?v=107"></script>
-    <script src="phonation.js?v=107"></script>
-    <script src="lesson-index.js?v=107"></script>
-    <script src="dialogue.js?v=107"></script>
-    <script src="segments.js?v=107"></script>
-    <script src="lessons.js?v=107"></script>
-    <script src="culture-data.js?v=107"></script>
-    <script src="culture-covers.js?v=107"></script>
-    <script src="culture.js?v=107"></script>
-    <script src="app.js?v=107"></script>
+    <script defer src="data.js?v=107"></script>
+    <script defer src="library.js?v=107"></script>
+    <script defer src="reader.js?v=107"></script>
+    <script defer src="config.js?v=107"></script>
+    <script defer src="features.js?v=107"></script>
+    <script defer src="speech.js?v=107"></script>
+    <script defer src="phonation.js?v=107"></script>
+    <script defer src="lesson-index.js?v=107"></script>
+    <script defer src="dialogue.js?v=107"></script>
+    <script defer src="segments.js?v=107"></script>
+    <script defer src="lessons.js?v=107"></script>
+    <script defer src="culture-data.js?v=107"></script>
+    <script defer src="culture-covers.js?v=107"></script>
+    <script defer src="culture.js?v=107"></script>
+    <script defer src="app.js?v=107"></script>
       <script>
+      window.addEventListener("DOMContentLoaded", function() {
+        const body = document.getElementById("body");
+        if (body && !body.querySelector("[aria-label='雷语正在加载']")) document.getElementById("clientDownloads").hidden = false;
+      });
       document.querySelectorAll("button[data-client-url]").forEach(function(button) {
         button.addEventListener("click", function(event) {
           if (!event.isTrusted) return;
           if (navigator.userActivation && !navigator.userActivation.isActive) return;
+          if (!window.confirm("确定下载安装包？网页无需安装即可使用。")) return;
           window.location.assign(button.dataset.clientUrl);
         });
       });
