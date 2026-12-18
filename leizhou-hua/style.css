@@ -579,3 +579,15 @@ article h2 {
 #slotPractice button{margin:3px;padding:9px;border-radius:9px;background:white;color:#145b50}
 #slotPractice .on{background:#145b50;color:white}
 .slotLine{font-size:26px;line-height:1.7}.slotLine strong{color:#9a4627;border-bottom:2px solid}
+header .downloads{display:flex;align-items:center;color:#145b50;background:#e7f1e9;border-radius:24px;padding:0 5px 0 12px;white-space:nowrap}
+.downloads a{display:inline-flex;align-items:center;min-height:40px;padding:0 8px;font-size:14px;font-weight:600;color:inherit;text-decoration:none}
+.downloads a+a:before{content:"";height:14px;border-left:1px solid #afc9bd;transform:translateX(-8px)}
+.downloads a:hover,.downloads a:focus-visible{text-decoration:underline}
+@media(max-width:860px){
+ header{display:grid;grid-template-columns:1fr auto;height:auto;padding-top:calc(12px + env(safe-area-inset-top))}
+ header nav{grid-area:2/1/3/3;width:100%;margin:6px auto}
+ header .downloads{grid-area:1/2}
+}
+@media(max-width:360px){.downloads a{font-size:12px;padding:0 6px}header strong{font-size:21px}}
+@media(max-width:860px){body header{height:auto;min-height:0}header nav{min-width:0}}
+.downloads svg{all:revert;width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:2;position:static}
