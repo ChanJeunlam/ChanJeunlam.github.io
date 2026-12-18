@@ -131,7 +131,8 @@ function lessonHome() {
   body.innerHTML =
     stageHeading("听原声", "从一个词听到一整句话") +
     localTools() +
-    continuousPanel() + privateShelf() +
+    continuousPanel() +
+    privateShelf() +
     contrastPanel() +
     quickClips() +
     moreListening() +
@@ -140,7 +141,8 @@ function lessonHome() {
     " 部雷州话教学视频 · " +
     cueRows.length +
     ' 个时间点。点击后联网加载 B 站原片，听完整语境。文字按画面整理，尚待听审。</p><input aria-label="搜原声" type="search" maxlength="100" placeholder="搜爸、食饭、汝好、雷州市或拼音"><div id="lessonTabs"></div><div id="cueResults"></div>';
-  drawSegments();showTracks();
+  drawSegments();
+  showTracks();
   const s = $("#body input[type=search]");
   s.value = lessonText;
   s.oninput = () => {
@@ -199,7 +201,11 @@ function cueRowMatches(q) {
 }
 // 对应字头的按钮只指向含该字的原文。不会把“爸爸”与片中单字“爸”标成同音同调。
 const clipByWord = new Map();
+// 只按画面原文精确匹配。释义、近音字和句中用例均不能顶替单字原声。
+const exactCue = new Map();
+for (const c of cueRows) if (!exactCue.has(c.text)) exactCue.set(c.text, c);
 function lessonFor(w) {
+  if (exactCue.has(w.word)) return exactCue.get(w.word);
   if (!clipByWord.has(w.word))
     clipByWord.set(
       w.word,
@@ -212,8 +218,32 @@ function lessonFor(w) {
     );
   return clipByWord.get(w.word);
 }
+function reviewedMatch(text) {
+  // 仅索引当前设备上主动标为候选的完整逐字稿；永远不当标准音。
+  if (!packFiles.size) return null;
+  try {
+    for (const [key, note] of Object.entries(reviews())) {
+      if (note.state !== "雷州话候选" || note.text.trim() !== text) continue;
+      const [b, p, start] = key.split("-");
+      const i = segmentGroups.findIndex((g) => g[0] === b && g[1] === +p);
+      if (i < 0 || !packFiles.has(packName(i))) continue;
+      const j = segmentGroups[i][3].findIndex(
+        (c) => c[0] === +start && c[1] === note.end_ms,
+      );
+      if (j >= 0) return "segmentChoice=" + i + ";playCut(" + j + ")";
+    }
+  } catch {}
+  return null;
+}
 function lessonShortcut(w) {
   const c = lessonFor(w);
+  const own = !exactCue.has(w.word) && reviewedMatch(w.word);
+  if (own)
+    return (
+      '<button class="quickListen cueBtn" onclick="' +
+      own +
+      '">本机候选</button>'
+    );
   return c
     ? cueButton(
         c,
@@ -222,7 +252,7 @@ function lessonShortcut(w) {
       )
     : "";
 }
-function hearLesson(i, video = false) {
+function hearLesson(i, video = false, sequence = null) {
   clearClip();
   const c = cueRows[i];
   if (!c) return;
@@ -273,6 +303,19 @@ function hearLesson(i, video = false) {
       btn("循环", "loopClip(this)") +
         btn("看原片", "hearLesson(" + i + ",true)"),
     );
+    addPace(player, controls);
+    if (sequence) {
+      const [n, ...rest] = sequence;
+      const done = document.createElement("span");
+      done.textContent = sequence.length
+        ? "还剩 " + sequence.length + " 段"
+        : "最后一段";
+      controls.append(done);
+      if (n !== undefined)
+        player.onended = () => {
+          if (player.isConnected && cueDialog.open) hearLesson(n, false, rest);
+        };
+    }
     player.play().catch(() => {});
     return;
   }
@@ -318,19 +361,74 @@ const listeningSets = [
   ["小明", "称呼", "D0783", "D0129", "D0252", "D0447"],
 ];
 // Retain original cue IDs and distinguish positions; these are listening pairs, not verified tone labels.
-for(const c of cueRows){
-  if(!/^[\p{Script=Han}]{2,5}$/u.test(c.text)||listeningSets.some(a=>a[0]===c.text))continue;
-  const longer=cueRows.filter(x=>x.source===c.source&&x.text.length>c.text.length&&x.text.includes(c.text));
-  if(longer.length)listeningSets.push([c.text,c.topic,c.code,...longer.slice(0,4).map(x=>x.code)]);
+for (const c of cueRows) {
+  if (
+    !/^[\p{Script=Han}]{2,5}$/u.test(c.text) ||
+    listeningSets.some((a) => a[0] === c.text)
+  )
+    continue;
+  const longer = cueRows.filter(
+    (x) =>
+      x.source === c.source &&
+      x.text.length > c.text.length &&
+      x.text.includes(c.text),
+  );
+  if (longer.length)
+    listeningSets.push([
+      c.text,
+      c.topic,
+      c.code,
+      ...longer.slice(0, 4).map((x) => x.code),
+    ]);
 }
 let pairChoice = 0;
+let recordedRate = 1;
+function addPace(audio, controls) {
+  const select = document.createElement("select");
+  select.setAttribute("aria-label", "原声速度");
+  for (const n of [0.75, 0.9, 1]) select.add(new Option(n + "×", n));
+  select.value = String(recordedRate);
+  audio.preservesPitch = true;
+  audio.playbackRate = recordedRate;
+  select.onchange = () => {
+    audio.playbackRate = recordedRate = Number(select.value);
+  };
+  controls.append(select);
+}
+function playSet(index) {
+  const ids = listeningSets[index]
+    .slice(2)
+    .map((id) => cueByCode.get(id)?.i)
+    .filter(Number.isInteger);
+  if (localPack && ids.length) hearLesson(ids[0], false, ids.slice(1));
+}
 function contrastPanel() {
   const [word, topic, ...ids] = listeningSets[pairChoice];
   return (
     '<section class="contrast"><div class="row"><h3>连读对照</h3><small>听同一个词在句子里的变化</small></div><div class="switches">' +
-    listeningSets.slice(0,6).map(([w],i)=>btn(w,"changePair("+i+")",pairChoice===i)).join("")+
-    '<select aria-label="更多连读对照" onchange="changePair(Number(this.value))">'+listeningSets.map(([w],i)=>'<option value="'+i+'" '+(i===pairChoice?'selected':'')+'>'+w+'</option>').join("")+'</select>'  +
-    '</div><div class="compare">' +
+    listeningSets
+      .slice(0, 6)
+      .map(([w], i) => btn(w, "changePair(" + i + ")", pairChoice === i))
+      .join("") +
+    '<select aria-label="更多连读对照" onchange="changePair(Number(this.value))">' +
+    listeningSets
+      .map(
+        ([w], i) =>
+          '<option value="' +
+          i +
+          '" ' +
+          (i === pairChoice ? "selected" : "") +
+          ">" +
+          w +
+          "</option>",
+      )
+      .join("") +
+    "</select>" +
+    "</div>" +
+    (localPack
+      ? btn("连听本组原声", "playSet(pairChoice)")
+      : "<small>打开 809 段教学包，可连听整组真人示范。</small>") +
+    '<div class="compare">' +
     ids
       .map((id, j) => {
         const c = cueByCode.get(id),
@@ -351,7 +449,7 @@ function contrastPanel() {
         );
       })
       .join("") +
-    "</div><small>点按听 B 站原课。字稿待核，重音与语气也会改变音高。</small></section>"
+    "</div><small>单独说和句中说法请分别听。字稿待核，重音与语气也会改变音高。</small></section>"
   );
 }
 function changePair(i) {
@@ -462,10 +560,10 @@ async function loadPack(input) {
   }
 }
 const listeningVideos = [
-  ["口语","数字 · 一千到一万","BV1tVuLzwEqF"],
-  ["口语","亲属称谓","BV1jfmLYvEk6"],
-  ["故事","会捡不会学","BV17s421u7X6"],
-  ["诗文","演讲 · 那一刻，我的世界春暖花开","BV1inxCezE33"],
+  ["口语", "数字 · 一千到一万", "BV1tVuLzwEqF"],
+  ["口语", "亲属称谓", "BV1jfmLYvEk6"],
+  ["故事", "会捡不会学", "BV17s421u7X6"],
+  ["诗文", "演讲 · 那一刻，我的世界春暖花开", "BV1inxCezE33"],
   ["口语", "雷城和遂溪的说法", "BV18D8ez3E96"],
   ["口语", "以「我」开头的简单句", "BV1UwgKzrEbF"],
   ["口语", "数字一到十", "BV1mj3EzCExs"],
@@ -482,7 +580,9 @@ const listeningVideos = [
 ];
 function moreListening() {
   return (
-    '<section class="moreListen"><div class="row"><h3>原片选听</h3><small>' + listeningVideos.length + ' 部 · 联网播放，口音待核</small></div>' +
+    '<section class="moreListen"><div class="row"><h3>原片选听</h3><small>' +
+    listeningVideos.length +
+    " 部 · 联网播放，口音待核</small></div>" +
     ["口语", "诗文", "故事"]
       .map(
         (t) =>
@@ -582,7 +682,9 @@ function playTrack(i) {
     '<small></small><h2></h2><div id="clipFrame"><audio controls></audio></div><div class="clipControls"><button onclick="loopClip(this)">循环</button><a target="_blank" rel="noopener noreferrer">在 B 站打开 ↗</a></div>';
   stage.querySelector("small").textContent = "本机音轨 · " + author;
   stage.querySelector("h2").textContent = title;
-  stage.querySelector("a").href = audioTitles[i][3]||"https://www.bilibili.com/video/" + id + "/";stage.querySelector("a").textContent="打开来源 ↗";
+  stage.querySelector("a").href =
+    audioTitles[i][3] || "https://www.bilibili.com/video/" + id + "/";
+  stage.querySelector("a").textContent = "打开来源 ↗";
   const a = stage.querySelector("audio");
   clipURL = URL.createObjectURL(myTracks.get(i));
   a.src = clipURL;
@@ -958,35 +1060,68 @@ const audioTitles = [
 ];
 
 // 连续原声和旧教学听力包的索引彼此独立。标题与听审稿只通过 textContent/value 显示。
-let continuousFile = null,
-  segmentChoice = 0;
+const firstDialogue = segmentGroups.length;
+segmentGroups.push(...dialogueGroups);
+const packFiles = new Map();
+function packName(i) {
+  return i < firstDialogue ? "连续包" : "对白包";
+}
+let segmentChoice = 0;
 const reviewKey = "leiyu-segment-review-v1";
 function continuousPanel() {
   const total = segmentGroups.reduce((n, g) => n + g[3].length, 0);
   return (
     '<details class="continuous"><summary>连续原声 · ' +
     total +
-    ' 段</summary><p>按停顿自动分段，可能含普通话或配乐。尚未听审。点时间看原片，打开连续包后可逐段循环。</p><label class="action">打开连续包<input type="file" hidden onchange="loadContinuous(this)"></label> <span id="continuousStatus" role="status"></span><select aria-label="选择连续原声节目" onchange="segmentChoice=this.selectedIndex;drawSegments()" id="segmentShow"></select><div id="cutGrid"></div><button onclick="exportReviews()">导出本机听审稿</button></details>'
+    ' 段</summary><p>连续包 2,422 段 · 对白包 1,451 段。自动分段，可能含其他语言或配乐。点时间看原片，打开相应的包后可逐段循环。</p><label class="action">打开连续包 / 对白包<input type="file" multiple hidden onchange="loadContinuous(this)"></label> <span id="continuousStatus" role="status"></span><input type="text" id="showFilter" placeholder="搜节目、主题或 BV 号" aria-label="筛选节目" oninput="drawSegments(true)"><select aria-label="选择连续原声节目" onchange="segmentChoice=+this.value;drawSegments()" id="segmentShow"></select><small id="topicHint"></small><div id="cutGrid"></div><button onclick="exportReviews()">导出本机听审稿</button></details>'
   );
 }
-function drawSegments() {
+// 教学画面中可辨认的词表，只检索节目，不分配未经核实的逐字时间。
+const topicWords = {
+  BV1725t61EsZ: "水果 荔枝 龙眼 菠萝 凤梨 葡萄 香蕉 木瓜 橙 芒果 石榴",
+  BV1fQ5u6bEwc:
+    "晚餐 吃饭 煎鱼 苦瓜炒牛肉 丝瓜炒蛋 生蚝 鱼 羊 牛 猪 鸡 鸭 鹅 炒粉 汤面 番茄",
+  BV1paLF6LER4:
+    "昨天 拉肚子 牛肉火锅 下大雨 提前 美国 洗手间 同学 交流 停车场 装修 考试 湛江科技大学 看海 小区",
+  BV1NsEt6vEuR: "鼻子 嘴巴 眉毛 头发 耳朵 脸颊 下巴 脖子",
+  BV1piGJzCEpj: "买菜 价格 便宜 结账",
+  BV1emG4zEE8L: "卖肉 五花肉 讲价",
+};
+function drawSegments(filter = false) {
   const box = $("#segmentShow");
   if (!box) return;
-  if (!box.options.length)
-    segmentGroups.forEach(([b, p, title, list], i) =>
-      box.add(
-        new Option(
-          list.length + " 段 · " + (p > 1 ? "第" + p + "集 · " : "") + title,
-          i,
-        ),
-      ),
-    );
-  box.selectedIndex = segmentChoice;
+  const q = $("#showFilter").value.trim().toLowerCase();
+  box.replaceChildren();
+  segmentGroups.forEach(([b, p, title, list], i) => {
+    const name =
+      packName(i) +
+      " · " +
+      list.length +
+      " 段 · " +
+      (p > 1 ? "第" + p + "集 · " : "") +
+      title;
+    if ((name + b + (topicWords[b] || "")).toLowerCase().includes(q))
+      box.add(new Option(name, i));
+  });
+  if (!box.options.length) {
+    $("#topicHint").textContent = "";
+    $("#cutGrid").textContent = "没有匹配的节目";
+    $("#continuousStatus").textContent = "";
+    return;
+  }
+  if (filter || ![...box.options].some((o) => +o.value === segmentChoice))
+    segmentChoice = +box.options[0].value;
+  box.value = String(segmentChoice);
+  const continuousFile = packFiles.get(packName(segmentChoice));
+
   const grid = $("#cutGrid");
   grid.replaceChildren();
   $("#continuousStatus").textContent = continuousFile
-    ? "已打开 · 本机播放"
-    : "联网看原片";
+    ? "已打开 · 本机播放 · " + packName(segmentChoice)
+    : "联网看原片 · 需" + packName(segmentChoice);
+  const hints = topicWords[segmentGroups[segmentChoice][0]];
+  const clue = $("#topicHint");
+  clue.textContent = hints ? "画面词目 · " + hints + "（节目级，待听审）" : "";
   segmentGroups[segmentChoice][3].forEach(([a, z], i) => {
     const b = document.createElement("button");
     b.textContent =
@@ -996,19 +1131,32 @@ function drawSegments() {
   });
 }
 async function loadContinuous(input) {
-  const f = input.files[0];
+  const files = Array.from(input.files);
   input.value = "";
-  if (!f) return;
-  const last = segmentGroups.at(-1)[3].at(-1);
-  if (
-    f.size !== last[2] + last[3] + 64 ||
-    (await f.slice(-64).text()) !== segmentTag ||
-    (await f.slice(0, 8).text()) !== "LEIYUC01"
-  ) {
-    alert("请选择与当前网站匹配的 leiyu-continuous.pack。");
-    return;
+  const opened = [];
+  for (const f of files) {
+    const tag = await f.slice(-64).text();
+    const start =
+      tag === segmentTag ? 0 : tag === dialogueTag ? firstDialogue : -1;
+    const last =
+      segmentGroups[
+        start === 0 ? firstDialogue - 1 : segmentGroups.length - 1
+      ][3].at(-1);
+    if (
+      start < 0 ||
+      f.size !== last[2] + last[3] + 64 ||
+      (await f.slice(0, 8).text()) !== "LEIYUC01"
+    ) {
+      alert("无法识别 " + f.name + "，教学包请用上方的打开听力包。");
+      continue;
+    }
+    packFiles.set(packName(start), f);
+    opened.push(start);
   }
-  continuousFile = f;
+  if (opened.length && !packFiles.has(packName(segmentChoice))) {
+    segmentChoice = opened[0];
+    $("#showFilter").value = "";
+  }
   drawSegments();
 }
 function reviews() {
@@ -1026,6 +1174,7 @@ function exportReviews() {
   setTimeout(() => URL.revokeObjectURL(a.href), 2000);
 }
 function playCut(i, video = false) {
+  const continuousFile = packFiles.get(packName(segmentChoice));
   stopVoice();
   clearClip();
   const [bv, p, title, list] = segmentGroups[segmentChoice],
@@ -1061,6 +1210,7 @@ function playCut(i, video = false) {
       continuousFile.slice(pos, pos + len, "audio/wav"),
     );
     frame.append(audio);
+    addPace(audio, controls);
     action("循环", function () {
       loopClip(this);
     });
@@ -1068,7 +1218,7 @@ function playCut(i, video = false) {
     audio.play().catch(() => {});
   } else {
     if (continuousFile) action("本机听", () => playCut(i));
-    if (!navigator.onLine) frame.textContent = "请联网或先打开连续包。";
+    if (!navigator.onLine) frame.textContent = "请联网或先打开相应听力包。";
     else {
       const f = document.createElement("iframe");
       f.title = title;
