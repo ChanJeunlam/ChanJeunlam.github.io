@@ -94,9 +94,8 @@ function render(n) {
   if (n === 8 && location.hash !== "#culture") history.replaceState(null, "", "#culture");
   else if (n === 9 && location.hash !== "#history") history.replaceState(null, "", "#history");
   else if (n !== 8 && n !== 9 && ["#culture","#history"].includes(location.hash)) history.replaceState(null, "", location.pathname + location.search);
-  $("nav").innerHTML = [0, 7, 1, 2, 8, 9]
-    .map((i) => btn(i === 9 ? "雷州历史" : pages[i], "render(" + i + ")", n === i))
-    .join("");
+  const navIcons = {"0":"<path d=\"M12 6v15M3 4h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5v15h-5a4 4 0 0 0-4 2 4 4 0 0 0-4-2H3z\"/>","1":"<path d=\"M4 4h16v12H9l-5 4zM8 8h8M8 12h5\"/>","2":"<path d=\"M5 3h14v18H5zM8 7h8M8 11h8M8 15h5\"/>","7":"<path d=\"M3 14v-3a9 9 0 0 1 18 0v3M3 13h4v7H5a2 2 0 0 1-2-2zM21 13h-4v7h2a2 2 0 0 0 2-2z\"/>","8":"<path d=\"M3 9l9-6 9 6M5 10v9M10 10v9M14 10v9M19 10v9M3 21h18\"/>","9":"<circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M12 7v5l4 2\"/>"};
+  $("nav").innerHTML = [0, 7, 1, 2, 8, 9].map(i => `<button type="button" class="mainNavItem ${n === i ? "on" : ""}" aria-current="${n === i ? "page" : "false"}" onclick="render(${i})"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${navIcons[i]}</svg><span>${i === 9 ? "雷州历史" : pages[i]}</span></button>`).join("");
   if (n === 9) { body.replaceChildren(document.getElementById("historyTemplate").content.cloneNode(true)); return; }
   if (n === 8) return openFreshCulture();
   if (n === 7) return lessonHome();
