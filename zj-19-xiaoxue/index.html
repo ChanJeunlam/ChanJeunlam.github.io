@@ -11,7 +11,7 @@
     target.searchParams.set("reason", reason);
     window.location.replace(target.href);
   };
-  const timeout = window.setTimeout(() => fallback("original-page-timeout"), 45000);
+  const timeout = window.setTimeout(() => fallback("original-page-timeout"), 15000);
   window.addEventListener("zj19:model-ready", () => {
     completed = true;
     window.clearTimeout(timeout);
