@@ -136,7 +136,7 @@ function lessonHome() {
     privateShelf() : "") +
     contrastPanel() +
     quickClips() +
-    moreListening() +
+    moreListening() + '<section class="stage108" id="stage108">'+stageList()+'</section>' +
     '<p class="sourceIntro">' +
     lessonIndex.sources.length +
     " 部雷州话教学视频 · " +
