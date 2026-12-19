@@ -4775,6 +4775,62 @@
       "status": "已核公开文字；原始族谱未核",
       "evidence": "local_secondary",
       "record": "公开地方历史资料"
+    },
+    {
+      "region": "东海岛",
+      "village": "东山村",
+      "surname": "庄",
+      "period": "清代",
+      "origin": "福建莆田",
+      "ancestor": "未详",
+      "source": "https://g-city.sass.org.cn/_upload/article/files/53/d7/582fcc16430fa9dd95e7ea0c0736/d05ee65d-668b-4213-81fb-c99e1bc98a6a.pdf#page=3",
+      "description": "黄滨2015年论文将东山庄氏列入清代莆田移民案例，具体开基祖、迁入年份及中途居住地点尚待查谱。",
+      "reviewedSource": "https://g-city.sass.org.cn/_upload/article/files/53/d7/582fcc16430fa9dd95e7ea0c0736/d05ee65d-668b-4213-81fb-c99e1bc98a6a.pdf#page=3",
+      "status": "已核学术论文；原始族谱未核",
+      "evidence": "academic_secondary",
+      "record": "2015年深圳大学学报论文"
+    },
+    {
+      "region": "东海岛",
+      "village": "青蓝村",
+      "surname": "宋",
+      "period": "清代",
+      "origin": "福建莆田",
+      "ancestor": "未详",
+      "source": "https://g-city.sass.org.cn/_upload/article/files/53/d7/582fcc16430fa9dd95e7ea0c0736/d05ee65d-668b-4213-81fb-c99e1bc98a6a.pdf#page=3",
+      "description": "黄滨2015年论文记载青蓝宋氏属于清代莆田迁湛移民案例，尚未明确始迁祖姓名及具体迁居年份。",
+      "reviewedSource": "https://g-city.sass.org.cn/_upload/article/files/53/d7/582fcc16430fa9dd95e7ea0c0736/d05ee65d-668b-4213-81fb-c99e1bc98a6a.pdf#page=3",
+      "status": "已核学术论文；原始族谱未核",
+      "evidence": "academic_secondary",
+      "record": "2015年深圳大学学报论文"
+    },
+    {
+      "region": "廉江·平坦",
+      "village": "松石村",
+      "surname": "陈",
+      "period": "未详",
+      "origin": "莆田玉湖派（远祖支系）",
+      "ancestor": "未详",
+      "source": "https://jiapulib.com/jiapu/7193",
+      "description": "2013年《湛江陈氏通谱》公开摘要将平坦松石陈氏归入玉湖派，实际开村年代与直接迁出地仍待查证。",
+      "reviewedSource": "https://jiapulib.com/jiapu/7193",
+      "status": "已核公开书目摘要；原谱未核",
+      "evidence": "genealogy_catalog",
+      "record": "2013年湛江陈氏通谱书目摘要"
+    },
+    {
+      "region": "遂溪",
+      "village": "后头温良",
+      "surname": "陈",
+      "period": "未详",
+      "origin": "南院太傅派（远祖支系）",
+      "ancestor": "未详",
+      "source": "https://jiapulib.com/jiapu/7193",
+      "description": "《湛江陈氏通谱》书目摘要将遂溪后头温良陈氏归入南院太傅派，具体村名边界、始迁祖及迁徙年代待核。",
+      "reviewedSource": "https://jiapulib.com/jiapu/7193",
+      "status": "已核公开书目摘要；原谱未核",
+      "evidence": "genealogy_catalog",
+      "record": "2013年湛江陈氏通谱书目摘要"
     }
   ],
   "events": [
