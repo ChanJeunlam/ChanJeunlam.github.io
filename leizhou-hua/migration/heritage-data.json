@@ -1996,6 +1996,48 @@
       "source": "https://linji.org/b0/1029.html",
       "status": "地方村史转述，原谱待查",
       "description": "据现有文献资料，湖尾村黄氏的源流记载涉及1725，迁徙来源为遂溪乐民山芦村。"
+    },
+    {
+      "region": "东海岛·民安",
+      "village": "邓屋村",
+      "surname": "邓",
+      "period": "1582",
+      "origin": "雷州博怀",
+      "ancestor": "邓统",
+      "source": "https://k.sina.cn/article_6839319796_197a7bcf400100xpvc.html",
+      "description": "据公开村史转引族谱，邓氏十六世祖邓统于1582年因匪患从雷州博怀迁至东海岛下社，形成邓屋村，旧称邓处村。",
+      "reviewedSource": "https://k.sina.cn/article_6839319796_197a7bcf400100xpvc.html",
+      "status": "已核公开村史转述；原族谱未核",
+      "evidence": "local_secondary",
+      "record": "公开村史转述族谱"
+    },
+    {
+      "region": "东海岛",
+      "village": "何屋井村",
+      "surname": "何",
+      "period": "1729年人物见载",
+      "origin": "未详",
+      "ancestor": "未详",
+      "source": "https://www.zhanjiang.gov.cn/attachment/0/38/38745/1299358.pdf#page=30",
+      "description": "据《遂溪人物志》，何屋井村何茂荷于1729年中举，曾主持东山社学，致力地方教育；何氏迁入年代及祖籍尚待考证。",
+      "reviewedSource": "https://www.zhanjiang.gov.cn/attachment/0/38/38745/1299358.pdf#page=30",
+      "status": "已核政府公开人物志；迁徙待考",
+      "evidence": "official_local_history",
+      "record": "《遂溪人物志》"
+    },
+    {
+      "region": "东海岛",
+      "village": "龙好村",
+      "surname": "李",
+      "period": "1753年人物见载",
+      "origin": "未详",
+      "ancestor": "未详",
+      "source": "https://www.zhanjiang.gov.cn/attachment/0/38/38745/1299358.pdf#page=30",
+      "description": "据《遂溪人物志》，龙好村李实发于1753年中举，后来主持遂良书院，重视德行与学业；李氏开基及迁徙历史待考。",
+      "reviewedSource": "https://www.zhanjiang.gov.cn/attachment/0/38/38745/1299358.pdf#page=30",
+      "status": "已核政府公开人物志；迁徙待考",
+      "evidence": "official_local_history",
+      "record": "《遂溪人物志》"
     }
   ],
   "events": [
