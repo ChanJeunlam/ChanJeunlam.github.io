@@ -1,0 +1,119 @@
+{
+  "version": "0.3",
+  "villages": [
+    {
+      "region": "海康",
+      "village": "南罗村",
+      "surname": "雷",
+      "status": "二手文献线索，原族谱未核",
+      "source": "https://xb.szu.edu.cn/article/2015/1000-260X-32-6-151.html"
+    },
+    {
+      "region": "遂溪",
+      "village": "洋青陈屋塘",
+      "surname": "陈",
+      "status": "二手文献线索，原族谱未核",
+      "source": "https://xb.szu.edu.cn/article/2015/1000-260X-32-6-151.html"
+    },
+    {
+      "region": "遂溪",
+      "village": "桃溪",
+      "surname": "陈",
+      "status": "二手文献线索，原族谱未核",
+      "source": "https://xb.szu.edu.cn/article/2015/1000-260X-32-6-151.html"
+    },
+    {
+      "region": "徐闻",
+      "village": "曹家村",
+      "surname": "曹",
+      "status": "二手文献线索，原族谱未核",
+      "source": "https://xb.szu.edu.cn/article/2015/1000-260X-32-6-151.html"
+    },
+    {
+      "region": "徐闻",
+      "village": "北英村",
+      "surname": "蔡",
+      "status": "二手文献线索，原族谱未核",
+      "source": "https://xb.szu.edu.cn/article/2015/1000-260X-32-6-151.html"
+    },
+    {
+      "region": "东海岛",
+      "village": "丹蓼村",
+      "surname": "林",
+      "status": "二手文献线索，原族谱未核",
+      "source": "https://xb.szu.edu.cn/article/2015/1000-260X-32-6-151.html"
+    },
+    {
+      "region": "东海岛",
+      "village": "西山村",
+      "surname": "沈",
+      "status": "二手文献线索，原族谱未核",
+      "source": "https://xb.szu.edu.cn/article/2015/1000-260X-32-6-151.html"
+    },
+    {
+      "region": "廉江",
+      "village": "平山村",
+      "surname": "黄",
+      "status": "二手文献线索，原族谱未核",
+      "source": "https://xb.szu.edu.cn/article/2015/1000-260X-32-6-151.html"
+    },
+    {
+      "region": "廉江",
+      "village": "龙湾肖村",
+      "surname": "肖",
+      "status": "二手文献线索，原族谱未核",
+      "source": "https://xb.szu.edu.cn/article/2015/1000-260X-32-6-151.html"
+    },
+    {
+      "region": "坡头",
+      "village": "博立村",
+      "surname": "许",
+      "status": "二手文献线索，原族谱未核",
+      "source": "https://xb.szu.edu.cn/article/2015/1000-260X-32-6-151.html"
+    },
+    {
+      "region": "坡头",
+      "village": "木棉村",
+      "surname": "许",
+      "status": "二手文献线索，原族谱未核",
+      "source": "https://xb.szu.edu.cn/article/2015/1000-260X-32-6-151.html"
+    }
+  ],
+  "events": [
+    {
+      "period": "先秦至隋唐",
+      "title": "半岛早期居民与历代人口交流",
+      "note": "研究框架；具体族群连续性待核"
+    },
+    {
+      "period": "唐宋至明清",
+      "title": "福建移民与地方社会形成",
+      "note": "部分家族祖籍线索，不代表全体人口"
+    },
+    {
+      "period": "1892",
+      "title": "新加坡雷州会馆",
+      "note": "会馆成立年份，不是首次迁入时间"
+    },
+    {
+      "period": "1898—1899",
+      "title": "马六甲雷州会馆",
+      "note": "来源年份差异待核"
+    },
+    {
+      "period": "1913—1918",
+      "title": "柔佛雷州帮与麻坡会馆",
+      "note": "侨史线索"
+    },
+    {
+      "period": "1919",
+      "title": "万里望雷州会馆",
+      "note": "侨史线索"
+    },
+    {
+      "period": "1999",
+      "title": "古晋与徐闻交流",
+      "note": "不是会馆成立年份"
+    }
+  ]
+}
