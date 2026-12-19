@@ -96,7 +96,7 @@ function render(n) {
   else if (n !== 8 && n !== 9 && ["#culture","#history"].includes(location.hash)) history.replaceState(null, "", location.pathname + location.search);
   const navIcons = {"0":"<path d=\"M12 6v15M3 4h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5v15h-5a4 4 0 0 0-4 2 4 4 0 0 0-4-2H3z\"/>","1":"<path d=\"M4 4h16v12H9l-5 4zM8 8h8M8 12h5\"/>","2":"<path d=\"M5 3h14v18H5zM8 7h8M8 11h8M8 15h5\"/>","7":"<path d=\"M3 14v-3a9 9 0 0 1 18 0v3M3 13h4v7H5a2 2 0 0 1-2-2zM21 13h-4v7h2a2 2 0 0 0 2-2z\"/>","8":"<path d=\"M3 9l9-6 9 6M5 10v9M10 10v9M14 10v9M19 10v9M3 21h18\"/>","9":"<circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M12 7v5l4 2\"/>"};
   $("nav").innerHTML = [0, 7, 1, 2, 8, 9].map(i => `<button type="button" class="mainNavItem ${n === i ? "on" : ""}" aria-current="${n === i ? "page" : "false"}" onclick="render(${i})"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${navIcons[i]}</svg><span>${i === 9 ? "雷州历史" : pages[i]}</span></button>`).join("");
-  if (n === 9) { body.replaceChildren(document.getElementById("historyTemplate").content.cloneNode(true)); return; }
+  if (n === 9) { body.replaceChildren(document.getElementById("historyTemplate").content.cloneNode(true)); window.scrollTo(0,0); return; }
   if (n === 8) return openFreshCulture();
   if (n === 7) return lessonHome();
   if (n === 1) return sentence(speaker);
@@ -493,6 +493,7 @@ function sentence(i) {
     [text, zh, py] = drills[i];
   body.innerHTML =
     stageHeading("日常组句", "选一个人称和动作，看看雷州话怎么说。") +
+    '<section class="scene108"><h3>听一句，接半句</h3><input type="search" placeholder="搜原话或拼音" aria-label="搜索场景" oninput="sceneQuery=norm(this.value);sceneRows108()"><div id="scenes108"></div></section>'+
     '<div class="builder"><section class="practice"><h3>谁在说</h3>' +
     ["我", "汝", "伊"]
       .map((x, j) => btn(x, "sentence(" + (base + j) + ")", i % 3 === j))
@@ -520,7 +521,8 @@ function sentence(i) {
     sentenceBank.length +
     ' 条</h3><input type="search" aria-label="查例句" placeholder="搜例句中的字词或拼音"><section id="samples"></section>';
 
-  const search = $("#body input");
+  sceneQuery="";sceneRows108(0);
+  const search = $('[aria-label="查例句"]');
   search.oninput = () => {
     $("#samples").innerHTML =
       sentenceBank
@@ -825,6 +827,34 @@ function phraseLab(n=0,offset=0){
   return '<h3>从原话学组句</h3>'+patterns.map(([t],i)=>btn(t,"document.getElementById('phraseLab').innerHTML="+go(i),i===n)).join("")+
     '<p>'+hint+' · '+rows.length+' 条教学片段</p><div class="cueGrid">'+rows.slice(offset,offset+6).map(cueCard).join("")+'</div>'+
     [-6,6].map(d=>offset+d>=0&&offset+d<rows.length?btn(d<0?"上一组":"下一组","document.getElementById('phraseLab').innerHTML=phraseLab("+n+","+(offset+d)+")"):"").join("");
+}
+
+function stageList(n=0,offset=0){
+ if (!window.stageClips) return "";
+ const [bv,clips]=stageClips[n];
+ const go=(i,j)=>"document.getElementById('stage108').innerHTML=stageList("+i+","+j+")";
+ const fmt=t=>Math.floor(t/60000)+":"+String(Math.floor(t/1000)%60).padStart(2,"0");
+ return "<h3>戏台选听</h3><small>雷剧合集第一分集 · 自动分段，含唱腔与伴奏。点时间在 B 站从附近开始播放，原片会继续播放。</small><p>"+
+ stageClips.map((g,k)=>btn("合集"+(k+1)+" · "+g[1].length+"段",go(k,0),n===k)).join("")+"</p>"+
+ clips.slice(offset,offset+8).map(([a,z])=>'<a rel="noopener" target="_blank" href="https://www.bilibili.com/video/'+bv+'/?p=1&t='+Math.floor(a/1000)+'">'+fmt(a)+" — "+fmt(z)+"</a>").join("")+
+ '<div>'+(offset?btn("上一组",go(n,offset-8)):"")+btn("换一组",go(n,(offset+8)%clips.length<8?0:offset+8))+"</div>";
+}
+const scenes108=[["问候",/好|见|谢|早安/],["家庭",/爸|妈|姐|兄|妹|弟|家|屋|妻|老公/],["饮食",/食|饭|餐|饼|粉|粥|饮|水|菜/],["买卖",/买|卖|钱|贵|块|斤|老板|便宜/],["出行",/来|去|车|站|路|行|到/],["天气",/热|冷|雨|风|天气/],["时间",/日|明|今|早|晚|时|年|夜/],["求助",/帮|请|借|报警|打电话/],["工作",/工|班|做|事|老板/],["渔农",/鱼|海|田|种|虾|农/],["节庆",/节|中秋|新年|月饼|红包/],["全部",/./]];
+const practice108=cueRows.filter(c=>[...c.text].length>=4);
+let sceneQuery="",sceneN=0,chosen108=read("practice108",[]);
+function sceneRows108(n=sceneN,k=0){
+ sceneN=n;
+ const list=practice108.filter(c=>(n===-1?chosen108.includes(c.code):scenes108[n][1].test(c.text))&&(c.text+c.gloss+c.value+c.plain).includes(sceneQuery));
+ const c=list[k],go=(i,j=0)=>"sceneRows108("+i+","+j+")";
+ $("#scenes108").innerHTML=scenes108.map(([t],i)=>btn(t,go(i),i===n)).join("")+btn("收藏复习",go(-1),n===-1)+
+ (c?'<p>听原话，再试着补全后半句　'+(k+1)+' / '+list.length+'</p>'+cueButton(c,"听原话")+'<details><summary>'+bottle([...c.text].slice(0,2).join(""))+'＿＿</summary><h3>'+bottle(c.text)+'</h3>'+bottle(c.gloss||"教学原字幕，可能包含普通话")+'</details>'+
+ btn(chosen108.includes(c.code)?"取消收藏":"收藏","toggle108("+c.i+","+k+")")+btn("上一句",go(n,(k+list.length-1)%list.length))+btn("下一句",go(n,(k+1)%list.length)):"<p>暂无匹配的原话，试试其他关键词或场景。</p>");
+}
+function toggle108(i,k){
+ const id=cueRows[i].code;
+ chosen108=chosen108.includes(id)?chosen108.filter(x=>x!==id):[...chosen108,id];
+ localStorage.setItem("practice108",JSON.stringify(chosen108));
+ sceneRows108(sceneN,sceneN===-1?0:k);
 }
 
 render(location.hash === "#history" ? 9 : location.hash === "#culture" ? 8 : location.hash === "#listen" ? 7 : 0);
