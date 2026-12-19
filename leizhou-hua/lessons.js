@@ -135,13 +135,14 @@ function lessonHome() {
     continuousPanel() +
     privateShelf() : "") +
     contrastPanel() +
-    quickClips() +
+    sourcePanel() + quickClips() +
     moreListening() + '<section class="stage108" id="stage108">'+stageList()+'</section>' +
     '<p class="sourceIntro">' +
     lessonIndex.sources.length +
     " 部雷州话教学视频 · " +
     cueRows.length +
     ' 个时间点。点击后联网加载 B 站原片，听完整语境。文字按画面整理，尚待听审。</p><input aria-label="搜原声" type="search" maxlength="100" placeholder="搜爸、食饭、汝好、雷州市或拼音"><div id="lessonTabs"></div><div id="cueResults"></div>';
+  sourceChoices();
   drawSegments();
   showTracks();
   const s = $("#body input[type=search]");
@@ -1273,4 +1274,47 @@ function playCut(i, video = false) {
       }
     };
   if (!cueDialog.open) cueDialog.showModal();
+}
+
+// Only timecodes and original URLs are public. Each part has its own clock.
+function sourcePanel(){
+ if (!window.voicePicks) return "";
+ return '<section class="stage108 voice109"><h3>原声出处 · 按时间听</h3><small>教学、故事和演讲均可回到原片。自动切片可能含普通话、配乐或配音，原片会从附近继续播放。</small><select aria-label="原声分类" id="vCategory" onchange="sourceChoices()"></select><select aria-label="选择原片" id="vFilm" onchange="sourceTime()"></select><div id="vTimes"></div></section>';
+}
+let filmIndex=[];
+function sourceChoices(){
+ const cat=$("#vCategory");
+ if(!cat)return;
+ if(!cat.options.length){
+  const lessons=lessonIndex.sources.map(([b,t],i)=>[b,1,t,lessonIndex.cues.filter(c=>c[1]===i).map(c=>[c[2]*10,c[3]*10,c[4]]),"教学原课"]);
+  filmIndex=[...voicePicks,...lessons,...segmentGroups.map(([b,p,t,c],i)=>[b,p,t,c,i<firstDialogue?"连续口语":"对白选听"]),...stageClips.map(([b,c],i)=>[b,1,"雷剧合集 "+(i+1),c,"戏台"])];
+  for(const group of new Set(filmIndex.map(g=>g[4])))cat.add(new Option(group,group));
+ }
+ const pick=$("#vFilm");
+ pick.replaceChildren();
+ filmIndex.forEach(([b,p,title,c,g],i)=>{
+  if(g===cat.value)pick.add(new Option(title+" · 第"+p+"集 · "+c.length+"段",i));
+ });
+ sourceTime();
+}
+function sourceTime(offset=0){
+ const [b,p,t,clips,g]=filmIndex[+$("#vFilm").value];
+ const url="https://www.bilibili.com/video/"+b+"/?p="+p;
+ const out=$("#vTimes");
+ out.replaceChildren();
+ const link=(s,u)=>{const a=document.createElement("a");a.href=u;a.target="_blank";a.rel="noopener noreferrer";a.textContent=s;out.append(a)};
+ link("原片 ↗ "+t,url);
+ const line=document.createElement("p");
+ line.textContent=(offset+1)+"–"+Math.min(offset+6,clips.length)+" / "+clips.length+" 段";
+ out.append(line);
+ for(const [a,z,text] of clips.slice(offset,offset+6)){
+  link((g==="教学原课"?text+"　":"")+stamp(a/10)+"–"+stamp(z/10),url+"&t="+Math.floor(a/1000));
+ }
+ const row=document.createElement("div");
+ for(const d of [-6,6]){
+  if(offset+d<0||offset+d>=clips.length)continue;
+  const button=document.createElement("button");
+  button.textContent=d>0?"下一组":"上一组";button.onclick=()=>sourceTime(offset+d);row.append(button);
+ }
+ out.append(row);
 }
