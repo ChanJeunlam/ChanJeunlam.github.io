@@ -254,3 +254,19 @@ dialog::backdrop{background:#02071199;backdrop-filter:blur(6px)}
 @media(max-height:520px) and (orientation:landscape){
  #scene:has(#mapBar:not([hidden])) #sphere{width:min(38vw,100cqh - 36px)}
 }
+
+.photoGallery{font-size:13px;line-height:1.55;color:#b8cbd8;overflow-wrap:anywhere}
+.photoGallery:not(:empty){margin:12px 0}
+.photoGallery small,.photoViewer small{display:block;font-size:12px;letter-spacing:0;color:#b5c6d5}
+.photoGallery .photoOpen,.specimen .photoOpen{width:100%;padding:0;border-radius:12px;overflow:hidden;background:#030910;position:relative}
+.photoOpen img{width:100%;height:clamp(140px,26svh,255px);object-fit:contain}
+.photoOpen span{position:absolute;right:8px;bottom:8px;background:#03101dda;color:white;font-size:11px;padding:4px 9px;border-radius:14px}
+.photoNav{display:flex;align-items:center;gap:6px;margin:5px 0}
+.photoNav b{font-size:15px;color:#ffe2ac;margin-right:auto}
+.photoNav span{white-space:nowrap}
+.photoNav button{border-radius:50%;width:32px;height:32px;flex-shrink:0;background:#203449;font-size:21px}
+.compact .photoOpen img{height:138px}
+.photoViewer{width:min(92vw,940px);max-height:95svh;background:#08111d;padding:14px 18px 20px;overflow-wrap:anywhere;font-size:13px}
+.photoViewer img{display:block;width:100%;height:65svh;object-fit:contain;background:#040911;margin:10px 0}
+.photoViewer button{display:block;margin-left:auto;padding:4px 12px;border-radius:24px;background:#203449}
+.photoViewer strong{font-size:16px;color:var(--gold)}
