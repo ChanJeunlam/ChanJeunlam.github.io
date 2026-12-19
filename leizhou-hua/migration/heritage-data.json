@@ -141,9 +141,10 @@
       "ancestor": "吴建",
       "record": "吴氏族谱",
       "source": "https://linji.org/blog/post/70.html",
-      "status": "地方村史转述，原谱未核",
+      "status": "已核地方村史网页正文；原族谱未核",
       "evidence": "local_secondary",
-      "description": "据现有文献资料，仙居村吴氏的源流记载涉及明中后期，迁徙来源为福建莆田，所载先祖为吴建。"
+      "description": "据客路村史转引吴氏族谱，明代中后期吴建自福建莆田迁居仙居村，开垦土地；村名与当地仙人足印传说有关。",
+      "reviewedSource": "https://linji.org/blog/post/70.html"
     },
     {
       "region": "客路",
@@ -154,9 +155,10 @@
       "ancestor": "林天荒",
       "record": "林氏族谱",
       "source": "https://linji.org/blog/post/70.html",
-      "status": "地方村史转述，原谱未核",
+      "status": "已核地方村史网页正文；原族谱未核",
       "evidence": "local_secondary",
-      "description": "据现有文献资料，坑仔村林氏的源流记载涉及1574，迁徙来源为吴川塘禄，所载先祖为林天荒。"
+      "description": "据客路村史转引林氏族谱，明万历二年（1574），林天荒从今吴川黄坡镇塘禄村迁至坑仔村，与陈氏共同形成聚落。",
+      "reviewedSource": "https://linji.org/blog/post/70.html"
     },
     {
       "region": "客路",
@@ -167,9 +169,10 @@
       "ancestor": "李圣、李经秀",
       "record": "村史",
       "source": "https://linji.org/blog/post/70.html",
-      "status": "地方村史转述，原谱未核",
+      "status": "已核地方村史网页正文；原族谱未核",
       "evidence": "local_secondary",
-      "description": "据现有文献资料，林排村李氏的源流记载涉及清康熙以后，迁徙来源为莆田经雷州城，所载先祖为李圣、李经秀。"
+      "description": "据客路村史，李圣曾任海南文昌及海康官职，后由莆田迁居雷州城万寿亭，其第二代李经秀再定居林排寮。",
+      "reviewedSource": "https://linji.org/blog/post/70.html"
     },
     {
       "region": "乌石",
@@ -245,9 +248,10 @@
       "ancestor": "",
       "record": "陈氏族谱",
       "source": "https://linji.org/b0/1040.html",
-      "status": "地方村史转述，原谱未核",
+      "status": "已核地方村史网页正文；原族谱未核",
       "evidence": "local_secondary",
-      "description": "据现有文献资料，纪家内外村陈氏的源流记载涉及明代（约），迁徙来源为莆田经吴川乾塘。"
+      "description": "据纪家村史转引陈氏族谱，先祖从福建莆田迁至吴川乾塘，后再迁纪家边湖山下，逐渐形成内、外两村。",
+      "reviewedSource": "https://linji.org/b0/1040.html"
     },
     {
       "region": "纪家",
@@ -258,9 +262,10 @@
       "ancestor": "陈大用、陈文碧",
       "record": "陈氏族谱",
       "source": "https://linji.org/b0/1040.html",
-      "status": "地方村史转述，原谱未核",
+      "status": "已核地方村史网页正文；原族谱未核",
       "evidence": "local_secondary",
-      "description": "据现有文献资料，迈本陈村陈氏的源流记载涉及1930，迁徙来源为莆田经遂溪双村，所载先祖为陈大用、陈文碧。"
+      "description": "据纪家村史转引陈氏族谱，1816年先祖由莆田迁遂溪双村，后分居曲溪水库附近；1930年陈大用、陈文碧携家迁入迈本。",
+      "reviewedSource": "https://linji.org/b0/1040.html"
     },
     {
       "region": "杨家",
