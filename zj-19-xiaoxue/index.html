@@ -2,6 +2,11 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="icon" href="data:,"><title>光复路上的十九小 · 三维校园</title>  <script id="online-recovery">
 (() => {
+  const revision = () => document.querySelector('script[type="module"][src]')?.getAttribute("src")?.split("/").pop()?.replace(/^index-|\.js$/g, "") || "Cp9ewrkZ";
+  document.addEventListener("DOMContentLoaded", () => {
+    const link = document.querySelector('a[href="./offline.html"]');
+    if (link) link.href += "?v=" + encodeURIComponent(revision());
+  });
   let completed = false;
   const fallback = (reason) => {
     if (completed || window.__ZJ19_AUTO_FALLBACK__) return;
@@ -9,9 +14,13 @@
     const target = new URL("./offline.html", window.location.href);
     target.searchParams.set("fallback", "1");
     target.searchParams.set("reason", reason);
+    target.searchParams.set("v", revision());
+    target.hash = window.location.hash;
+    const status = document.getElementById("loading");
+    if (status) status.textContent = "正在切换到单文件离线版…";
     window.location.replace(target.href);
   };
-  const timeout = window.setTimeout(() => fallback("original-page-timeout"), 15000);
+  const timeout = window.setTimeout(() => fallback("original-page-timeout"), 10000);
   window.addEventListener("zj19:model-ready", () => {
     completed = true;
     window.clearTimeout(timeout);
