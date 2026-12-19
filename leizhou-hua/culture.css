@@ -64,3 +64,12 @@
 .stage108,.scene108{border-radius:16px;background:#eef3eb;margin:18px 0;padding:16px;line-height:1.8}
 .stage108 a,.scene108 button{display:inline-block;background:white;color:#13584d;border-radius:9px;margin:3px;padding:7px 10px}
 .scene108 button.on{background:#145b50;color:white}
+#historyView .timeDoor{display:block;padding:clamp(22px,5vw,48px);border-radius:20px;margin:16px 0;text-decoration:none;box-shadow:0 8px 24px #123c3317}
+.rock{background:linear-gradient(90deg,#0c3640ef,#0c36405a),url(peninsula.webp) center/cover;color:#fff}
+#historyView .rock :is(h2,small){color:white}
+#historyView .people,#historyView.human .seaHero{background:#f5e8d5 url(coast.svg) right bottom/48% auto no-repeat;color:#713b25}
+#historyView.human .seaHero :is(h1,small),#historyView .people :is(h2,small){color:#713b25}
+.timeChoice{display:flex;gap:10px;margin:14px 0}
+.timeChoice a{flex:1;text-align:center;padding:12px 0;border-radius:12px;background:#e5eee9;color:#145b50;text-decoration:none}
+.geology .timeChoice a:first-child,.human .timeChoice a:last-child{background:#145b50;color:white}
+.voice109 select{display:block;width:100%;min-width:0;max-width:100%;margin:10px 0}.voice109 a{max-width:100%;overflow-wrap:anywhere}.voice109 #vTimes>a:first-child{background:none;font-weight:bold;margin:0;padding:0}
