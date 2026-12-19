@@ -365,10 +365,11 @@
       "period": "1766",
       "origin": "廉江平塘",
       "ancestor": "李应兴",
-      "source": "https://www.linji.cn/b0/1040.html",
-      "status": "二手资料线索，原谱未核",
+      "source": "https://linji.org/b0/1040.html",
+      "status": "已核地方村史正文；原始史料未核",
       "evidence": "local_secondary",
-      "description": "据现有文献资料，北坎村李氏的源流记载涉及1766，迁徙来源为廉江平塘，所载先祖为李应兴。"
+      "description": "据纪家村史，清乾隆三十一年（1766），李应兴由廉江平塘迁入定居，村名与当地起伏不平的地势有关。",
+      "reviewedSource": "https://linji.org/b0/1040.html"
     },
     {
       "region": "雷州·纪家",
@@ -377,10 +378,11 @@
       "period": "1644",
       "origin": "遂溪咸口",
       "ancestor": "邹一聪",
-      "source": "https://www.linji.cn/b0/1040.html",
-      "status": "二手资料线索，原谱未核",
+      "source": "https://linji.org/b0/1040.html",
+      "status": "已核地方村史正文；原始史料未核",
       "evidence": "local_secondary",
-      "description": "据现有文献资料，邦溪村邹氏的源流记载涉及1644，迁徙来源为遂溪咸口，所载先祖为邹一聪。"
+      "description": "据纪家村史，1644年邹一聪由遂溪咸口迁来定居。村名原与溪岸崩塌有关，后来由崩溪改称邦溪。",
+      "reviewedSource": "https://linji.org/b0/1040.html"
     },
     {
       "region": "雷州·纪家",
@@ -389,10 +391,11 @@
       "period": "1751",
       "origin": "松竹东甲步",
       "ancestor": "林丕植",
-      "source": "https://www.linji.cn/b0/1040.html",
-      "status": "二手资料线索，原谱未核",
+      "source": "https://linji.org/b0/1040.html",
+      "status": "已核地方村史正文；原始史料未核",
       "evidence": "local_secondary",
-      "description": "据现有文献资料，楼柱林村林氏的源流记载涉及1751，迁徙来源为松竹东甲步，所载先祖为林丕植。"
+      "description": "据纪家村史，1751年南渡河洪水毁堤，林丕植与兄长林丕昌失去耕地，由松竹东甲步迁往楼柱定居。",
+      "reviewedSource": "https://linji.org/b0/1040.html"
     },
     {
       "region": "雷州·纪家",
@@ -401,10 +404,11 @@
       "period": "清末",
       "origin": "遂溪乐民墩文",
       "ancestor": "黄元祥",
-      "source": "https://www.linji.cn/b0/1040.html",
-      "status": "二手资料线索，原谱未核",
+      "source": "https://linji.org/b0/1040.html",
+      "status": "已核地方村史正文；原始史料未核",
       "evidence": "local_secondary",
-      "description": "据现有文献资料，楼柱黄村黄氏的源流记载涉及清末，迁徙来源为遂溪乐民墩文，所载先祖为黄元祥。"
+      "description": "据纪家村史转引黄氏族谱，清末黄元祥由遂溪乐民墩文迁入楼柱，他是墩文黄氏第十五世祖，具体年份未载。",
+      "reviewedSource": "https://linji.org/b0/1040.html"
     },
     {
       "region": "雷州·纪家",
@@ -413,10 +417,11 @@
       "period": "明嘉靖",
       "origin": "海南文昌唐石，经雷城",
       "ancestor": "",
-      "source": "https://www.linji.cn/b0/1040.html",
-      "status": "二手资料线索，原谱未核",
+      "source": "https://linji.org/b0/1040.html",
+      "status": "已核地方村史正文；原始史料未核",
       "evidence": "local_secondary",
-      "description": "据现有文献资料，云宅村云氏的源流记载涉及明嘉靖，迁徙来源为海南文昌唐石，经雷城。"
+      "description": "据纪家村史转引文昌族谱，明嘉靖年间云氏由海南唐石经雷城迁入云宅；1980年迁回文昌，1983年再返现址。",
+      "reviewedSource": "https://linji.org/b0/1040.html"
     },
     {
       "region": "雷州·纪家",
@@ -425,10 +430,11 @@
       "period": "1734",
       "origin": "莆田经新会、吴川、遂溪",
       "ancestor": "林超灿",
-      "source": "https://www.linji.cn/b0/1040.html",
-      "status": "二手资料线索，原谱未核",
+      "source": "https://linji.org/b0/1040.html",
+      "status": "已核地方村史正文；原始史料未核",
       "evidence": "local_secondary",
-      "description": "据现有文献资料，石仔塘村林氏的源流记载涉及1734，迁徙来源为莆田经新会、吴川、遂溪，所载先祖为林超灿。"
+      "description": "据纪家村史转引林氏族谱，先祖由莆田经新会、吴川迁遂溪仕华仔，1734年第二十九世林超灿迁入石仔塘。",
+      "reviewedSource": "https://linji.org/b0/1040.html"
     },
     {
       "region": "雷州·客路",
@@ -577,9 +583,10 @@
       "origin": "企水乌黎",
       "ancestor": "",
       "source": "https://www.linji.cn/b0/1027.html",
-      "status": "二手资料线索，原谱未核",
+      "status": "已核地方村史正文；原始史料未核",
       "evidence": "local_secondary",
-      "description": "据现有文献资料，桥头村邓氏的源流记载涉及1425，迁徙来源为企水乌黎。"
+      "description": "据松竹村史，邓氏于1425年从企水乌黎迁来，村旧名调贤。村史转引《海康县续志》，称清代此地连接津云渡口。",
+      "reviewedSource": "https://www.linji.cn/b0/1027.html"
     },
     {
       "region": "雷州·松竹",
@@ -589,9 +596,10 @@
       "origin": "东海岛龙好",
       "ancestor": "李振扬",
       "source": "https://www.linji.cn/b0/1027.html",
-      "status": "二手资料线索，原谱未核",
+      "status": "已核地方村史正文；原始史料未核",
       "evidence": "local_secondary",
-      "description": "据现有文献资料，塘南村李氏的源流记载涉及明中期，迁徙来源为东海岛龙好，所载先祖为李振扬。"
+      "description": "据松竹村史，明代中期李振扬由东海岛东简镇龙好村迁入开基，因早期聚落位于池塘南侧而得名塘南。",
+      "reviewedSource": "https://www.linji.cn/b0/1027.html"
     },
     {
       "region": "雷州·松竹",
@@ -601,9 +609,10 @@
       "origin": "廉江石城大塘",
       "ancestor": "",
       "source": "https://www.linji.cn/b0/1027.html",
-      "status": "二手资料线索，原谱未核",
+      "status": "已核地方村史正文；原始史料未核",
       "evidence": "local_secondary",
-      "description": "据现有文献资料，大马铁村肖氏的源流记载涉及1399，迁徙来源为廉江石城大塘。"
+      "description": "据松竹村史，肖氏于1399年从廉江石城大塘迁来。1980年部分村民再迁村东牌坊岭，形成马铁新村。",
+      "reviewedSource": "https://www.linji.cn/b0/1027.html"
     },
     {
       "region": "雷州·松竹",
@@ -613,9 +622,10 @@
       "origin": "麻章太平",
       "ancestor": "",
       "source": "https://www.linji.cn/b0/1027.html",
-      "status": "二手资料线索，原谱未核",
+      "status": "已核地方村史正文；原始史料未核",
       "evidence": "local_secondary",
-      "description": "据现有文献资料，马铁仔村陈氏的源流记载迁徙来源为麻章太平。具体迁居经过仍待考证。"
+      "description": "据松竹村史，马铁仔于1518年由大马铁分村形成，陈氏来自麻章太平镇，但陈氏具体迁入时间未载。",
+      "reviewedSource": "https://www.linji.cn/b0/1027.html"
     },
     {
       "region": "雷州·乌石",
