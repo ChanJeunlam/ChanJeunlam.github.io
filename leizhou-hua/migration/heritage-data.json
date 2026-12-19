@@ -1,6 +1,19 @@
 {
-  "version": "0.11",
+  "version": "0.12",
   "villages": [
+    {
+      "region": "雷州·附城·南郡",
+      "village": "大坑尾村（坑尾村）",
+      "surname": "陈",
+      "period": "1076",
+      "origin": "遂溪北界",
+      "ancestor": "陈色义",
+      "source": "https://linji.org/blog/post/65.html",
+      "status": "村史及族谱转述；村名经当地口述确认",
+      "evidence": "local_secondary",
+      "record": "《双村族陈公族谱》",
+      "additionalSource": "https://www.p.linji.cn/b0/1040.html"
+    },
     {
       "region": "海康",
       "village": "南罗村",
@@ -1486,17 +1499,6 @@
     },
     {
       "region": "雷州·附城·南郡",
-      "village": "坑尾村（大坑尾名称待确认）",
-      "surname": "陈",
-      "period": "1076",
-      "origin": "遂溪北界",
-      "ancestor": "",
-      "source": "https://linji.org/blog/post/65.html",
-      "status": "地方村史转述，原谱待查",
-      "evidence": "local_secondary"
-    },
-    {
-      "region": "雷州·附城·南郡",
       "village": "坑尾仔村",
       "surname": "陈",
       "period": "1840",
@@ -1648,6 +1650,106 @@
       "source": "https://linji.org/blog/post/65.html",
       "status": "地方村史转述，原谱待查",
       "evidence": "local_secondary"
+    },
+    {
+      "region": "纪家",
+      "village": "北界陈村",
+      "surname": "陈",
+      "period": "1421年后",
+      "origin": "边溪岭",
+      "ancestor": "贵馆",
+      "source": "https://www.p.linji.cn/b0/1040.html",
+      "status": "地方村史转述，原谱待查"
+    },
+    {
+      "region": "遂溪·乐民",
+      "village": "兴廉村（今乐民城）",
+      "surname": "陈",
+      "period": "1074",
+      "origin": "边溪岭",
+      "ancestor": "色仁",
+      "source": "https://www.p.linji.cn/b0/1040.html",
+      "status": "地方村史转述，原谱待查"
+    },
+    {
+      "region": "客路",
+      "village": "灵塘下村",
+      "surname": "陈",
+      "period": "1736",
+      "origin": "附城坑尾村",
+      "ancestor": "陈黎辉",
+      "source": "https://www.p.linji.cn/b0/1029.html",
+      "status": "地方村史转述，原谱待查"
+    },
+    {
+      "region": "纪家",
+      "village": "北界蔡村",
+      "surname": "蔡",
+      "period": "1327",
+      "origin": "北界洋村",
+      "ancestor": "蔡应旌、蔡应举",
+      "source": "https://linji.org/b0/1040.html",
+      "status": "地方村史转述，原谱待查"
+    },
+    {
+      "region": "杨家",
+      "village": "竹村",
+      "surname": "陆",
+      "period": "1587",
+      "origin": "福建莆田经东海岛",
+      "ancestor": "",
+      "source": "https://linji.org/blog/post/64.html",
+      "status": "地方村史转述，原谱待查"
+    },
+    {
+      "region": "杨家",
+      "village": "东边山村",
+      "surname": "陈",
+      "period": "明代",
+      "origin": "坑口村",
+      "ancestor": "陈世则",
+      "source": "https://linji.org/blog/post/64.html",
+      "status": "地方村史转述，原谱待查"
+    },
+    {
+      "region": "白沙",
+      "village": "马湾村",
+      "surname": "劳",
+      "period": "雍正年间",
+      "origin": "化州劳村",
+      "ancestor": "劳可立",
+      "source": "https://linji.org/b0/1024.html",
+      "status": "地方村史转述，原谱待查"
+    },
+    {
+      "region": "白沙",
+      "village": "仙桥南村",
+      "surname": "林",
+      "period": "清初",
+      "origin": "莆田经雷州白院",
+      "ancestor": "",
+      "source": "https://linji.org/b0/1024.html",
+      "status": "地方村史转述，原谱待查"
+    },
+    {
+      "region": "客路",
+      "village": "林铁村",
+      "surname": "伍",
+      "period": "清初",
+      "origin": "遂溪风岭村",
+      "ancestor": "",
+      "source": "https://linji.org/b0/1029.html",
+      "status": "地方村史转述，原谱待查"
+    },
+    {
+      "region": "客路",
+      "village": "湖尾村",
+      "surname": "黄",
+      "period": "1725",
+      "origin": "遂溪乐民山芦村",
+      "ancestor": "",
+      "source": "https://linji.org/b0/1029.html",
+      "status": "地方村史转述，原谱待查"
     }
   ],
   "events": [
