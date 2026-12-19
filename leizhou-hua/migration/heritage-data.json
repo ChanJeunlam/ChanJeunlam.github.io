@@ -1224,14 +1224,15 @@
       "region": "雷州·覃斗",
       "village": "西岸村",
       "surname": "梁",
-      "period": "",
+      "period": "1406年迁迈坦，后迁西岸",
       "origin": "英利英益村等地",
       "ancestor": "梁文合",
       "source": "https://linji.org/b0/1037.html",
       "record": "",
-      "status": "二手资料线索，原谱未核",
+      "status": "已核地方村史正文；原始史料未核",
       "evidence": "local_secondary",
-      "description": "据现有文献资料，西岸村梁氏的源流记载迁徙来源为英利英益村等地，所载先祖为梁文合。"
+      "description": "据村史转述族谱，梁氏由山西经福建莆田迁雷，1406年定居客路迈坦，后经梁文合一支辗转英利，最终定居西岸。",
+      "reviewedSource": "https://linji.org/b0/1037.html"
     },
     {
       "region": "雷州·覃斗",
@@ -1242,9 +1243,10 @@
       "ancestor": "",
       "source": "https://linji.org/b0/1037.html",
       "record": "",
-      "status": "二手资料线索，原谱未核",
+      "status": "已核地方村史正文；原始史料未核",
       "evidence": "local_secondary",
-      "description": "据现有文献资料，覃斗圩陈氏的源流记载涉及1837，迁徙来源为讨泗村。"
+      "description": "据地方村史，陈氏于1837年从讨泗村迁入覃斗圩。村史援引明万历《雷州府志》，认为该圩至迟明代已经形成。",
+      "reviewedSource": "https://linji.org/b0/1037.html"
     },
     {
       "region": "雷州·覃斗",
@@ -1255,9 +1257,10 @@
       "ancestor": "黄成宗",
       "source": "https://linji.org/b0/1037.html",
       "record": "",
-      "status": "二手资料线索，原谱未核",
+      "status": "已核地方村史正文；原始史料未核",
       "evidence": "local_secondary",
-      "description": "据现有文献资料，土龙村黄氏的源流记载迁徙来源为北和调罗村，所载先祖为黄成宗。"
+      "description": "据覃斗村史，黄氏始迁祖黄成宗由北和调罗村迁入土龙村。村落旧称上岭，黄氏具体迁入年代尚待考证。",
+      "reviewedSource": "https://linji.org/b0/1037.html"
     },
     {
       "region": "雷州·覃斗",
@@ -1268,9 +1271,10 @@
       "ancestor": "凌侯有",
       "source": "https://linji.org/b0/1037.html",
       "record": "",
-      "status": "二手资料线索，原谱未核",
+      "status": "已核地方村史正文；原始史料未核",
       "evidence": "local_secondary",
-      "description": "据现有文献资料，凌新村凌氏的源流记载涉及明中期，迁徙来源为廉江石岭凌宅村，所载先祖为凌侯有。"
+      "description": "据覃斗村史，明代中期凌侯有由廉江石岭凌宅村迁至凌宅寮，1963年村民整体迁往新址，形成凌新村。",
+      "reviewedSource": "https://linji.org/b0/1037.html"
     },
     {
       "region": "雷州·覃斗",
@@ -1281,9 +1285,10 @@
       "ancestor": "",
       "source": "https://linji.org/b0/1037.html",
       "record": "",
-      "status": "二手资料线索，原谱未核",
+      "status": "已核地方村史正文；原始史料未核",
       "evidence": "local_secondary",
-      "description": "据现有文献资料，凌新村李氏的源流记载涉及民国初，迁徙来源为徐闻西连镇。"
+      "description": "据覃斗村史，李氏于民国初期从徐闻西连镇迁入，与凌、钟、黄氏共同居住，具体始迁祖及年份尚待考证。",
+      "reviewedSource": "https://linji.org/b0/1037.html"
     },
     {
       "region": "雷州·乌石",
