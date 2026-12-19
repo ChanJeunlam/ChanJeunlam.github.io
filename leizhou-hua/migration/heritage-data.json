@@ -1,5 +1,5 @@
 {
-  "version": "0.7",
+  "version": "0.8",
   "villages": [
     {
       "region": "海康",
@@ -650,6 +650,226 @@
       "ancestor": "",
       "source": "https://zhi1.zupu.cn/yuanliu/352664.jhtml",
       "status": "二手资料线索，原谱未核",
+      "evidence": "local_secondary"
+    },
+    {
+      "region": "雷州·纪家",
+      "village": "莫宅村",
+      "surname": "莫",
+      "period": "1768",
+      "origin": "东塘仔",
+      "ancestor": "莫菁莪",
+      "source": "https://linji.cn/b0/1040.html",
+      "status": "网页二手记载，原谱未核；地名及年代待复核",
+      "evidence": "local_secondary"
+    },
+    {
+      "region": "雷州·纪家",
+      "village": "乌坑村",
+      "surname": "余",
+      "period": "1645",
+      "origin": "石井村",
+      "ancestor": "余一凤",
+      "source": "https://linji.cn/b0/1040.html",
+      "status": "网页二手记载，原谱未核；地名及年代待复核",
+      "evidence": "local_secondary"
+    },
+    {
+      "region": "雷州·纪家",
+      "village": "东塘仔村",
+      "surname": "莫",
+      "period": "1629",
+      "origin": "黎郭",
+      "ancestor": "莫若功",
+      "source": "https://linji.cn/b0/1040.html",
+      "status": "网页二手记载，原谱未核；地名及年代待复核",
+      "evidence": "local_secondary"
+    },
+    {
+      "region": "雷州·纪家",
+      "village": "深坵村",
+      "surname": "陈",
+      "period": "1852",
+      "origin": "合城村",
+      "ancestor": "陈其昌",
+      "source": "https://linji.cn/b0/1040.html",
+      "status": "网页二手记载，原谱未核；地名及年代待复核",
+      "evidence": "local_secondary"
+    },
+    {
+      "region": "雷州·纪家",
+      "village": "深坵村",
+      "surname": "徐",
+      "period": "1870",
+      "origin": "遂溪河头下村仔",
+      "ancestor": "徐仕吉",
+      "source": "https://linji.cn/b0/1040.html",
+      "status": "网页二手记载，原谱未核；地名及年代待复核",
+      "evidence": "local_secondary"
+    },
+    {
+      "region": "雷州·纪家",
+      "village": "英龙仔村",
+      "surname": "蒋",
+      "period": "1652",
+      "origin": "化州雅道西埇",
+      "ancestor": "蒋朝盛",
+      "source": "https://linji.cn/b0/1040.html",
+      "status": "网页二手记载，原谱未核；地名及年代待复核",
+      "evidence": "local_secondary"
+    },
+    {
+      "region": "雷州·附城",
+      "village": "陈家村",
+      "surname": "陈",
+      "period": "明代",
+      "origin": "龙奇",
+      "ancestor": "陈禹舜",
+      "source": "https://linji.org/b0/1022.html",
+      "status": "网页二手记载，原谱未核；地名及年代待复核",
+      "evidence": "local_secondary"
+    },
+    {
+      "region": "雷州·附城",
+      "village": "南亩上村",
+      "surname": "劳",
+      "period": "清代",
+      "origin": "廉江湍流",
+      "ancestor": "",
+      "source": "https://linji.org/b0/1022.html",
+      "status": "网页二手记载，原谱未核；地名及年代待复核",
+      "evidence": "local_secondary"
+    },
+    {
+      "region": "雷州·附城",
+      "village": "南亩上村",
+      "surname": "蔡",
+      "period": "明末清初",
+      "origin": "遂溪卜里",
+      "ancestor": "",
+      "source": "https://linji.org/b0/1022.html",
+      "status": "网页二手记载，原谱未核；地名及年代待复核",
+      "evidence": "local_secondary"
+    },
+    {
+      "region": "雷州·附城",
+      "village": "南亩下村",
+      "surname": "韩",
+      "period": "1521",
+      "origin": "闽南",
+      "ancestor": "",
+      "source": "https://linji.org/b0/1022.html",
+      "status": "网页二手记载，原谱未核；地名及年代待复核",
+      "evidence": "local_secondary"
+    },
+    {
+      "region": "雷州·附城",
+      "village": "南亩下村",
+      "surname": "吴",
+      "period": "1398",
+      "origin": "文章村",
+      "ancestor": "吴三宽",
+      "source": "https://linji.org/b0/1022.html",
+      "status": "网页二手记载，原谱未核；地名及年代待复核",
+      "evidence": "local_secondary"
+    },
+    {
+      "region": "雷州·沈塘",
+      "village": "后山村",
+      "surname": "陈",
+      "period": "明洪武",
+      "origin": "福建莆田坎头岭",
+      "ancestor": "文学公",
+      "source": "https://www.sohu.com/a/299506053_671059",
+      "status": "网页二手记载，原谱未核；地名及年代待复核",
+      "evidence": "local_secondary"
+    },
+    {
+      "region": "遂溪·杨柑",
+      "village": "乾留村",
+      "surname": "陈",
+      "period": "",
+      "origin": "玉湖陈氏文龙支系（非直接迁出地）",
+      "ancestor": "太保公",
+      "source": "https://www.sohu.com/a/299506053_671059",
+      "status": "网页二手记载，原谱未核；地名及年代待复核",
+      "evidence": "local_secondary"
+    },
+    {
+      "region": "东海岛·民安",
+      "village": "后山村",
+      "surname": "陈",
+      "period": "清代",
+      "origin": "广东海阳",
+      "ancestor": "景义公",
+      "source": "https://www.sohu.com/a/299506053_671059",
+      "status": "网页二手记载，原谱未核；地名及年代待复核",
+      "evidence": "local_secondary"
+    },
+    {
+      "region": "徐闻·前山",
+      "village": "后海村",
+      "surname": "陈",
+      "period": "",
+      "origin": "海南炉山石村",
+      "ancestor": "度公",
+      "source": "https://www.sohu.com/a/299506053_671059",
+      "status": "网页二手记载，原谱未核；地名及年代待复核",
+      "evidence": "local_secondary"
+    },
+    {
+      "region": "徐闻·南山",
+      "village": "下井村",
+      "surname": "陈",
+      "period": "",
+      "origin": "祖系线索：莆田、海南文昌",
+      "ancestor": "宪宇公",
+      "source": "https://www.sohu.com/a/299506053_671059",
+      "status": "网页二手记载，原谱未核；地名及年代待复核",
+      "evidence": "local_secondary"
+    },
+    {
+      "region": "廉江",
+      "village": "平坦鹤山",
+      "surname": "陈",
+      "period": "明代（待核）",
+      "origin": "松石陈氏相关支系",
+      "ancestor": "陈规、矩、准、用瑚",
+      "source": "https://www.sohu.com/a/299506053_671059",
+      "status": "网页二手记载，原谱未核；地名及年代待复核",
+      "evidence": "local_secondary"
+    },
+    {
+      "region": "雷州·东里",
+      "village": "周宅村",
+      "surname": "周",
+      "period": "1672",
+      "origin": "太平寇竹渡",
+      "ancestor": "周克良",
+      "source": "https://linji.org/blog/post/68.html",
+      "status": "网页二手记载，原谱未核；地名及年代待复核",
+      "evidence": "local_secondary"
+    },
+    {
+      "region": "雷州·东里",
+      "village": "北坑仔上村",
+      "surname": "吴",
+      "period": "1808",
+      "origin": "东海岛",
+      "ancestor": "",
+      "source": "https://linji.org/blog/post/68.html",
+      "status": "网页二手记载，原谱未核；地名及年代待复核",
+      "evidence": "local_secondary"
+    },
+    {
+      "region": "雷州·东里",
+      "village": "北坑仔下村",
+      "surname": "麦",
+      "period": "清中期",
+      "origin": "铺仔村",
+      "ancestor": "麦世滋",
+      "source": "https://linji.org/blog/post/68.html",
+      "status": "网页二手记载，原谱未核；地名及年代待复核",
       "evidence": "local_secondary"
     }
   ],
