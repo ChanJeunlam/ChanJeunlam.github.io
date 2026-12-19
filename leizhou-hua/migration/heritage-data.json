@@ -9,11 +9,13 @@
       "origin": "遂溪北界",
       "ancestor": "陈色义",
       "source": "https://linji.org/blog/post/65.html",
-      "status": "村史及族谱转述；村名经当地口述确认",
+      "status": "已核地方村史正文；原始史料未核",
       "evidence": "local_secondary",
       "record": "《双村族陈公族谱》",
       "additionalSource": "https://www.p.linji.cn/b0/1040.html",
-      "description": "据现有文献资料，大坑尾村（坑尾村）陈氏的源流记载涉及1076，迁徙来源为遂溪北界，所载先祖为陈色义。"
+      "description": "据附城村史，陈氏1076年由遂溪北界迁入，村原名调龄，明代改称坑尾。元明至20世纪60年代，其他四姓陆续迁离。",
+      "reviewedSource": "https://linji.org/b0/1022.html",
+      "descriptionSource": "https://linji.org/b0/1022.html"
     },
     {
       "region": "海康",
@@ -878,9 +880,10 @@
       "origin": "龙奇",
       "ancestor": "陈禹舜",
       "source": "https://linji.org/b0/1022.html",
-      "status": "网页二手记载，原谱未核；地名及年代待复核",
+      "status": "已核地方村史正文；原始史料未核",
       "evidence": "local_secondary",
-      "description": "据现有文献资料，陈家村陈氏的源流记载涉及明代，迁徙来源为龙奇，所载先祖为陈禹舜。"
+      "description": "据附城村史，明代陈禹舜率族人从龙奇村迁出，建立新兴村。1909年更名陈家村，与陈家仔村具有历史渊源。",
+      "reviewedSource": "https://linji.org/b0/1022.html"
     },
     {
       "region": "雷州·附城",
@@ -890,9 +893,10 @@
       "origin": "廉江湍流",
       "ancestor": "",
       "source": "https://linji.org/b0/1022.html",
-      "status": "网页二手记载，原谱未核；地名及年代待复核",
+      "status": "已核地方村史正文；原始史料未核",
       "evidence": "local_secondary",
-      "description": "据现有文献资料，南亩上村劳氏的源流记载涉及清代，迁徙来源为廉江湍流。"
+      "description": "据附城村史，南亩上村劳氏源于廉江湍流支系，清代在此繁衍。该村旧称永茂上，具体始迁祖姓名尚待考证。",
+      "reviewedSource": "https://linji.org/b0/1022.html"
     },
     {
       "region": "雷州·附城",
@@ -902,9 +906,10 @@
       "origin": "遂溪卜里",
       "ancestor": "",
       "source": "https://linji.org/b0/1022.html",
-      "status": "网页二手记载，原谱未核；地名及年代待复核",
+      "status": "已核地方村史正文；原始史料未核",
       "evidence": "local_secondary",
-      "description": "据现有文献资料，南亩上村蔡氏的源流记载涉及明末清初，迁徙来源为遂溪卜里。"
+      "description": "据附城村史，明末清初蔡氏从旧遂溪县第三都卜里村迁来，与陈、劳两姓共同形成聚落，始迁祖姓名未详。",
+      "reviewedSource": "https://linji.org/b0/1022.html"
     },
     {
       "region": "雷州·附城",
@@ -914,9 +919,10 @@
       "origin": "闽南",
       "ancestor": "",
       "source": "https://linji.org/b0/1022.html",
-      "status": "网页二手记载，原谱未核；地名及年代待复核",
+      "status": "已核地方村史正文；原始史料未核",
       "evidence": "local_secondary",
-      "description": "据现有文献资料，南亩下村韩氏的源流记载涉及1521，迁徙来源为闽南。"
+      "description": "据附城村史，韩氏于明正德十六年（1521）从闽南迁入。南亩下村旧称永茂南，具体福建原籍村落尚待考证。",
+      "reviewedSource": "https://linji.org/b0/1022.html"
     },
     {
       "region": "雷州·附城",
@@ -926,9 +932,10 @@
       "origin": "文章村",
       "ancestor": "吴三宽",
       "source": "https://linji.org/b0/1022.html",
-      "status": "网页二手记载，原谱未核；地名及年代待复核",
+      "status": "已核地方村史正文；原始史料未核",
       "evidence": "local_secondary",
-      "description": "据现有文献资料，南亩下村吴氏的源流记载涉及1398，迁徙来源为文章村，所载先祖为吴三宽。"
+      "description": "据附城村史，明洪武三十一年（1398），吴三宽由文章村迁入南亩下村，为村史所载较早定居的家族之一。",
+      "reviewedSource": "https://linji.org/b0/1022.html"
     },
     {
       "region": "雷州·沈塘",
