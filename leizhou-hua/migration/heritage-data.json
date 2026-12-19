@@ -313,10 +313,11 @@
       "period": "1735",
       "origin": "白沙村",
       "ancestor": "",
-      "source": "https://www.p.linji.cn/b0/1024.html",
-      "status": "二手资料线索，原谱未核",
+      "source": "https://linji.org/b0/1024.html",
+      "status": "已核地方村史网页正文；原族谱未核",
       "evidence": "local_secondary",
-      "description": "据现有文献资料，东山村梁氏的源流记载涉及1735，迁徙来源为白沙村。"
+      "description": "据白沙村史，梁氏于1735年从白沙村迁居东山坡，形成东山村。该村旧称东山里，亦称东山头村。",
+      "reviewedSource": "https://linji.org/b0/1024.html"
     },
     {
       "region": "雷州·白沙",
@@ -325,10 +326,11 @@
       "period": "明永乐",
       "origin": "福建莆田",
       "ancestor": "",
-      "source": "https://www.p.linji.cn/b0/1024.html",
-      "status": "二手资料线索，原谱未核",
+      "source": "https://linji.org/b0/1024.html",
+      "status": "已核地方村史网页正文；原族谱未核",
       "evidence": "local_secondary",
-      "description": "据现有文献资料，西边村刘氏的源流记载涉及明永乐，迁徙来源为福建莆田。"
+      "description": "据白沙村史，刘氏先祖于明永乐年间由福建莆田迁来。村落原称白皖，民国改称西排，1959年定名西边。",
+      "reviewedSource": "https://linji.org/b0/1024.html"
     },
     {
       "region": "雷州·白沙",
@@ -337,10 +339,11 @@
       "period": "",
       "origin": "东海",
       "ancestor": "",
-      "source": "https://www.p.linji.cn/b0/1024.html",
-      "status": "二手资料线索，原谱未核",
+      "source": "https://linji.org/b0/1024.html",
+      "status": "已核地方村史网页正文；原族谱未核",
       "evidence": "local_secondary",
-      "description": "据现有文献资料，东江村陈氏的源流记载迁徙来源为东海。具体迁居经过仍待考证。"
+      "description": "据白沙村史，东江村在明末清初由乙年村分出，旧称英榜，位于雷祖祠东侧。当地陈氏来自东海，迁入年份未详。",
+      "reviewedSource": "https://linji.org/b0/1024.html"
     },
     {
       "region": "雷州·白沙",
@@ -348,11 +351,12 @@
       "surname": "王",
       "period": "",
       "origin": "东井村",
-      "ancestor": "",
-      "source": "https://www.p.linji.cn/b0/1024.html",
-      "status": "二手资料线索，原谱未核",
+      "ancestor": "王肇圣",
+      "source": "https://linji.org/b0/1024.html",
+      "status": "已核地方村史网页正文；原族谱未核",
       "evidence": "local_secondary",
-      "description": "据现有文献资料，草龙村王氏的源流记载迁徙来源为东井村。具体迁居经过仍待考证。"
+      "description": "据白沙村史，草龙村早期有岑氏居住，王氏先祖王肇圣后来由东井村迁入。村名源于当地蒲草随风摇曳的景象。",
+      "reviewedSource": "https://linji.org/b0/1024.html"
     },
     {
       "region": "雷州·纪家",
@@ -481,10 +485,11 @@
       "period": "1723",
       "origin": "海康西洋",
       "ancestor": "",
-      "source": "https://www.linji.cn/b0/1034.html",
-      "status": "二手资料线索，原谱未核",
+      "source": "https://linji.org/b0/1034.html",
+      "status": "已核地方村史网页正文；原族谱未核",
       "evidence": "local_secondary",
-      "description": "据现有文献资料，金宅寮村金氏的源流记载涉及1723，迁徙来源为海康西洋。"
+      "description": "据英利村史转述金氏族谱，1723年金氏由海康西洋村迁入。当地曾设烽火台，至今保留旧堂、新堂等地名。",
+      "reviewedSource": "https://linji.org/b0/1034.html"
     },
     {
       "region": "雷州·英利",
@@ -493,10 +498,11 @@
       "period": "清道光初",
       "origin": "雷州东园",
       "ancestor": "",
-      "source": "https://www.linji.cn/b0/1034.html",
-      "status": "二手资料线索，原谱未核",
+      "source": "https://linji.org/b0/1034.html",
+      "status": "已核地方村史网页正文；原族谱未核",
       "evidence": "local_secondary",
-      "description": "据现有文献资料，田寮村黄氏的源流记载涉及清道光初，迁徙来源为雷州东园。"
+      "description": "据英利村史引《黄氏崇祀》，黄氏于清道光初年从雷州东园迁来，旧村名华堂园。村名变更年代在原文中存在矛盾。",
+      "reviewedSource": "https://linji.org/b0/1034.html"
     },
     {
       "region": "雷州·英利",
@@ -505,10 +511,11 @@
       "period": "1680",
       "origin": "海康邦塘",
       "ancestor": "李鸿钦",
-      "source": "https://www.linji.cn/b0/1034.html",
-      "status": "二手资料线索，原谱未核",
+      "source": "https://linji.org/b0/1034.html",
+      "status": "已核地方村史网页正文；原族谱未核",
       "evidence": "local_secondary",
-      "description": "据现有文献资料，三武村李氏的源流记载涉及1680，迁徙来源为海康邦塘，所载先祖为李鸿钦。"
+      "description": "据英利村史转述族谱，1680年李鸿钦因经商从海康邦塘迁来。清道光年间村中先后出现三名武秀才，故称三武。",
+      "reviewedSource": "https://linji.org/b0/1034.html"
     },
     {
       "region": "雷州·英利",
@@ -517,10 +524,11 @@
       "period": "清道光",
       "origin": "龙门竹桥铺子",
       "ancestor": "",
-      "source": "https://www.linji.cn/b0/1034.html",
-      "status": "二手资料线索，原谱未核",
+      "source": "https://linji.org/b0/1034.html",
+      "status": "已核地方村史网页正文；原族谱未核",
       "evidence": "local_secondary",
-      "description": "据现有文献资料，深办村陈氏的源流记载涉及清道光，迁徙来源为龙门竹桥铺子。"
+      "description": "据英利村史，清道光年间陈氏由龙门竹桥铺子村迁入，建立深办村。具体开基先祖姓名及迁居年份尚未见载。",
+      "reviewedSource": "https://linji.org/b0/1034.html"
     },
     {
       "region": "雷州·东里",
