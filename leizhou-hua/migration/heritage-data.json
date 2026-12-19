@@ -1,5 +1,5 @@
 {
-  "version": "0.10",
+  "version": "0.11",
   "villages": [
     {
       "region": "海康",
@@ -1482,6 +1482,171 @@
       "record": "",
       "source": "https://linji.org/b0/1037.html",
       "status": "二手记载，原谱未核",
+      "evidence": "local_secondary"
+    },
+    {
+      "region": "雷州·附城·南郡",
+      "village": "坑尾村（大坑尾名称待确认）",
+      "surname": "陈",
+      "period": "1076",
+      "origin": "遂溪北界",
+      "ancestor": "",
+      "source": "https://linji.org/blog/post/65.html",
+      "status": "地方村史转述，原谱待查",
+      "evidence": "local_secondary"
+    },
+    {
+      "region": "雷州·附城·南郡",
+      "village": "坑尾仔村",
+      "surname": "陈",
+      "period": "1840",
+      "origin": "坑尾村",
+      "ancestor": "陈旭龄",
+      "source": "https://linji.org/blog/post/65.html",
+      "status": "地方村史转述，原谱待查",
+      "evidence": "local_secondary"
+    },
+    {
+      "region": "雷州·客路",
+      "village": "旧宅园村",
+      "surname": "陈",
+      "period": "1716",
+      "origin": "附城坑尾村",
+      "ancestor": "",
+      "source": "https://linji.org/blog/post/71.html",
+      "status": "地方村史转述，原谱待查",
+      "evidence": "local_secondary"
+    },
+    {
+      "region": "雷州·附城·南郡",
+      "village": "南郡村",
+      "surname": "黄",
+      "period": "明初",
+      "origin": "合萝村",
+      "ancestor": "黄尚",
+      "source": "https://linji.org/blog/post/65.html",
+      "status": "地方村史转述，原谱待查",
+      "evidence": "local_secondary"
+    },
+    {
+      "region": "雷州·附城·南郡",
+      "village": "旧铺村",
+      "surname": "黄",
+      "period": "清初",
+      "origin": "遂溪英灵村",
+      "ancestor": "黄福安",
+      "source": "https://linji.org/blog/post/65.html",
+      "status": "地方村史转述，原谱待查",
+      "evidence": "local_secondary"
+    },
+    {
+      "region": "雷州·附城·南郡",
+      "village": "陈家仔村",
+      "surname": "陈",
+      "period": "元代",
+      "origin": "吴川背祥村",
+      "ancestor": "陈有成",
+      "source": "https://linji.org/blog/post/65.html",
+      "status": "地方村史转述，原谱待查",
+      "evidence": "local_secondary"
+    },
+    {
+      "region": "雷州·附城·南渡",
+      "village": "麻亭仔村",
+      "surname": "阮",
+      "period": "乾隆年间",
+      "origin": "化州河东",
+      "ancestor": "阮广交",
+      "source": "https://linji.org/blog/post/65.html",
+      "status": "地方村史转述，原谱待查",
+      "evidence": "local_secondary"
+    },
+    {
+      "region": "雷州·附城·南渡",
+      "village": "麻亭仔村",
+      "surname": "陈",
+      "period": "乾隆年间",
+      "origin": "北家中田村",
+      "ancestor": "陈嘉高",
+      "source": "https://linji.org/blog/post/65.html",
+      "status": "地方村史转述，原谱待查",
+      "evidence": "local_secondary"
+    },
+    {
+      "region": "雷州·附城·南渡",
+      "village": "上地村",
+      "surname": "张",
+      "period": "宋初",
+      "origin": "坡头麻斜村",
+      "ancestor": "张肇熙",
+      "source": "https://linji.org/blog/post/65.html",
+      "status": "地方村史转述，原谱待查",
+      "evidence": "local_secondary"
+    },
+    {
+      "region": "雷州·附城·南渡",
+      "village": "东地村",
+      "surname": "张",
+      "period": "宋初",
+      "origin": "坡头麻斜村",
+      "ancestor": "张肇熙",
+      "source": "https://linji.org/blog/post/65.html",
+      "status": "地方村史转述，原谱待查",
+      "evidence": "local_secondary"
+    },
+    {
+      "region": "雷州·附城·南渡",
+      "village": "渡东村",
+      "surname": "张",
+      "period": "宋初",
+      "origin": "坡头麻斜村",
+      "ancestor": "张肇熙",
+      "source": "https://linji.org/blog/post/65.html",
+      "status": "地方村史转述，原谱待查",
+      "evidence": "local_secondary"
+    },
+    {
+      "region": "雷州·附城·南渡",
+      "village": "渡西村",
+      "surname": "游",
+      "period": "1536已有记载",
+      "origin": "",
+      "ancestor": "八七公",
+      "source": "https://linji.org/blog/post/65.html",
+      "status": "地方村史转述，原谱待查",
+      "evidence": "local_secondary"
+    },
+    {
+      "region": "雷州·附城·北家",
+      "village": "黄宅村",
+      "surname": "黄",
+      "period": "乾隆年间",
+      "origin": "麻章太平东岸黄村",
+      "ancestor": "黄芳",
+      "source": "https://linji.org/blog/post/65.html",
+      "status": "地方村史转述，原谱待查",
+      "evidence": "local_secondary"
+    },
+    {
+      "region": "雷州·附城·北家",
+      "village": "梁宅村",
+      "surname": "梁",
+      "period": "1679",
+      "origin": "麻章太平杨村",
+      "ancestor": "梁景熙",
+      "source": "https://linji.org/blog/post/65.html",
+      "status": "地方村史转述，原谱待查",
+      "evidence": "local_secondary"
+    },
+    {
+      "region": "雷州·附城·北家",
+      "village": "中田村",
+      "surname": "陈",
+      "period": "明中期",
+      "origin": "麻章太平东湖村",
+      "ancestor": "陈世昌",
+      "source": "https://linji.org/blog/post/65.html",
+      "status": "地方村史转述，原谱待查",
       "evidence": "local_secondary"
     }
   ],
