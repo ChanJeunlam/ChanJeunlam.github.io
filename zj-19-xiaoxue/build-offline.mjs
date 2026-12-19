@@ -16,7 +16,7 @@ const css = readFileSync(resolveAsset(styleTag[1]), "utf8");
 
 const glb = readFileSync(resolve(here, "guide.glb")).toString("base64");
 const glbUri = "data:model/gltf-binary;base64," + glb;
-const glbMatches = js.match(/["']\.\/guide\.glb["']/g) || [];
+const glbMatches = js.match(/["']\.\/guide\.glb(?:\?v=[a-f0-9]+)?["']/g) || [];
 if (glbMatches.length !== 1) throw new Error("Expected exactly one guide.glb runtime reference; found " + glbMatches.length);
 js = js.replace(glbMatches[0], JSON.stringify(glbUri));
 
