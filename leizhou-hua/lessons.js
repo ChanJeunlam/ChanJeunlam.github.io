@@ -133,16 +133,15 @@ function lessonHome() {
     stageHeading("听原声", "从一个词听到一整句话") +
     (manageAudio ? localTools() +
     continuousPanel() +
-    privateShelf() : "") +
+    privateShelf() + sourcePanel() + moreListening() + '<section id="stage108">'+stageList()+'</section>' : "") +
     contrastPanel() +
-    sourcePanel() + quickClips() +
-    moreListening() + '<section class="stage108" id="stage108">'+stageList()+'</section>' +
+    quickClips() +
     '<p class="sourceIntro">' +
     lessonIndex.sources.length +
     " 部雷州话教学视频 · " +
     cueRows.length +
-    ' 个时间点。点击后联网加载 B 站原片，听完整语境。文字按画面整理，尚待听审。</p><input aria-label="搜原声" type="search" maxlength="100" placeholder="搜爸、食饭、汝好、雷州市或拼音"><div id="lessonTabs"></div><div id="cueResults"></div>';
-  sourceChoices();
+    ' 条带文字的示范。点词句查看对应原片，文字按教学画面整理。</p><input aria-label="搜原声" type="search" maxlength="100" placeholder="搜爸、食饭、汝好、雷州市或拼音"><div id="lessonTabs"></div><div id="cueResults"></div>';
+  if (manageAudio) sourceChoices();
   drawSegments();
   showTracks();
   const s = $("#body input[type=search]");
@@ -284,7 +283,7 @@ function hearLesson(i, video = false, sequence = null) {
     original +
     '" target="_blank" rel="noopener noreferrer">在 B 站打开 ↗</a></div><p>听 ' +
     stamp(c.start) +
-    " 附近的示范。原片会继续播放，关闭即停。若未自动播放，请点视频中的播放键。</p><small>文字按教学画面整理，口音和读法待核。原片包含普通话讲解，非逐字审音。</small>";
+    " 至 " + stamp(c.end) + " 的示范。原片会继续播放，关闭即停。若未自动播放，请点视频中的播放键。</p><small>文字按教学画面整理，口音和读法待核。原片包含普通话讲解，非逐字审音。</small>";
   if (!cueDialog.open) cueDialog.showModal();
   cueDialog.scrollTop = 0;
   if (localPack && !video) {
