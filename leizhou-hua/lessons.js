@@ -98,7 +98,7 @@ function cueButton(c, label, extra = "") {
   return (
     '<button class="cueBtn ' +
     extra +
-    '" title="在 B 站原课中听「' +
+    '" title="在 B 站原片中听「' +
     c.text +
     "」 · " +
     c.topic +
@@ -122,7 +122,7 @@ function cueCard(c) {
     c.text +
     "</b></span><small>" +
     (c.gloss ? "意为「" + c.gloss + "」 · " : "") +
-    (c.screen ? "画面字幕 · " : "") + c.topic +
+    c.topic +
     "　" +
     stamp(c.start) +
     "</small></button>"
@@ -143,10 +143,7 @@ function lessonHome() {
     privateShelf() + sourcePanel() + moreListening() + '<section id="stage108">'+stageList()+'</section>' : "") +
     contrastPanel() +
     quickClips() +
-    '<section class="listenStrip"><div class="row"><h2>武山讲雷州话</h2>'+btn("全部 "+speechData.length+" 条","lessonText=\'\';lessonSource=-2;lessonPage=0;lessonHome()")+'</div><div>'+["终极的乡愁是乡音","雷州的白切鸡","我陪他们变老","愿山河无恙"].map(t=>publicRows.find(c=>c.screen&&c.text===t)).filter(Boolean).map(c=>btn(c.text,"hearLesson("+c.i+")")).join("")+'</div></section>' +
-    '<p class="sourceIntro">' +
-    publicRows.length + " 条原声定位 · 教学 " + cueRows.length + " 条 · 武山讲雷州话 " + speechData.length +
-    ' 条。演讲文字来自画面字幕，可能与雷州话口述有差异。</p><input aria-label="搜原声" type="search" maxlength="100" placeholder="搜爸、食饭、汝好、雷州市或拼音"><div id="lessonTabs"></div><div id="cueResults"></div>';
+    '<input aria-label="搜原声" type="search" maxlength="100" placeholder="搜爸、食饭、汝好、雷州市或拼音"><div id="lessonTabs"></div><div id="cueResults"></div>';
   if (manageAudio) sourceChoices();
   drawSegments();
   showTracks();
@@ -159,19 +156,16 @@ function lessonHome() {
   };
   drawLessons();
 }
+// 保留原始播放编号，浏览顺序独立于听力包索引。
+const browseRows = publicRows.slice().sort((a,b) => browseRank(a)-browseRank(b));
+function browseRank(c) {
+  return c.screen ? (c.i-cueRows.length+0.5)/speechData.length : (c.i+0.5)/cueRows.length;
+}
 function drawLessons() {
-  $("#lessonTabs").innerHTML = ["全部", ...lessonIndex.sources.map((s) => s[1])]
-    .map((t, i) =>
-      btn(
-        t,
-        "lessonSource=" + (i - 1) + ";lessonPage=0;drawLessons()",
-        lessonSource === i - 1,
-      ),
-    )
-    .join("");
-  const firstSpeech = lessonIndex.sources.length;
-  $("#lessonTabs").insertAdjacentHTML("beforeend", '<select aria-label="武山讲雷州话原片" style="max-width:100%" onchange="lessonSource=Number(this.value);lessonPage=0;drawLessons()"><option value="-1">全部原片</option><option value="-2" '+(lessonSource===-2?"selected":"")+'>武山讲雷州话 · 全部</option>'+speechTopics.map((t,i)=>'<option value="'+(firstSpeech+i)+'" '+(lessonSource===firstSpeech+i?"selected":"")+'>'+t+'</option>').join("")+'</select>');
-  const rows = lessonSource===-2 ? matchLessons(lessonText,-1,publicRows).filter(c=>c.screen) : matchLessons(lessonText, lessonSource, publicRows);
+  const topics = [...lessonIndex.sources.map(s=>s[1]), ...speechTopics];
+  $("#lessonTabs").innerHTML = '<select aria-label="按主题筛选原声" style="max-width:100%" onchange="lessonSource=Number(this.value);lessonPage=0;drawLessons()"><option value="-1">全部主题</option>' +
+    topics.map((t,i)=>'<option value="'+i+'" '+(lessonSource===i?"selected":"")+'>'+t+'</option>').join("")+'</select>';
+  const rows = matchLessons(lessonText, lessonSource, browseRows);
   $("#cueResults").innerHTML =
     "<small>找到 " +
     rows.length +
@@ -183,7 +177,7 @@ function drawLessons() {
     "</div>" +
     (rows.length
       ? pager(rows.length, lessonPage, lessonLimit, "nextLessonPage")
-      : "<section>暂无对应的教学片段。可以试试更短的词，或选「全部」。</section>");
+      : "<section>暂无匹配的原声。试试更短的词，或选「全部主题」。</section>");
 }
 function nextLessonPage(offset) {
   lessonPage = offset;
@@ -333,7 +327,7 @@ function hearLesson(i, video = false, sequence = null) {
     return;
   }
   if (navigator.onLine === false) {
-    $("#clipFrame").textContent = "当前离线。联网后点「重听」加载教学原片。";
+    $("#clipFrame").textContent = "当前离线。联网后点「重听」加载原片。";
     return;
   }
   const frame = document.createElement("iframe");
@@ -354,11 +348,11 @@ function quickClips() {
     cueByCode.get(k),
   );
   return (
-    '<section class="listenStrip"><div class="row"><h2>听教学原声</h2><button onclick="restoreLessons()">全部 ' +
+    '<section class="listenStrip"><div class="row"><h2>随便听听</h2><button onclick="restoreLessons()">全部 ' +
     publicRows.length +
     " 段　›</button></div><div>" +
-    picks.map((c) => cueButton(c, c.text)).join("") +
-    "</div><small>点按加载 B 站教学原片，听真人怎么说。</small></section>"
+    picks.concat(["雷州的白切鸡","我陪他们变老"].map(t=>publicRows.find(c=>c.text===t)).filter(Boolean)).map((c) => cueButton(c, c.text)).join("") +
+    "</div><small>点词句听原片。</small></section>"
   );
 }
 
