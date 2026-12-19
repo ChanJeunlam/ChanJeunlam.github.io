@@ -538,33 +538,36 @@
       "origin": "北坑村",
       "ancestor": "柯茂清",
       "source": "https://linji.org/b0/1026.html",
-      "status": "二手资料线索，原谱未核",
+      "status": "已核地方村史网页正文；原族谱未核",
       "evidence": "local_secondary",
-      "description": "据现有文献资料，大湾西村柯氏的源流记载涉及1727，迁徙来源为北坑村，所载先祖为柯茂清。"
+      "description": "据东里村史引柯氏族谱，1727年柯茂清及下一代柯世元、柯世桐由北坑迁来，村名取自所在港湾的西侧位置。",
+      "reviewedSource": "https://linji.org/b0/1026.html"
     },
     {
-      "region": "雷州·东里",
+      "region": "雷州·东里·三吉",
       "village": "戴宅村",
       "surname": "支",
       "period": "清咸丰末",
       "origin": "遂溪黄略支宅",
       "ancestor": "",
       "source": "https://linji.org/b0/1026.html",
-      "status": "二手资料线索，原谱未核",
+      "status": "已核地方村史网页正文；原族谱未核",
       "evidence": "local_secondary",
-      "description": "据现有文献资料，戴宅村支氏的源流记载涉及清咸丰末，迁徙来源为遂溪黄略支宅。"
+      "description": "据东里村史，清咸丰末年支氏从遂溪黄略镇支宅迁至三吉戴宅村。该聚落旧称大港南村，后因戴姓人口较多而改名。",
+      "reviewedSource": "https://linji.org/b0/1026.html"
     },
     {
-      "region": "雷州·东里",
+      "region": "雷州·东里·三吉",
       "village": "戴宅村",
       "surname": "麦",
       "period": "清乾隆末",
       "origin": "吴川塘草",
       "ancestor": "",
       "source": "https://linji.org/b0/1026.html",
-      "status": "二手资料线索，原谱未核",
+      "status": "已核地方村史网页正文；原族谱未核",
       "evidence": "local_secondary",
-      "description": "据现有文献资料，戴宅村麦氏的源流记载涉及清乾隆末，迁徙来源为吴川塘草。"
+      "description": "据东里村史，清乾隆末年麦氏从吴川塘缀镇塘草村迁入三吉戴宅村，为当地较早定居的姓氏，始迁祖姓名未载。",
+      "reviewedSource": "https://linji.org/b0/1026.html"
     },
     {
       "region": "雷州·松竹",
@@ -654,13 +657,14 @@
       "region": "雷州·南兴",
       "village": "南渡东村",
       "surname": "符",
-      "period": "1398后",
-      "origin": "福建莆田经海南",
+      "period": "1398年迁后排，后迁南渡东",
+      "origin": "福建莆田，经海南琼山、南兴后排村",
       "ancestor": "符一揆",
       "source": "https://linji.org/b0/1035.html",
-      "status": "二手资料线索，原谱未核",
+      "status": "已核地方村史网页正文；原族谱未核",
       "evidence": "local_secondary",
-      "description": "据现有文献资料，南渡东村符氏的源流记载涉及1398后，迁徙来源为福建莆田经海南，所载先祖为符一揆。"
+      "description": "据南兴村史，莆田籍符一揆曾在琼山任教谕，1398年迁居南兴后排村，此后再迁南渡东村，第二次迁居年份未详。",
+      "reviewedSource": "https://linji.org/b0/1035.html"
     },
     {
       "region": "雷州·南兴",
@@ -670,9 +674,10 @@
       "origin": "麻章太平岭头",
       "ancestor": "陈建业",
       "source": "https://linji.org/b0/1035.html",
-      "status": "二手资料线索，原谱未核",
+      "status": "已核地方村史网页正文；原族谱未核",
       "evidence": "local_secondary",
-      "description": "据现有文献资料，大桥西村陈氏的源流记载迁徙来源为麻章太平岭头，所载先祖为陈建业。"
+      "description": "据南兴村史转述族谱，大桥西村陈氏始迁祖为陈建业，由太平镇岭头村迁来定居，具体迁入年代尚无明确记载。",
+      "reviewedSource": "https://linji.org/b0/1035.html"
     },
     {
       "region": "雷州·南兴",
@@ -682,9 +687,10 @@
       "origin": "福建莆田",
       "ancestor": "",
       "source": "https://linji.org/b0/1035.html",
-      "status": "二手资料线索，原谱未核",
+      "status": "已核地方村史网页正文；原族谱未核",
       "evidence": "local_secondary",
-      "description": "据现有文献资料，麻廉村庄氏的源流记载涉及明正统，迁徙来源为福建莆田。"
+      "description": "据南兴村史转述庄氏族谱，明正统年间（1436—1449），庄氏先祖从福建莆田迁至麻廉，清代又有支系迁居边地村。",
+      "reviewedSource": "https://linji.org/b0/1035.html"
     },
     {
       "region": "遂溪",
