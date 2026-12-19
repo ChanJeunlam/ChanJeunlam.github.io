@@ -449,21 +449,23 @@
       "origin": "东海岛东及",
       "ancestor": "郑丈顶",
       "source": "https://linji1.github.io/b0/1028.html",
-      "status": "二手资料线索，原谱未核",
+      "status": "已核地方村史正文；原族谱未核",
       "evidence": "local_secondary",
-      "description": "据现有文献资料，沙白村郑氏的源流记载涉及1632，迁徙来源为东海岛东及，所载先祖为郑丈顶。"
+      "description": "据村史转引郑氏族谱，1632年郑国任由东海岛东及村迁来，谱载开基祖为郑丈顶。村名源于附近溪流的白沙。",
+      "reviewedSource": "https://linji1.github.io/b0/1028.html"
     },
     {
       "region": "雷州·客路",
       "village": "英叠村",
       "surname": "苏",
-      "period": "唐末",
+      "period": "唐末先祖居新田，迁入年代待考",
       "origin": "遂溪新田",
       "ancestor": "苏仕秀",
       "source": "https://linji1.github.io/b0/1028.html",
-      "status": "二手资料线索，原谱未核",
+      "status": "已核地方村史正文；原族谱未核",
       "evidence": "local_secondary",
-      "description": "据现有文献资料，英叠村苏氏的源流记载涉及唐末，迁徙来源为遂溪新田，所载先祖为苏仕秀。"
+      "description": "据村史转引苏氏族谱，先祖唐末居遂溪新田村，后因当地耕居条件不佳，苏仕秀迁至英叠，具体迁入年份待考。",
+      "reviewedSource": "https://linji1.github.io/b0/1028.html"
     },
     {
       "region": "雷州·客路",
@@ -473,9 +475,10 @@
       "origin": "廉江樟木根",
       "ancestor": "",
       "source": "https://linji1.github.io/b0/1028.html",
-      "status": "二手资料线索，原谱未核",
+      "status": "已核地方村史正文；原族谱未核",
       "evidence": "local_secondary",
-      "description": "据现有文献资料，竹根村李氏的源流记载涉及1644，迁徙来源为廉江樟木根。"
+      "description": "据客路村史，竹根村始建于1644年，李氏来自今廉江樟木根村，莫氏、罗氏随后迁入，形成多姓聚落。",
+      "reviewedSource": "https://linji1.github.io/b0/1028.html"
     },
     {
       "region": "雷州·客路",
@@ -485,9 +488,10 @@
       "origin": "客路乐只、禄中",
       "ancestor": "蔡奇汉",
       "source": "https://linji1.github.io/b0/1028.html",
-      "status": "二手资料线索，原谱未核",
+      "status": "已核地方村史正文；原族谱未核",
       "evidence": "local_secondary",
-      "description": "据现有文献资料，塘仔尾村蔡氏的源流记载涉及清末，迁徙来源为客路乐只、禄中，所载先祖为蔡奇汉。"
+      "description": "据村史转引蔡氏族谱，蔡氏由乐只村经禄盘分支，清末形成塘仔尾村，开基祖为蔡奇汉，与禄南、禄中蔡氏同源。",
+      "reviewedSource": "https://linji1.github.io/b0/1028.html"
     },
     {
       "region": "雷州·英利",
