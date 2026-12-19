@@ -1,5 +1,5 @@
 {
-  "version": "0.3",
+  "version": "0.6",
   "villages": [
     {
       "region": "海康",
@@ -77,6 +77,162 @@
       "surname": "许",
       "status": "二手文献线索，原族谱未核",
       "source": "https://xb.szu.edu.cn/article/2015/1000-260X-32-6-151.html"
+    },
+    {
+      "region": "客路",
+      "village": "仙居村",
+      "surname": "吴",
+      "period": "明中后期",
+      "origin": "福建莆田",
+      "ancestor": "吴建",
+      "record": "吴氏族谱",
+      "source": "https://linji.org/blog/post/70.html",
+      "status": "地方村史转述，原谱未核",
+      "evidence": "local_secondary"
+    },
+    {
+      "region": "客路",
+      "village": "坑仔村",
+      "surname": "林",
+      "period": "1574",
+      "origin": "吴川塘禄",
+      "ancestor": "林天荒",
+      "record": "林氏族谱",
+      "source": "https://linji.org/blog/post/70.html",
+      "status": "地方村史转述，原谱未核",
+      "evidence": "local_secondary"
+    },
+    {
+      "region": "客路",
+      "village": "林排村",
+      "surname": "李",
+      "period": "清康熙以后",
+      "origin": "莆田经雷州城",
+      "ancestor": "李圣、李经秀",
+      "record": "村史",
+      "source": "https://linji.org/blog/post/70.html",
+      "status": "地方村史转述，原谱未核",
+      "evidence": "local_secondary"
+    },
+    {
+      "region": "乌石",
+      "village": "岭下村",
+      "surname": "陈",
+      "period": "雍正年间",
+      "origin": "莆田经彭村、水表村",
+      "ancestor": "陈奕彩",
+      "record": "陈氏子荣公族谱",
+      "source": "https://www.linji.cn/b0/1039.html",
+      "status": "地方村史转述，原谱未核",
+      "evidence": "local_secondary"
+    },
+    {
+      "region": "乌石",
+      "village": "平步村",
+      "surname": "吴",
+      "period": "1189",
+      "origin": "福建古田",
+      "ancestor": "吴希颜",
+      "record": "村史",
+      "source": "https://www.linji.cn/b0/1039.html",
+      "status": "地方村史转述，原谱未核",
+      "evidence": "local_secondary"
+    },
+    {
+      "region": "乌石",
+      "village": "合和湾村",
+      "surname": "朱",
+      "period": "1582",
+      "origin": "福建莆田",
+      "ancestor": "朱德修",
+      "record": "村史",
+      "source": "https://www.linji.cn/b0/1039.html",
+      "status": "地方村史转述，原谱未核",
+      "evidence": "local_secondary"
+    },
+    {
+      "region": "乌石",
+      "village": "屯前村",
+      "surname": "陈",
+      "period": "1616",
+      "origin": "福建莆田",
+      "ancestor": "陈宽慧",
+      "record": "村史",
+      "source": "https://www.linji.cn/b0/1039.html",
+      "status": "地方村史转述，原谱未核",
+      "evidence": "local_secondary"
+    },
+    {
+      "region": "乌石",
+      "village": "郑宅村",
+      "surname": "郑",
+      "period": "1617",
+      "origin": "福建莆田",
+      "ancestor": "郑之兰",
+      "record": "村史",
+      "source": "https://www.linji.cn/b0/1039.html",
+      "status": "地方村史转述，原谱未核",
+      "evidence": "local_secondary"
+    },
+    {
+      "region": "纪家",
+      "village": "纪家内外村",
+      "surname": "陈",
+      "period": "明代（约）",
+      "origin": "莆田经吴川乾塘",
+      "ancestor": "",
+      "record": "陈氏族谱",
+      "source": "https://linji.org/b0/1040.html",
+      "status": "地方村史转述，原谱未核",
+      "evidence": "local_secondary"
+    },
+    {
+      "region": "纪家",
+      "village": "迈本陈村",
+      "surname": "陈",
+      "period": "1930",
+      "origin": "莆田经遂溪双村",
+      "ancestor": "陈大用、陈文碧",
+      "record": "陈氏族谱",
+      "source": "https://linji.org/b0/1040.html",
+      "status": "地方村史转述，原谱未核",
+      "evidence": "local_secondary"
+    },
+    {
+      "region": "杨家",
+      "village": "夏口村",
+      "surname": "唐",
+      "period": "1208",
+      "origin": "广西兴安经柯山",
+      "ancestor": "唐祖",
+      "record": "村史",
+      "source": "https://linji.org/b0/1023.html",
+      "status": "地方村史转述，原谱未核",
+      "evidence": "local_secondary"
+    },
+    {
+      "region": "英利",
+      "village": "石塘村",
+      "surname": "郑",
+      "period": "1745",
+      "origin": "徐闻曲界",
+      "ancestor": "郑一耀",
+      "record": "郑氏族谱",
+      "source": "https://linji.org/b0/1034.html",
+      "status": "地方村史转述，原谱未核",
+      "evidence": "local_secondary"
+    },
+    {
+      "region": "附城",
+      "village": "英山村",
+      "surname": "陈",
+      "period": "1743（碑文年代）",
+      "origin": "白院、乌卯山及雷州各县",
+      "ancestor": "",
+      "record": "雷祖后裔族谱记",
+      "source": "https://www11.ihp.sinica.edu.tw/storage/w2_file/2800byIUUFQ.pdf#page=45",
+      "status": "学术论文引碑，原碑未核",
+      "evidence": "academic_secondary"
     }
   ],
   "events": [
