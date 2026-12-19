@@ -807,10 +807,11 @@
       "period": "1768",
       "origin": "东塘仔",
       "ancestor": "莫菁莪",
-      "source": "https://linji.cn/b0/1040.html",
-      "status": "网页二手记载，原谱未核；地名及年代待复核",
+      "source": "https://linji.org/b0/1040.html",
+      "status": "已核地方村史正文；原始史料未核",
       "evidence": "local_secondary",
-      "description": "据现有文献资料，莫宅村莫氏的源流记载涉及1768，迁徙来源为东塘仔，所载先祖为莫菁莪。"
+      "description": "据纪家村史，1768年莫菁莪由东塘仔迁往乌坑。新中国成立后，莫、李两姓在高级社时期合村，定名莫宅。",
+      "reviewedSource": "https://linji.org/b0/1040.html"
     },
     {
       "region": "雷州·纪家",
@@ -819,10 +820,11 @@
       "period": "1645",
       "origin": "石井村",
       "ancestor": "余一凤",
-      "source": "https://linji.cn/b0/1040.html",
-      "status": "网页二手记载，原谱未核；地名及年代待复核",
+      "source": "https://linji.org/b0/1040.html",
+      "status": "已核地方村史正文；原始史料未核",
       "evidence": "local_secondary",
-      "description": "据现有文献资料，乌坑村余氏的源流记载涉及1645，迁徙来源为石井村，所载先祖为余一凤。"
+      "description": "据纪家村史，余一凤为曾任琼州太守的余志显后裔，1645年由石井村迁居乌坑，村名与当地黑色土壤有关。",
+      "reviewedSource": "https://linji.org/b0/1040.html"
     },
     {
       "region": "雷州·纪家",
@@ -831,10 +833,11 @@
       "period": "1629",
       "origin": "黎郭",
       "ancestor": "莫若功",
-      "source": "https://linji.cn/b0/1040.html",
-      "status": "网页二手记载，原谱未核；地名及年代待复核",
+      "source": "https://linji.org/b0/1040.html",
+      "status": "已核地方村史正文；原始史料未核",
       "evidence": "local_secondary",
-      "description": "据现有文献资料，东塘仔村莫氏的源流记载涉及1629，迁徙来源为黎郭，所载先祖为莫若功。"
+      "description": "据纪家村史，1629年莫若功为避盗匪，随姑母从黎郭迁来。20世纪60年代，村民迁至距旧址约300米处。",
+      "reviewedSource": "https://linji.org/b0/1040.html"
     },
     {
       "region": "雷州·纪家",
@@ -843,10 +846,11 @@
       "period": "1852",
       "origin": "合城村",
       "ancestor": "陈其昌",
-      "source": "https://linji.cn/b0/1040.html",
-      "status": "网页二手记载，原谱未核；地名及年代待复核",
+      "source": "https://linji.org/b0/1040.html",
+      "status": "已核地方村史正文；原始史料未核",
       "evidence": "local_secondary",
-      "description": "据现有文献资料，深坵村陈氏的源流记载涉及1852，迁徙来源为合城村，所载先祖为陈其昌。"
+      "description": "据纪家村史，1852年陈其昌从旧遂溪县第八都合城村迁入深坵。村名与当地阶梯状农田地貌有关。",
+      "reviewedSource": "https://linji.org/b0/1040.html"
     },
     {
       "region": "雷州·纪家",
@@ -855,10 +859,11 @@
       "period": "1870",
       "origin": "遂溪河头下村仔",
       "ancestor": "徐仕吉",
-      "source": "https://linji.cn/b0/1040.html",
-      "status": "网页二手记载，原谱未核；地名及年代待复核",
+      "source": "https://linji.org/b0/1040.html",
+      "status": "已核地方村史正文；原始史料未核",
       "evidence": "local_secondary",
-      "description": "据现有文献资料，深坵村徐氏的源流记载涉及1870，迁徙来源为遂溪河头下村仔，所载先祖为徐仕吉。"
+      "description": "据纪家村史，1870年徐仕吉带领原居遂溪河头下村仔的族人迁入深坵，以避盗匪，与陈氏共同居住。",
+      "reviewedSource": "https://linji.org/b0/1040.html"
     },
     {
       "region": "雷州·纪家",
@@ -867,10 +872,11 @@
       "period": "1652",
       "origin": "化州雅道西埇",
       "ancestor": "蒋朝盛",
-      "source": "https://linji.cn/b0/1040.html",
-      "status": "网页二手记载，原谱未核；地名及年代待复核",
+      "source": "https://linji.org/b0/1040.html",
+      "status": "已核地方村史正文；原始史料未核",
       "evidence": "local_secondary",
-      "description": "据现有文献资料，英龙仔村蒋氏的源流记载涉及1652，迁徙来源为化州雅道西埇，所载先祖为蒋朝盛。"
+      "description": "据纪家村史，清顺治九年（1652），蒋朝盛由化州雅道西埇村迁来垦居，英龙仔村亦有英笼仔村之称。",
+      "reviewedSource": "https://linji.org/b0/1040.html"
     },
     {
       "region": "雷州·附城",
