@@ -608,3 +608,11 @@ header .downloads{display:flex;align-items:center;color:#145b50;background:#e7f1
 .sceneSentenceUnified small{display:block;opacity:.75}
 .scenePagerUnified{justify-content:center;margin:20px 0}
 @media(max-width:360px){.sceneTabsUnified{grid-template-columns:repeat(3,minmax(0,1fr))}.sceneSentenceUnified{padding:10px}}
+
+/* Compact scene audio controls */
+.sceneSentenceTop,.sceneRelatedAudio{display:flex;align-items:center;flex-wrap:wrap;gap:8px;justify-content:space-between}
+.sceneSentenceTop strong,.sceneRelatedAudio>span:first-child{flex:1 1 9em;min-width:0;overflow-wrap:anywhere}
+.sceneAudioControls{display:inline-flex;flex:0 0 auto;gap:6px;align-items:center;max-width:100%}
+.sceneAudioControls button{white-space:nowrap;flex-shrink:0;padding:7px 10px;min-height:40px;font-size:14px;line-height:1.4}
+.sceneSentenceUnified button.speaking,.sceneSentenceUnified button.speaking:hover{background:#155c50;color:#fff!important}
+@media(max-width:480px){.sceneSentenceTop strong,.sceneRelatedAudio>span:first-child{flex-basis:100%}.sceneSentenceTop,.sceneRelatedAudio{justify-content:flex-start}.sceneSentenceUnified{padding:12px}}
