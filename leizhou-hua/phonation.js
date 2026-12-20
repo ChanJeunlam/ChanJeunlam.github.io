@@ -126,7 +126,7 @@ function makePhrase(seq, pace = 1) {
     const bridgeIn = sonorant(u) && prev && !prev.coda;
     const bridgeOut = !c && sonorant(following);
     const trajectory = prev?.pitch;
-    let previousNoise = 0;
+    let previousNoise = 0, shapedNoise = 0;
     const lastHz = (bridgeIn && priorHz) || trajectory?.[trajectory.length - 1] || pitch[0];
     for (let i = 0; i < count; i++) {
       const time = (i * pace) / rate,
@@ -232,7 +232,7 @@ function makePhrase(seq, pace = 1) {
         const a = time / lead;
         if (hiss)
           frication = 0.075 * (o === "z" ? 0.45 : 1) * Math.sin(Math.PI * a);
-        if (plosive) frication += 0.085 * Math.exp(-time * 170);
+        if (plosive) frication += 0.085 * Math.exp(-time * 170) * raisedCosine(time / 0.0015);
         if (o === "h" || air) frication += 0.027 * raisedCosine((1-a)/0.25);
       }
       // 送气与擦音分开塑形。舌尖的高频噪声比双唇爆破更强，避免不同声母只差时长。
@@ -245,13 +245,15 @@ function makePhrase(seq, pace = 1) {
               ? (breath - previousNoise * 0.45) * 0.55
               : breath;
       previousNoise = breath;
+      // Band-limit the direct consonant excitation, not the voiced signal.
+      shapedNoise += (turbulence - shapedNoise) * 0.62;
       const fade =
-        (bridgeIn ? 1 - (smoothLinks ? 0.1 : 0.36) * (1 - raisedCosine(time / 0.012)) : raisedCosine(time / 0.009)) *
+        (bridgeIn ? 1 - (smoothLinks ? 0.1 : 0.36) * (1 - raisedCosine(time / 0.012)) : raisedCosine(time / 0.012)) *
         (bridgeOut
           ? 1 - (smoothLinks ? 0.1 : 0.36) * (1 - raisedCosine(tail / 0.012))
-          : raisedCosine(tail / (stop ? 0.009 : end ? 0.048 : 0.020)));
+          : raisedCosine(tail / (stop ? 0.009 : end ? 0.048 : 0.024)));
       wave[offset++] =
-        Math.tanh((sample * level + frication * turbulence) * 1.55) * fade;
+        Math.tanh((sample * level + frication * shapedNoise) * 1.55) * fade;
     }
     if (stop) {
       state.fill(0); delayed.fill(0);
