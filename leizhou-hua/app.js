@@ -89,7 +89,7 @@ async function openFreshCulture() {
   if (serial !== cultureRequestSerial || page !== 8) return;
   if (!(await ui) || typeof window.showCulture !== "function") {if(page===8&&serial===cultureRequestSerial)body.textContent = "文化目录暂未加载，请重新进入雷州文化。"; return;}
   if(serial!==cultureRequestSerial||page!==8)return;
-  if(!window.CULTURE_DATA?.items?.length){try{await loadCultureScript("culture-data.js?v=2026122005");}catch(error){if(page===8&&serial===cultureRequestSerial)body.textContent="文化目录加载失败，请重新进入雷州文化重试。";return;}}
+  if(!window.CULTURE_DATA?.items?.length){try{await loadCultureScript("culture-data.js?v=2026122008");}catch(error){if(page===8&&serial===cultureRequestSerial)body.textContent="文化目录加载失败，请重新进入雷州文化重试。";return;}}
   if(serial!==cultureRequestSerial||page!==8)return;
   const catalog=window.CULTURE_DATA.items,known=new Set(catalog.map(x=>x.url.replace(/\/$/,"")));
   for(const x of Object.values(window.leiExtras||{}).flat()){
