@@ -505,7 +505,7 @@ function composeLine108(){
 function composePanel108(){
  const [verb,objects]=composeActions108[composeAction108],line=composeLine108(),py=reading(line),valid=py.length>0&&py.every(x=>x&&x!=="?");
  const group=(label,values,selected,slot)=>'<p>'+label+'</p><div>'+values.map((v,i)=>btn(v||"不指定","composeChange108("+slot+","+i+")",i===selected)).join("")+'</div>';
- return '<details class="sceneSentenceUnified" open><summary>自由组句 · 按需组合</summary>'+btn("简单组句","composeMode108(false)",!composeAdvanced108)+btn("高级组句","composeMode108(true)",composeAdvanced108)+group("人称",composeSubjects108,composeSubject108,0)+(composeAdvanced108?composeExtras108.slice(0,3).map(([label,vs],i)=>group(label,vs,composeExtra108[i],3+i)).join(""):"")+group("动作",composeActions108.map(x=>x[0]),composeAction108,1)+group("对象",objects,composeObject108,2)+(composeAdvanced108?(composeMeasures108[objects[composeObject108]]?group("数量",["","一","两","三"].map((x,i)=>i?x+composeMeasures108[objects[composeObject108]]:""),composeNumber108,7):"")+group("句式",["陈述","疑问（吗）"],composeExtra108[3],6):"")+'<h3>'+bottle(line)+'</h3><div>'+sceneDictionary108({text:line})+'</div><div>'+(valid?btn("合成朗读","composeSpeak108(this)"):"<small>部分字音缺失</small>")+realExample(line)+'</div><small>教学拟句，词语搭配及高级语序待母语者核实；合成音不是真人原声。</small></details>';
+ return '<details class="sceneSentenceUnified" open><summary>自由组句 · 按需组合</summary>'+btn("简单组句","composeMode108(false)",!composeAdvanced108)+btn("高级组句","composeMode108(true)",composeAdvanced108)+group("人称",composeSubjects108,composeSubject108,0)+(composeAdvanced108?composeExtras108.slice(0,3).map(([label,vs],i)=>group(label,vs,composeExtra108[i],3+i)).join(""):"")+group("动作",composeActions108.map(x=>x[0]),composeAction108,1)+group("对象",objects,composeObject108,2)+(composeAdvanced108?(composeMeasures108[objects[composeObject108]]?group("数量",["","一","两","三"].map((x,i)=>i?x+composeMeasures108[objects[composeObject108]]:""),composeNumber108,7):"")+group("句式",["陈述","疑问（吗）"],composeExtra108[3],6):"")+'<h3>'+bottle(line)+'</h3><details><summary>查询句中字词</summary><div>'+sceneDictionary108({text:line})+'</div></details><div>'+(valid?btn("合成朗读","composeSpeak108(this)"):"<small>部分字音缺失</small>")+realExample(line)+'</div><small>教学拟句，词语搭配及高级语序待母语者核实；合成音不是真人原声。</small></details>';
 }
 function composeMode108(v){composeAdvanced108=v;$("#compose108").innerHTML=composePanel108();}
 function composeChange108(slot,i){if(slot===0)composeSubject108=i;if(slot===1){composeAction108=i;composeObject108=0;composeNumber108=0;}if(slot===2){composeObject108=i;composeNumber108=0;}if(slot>=3&&slot<=6)composeExtra108[slot-3]=i;if(slot===7)composeNumber108=i;$("#compose108").innerHTML=composePanel108();}
@@ -831,9 +831,13 @@ const sceneVocabulary108=new Set(["D1637","D1627","D1629","D1641","D1639","D1645
 for(const r of reconstructed108){const first=cueByCode.get(r.parts[0]);const c={...first,code:r.cue_id,i:cueRows.length,text:r.subtitle,gloss:"连续字幕整理，尚待听审",start:r.start_cs,end:r.end_cs,value:norm(reading(r.subtitle).filter(Boolean).join(" "))};c.plain=untoned(c.value);cueRows.push(c);cueByCode.set(c.code,c);}
 const practice108=uniquePracticeRows(cueRows.filter(c=>curatedScene108[c.code]));
 function sceneDictionary108(c){
- const found=words.filter(w=>w.word.length>1&&c.text.includes(w.word)).sort((a,b)=>b.word.length-a.word.length).slice(0,8);
- const singles=[...new Set([...c.text])].map(ch=>characters.get(ch)).filter(Boolean);
- return [...new Map([...found,...singles].map(w=>[w.word,w])).values()].map(w=>btn(bottle(w.word),"detail("+w.id+")")).join("");
+ const line=c.text, matches=words.filter(w=>w.word.length>1&&line.includes(w.word)).sort((a,b)=>b.word.length-a.word.length);
+ const entries=[],seen=new Set();
+ for(let i=0;i<line.length;){
+  const w=matches.find(w=>line.startsWith(w.word,i))||characters.get(line[i]);
+  if(w){if(!seen.has(w.word)){entries.push(w);seen.add(w.word);}i+=w.word.length||1;}else i++;
+ }
+ return entries.map(w=>btn(bottle(w.word),"detail("+w.id+")")).join("");
 }
 let sceneQuery="",sceneN=0,chosen108=read("practice108",[]);
 function sceneRows108(n=sceneN,k=0){
