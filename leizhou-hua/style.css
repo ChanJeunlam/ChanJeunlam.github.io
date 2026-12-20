@@ -591,3 +591,20 @@ header .downloads{display:flex;align-items:center;color:#145b50;background:#e7f1
 @media(max-width:360px){.downloads a{font-size:12px;padding:0 6px}header strong{font-size:21px}}
 @media(max-width:860px){body header{height:auto;min-height:0}header nav{min-width:0}}
 .downloads svg{all:revert;width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:2;position:static}
+
+
+/* Unified scene learning: mobile-first, one list per scene. */
+.unifiedScene{max-width:920px;margin:0 auto}
+.unifiedScene input[type=search]{width:100%;box-sizing:border-box;margin:0 0 14px}
+.sceneTabsUnified{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:7px;margin-bottom:18px}
+.sceneTabsUnified button{min-width:0;white-space:normal;padding:10px 4px;font-size:13px;line-height:1.5}
+.sceneListHead,.sceneSentenceTop,.scenePagerUnified{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.sceneListHead{margin:12px 0}
+.sceneSentenceUnified{border:1px solid rgba(128,128,128,.24);border-radius:12px;padding:14px;margin:10px 0}
+.sceneSentenceTop strong{font-size:1.2rem;line-height:1.6;overflow-wrap:anywhere}
+.sceneSentenceTop .cueBtn{flex-shrink:0}
+.sceneSentenceUnified details{margin:10px 0}
+.sceneSentenceUnified details>div{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}
+.sceneSentenceUnified small{display:block;opacity:.75}
+.scenePagerUnified{justify-content:center;margin:20px 0}
+@media(max-width:360px){.sceneTabsUnified{grid-template-columns:repeat(3,minmax(0,1fr))}.sceneSentenceUnified{padding:10px}}
