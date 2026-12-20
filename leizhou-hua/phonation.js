@@ -55,6 +55,9 @@ function phraseContext(seq,j){
 }
 const smoothLinks = true;
 function makePhrase(seq, pace = 1) {
+  // Render at 2x output rate; low-pass before decimation.
+  const rate = 32000;
+  const scaled = a => 1-Math.sqrt(1-a);
   if (!seq.length || seq.includes("?")) throw Error("这段有缺音字，暂不可试读");
   const units = seq.map((s) => (s ? phone(s) : null));
   // 各音节共用声门相位及共振峰滤波器，每句一次渲染。在停顿处恢复能量。
@@ -156,7 +159,7 @@ function makePhrase(seq, pace = 1) {
         vi = Math.floor(vpos);
       const left = vowels[v[vi]],
         right = vowels[v[vi + 1]] || left;
-      if (i % 16 === 0) {
+      if (i % 32 === 0) {
         for (let k = 0; k < 4; k++) {
           let f = 3500;
           if (k < 3) {
@@ -192,9 +195,9 @@ function makePhrase(seq, pace = 1) {
             : 0) +
           noise() * 0.003);
       smoothHz = smoothHz || desiredHz;
-      smoothHz += (desiredHz-smoothHz)*0.018;
+      smoothHz += (desiredHz-smoothHz)*scaled(0.018);
       const hz = smoothHz;
-      level += (targetLevel-level)*0.025;
+      level += (targetLevel-level)*scaled(0.025);
       priorHz=hz;phase = (phase + hz / rate) % 1;
       // Rosenberg 型声门脉冲，取一阶差分作为口唇辐射激励。
       const pulse =
@@ -203,7 +206,7 @@ function makePhrase(seq, pace = 1) {
           : phase < 0.65
             ? 0.5 + 0.5 * Math.cos((Math.PI * (phase - 0.42)) / 0.23)
             : 0;
-      const excitation = ((pulse - last) * 155) / hz;
+      const excitation = ((pulse - last) * 310) / hz;
       last = pulse;
       const onsetVoice = smoothLinks && bridgeIn ? (!o ? 0.86 : 0.63) : bridgeIn && !o ? 0.7 : nasalStart ? 0.58 : 0;
       const voiced =
@@ -217,13 +220,13 @@ function makePhrase(seq, pace = 1) {
           (0.00085 * voiced + (air || o === "h" ? 0.014 * (1 - voiced) : 0));
       let sample = 0;
       for (let k = 0; k < 4; k++) {
-        poles[k] += (targets[k]-poles[k])*0.022;
+        poles[k] += (targets[k]-poles[k])*scaled(0.022);
         const r = radii[k],
           y = source + poles[k] * state[k] - r * r * delayed[k];
         delayed[k] = state[k];
         state[k] = y;
         sample +=
-          y *
+          y * 0.25 *
           [0.106, 0.127, 0.093, 0.062][k] *
           (k > 0 ? 1 - 0.65 * closing : 1);
       }
@@ -246,7 +249,7 @@ function makePhrase(seq, pace = 1) {
               : breath;
       previousNoise = breath;
       // Band-limit the direct consonant excitation, not the voiced signal.
-      shapedNoise += (turbulence - shapedNoise) * (hiss ? 0.62 : 0.48);
+      shapedNoise += (turbulence - shapedNoise) * scaled(hiss ? 0.62 : 0.48);
       const fade =
         (bridgeIn ? 1 - (smoothLinks ? 0.1 : 0.36) * (1 - raisedCosine(time / 0.012)) : raisedCosine(time / 0.012)) *
         (bridgeOut
@@ -262,11 +265,24 @@ function makePhrase(seq, pace = 1) {
         const size = Math.round((rate * 0.038) / pace);
         for (let k = 0; k < size; k++)
           wave[offset++] =
-            0.035 * noise() * Math.exp((-k * 3) / size) * clamp(k / 32) * clamp((size-k)/64);
+            0.035 * noise() * Math.exp((-k * 3) / size) * raisedCosine(k / 64) * raisedCosine((size-k)/128);
       }
     }
   }
-  return wave.subarray(0, offset);
+  // 63-tap Blackman-windowed sinc, 6.8 kHz cutoff at 32 kHz.
+  const half=31, fc=6800/rate, taps=[];
+  let norm=0;
+  for(let k=-half;k<=half;k++){
+    const h=(k===0?2*fc:Math.sin(2*Math.PI*fc*k)/(Math.PI*k))*(0.42+0.5*Math.cos(Math.PI*k/half)+0.08*Math.cos(2*Math.PI*k/half));
+    taps.push(h);norm+=h;
+  }
+  const out=new Float32Array(Math.round(offset/2));
+  for(let i=0;i<out.length;i++){
+    let sum=0;
+    for(let k=-half;k<=half;k++){const j=2*i+k;if(j>=0&&j<offset)sum+=wave[j]*taps[k+half];}
+    out[i]=sum/norm;
+  }
+  return out;
 }
 let player,
   output,
