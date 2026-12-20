@@ -160,6 +160,14 @@ window.CULTURE_DATA = {
         "雷歌与雷剧": 25,
         "日常生活": 59
       }
+    },
+    "aqiu20261220": {
+      "before": 1504,
+      "after": 1532,
+      "added": 28,
+      "duplicates": 2,
+      "coverUpdates": 2,
+      "ingestedAt": "2026-12-20T13:56:53.820Z"
     }
   },
   "items": [
@@ -11097,7 +11105,10 @@ window.CULTURE_DATA = {
       "dialectStatus": "未听审原始音视频，不作为雷州话训练语料",
       "ingestedAt": "2026-12-17T03:10:45.000Z",
       "ingestCommit": "68c9fb865c8baa0e9b9c092bd8918db034c3ba37",
-      "ingestDateSource": "earliest_observed_catalog_commit"
+      "ingestDateSource": "earliest_observed_catalog_commit",
+      "cover": "https://p3-pc-sign.douyinpic.com/tos-cn-p-0015/ool4EFFbT8CzpgE7ABDAIHu29eqgoBOAy6EEf1~tplv-dy-cropcenter:323:430.jpeg?biz_tag=pcweb_cover&from=327834062&lk3s=138a59ce&s=PackSourceEnum_PUBLISH&sc=cover&se=true&sh=323_430&x-expires=2113131600&x-signature=WnCRB7PPJCpxonbNok%2FFsJEQ6iI%3D",
+      "coverSource": "user_creator_export",
+      "coverStatus": "url_format_checked_not_fetched"
     },
     {
       "id": "DY-ROLL-7593295980468940873",
@@ -11158,14 +11169,16 @@ window.CULTURE_DATA = {
       "recordIds": [
         "DY-ROLL-7642594093662941065"
       ],
-      "cover": "https://p3-pc-sign.douyinpic.com/image-cut-tos-priv/0b52d7068fd81fc90207f6bdbd15c220~tplv-dy-resize-origshort-autoq-75%3A330.jpeg?biz_tag=pcweb_cover&from=327834062&l=2026121711183498A9BEF81F5D366FAC10&lk3s=138a59ce&s=PackSourceEnum_AWEME_DETAIL&sc=cover&se=false&x-expires=2112836400&x-signature=pKdvkQLeUc00dtiZQVPpuLrkZXo%3D",
+      "cover": "https://p3-pc-sign.douyinpic.com/tos-cn-p-0015/oc9YQAMxA8RIHCtq5fCiilVDEBlfFIXPlgB8A0~tplv-dy-cropcenter:323:430.jpeg?biz_tag=pcweb_cover&from=327834062&lk3s=138a59ce&s=PackSourceEnum_PUBLISH&sc=cover&se=true&sh=323_430&x-expires=2113131600&x-signature=lLH9PmqRmUH7N1Se5AZPsVoV%2F7Y%3D",
       "creatorUrl": "https://www.douyin.com/user/MS4wLjABAAAAWldO1FBKpnORyqvQ1hG_zmUN59fHdc2lRu6TVqQXe3HnlacK2poSw02iTIu99nrR",
       "dialectStatus": "未听审原始音视频，不作为雷州话训练语料",
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
       "dateStatus": "ID推算日期，未核对原平台发布时间",
       "ingestedAt": "2026-12-17T03:10:45.000Z",
       "ingestCommit": "68c9fb865c8baa0e9b9c092bd8918db034c3ba37",
-      "ingestDateSource": "earliest_observed_catalog_commit"
+      "ingestDateSource": "earliest_observed_catalog_commit",
+      "coverSource": "user_creator_export",
+      "coverStatus": "url_format_checked_not_fetched"
     },
     {
       "id": "DY-ROLL-7529493659616709929",
@@ -47738,6 +47751,902 @@ window.CULTURE_DATA = {
       "ingestedAt": "2026-12-20T13:45:19.549Z",
       "ingestDateSource": "actual_import_event",
       "ingestBatch": 2026122009
+    },
+    {
+      "id": "LY-DY7619279073441046363",
+      "title": "离开家才懂，最好吃的饭，永远是家乡那一口。#雷州美食#湛江美食 #分享家乡的味道 #家乡美食 #真实生活分享计划",
+      "platform": "抖音",
+      "creator": "阿秋在湛江",
+      "creatorUrl": "https://www.douyin.com/user/MS4wLjABAAAAWldO1FBKpnORyqvQ1hG_zmUN59fHdc2lRu6TVqQXe3HnlacK2poSw02iTIu99nrR",
+      "url": "https://www.douyin.com/video/7619279073441046363",
+      "cover": "https://p3-pc-sign.douyinpic.com/tos-cn-p-0015/oIBCFrmDKd2eQZODWjALmQgM0A3IeTRE0X8feC~tplv-dy-cropcenter:323:430.jpeg?biz_tag=pcweb_cover&from=327834062&lk3s=138a59ce&s=PackSourceEnum_PUBLISH&sc=cover&se=true&sh=323_430&x-expires=2113131600&x-signature=hJNK8FCPXyGWvuPcXc5y0rlo4l4%3D",
+      "coverSource": "user_creator_export",
+      "coverStatus": "url_format_checked_not_fetched",
+      "category": "日常生活",
+      "categories": [
+        "日常生活"
+      ],
+      "subcategory": "美食与生活",
+      "date": "",
+      "summary": "用户提供作品目录，尚未听审。",
+      "dialect": "待核：未听审",
+      "kind": "video",
+      "review": "metadata_only; not_listened",
+      "rights": "creator_permission_required; no_rehost",
+      "mode": "Douyin_official_player_or_external_link",
+      "seconds": 0,
+      "related": [],
+      "recordIds": [
+        "LY-DY7619279073441046363"
+      ],
+      "ingestedAt": "2026-12-20T13:56:53.820Z",
+      "ingestDateSource": "actual_import_event",
+      "ingestBatch": 2026122012,
+      "evidence": "用户上传 阿秋在湛江.json"
+    },
+    {
+      "id": "LY-DY7720945048376530342",
+      "title": "天冷才有的雷州老味道！五指煎堆配猪杂粉，太香了#雷州美食#雷州方言#猪杂粉汤#姜糖#真实生活分享计划",
+      "platform": "抖音",
+      "creator": "阿秋在湛江",
+      "creatorUrl": "https://www.douyin.com/user/MS4wLjABAAAAWldO1FBKpnORyqvQ1hG_zmUN59fHdc2lRu6TVqQXe3HnlacK2poSw02iTIu99nrR",
+      "url": "https://www.douyin.com/video/7720945048376530342",
+      "cover": "https://p3-pc-sign.douyinpic.com/tos-cn-p-0015/oUvmBfcIDAUrFITA7mETk1ApJBCIXpfgm39q4A~tplv-dy-cropcenter:323:430.jpeg?biz_tag=pcweb_cover&from=327834062&lk3s=138a59ce&s=PackSourceEnum_PUBLISH&sc=cover&se=true&sh=323_430&x-expires=2113131600&x-signature=QF92u6MWHi4d%2FO0iJd%2BUeoavlj0%3D",
+      "coverSource": "user_creator_export",
+      "coverStatus": "url_format_checked_not_fetched",
+      "category": "日常生活",
+      "categories": [
+        "日常生活"
+      ],
+      "subcategory": "美食与生活",
+      "date": "",
+      "summary": "用户提供作品目录，尚未听审。",
+      "dialect": "待核：未听审",
+      "kind": "video",
+      "review": "metadata_only; not_listened",
+      "rights": "creator_permission_required; no_rehost",
+      "mode": "Douyin_official_player_or_external_link",
+      "seconds": 0,
+      "related": [],
+      "recordIds": [
+        "LY-DY7720945048376530342"
+      ],
+      "ingestedAt": "2026-12-20T13:56:53.820Z",
+      "ingestDateSource": "actual_import_event",
+      "ingestBatch": 2026122012,
+      "evidence": "用户上传 阿秋在湛江.json"
+    },
+    {
+      "id": "LY-DY7719821326827039067",
+      "title": "雷州人的街头味道，臭豆腐也能做出自己的特色#臭豆腐#雷州美食#雷州方言#湛江美食#真实生活分享计划",
+      "platform": "抖音",
+      "creator": "阿秋在湛江",
+      "creatorUrl": "https://www.douyin.com/user/MS4wLjABAAAAWldO1FBKpnORyqvQ1hG_zmUN59fHdc2lRu6TVqQXe3HnlacK2poSw02iTIu99nrR",
+      "url": "https://www.douyin.com/video/7719821326827039067",
+      "cover": "https://p3-pc-sign.douyinpic.com/tos-cn-p-0015/o4fEtoefZAQ0HzEjoIEa5ROAQXxDYTAfnAxwVe~tplv-dy-cropcenter:323:430.jpeg?biz_tag=pcweb_cover&from=327834062&lk3s=138a59ce&s=PackSourceEnum_PUBLISH&sc=cover&se=true&sh=323_430&x-expires=2113131600&x-signature=EoYrePlN4d2TgPEdDphSgnp5864%3D",
+      "coverSource": "user_creator_export",
+      "coverStatus": "url_format_checked_not_fetched",
+      "category": "日常生活",
+      "categories": [
+        "日常生活"
+      ],
+      "subcategory": "美食与生活",
+      "date": "",
+      "summary": "用户提供作品目录，尚未听审。",
+      "dialect": "待核：未听审",
+      "kind": "video",
+      "review": "metadata_only; not_listened",
+      "rights": "creator_permission_required; no_rehost",
+      "mode": "Douyin_official_player_or_external_link",
+      "seconds": 0,
+      "related": [],
+      "recordIds": [
+        "LY-DY7719821326827039067"
+      ],
+      "ingestedAt": "2026-12-20T13:56:53.820Z",
+      "ingestDateSource": "actual_import_event",
+      "ingestBatch": 2026122012,
+      "evidence": "用户上传 阿秋在湛江.json"
+    },
+    {
+      "id": "LY-DY7719094698186949362",
+      "title": "5毛两串的校门口猪杂串串是多少雷州人学生时代的童年回忆#雷州美食 #猪肺串 #雷州同城#湛江美食#真实生活分享计划",
+      "platform": "抖音",
+      "creator": "阿秋在湛江",
+      "creatorUrl": "https://www.douyin.com/user/MS4wLjABAAAAWldO1FBKpnORyqvQ1hG_zmUN59fHdc2lRu6TVqQXe3HnlacK2poSw02iTIu99nrR",
+      "url": "https://www.douyin.com/video/7719094698186949362",
+      "cover": "https://p3-pc-sign.douyinpic.com/tos-cn-p-0015/oA8l7e7w3We8IAQou93WwBYMCDhUPQ7fa3EAEB~tplv-dy-cropcenter:323:430.jpeg?biz_tag=pcweb_cover&from=327834062&lk3s=138a59ce&s=PackSourceEnum_PUBLISH&sc=cover&se=true&sh=323_430&x-expires=2113131600&x-signature=iXuC2u%2FQK8JyrKFSQeHnJUtDaWo%3D",
+      "coverSource": "user_creator_export",
+      "coverStatus": "url_format_checked_not_fetched",
+      "category": "日常生活",
+      "categories": [
+        "日常生活"
+      ],
+      "subcategory": "美食与生活",
+      "date": "",
+      "summary": "用户提供作品目录，尚未听审。",
+      "dialect": "待核：未听审",
+      "kind": "video",
+      "review": "metadata_only; not_listened",
+      "rights": "creator_permission_required; no_rehost",
+      "mode": "Douyin_official_player_or_external_link",
+      "seconds": 0,
+      "related": [],
+      "recordIds": [
+        "LY-DY7719094698186949362"
+      ],
+      "ingestedAt": "2026-12-20T13:56:53.820Z",
+      "ingestDateSource": "actual_import_event",
+      "ingestBatch": 2026122012,
+      "evidence": "用户上传 阿秋在湛江.json"
+    },
+    {
+      "id": "LY-DY7718592634080289395",
+      "title": "在湛江吃到了不同于白切的五杯鸭还有经典的五柳炸蛋，味道很惊艳不虚此行!#湛江美食#五杯鸭#鸭仔饭 #抖音美食推荐官 #真实生活分享计划",
+      "platform": "抖音",
+      "creator": "阿秋在湛江",
+      "creatorUrl": "https://www.douyin.com/user/MS4wLjABAAAAWldO1FBKpnORyqvQ1hG_zmUN59fHdc2lRu6TVqQXe3HnlacK2poSw02iTIu99nrR",
+      "url": "https://www.douyin.com/video/7718592634080289395",
+      "cover": "https://p3-pc-sign.douyinpic.com/tos-cn-p-0015/os27CoiIAAg1d5jf28iCdkgCMxllkAAOBBveB6~tplv-dy-cropcenter:323:430.jpeg?biz_tag=pcweb_cover&from=327834062&lk3s=138a59ce&s=PackSourceEnum_PUBLISH&sc=cover&se=true&sh=323_430&x-expires=2113131600&x-signature=d%2FJvJJtVqMOw4a4%2Bt6Ed5iCLW%2Bk%3D",
+      "coverSource": "user_creator_export",
+      "coverStatus": "url_format_checked_not_fetched",
+      "category": "日常生活",
+      "categories": [
+        "日常生活"
+      ],
+      "subcategory": "美食与生活",
+      "date": "",
+      "summary": "用户提供作品目录，尚未听审。",
+      "dialect": "待核：未听审",
+      "kind": "video",
+      "review": "metadata_only; not_listened",
+      "rights": "creator_permission_required; no_rehost",
+      "mode": "Douyin_official_player_or_external_link",
+      "seconds": 0,
+      "related": [],
+      "recordIds": [
+        "LY-DY7718592634080289395"
+      ],
+      "ingestedAt": "2026-12-20T13:56:53.820Z",
+      "ingestDateSource": "actual_import_event",
+      "ingestBatch": 2026122012,
+      "evidence": "用户上传 阿秋在湛江.json"
+    },
+    {
+      "id": "LY-DY7717979008512273266",
+      "title": "在湛江早起喝上一碗牛骨汤，太舒服了!#湛江美食 #湛江牛骨汤 #湛江牛腩粉 #抖音美食推荐官 #真实生活分享计划",
+      "platform": "抖音",
+      "creator": "阿秋在湛江",
+      "creatorUrl": "https://www.douyin.com/user/MS4wLjABAAAAWldO1FBKpnORyqvQ1hG_zmUN59fHdc2lRu6TVqQXe3HnlacK2poSw02iTIu99nrR",
+      "url": "https://www.douyin.com/video/7717979008512273266",
+      "cover": "https://p9-pc-sign.douyinpic.com/tos-cn-p-0015/o4vrAbYHGgsouBeJSI4E2Zj1AfreFxDyAgCQfA~tplv-dy-cropcenter:323:430.jpeg?biz_tag=pcweb_cover&from=327834062&lk3s=138a59ce&s=PackSourceEnum_PUBLISH&sc=cover&se=true&sh=323_430&x-expires=2113131600&x-signature=PlaS4dCbNYz1d8GyteXKCDpiwtE%3D",
+      "coverSource": "user_creator_export",
+      "coverStatus": "url_format_checked_not_fetched",
+      "category": "日常生活",
+      "categories": [
+        "日常生活"
+      ],
+      "subcategory": "美食与生活",
+      "date": "",
+      "summary": "用户提供作品目录，尚未听审。",
+      "dialect": "待核：未听审",
+      "kind": "video",
+      "review": "metadata_only; not_listened",
+      "rights": "creator_permission_required; no_rehost",
+      "mode": "Douyin_official_player_or_external_link",
+      "seconds": 0,
+      "related": [],
+      "recordIds": [
+        "LY-DY7717979008512273266"
+      ],
+      "ingestedAt": "2026-12-20T13:56:53.820Z",
+      "ingestDateSource": "actual_import_event",
+      "ingestBatch": 2026122012,
+      "evidence": "用户上传 阿秋在湛江.json"
+    },
+    {
+      "id": "LY-DY7717214825687859866",
+      "title": "小城镇低消费的一天#小县城生活 #县城生活vlog #低收入人群#小县城的物价#雷州美食",
+      "platform": "抖音",
+      "creator": "阿秋在湛江",
+      "creatorUrl": "https://www.douyin.com/user/MS4wLjABAAAAWldO1FBKpnORyqvQ1hG_zmUN59fHdc2lRu6TVqQXe3HnlacK2poSw02iTIu99nrR",
+      "url": "https://www.douyin.com/video/7717214825687859866",
+      "cover": "https://p3-pc-sign.douyinpic.com/tos-cn-p-0015/okEXMO579AwfBG0BIWhADvGXLheEACfy4QtyCq~tplv-dy-cropcenter:323:430.jpeg?biz_tag=pcweb_cover&from=327834062&lk3s=138a59ce&s=PackSourceEnum_PUBLISH&sc=cover&se=true&sh=323_430&x-expires=2113131600&x-signature=5ahjAm3NYqZKErbZFc4HZ6RlI40%3D",
+      "coverSource": "user_creator_export",
+      "coverStatus": "url_format_checked_not_fetched",
+      "category": "日常生活",
+      "categories": [
+        "日常生活"
+      ],
+      "subcategory": "美食与生活",
+      "date": "",
+      "summary": "用户提供作品目录，尚未听审。",
+      "dialect": "待核：未听审",
+      "kind": "video",
+      "review": "metadata_only; not_listened",
+      "rights": "creator_permission_required; no_rehost",
+      "mode": "Douyin_official_player_or_external_link",
+      "seconds": 0,
+      "related": [],
+      "recordIds": [
+        "LY-DY7717214825687859866"
+      ],
+      "ingestedAt": "2026-12-20T13:56:53.820Z",
+      "ingestDateSource": "actual_import_event",
+      "ingestBatch": 2026122012,
+      "evidence": "用户上传 阿秋在湛江.json"
+    },
+    {
+      "id": "LY-DY7716495515336619250",
+      "title": "藏在湛江市场里的烟火味，一份炒粉配扣肉太香了#吴川炒粉#湛江美食 #湛江同城 #湛江味道 #真实生活分享计划",
+      "platform": "抖音",
+      "creator": "阿秋在湛江",
+      "creatorUrl": "https://www.douyin.com/user/MS4wLjABAAAAWldO1FBKpnORyqvQ1hG_zmUN59fHdc2lRu6TVqQXe3HnlacK2poSw02iTIu99nrR",
+      "url": "https://www.douyin.com/video/7716495515336619250",
+      "cover": "https://p3-pc-sign.douyinpic.com/tos-cn-p-0015/owChAfzLxFoGGBPFAWED18fuQGnqA5GbBEsfI7~tplv-dy-cropcenter:323:430.jpeg?biz_tag=pcweb_cover&from=327834062&lk3s=138a59ce&s=PackSourceEnum_PUBLISH&sc=cover&se=true&sh=323_430&x-expires=2113131600&x-signature=kKemLnL5rlLhd2g8fGq0%2B24sROc%3D",
+      "coverSource": "user_creator_export",
+      "coverStatus": "url_format_checked_not_fetched",
+      "category": "日常生活",
+      "categories": [
+        "日常生活"
+      ],
+      "subcategory": "美食与生活",
+      "date": "",
+      "summary": "用户提供作品目录，尚未听审。",
+      "dialect": "待核：未听审",
+      "kind": "video",
+      "review": "metadata_only; not_listened",
+      "rights": "creator_permission_required; no_rehost",
+      "mode": "Douyin_official_player_or_external_link",
+      "seconds": 0,
+      "related": [],
+      "recordIds": [
+        "LY-DY7716495515336619250"
+      ],
+      "ingestedAt": "2026-12-20T13:56:53.820Z",
+      "ingestDateSource": "actual_import_event",
+      "ingestBatch": 2026122012,
+      "evidence": "用户上传 阿秋在湛江.json"
+    },
+    {
+      "id": "LY-DY7715737102059211977",
+      "title": "潮汕人在湛江被这份藏在小巷子里的牛杂恳烈拿捏了#牛杂#湛江美食 #湛江霞山 #湛江同城 #真实生活分享计划",
+      "platform": "抖音",
+      "creator": "阿秋在湛江",
+      "creatorUrl": "https://www.douyin.com/user/MS4wLjABAAAAWldO1FBKpnORyqvQ1hG_zmUN59fHdc2lRu6TVqQXe3HnlacK2poSw02iTIu99nrR",
+      "url": "https://www.douyin.com/video/7715737102059211977",
+      "cover": "https://p3-pc-sign.douyinpic.com/tos-cn-p-0015/ocfnTLbAABBitCgD5IB5CrIgEAtayz9beikAkD~tplv-dy-cropcenter:323:430.jpeg?biz_tag=pcweb_cover&from=327834062&lk3s=138a59ce&s=PackSourceEnum_PUBLISH&sc=cover&se=true&sh=323_430&x-expires=2113131600&x-signature=4SrNWuo9wM%2F%2BUgDA0nuLYfjrJPY%3D",
+      "coverSource": "user_creator_export",
+      "coverStatus": "url_format_checked_not_fetched",
+      "category": "日常生活",
+      "categories": [
+        "日常生活"
+      ],
+      "subcategory": "美食与生活",
+      "date": "",
+      "summary": "用户提供作品目录，尚未听审。",
+      "dialect": "待核：未听审",
+      "kind": "video",
+      "review": "metadata_only; not_listened",
+      "rights": "creator_permission_required; no_rehost",
+      "mode": "Douyin_official_player_or_external_link",
+      "seconds": 0,
+      "related": [],
+      "recordIds": [
+        "LY-DY7715737102059211977"
+      ],
+      "ingestedAt": "2026-12-20T13:56:53.820Z",
+      "ingestDateSource": "actual_import_event",
+      "ingestBatch": 2026122012,
+      "evidence": "用户上传 阿秋在湛江.json"
+    },
+    {
+      "id": "LY-DY7714622263257432713",
+      "title": "雷州降温啦，和家人来吃热乎乎的鸡煲#热气腾腾的鸡煲#雷州美食 #雷州方言 #湛江美食#真实生活分享计划",
+      "platform": "抖音",
+      "creator": "阿秋在湛江",
+      "creatorUrl": "https://www.douyin.com/user/MS4wLjABAAAAWldO1FBKpnORyqvQ1hG_zmUN59fHdc2lRu6TVqQXe3HnlacK2poSw02iTIu99nrR",
+      "url": "https://www.douyin.com/video/7714622263257432713",
+      "cover": "https://p3-pc-sign.douyinpic.com/tos-cn-p-0015/oE6BeHG0DFcOACE22WgT7UAGeEICfB8DIP2CGC~tplv-dy-cropcenter:323:430.jpeg?biz_tag=pcweb_cover&from=327834062&lk3s=138a59ce&s=PackSourceEnum_PUBLISH&sc=cover&se=true&sh=323_430&x-expires=2113131600&x-signature=m6g2LeoyuTtIA%2FGO9xUwjon8hRs%3D",
+      "coverSource": "user_creator_export",
+      "coverStatus": "url_format_checked_not_fetched",
+      "category": "日常生活",
+      "categories": [
+        "日常生活"
+      ],
+      "subcategory": "美食与生活",
+      "date": "",
+      "summary": "用户提供作品目录，尚未听审。",
+      "dialect": "待核：未听审",
+      "kind": "video",
+      "review": "metadata_only; not_listened",
+      "rights": "creator_permission_required; no_rehost",
+      "mode": "Douyin_official_player_or_external_link",
+      "seconds": 0,
+      "related": [],
+      "recordIds": [
+        "LY-DY7714622263257432713"
+      ],
+      "ingestedAt": "2026-12-20T13:56:53.820Z",
+      "ingestDateSource": "actual_import_event",
+      "ingestBatch": 2026122012,
+      "evidence": "用户上传 阿秋在湛江.json"
+    },
+    {
+      "id": "LY-DY7713502466860752458",
+      "title": "雷州五中附近这家米线，我已经三刷了，太上头了#云南火烧肉米线 #云南米线#雷州美食#湛江美食#真实生活分享计划",
+      "platform": "抖音",
+      "creator": "阿秋在湛江",
+      "creatorUrl": "https://www.douyin.com/user/MS4wLjABAAAAWldO1FBKpnORyqvQ1hG_zmUN59fHdc2lRu6TVqQXe3HnlacK2poSw02iTIu99nrR",
+      "url": "https://www.douyin.com/video/7713502466860752458",
+      "cover": "https://p3-pc-sign.douyinpic.com/tos-cn-p-0015/owgsUE9erAX937Y3ADBjUOOCFC1ECIf9ZAU6Lb~tplv-dy-cropcenter:323:430.jpeg?biz_tag=pcweb_cover&from=327834062&lk3s=138a59ce&s=PackSourceEnum_PUBLISH&sc=cover&se=true&sh=323_430&x-expires=2113131600&x-signature=oINw9NiWDgywO67NmdOPPDpFTH4%3D",
+      "coverSource": "user_creator_export",
+      "coverStatus": "url_format_checked_not_fetched",
+      "category": "日常生活",
+      "categories": [
+        "日常生活"
+      ],
+      "subcategory": "美食与生活",
+      "date": "",
+      "summary": "用户提供作品目录，尚未听审。",
+      "dialect": "待核：未听审",
+      "kind": "video",
+      "review": "metadata_only; not_listened",
+      "rights": "creator_permission_required; no_rehost",
+      "mode": "Douyin_official_player_or_external_link",
+      "seconds": 0,
+      "related": [],
+      "recordIds": [
+        "LY-DY7713502466860752458"
+      ],
+      "ingestedAt": "2026-12-20T13:56:53.820Z",
+      "ingestDateSource": "actual_import_event",
+      "ingestBatch": 2026122012,
+      "evidence": "用户上传 阿秋在湛江.json"
+    },
+    {
+      "id": "LY-DY7713135811172096394",
+      "title": "雷州这家糖水店花样真不少，这碗石磨黑芝糖入口顺滑香醇#黑芝糖 #雷州糖水 #雷州美食#湛江美食#真实生活分享计划",
+      "platform": "抖音",
+      "creator": "阿秋在湛江",
+      "creatorUrl": "https://www.douyin.com/user/MS4wLjABAAAAWldO1FBKpnORyqvQ1hG_zmUN59fHdc2lRu6TVqQXe3HnlacK2poSw02iTIu99nrR",
+      "url": "https://www.douyin.com/video/7713135811172096394",
+      "cover": "https://p3-pc-sign.douyinpic.com/tos-cn-p-0015/oAJkCDRwWcBnZHjKChFEAfDWBFA74bfQIYfyER~tplv-dy-cropcenter:323:430.jpeg?biz_tag=pcweb_cover&from=327834062&lk3s=138a59ce&s=PackSourceEnum_PUBLISH&sc=cover&se=true&sh=323_430&x-expires=2113131600&x-signature=73RAWX5PRuvIdOcpeEx0ntIQJ%2BM%3D",
+      "coverSource": "user_creator_export",
+      "coverStatus": "url_format_checked_not_fetched",
+      "category": "日常生活",
+      "categories": [
+        "日常生活"
+      ],
+      "subcategory": "美食与生活",
+      "date": "",
+      "summary": "用户提供作品目录，尚未听审。",
+      "dialect": "待核：未听审",
+      "kind": "video",
+      "review": "metadata_only; not_listened",
+      "rights": "creator_permission_required; no_rehost",
+      "mode": "Douyin_official_player_or_external_link",
+      "seconds": 0,
+      "related": [],
+      "recordIds": [
+        "LY-DY7713135811172096394"
+      ],
+      "ingestedAt": "2026-12-20T13:56:53.820Z",
+      "ingestDateSource": "actual_import_event",
+      "ingestBatch": 2026122012,
+      "evidence": "用户上传 阿秋在湛江.json"
+    },
+    {
+      "id": "LY-DY7712035108216672754",
+      "title": "雷州电影院6元的炒粉，古早的炒粉味道有多少人吃过?#雷州炒粉#雷州美食#雷州同城#湛江美食 #真实生活分享计划",
+      "platform": "抖音",
+      "creator": "阿秋在湛江",
+      "creatorUrl": "https://www.douyin.com/user/MS4wLjABAAAAWldO1FBKpnORyqvQ1hG_zmUN59fHdc2lRu6TVqQXe3HnlacK2poSw02iTIu99nrR",
+      "url": "https://www.douyin.com/video/7712035108216672754",
+      "cover": "https://p3-pc-sign.douyinpic.com/tos-cn-p-0015/oMe0KDEGWCT3IVTLIz0UeAIEBBCNeDOAa7QiwV~tplv-dy-cropcenter:323:430.jpeg?biz_tag=pcweb_cover&from=327834062&lk3s=138a59ce&s=PackSourceEnum_PUBLISH&sc=cover&se=true&sh=323_430&x-expires=2113131600&x-signature=%2F83%2FOFCQNC3f%2BbytscNMTtynmQo%3D",
+      "coverSource": "user_creator_export",
+      "coverStatus": "url_format_checked_not_fetched",
+      "category": "日常生活",
+      "categories": [
+        "日常生活"
+      ],
+      "subcategory": "美食与生活",
+      "date": "",
+      "summary": "用户提供作品目录，尚未听审。",
+      "dialect": "待核：未听审",
+      "kind": "video",
+      "review": "metadata_only; not_listened",
+      "rights": "creator_permission_required; no_rehost",
+      "mode": "Douyin_official_player_or_external_link",
+      "seconds": 0,
+      "related": [],
+      "recordIds": [
+        "LY-DY7712035108216672754"
+      ],
+      "ingestedAt": "2026-12-20T13:56:53.820Z",
+      "ingestDateSource": "actual_import_event",
+      "ingestBatch": 2026122012,
+      "evidence": "用户上传 阿秋在湛江.json"
+    },
+    {
+      "id": "LY-DY7711648564581151835",
+      "title": "一碗简单的肉仔汤粉是多少雷州人学生时代的回忆#肉仔粉汤 #雷州美食#雷州方言#湛江美食#真实生活分享计划",
+      "platform": "抖音",
+      "creator": "阿秋在湛江",
+      "creatorUrl": "https://www.douyin.com/user/MS4wLjABAAAAWldO1FBKpnORyqvQ1hG_zmUN59fHdc2lRu6TVqQXe3HnlacK2poSw02iTIu99nrR",
+      "url": "https://www.douyin.com/video/7711648564581151835",
+      "cover": "https://p3-pc-sign.douyinpic.com/tos-cn-p-0015/oARANiPBghdBBOhifV1eABA6EnFk4gITqXLYJC~tplv-dy-cropcenter:323:430.jpeg?biz_tag=pcweb_cover&from=327834062&lk3s=138a59ce&s=PackSourceEnum_PUBLISH&sc=cover&se=true&sh=323_430&x-expires=2113131600&x-signature=WxsFAEx7oMBs65HQtAI%2BaktmCB4%3D",
+      "coverSource": "user_creator_export",
+      "coverStatus": "url_format_checked_not_fetched",
+      "category": "日常生活",
+      "categories": [
+        "日常生活"
+      ],
+      "subcategory": "美食与生活",
+      "date": "",
+      "summary": "用户提供作品目录，尚未听审。",
+      "dialect": "待核：未听审",
+      "kind": "video",
+      "review": "metadata_only; not_listened",
+      "rights": "creator_permission_required; no_rehost",
+      "mode": "Douyin_official_player_or_external_link",
+      "seconds": 0,
+      "related": [],
+      "recordIds": [
+        "LY-DY7711648564581151835"
+      ],
+      "ingestedAt": "2026-12-20T13:56:53.820Z",
+      "ingestDateSource": "actual_import_event",
+      "ingestBatch": 2026122012,
+      "evidence": "用户上传 阿秋在湛江.json"
+    },
+    {
+      "id": "LY-DY7711283131756866546",
+      "title": "早起在雷州菜市场吃上一份土丹拉粉，太美了#土丹 #雷州拉粉 #雷州美食#雷州方言#真实生活分享计划",
+      "platform": "抖音",
+      "creator": "阿秋在湛江",
+      "creatorUrl": "https://www.douyin.com/user/MS4wLjABAAAAWldO1FBKpnORyqvQ1hG_zmUN59fHdc2lRu6TVqQXe3HnlacK2poSw02iTIu99nrR",
+      "url": "https://www.douyin.com/video/7711283131756866546",
+      "cover": "https://p3-pc-sign.douyinpic.com/tos-cn-p-0015/oMefWBQ5rEDTApAGIa4BCw4HIEFy7BkEvCDufo~tplv-dy-cropcenter:323:430.jpeg?biz_tag=pcweb_cover&from=327834062&lk3s=138a59ce&s=PackSourceEnum_PUBLISH&sc=cover&se=true&sh=323_430&x-expires=2113131600&x-signature=VQm1xxYij3GkUCggziNslAgh5nc%3D",
+      "coverSource": "user_creator_export",
+      "coverStatus": "url_format_checked_not_fetched",
+      "category": "日常生活",
+      "categories": [
+        "日常生活"
+      ],
+      "subcategory": "美食与生活",
+      "date": "",
+      "summary": "用户提供作品目录，尚未听审。",
+      "dialect": "待核：未听审",
+      "kind": "video",
+      "review": "metadata_only; not_listened",
+      "rights": "creator_permission_required; no_rehost",
+      "mode": "Douyin_official_player_or_external_link",
+      "seconds": 0,
+      "related": [],
+      "recordIds": [
+        "LY-DY7711283131756866546"
+      ],
+      "ingestedAt": "2026-12-20T13:56:53.820Z",
+      "ingestDateSource": "actual_import_event",
+      "ingestBatch": 2026122012,
+      "evidence": "用户上传 阿秋在湛江.json"
+    },
+    {
+      "id": "LY-DY7710284919218168435",
+      "title": "湛江吃生蚊能有多少花样，今天去一探究竞#赤坎老街 #湛江美食 #金沙湾 #生蚊#湛江夜宵",
+      "platform": "抖音",
+      "creator": "阿秋在湛江",
+      "creatorUrl": "https://www.douyin.com/user/MS4wLjABAAAAWldO1FBKpnORyqvQ1hG_zmUN59fHdc2lRu6TVqQXe3HnlacK2poSw02iTIu99nrR",
+      "url": "https://www.douyin.com/video/7710284919218168435",
+      "cover": "https://p3-pc-sign.douyinpic.com/tos-cn-p-0015/osfE0h7gBDbAZENAbrFUA3IE7AuiCdffBRCWXN~tplv-dy-cropcenter:323:430.jpeg?biz_tag=pcweb_cover&from=327834062&lk3s=138a59ce&s=PackSourceEnum_PUBLISH&sc=cover&se=true&sh=323_430&x-expires=2113131600&x-signature=j32aa%2BhYMrBX9QKbG8hN2HgWS4w%3D",
+      "coverSource": "user_creator_export",
+      "coverStatus": "url_format_checked_not_fetched",
+      "category": "日常生活",
+      "categories": [
+        "日常生活"
+      ],
+      "subcategory": "美食与生活",
+      "date": "",
+      "summary": "用户提供作品目录，尚未听审。",
+      "dialect": "待核：未听审",
+      "kind": "video",
+      "review": "metadata_only; not_listened",
+      "rights": "creator_permission_required; no_rehost",
+      "mode": "Douyin_official_player_or_external_link",
+      "seconds": 0,
+      "related": [],
+      "recordIds": [
+        "LY-DY7710284919218168435"
+      ],
+      "ingestedAt": "2026-12-20T13:56:53.820Z",
+      "ingestDateSource": "actual_import_event",
+      "ingestBatch": 2026122012,
+      "evidence": "用户上传 阿秋在湛江.json"
+    },
+    {
+      "id": "LY-DY7710103669161700250",
+      "title": "金沙湾氛围感餐厅，和朋友小聚吃一顿地道泰国菜#湛江漂亮饭#湛江泰国菜 #湛江氛围感餐厅 #湛江美食#真实生活分享计划",
+      "platform": "抖音",
+      "creator": "阿秋在湛江",
+      "creatorUrl": "https://www.douyin.com/user/MS4wLjABAAAAWldO1FBKpnORyqvQ1hG_zmUN59fHdc2lRu6TVqQXe3HnlacK2poSw02iTIu99nrR",
+      "url": "https://www.douyin.com/video/7710103669161700250",
+      "cover": "https://p3-pc-sign.douyinpic.com/tos-cn-p-0015/o4MOyQDURAlfHX7DNIe8fWFNpzloE2A3frh5AC~tplv-dy-cropcenter:323:430.jpeg?biz_tag=pcweb_cover&from=327834062&lk3s=138a59ce&s=PackSourceEnum_PUBLISH&sc=cover&se=true&sh=323_430&x-expires=2113131600&x-signature=BN8LkiayriF9Cl2%2B6xFLRIEoLb8%3D",
+      "coverSource": "user_creator_export",
+      "coverStatus": "url_format_checked_not_fetched",
+      "category": "日常生活",
+      "categories": [
+        "日常生活"
+      ],
+      "subcategory": "美食与生活",
+      "date": "",
+      "summary": "用户提供作品目录，尚未听审。",
+      "dialect": "待核：未听审",
+      "kind": "video",
+      "review": "metadata_only; not_listened",
+      "rights": "creator_permission_required; no_rehost",
+      "mode": "Douyin_official_player_or_external_link",
+      "seconds": 0,
+      "related": [],
+      "recordIds": [
+        "LY-DY7710103669161700250"
+      ],
+      "ingestedAt": "2026-12-20T13:56:53.820Z",
+      "ingestDateSource": "actual_import_event",
+      "ingestBatch": 2026122012,
+      "evidence": "用户上传 阿秋在湛江.json"
+    },
+    {
+      "id": "LY-DY7709805278263834441",
+      "title": "雷州街边遇到本地特色糕点小摊，还吃了乌石泡鱼#雷州美食#乌石泡鱼#伦教糕#湛江美食 #真实生活分享计划",
+      "platform": "抖音",
+      "creator": "阿秋在湛江",
+      "creatorUrl": "https://www.douyin.com/user/MS4wLjABAAAAWldO1FBKpnORyqvQ1hG_zmUN59fHdc2lRu6TVqQXe3HnlacK2poSw02iTIu99nrR",
+      "url": "https://www.douyin.com/video/7709805278263834441",
+      "cover": "https://p3-pc-sign.douyinpic.com/tos-cn-p-0015/o8p9huAffAImIpHVDD7VWhCsdEBEFBRqMrxQex~tplv-dy-cropcenter:323:430.jpeg?biz_tag=pcweb_cover&from=327834062&lk3s=138a59ce&s=PackSourceEnum_PUBLISH&sc=cover&se=true&sh=323_430&x-expires=2113131600&x-signature=8EOAU9iFMbwv9%2B%2Fld9tRgBNAg1Q%3D",
+      "coverSource": "user_creator_export",
+      "coverStatus": "url_format_checked_not_fetched",
+      "category": "日常生活",
+      "categories": [
+        "日常生活"
+      ],
+      "subcategory": "美食与生活",
+      "date": "",
+      "summary": "用户提供作品目录，尚未听审。",
+      "dialect": "待核：未听审",
+      "kind": "video",
+      "review": "metadata_only; not_listened",
+      "rights": "creator_permission_required; no_rehost",
+      "mode": "Douyin_official_player_or_external_link",
+      "seconds": 0,
+      "related": [],
+      "recordIds": [
+        "LY-DY7709805278263834441"
+      ],
+      "ingestedAt": "2026-12-20T13:56:53.820Z",
+      "ingestDateSource": "actual_import_event",
+      "ingestBatch": 2026122012,
+      "evidence": "用户上传 阿秋在湛江.json"
+    },
+    {
+      "id": "LY-DY7709085474039700634",
+      "title": "路边随手打卡，这份锅包肉甜酸香脆#东北锅包肉#雷州美食#东北美食 #湛江美食 #真实生活分享计划",
+      "platform": "抖音",
+      "creator": "阿秋在湛江",
+      "creatorUrl": "https://www.douyin.com/user/MS4wLjABAAAAWldO1FBKpnORyqvQ1hG_zmUN59fHdc2lRu6TVqQXe3HnlacK2poSw02iTIu99nrR",
+      "url": "https://www.douyin.com/video/7709085474039700634",
+      "cover": "https://p3-pc-sign.douyinpic.com/tos-cn-p-0015/oALv8IiTaCzww5QGqHrAgvLpP0VriPAEBB5iI~tplv-dy-cropcenter:323:430.jpeg?biz_tag=pcweb_cover&from=327834062&lk3s=138a59ce&s=PackSourceEnum_PUBLISH&sc=cover&se=true&sh=323_430&x-expires=2113131600&x-signature=yA4ZBdag8%2B%2BekI6P%2FrSgVxanX%2BU%3D",
+      "coverSource": "user_creator_export",
+      "coverStatus": "url_format_checked_not_fetched",
+      "category": "日常生活",
+      "categories": [
+        "日常生活"
+      ],
+      "subcategory": "美食与生活",
+      "date": "",
+      "summary": "用户提供作品目录，尚未听审。",
+      "dialect": "待核：未听审",
+      "kind": "video",
+      "review": "metadata_only; not_listened",
+      "rights": "creator_permission_required; no_rehost",
+      "mode": "Douyin_official_player_or_external_link",
+      "seconds": 0,
+      "related": [],
+      "recordIds": [
+        "LY-DY7709085474039700634"
+      ],
+      "ingestedAt": "2026-12-20T13:56:53.820Z",
+      "ingestDateSource": "actual_import_event",
+      "ingestBatch": 2026122012,
+      "evidence": "用户上传 阿秋在湛江.json"
+    },
+    {
+      "id": "LY-DY7707561879406133862",
+      "title": "寻味雷州｜巷子里的老牌泥丁粥#泥丁粥#雷州美食#雷州方言 #湛江美食 #真实生活分享计划",
+      "platform": "抖音",
+      "creator": "阿秋在湛江",
+      "creatorUrl": "https://www.douyin.com/user/MS4wLjABAAAAWldO1FBKpnORyqvQ1hG_zmUN59fHdc2lRu6TVqQXe3HnlacK2poSw02iTIu99nrR",
+      "url": "https://www.douyin.com/video/7707561879406133862",
+      "cover": "https://p3-pc-sign.douyinpic.com/tos-cn-p-0015/oE2NueBA9QoArCFf4PIDC9DqpDqFEAusBgIJw9~tplv-dy-cropcenter:323:430.jpeg?biz_tag=pcweb_cover&from=327834062&lk3s=138a59ce&s=PackSourceEnum_PUBLISH&sc=cover&se=true&sh=323_430&x-expires=2113131600&x-signature=75uWywhoGaJi%2FPVe5a1POJeDNS0%3D",
+      "coverSource": "user_creator_export",
+      "coverStatus": "url_format_checked_not_fetched",
+      "category": "日常生活",
+      "categories": [
+        "日常生活"
+      ],
+      "subcategory": "美食与生活",
+      "date": "",
+      "summary": "用户提供作品目录，尚未听审。",
+      "dialect": "待核：未听审",
+      "kind": "video",
+      "review": "metadata_only; not_listened",
+      "rights": "creator_permission_required; no_rehost",
+      "mode": "Douyin_official_player_or_external_link",
+      "seconds": 0,
+      "related": [],
+      "recordIds": [
+        "LY-DY7707561879406133862"
+      ],
+      "ingestedAt": "2026-12-20T13:56:53.820Z",
+      "ingestDateSource": "actual_import_event",
+      "ingestBatch": 2026122012,
+      "evidence": "用户上传 阿秋在湛江.json"
+    },
+    {
+      "id": "LY-DY7706843737423182515",
+      "title": "在雷州早起的快乐，是这份料足的炒粉给的。#炒粉#雷州炒粉#雷州美食#湛江美食#真实生活分享计划",
+      "platform": "抖音",
+      "creator": "阿秋在湛江",
+      "creatorUrl": "https://www.douyin.com/user/MS4wLjABAAAAWldO1FBKpnORyqvQ1hG_zmUN59fHdc2lRu6TVqQXe3HnlacK2poSw02iTIu99nrR",
+      "url": "https://www.douyin.com/video/7706843737423182515",
+      "cover": "https://p3-pc-sign.douyinpic.com/tos-cn-p-0015/oMAyEiTrwvIVANBg1Qua0jPC3GxQnNiAKIivY~tplv-dy-cropcenter:323:430.jpeg?biz_tag=pcweb_cover&from=327834062&lk3s=138a59ce&s=PackSourceEnum_PUBLISH&sc=cover&se=true&sh=323_430&x-expires=2113131600&x-signature=cNwBNxUUDVy31G%2FnGkk8Rhsdohg%3D",
+      "coverSource": "user_creator_export",
+      "coverStatus": "url_format_checked_not_fetched",
+      "category": "日常生活",
+      "categories": [
+        "日常生活"
+      ],
+      "subcategory": "美食与生活",
+      "date": "",
+      "summary": "用户提供作品目录，尚未听审。",
+      "dialect": "待核：未听审",
+      "kind": "video",
+      "review": "metadata_only; not_listened",
+      "rights": "creator_permission_required; no_rehost",
+      "mode": "Douyin_official_player_or_external_link",
+      "seconds": 0,
+      "related": [],
+      "recordIds": [
+        "LY-DY7706843737423182515"
+      ],
+      "ingestedAt": "2026-12-20T13:56:53.820Z",
+      "ingestDateSource": "actual_import_event",
+      "ingestBatch": 2026122012,
+      "evidence": "用户上传 阿秋在湛江.json"
+    },
+    {
+      "id": "LY-DY7705753964704404147",
+      "title": "捕捉街头烟火瞬间，细品雷州地道风味。#雷州美食#家乡美食 #地方美食分享 #湛江美食#真实生活分享计划",
+      "platform": "抖音",
+      "creator": "阿秋在湛江",
+      "creatorUrl": "https://www.douyin.com/user/MS4wLjABAAAAWldO1FBKpnORyqvQ1hG_zmUN59fHdc2lRu6TVqQXe3HnlacK2poSw02iTIu99nrR",
+      "url": "https://www.douyin.com/video/7705753964704404147",
+      "cover": "https://p9-pc-sign.douyinpic.com/tos-cn-p-0015/osgKkFB9CDqP8hAYrgbHAmMyIfCuUfAEFXQwFD~tplv-dy-cropcenter:323:430.jpeg?biz_tag=pcweb_cover&from=327834062&lk3s=138a59ce&s=PackSourceEnum_PUBLISH&sc=cover&se=true&sh=323_430&x-expires=2113131600&x-signature=%2FIpOlg1qUIIt9C0R7EI1K2AcXAU%3D",
+      "coverSource": "user_creator_export",
+      "coverStatus": "url_format_checked_not_fetched",
+      "category": "日常生活",
+      "categories": [
+        "日常生活"
+      ],
+      "subcategory": "美食与生活",
+      "date": "",
+      "summary": "用户提供作品目录，尚未听审。",
+      "dialect": "待核：未听审",
+      "kind": "video",
+      "review": "metadata_only; not_listened",
+      "rights": "creator_permission_required; no_rehost",
+      "mode": "Douyin_official_player_or_external_link",
+      "seconds": 0,
+      "related": [],
+      "recordIds": [
+        "LY-DY7705753964704404147"
+      ],
+      "ingestedAt": "2026-12-20T13:56:53.820Z",
+      "ingestDateSource": "actual_import_event",
+      "ingestBatch": 2026122012,
+      "evidence": "用户上传 阿秋在湛江.json"
+    },
+    {
+      "id": "LY-DY7705384581286049161",
+      "title": "雷州烟火气小店，一串猪杂串，解锁本地老味道#猪杂串 #雷州猪杂串 #雷州美食#湛江美食 #真实生活分享计划",
+      "platform": "抖音",
+      "creator": "阿秋在湛江",
+      "creatorUrl": "https://www.douyin.com/user/MS4wLjABAAAAWldO1FBKpnORyqvQ1hG_zmUN59fHdc2lRu6TVqQXe3HnlacK2poSw02iTIu99nrR",
+      "url": "https://www.douyin.com/video/7705384581286049161",
+      "cover": "https://p3-pc-sign.douyinpic.com/tos-cn-p-0015/oEUAwM1TCBeriWKAi4AT7EIBvgBDdxhBAPfinz~tplv-dy-cropcenter:323:430.jpeg?biz_tag=pcweb_cover&from=327834062&lk3s=138a59ce&s=PackSourceEnum_PUBLISH&sc=cover&se=true&sh=323_430&x-expires=2113131600&x-signature=l6lOYrYAe51PF2CnIWhepQkaRns%3D",
+      "coverSource": "user_creator_export",
+      "coverStatus": "url_format_checked_not_fetched",
+      "category": "日常生活",
+      "categories": [
+        "日常生活"
+      ],
+      "subcategory": "美食与生活",
+      "date": "",
+      "summary": "用户提供作品目录，尚未听审。",
+      "dialect": "待核：未听审",
+      "kind": "video",
+      "review": "metadata_only; not_listened",
+      "rights": "creator_permission_required; no_rehost",
+      "mode": "Douyin_official_player_or_external_link",
+      "seconds": 0,
+      "related": [],
+      "recordIds": [
+        "LY-DY7705384581286049161"
+      ],
+      "ingestedAt": "2026-12-20T13:56:53.820Z",
+      "ingestDateSource": "actual_import_event",
+      "ingestBatch": 2026122012,
+      "evidence": "用户上传 阿秋在湛江.json"
+    },
+    {
+      "id": "LY-DY7704967372017261275",
+      "title": "雷州回乡创业做鲁肉卷，忙起来三个人做到手都抽筋。#鲁肉卷 #雷州美食#雷州方言#湛江美食#真实生活分享计划",
+      "platform": "抖音",
+      "creator": "阿秋在湛江",
+      "creatorUrl": "https://www.douyin.com/user/MS4wLjABAAAAWldO1FBKpnORyqvQ1hG_zmUN59fHdc2lRu6TVqQXe3HnlacK2poSw02iTIu99nrR",
+      "url": "https://www.douyin.com/video/7704967372017261275",
+      "cover": "https://p3-pc-sign.douyinpic.com/tos-cn-p-0015/oMQaAKl2ReeXgPKgCuBiKfiRAfe4AtbfIg2vra~tplv-dy-cropcenter:323:430.jpeg?biz_tag=pcweb_cover&from=327834062&lk3s=138a59ce&s=PackSourceEnum_PUBLISH&sc=cover&se=true&sh=323_430&x-expires=2113131600&x-signature=UhCVAbk0LaXvIgy7sv3SLjj5ku0%3D",
+      "coverSource": "user_creator_export",
+      "coverStatus": "url_format_checked_not_fetched",
+      "category": "日常生活",
+      "categories": [
+        "日常生活"
+      ],
+      "subcategory": "美食与生活",
+      "date": "",
+      "summary": "用户提供作品目录，尚未听审。",
+      "dialect": "待核：未听审",
+      "kind": "video",
+      "review": "metadata_only; not_listened",
+      "rights": "creator_permission_required; no_rehost",
+      "mode": "Douyin_official_player_or_external_link",
+      "seconds": 0,
+      "related": [],
+      "recordIds": [
+        "LY-DY7704967372017261275"
+      ],
+      "ingestedAt": "2026-12-20T13:56:53.820Z",
+      "ingestDateSource": "actual_import_event",
+      "ingestBatch": 2026122012,
+      "evidence": "用户上传 阿秋在湛江.json"
+    },
+    {
+      "id": "LY-DY7704611893135063497",
+      "title": "几十多年传承的老味道，雷州这碗豆腐花承载两代人的坚持#豆腐花#黑芝糖#雷州美食#雷州方言#湛江美食",
+      "platform": "抖音",
+      "creator": "阿秋在湛江",
+      "creatorUrl": "https://www.douyin.com/user/MS4wLjABAAAAWldO1FBKpnORyqvQ1hG_zmUN59fHdc2lRu6TVqQXe3HnlacK2poSw02iTIu99nrR",
+      "url": "https://www.douyin.com/video/7704611893135063497",
+      "cover": "https://p3-pc-sign.douyinpic.com/tos-cn-p-0015/oAF7ArfBCE8neT1AURyv7dLisB7AHiOgiBqpIg~tplv-dy-cropcenter:323:430.jpeg?biz_tag=pcweb_cover&from=327834062&lk3s=138a59ce&s=PackSourceEnum_PUBLISH&sc=cover&se=true&sh=323_430&x-expires=2113131600&x-signature=l4RePu0tN21r5TlFzIdGnhmRnIo%3D",
+      "coverSource": "user_creator_export",
+      "coverStatus": "url_format_checked_not_fetched",
+      "category": "日常生活",
+      "categories": [
+        "日常生活"
+      ],
+      "subcategory": "美食与生活",
+      "date": "",
+      "summary": "用户提供作品目录，尚未听审。",
+      "dialect": "待核：未听审",
+      "kind": "video",
+      "review": "metadata_only; not_listened",
+      "rights": "creator_permission_required; no_rehost",
+      "mode": "Douyin_official_player_or_external_link",
+      "seconds": 0,
+      "related": [],
+      "recordIds": [
+        "LY-DY7704611893135063497"
+      ],
+      "ingestedAt": "2026-12-20T13:56:53.820Z",
+      "ingestDateSource": "actual_import_event",
+      "ingestBatch": 2026122012,
+      "evidence": "用户上传 阿秋在湛江.json"
+    },
+    {
+      "id": "LY-DY7703464287242951369",
+      "title": "雷州本地特色糖水，几块一碗十几种配料任选，你吃过吗?#雷州糖水#雷州美食#雷州方言#湛江美食#真实生活分享计划",
+      "platform": "抖音",
+      "creator": "阿秋在湛江",
+      "creatorUrl": "https://www.douyin.com/user/MS4wLjABAAAAWldO1FBKpnORyqvQ1hG_zmUN59fHdc2lRu6TVqQXe3HnlacK2poSw02iTIu99nrR",
+      "url": "https://www.douyin.com/video/7703464287242951369",
+      "cover": "https://p3-pc-sign.douyinpic.com/tos-cn-p-0015/oocjPxDIIEdbNYCADZqAQDfB6Qh0CxxfgAZF39~tplv-dy-cropcenter:323:430.jpeg?biz_tag=pcweb_cover&from=327834062&lk3s=138a59ce&s=PackSourceEnum_PUBLISH&sc=cover&se=true&sh=323_430&x-expires=2113131600&x-signature=IlwZCWgZauZFhIrOUUBVIb5Gpq8%3D",
+      "coverSource": "user_creator_export",
+      "coverStatus": "url_format_checked_not_fetched",
+      "category": "日常生活",
+      "categories": [
+        "日常生活"
+      ],
+      "subcategory": "美食与生活",
+      "date": "",
+      "summary": "用户提供作品目录，尚未听审。",
+      "dialect": "待核：未听审",
+      "kind": "video",
+      "review": "metadata_only; not_listened",
+      "rights": "creator_permission_required; no_rehost",
+      "mode": "Douyin_official_player_or_external_link",
+      "seconds": 0,
+      "related": [],
+      "recordIds": [
+        "LY-DY7703464287242951369"
+      ],
+      "ingestedAt": "2026-12-20T13:56:53.820Z",
+      "ingestDateSource": "actual_import_event",
+      "ingestBatch": 2026122012,
+      "evidence": "用户上传 阿秋在湛江.json"
+    },
+    {
+      "id": "LY-DY7702413969135631578",
+      "title": "雷州小巷里藏着一家煎菜，饭点常排长队，不少本地人常来吃#煎菜 #炸菜#雷州美食#湛江美食 #真实生活分享计划",
+      "platform": "抖音",
+      "creator": "阿秋在湛江",
+      "creatorUrl": "https://www.douyin.com/user/MS4wLjABAAAAWldO1FBKpnORyqvQ1hG_zmUN59fHdc2lRu6TVqQXe3HnlacK2poSw02iTIu99nrR",
+      "url": "https://www.douyin.com/video/7702413969135631578",
+      "cover": "https://p3-pc-sign.douyinpic.com/tos-cn-p-0015/oQIzesjB7QqALEG8fnIEvYMV68MXQB1PCAKBey~tplv-dy-cropcenter:323:430.jpeg?biz_tag=pcweb_cover&from=327834062&lk3s=138a59ce&s=PackSourceEnum_PUBLISH&sc=cover&se=true&sh=323_430&x-expires=2113131600&x-signature=xSO4iCNG7ZlPqCcCJnfyelJdvyY%3D",
+      "coverSource": "user_creator_export",
+      "coverStatus": "url_format_checked_not_fetched",
+      "category": "日常生活",
+      "categories": [
+        "日常生活"
+      ],
+      "subcategory": "美食与生活",
+      "date": "",
+      "summary": "用户提供作品目录，尚未听审。",
+      "dialect": "待核：未听审",
+      "kind": "video",
+      "review": "metadata_only; not_listened",
+      "rights": "creator_permission_required; no_rehost",
+      "mode": "Douyin_official_player_or_external_link",
+      "seconds": 0,
+      "related": [],
+      "recordIds": [
+        "LY-DY7702413969135631578"
+      ],
+      "ingestedAt": "2026-12-20T13:56:53.820Z",
+      "ingestDateSource": "actual_import_event",
+      "ingestBatch": 2026122012,
+      "evidence": "用户上传 阿秋在湛江.json"
+    },
+    {
+      "id": "LY-DY7702031234663457225",
+      "title": "雷州特色栏圈饭炸薯饼，多少在外的游子，天凉就想念这口家乡老味道#炸薯饼 #栏圈饼 #雷州美食#雷州方言#湛江美食",
+      "platform": "抖音",
+      "creator": "阿秋在湛江",
+      "creatorUrl": "https://www.douyin.com/user/MS4wLjABAAAAWldO1FBKpnORyqvQ1hG_zmUN59fHdc2lRu6TVqQXe3HnlacK2poSw02iTIu99nrR",
+      "url": "https://www.douyin.com/video/7702031234663457225",
+      "cover": "https://p3-pc-sign.douyinpic.com/tos-cn-p-0015/oQgiQkuXvjAEuByTiBHnwajXTcIIQJPP0AMmn~tplv-dy-cropcenter:323:430.jpeg?biz_tag=pcweb_cover&from=327834062&lk3s=138a59ce&s=PackSourceEnum_PUBLISH&sc=cover&se=true&sh=323_430&x-expires=2113131600&x-signature=JkTBxDo0AedvPkYBCLKxxVpKcco%3D",
+      "coverSource": "user_creator_export",
+      "coverStatus": "url_format_checked_not_fetched",
+      "category": "日常生活",
+      "categories": [
+        "日常生活"
+      ],
+      "subcategory": "美食与生活",
+      "date": "",
+      "summary": "用户提供作品目录，尚未听审。",
+      "dialect": "待核：未听审",
+      "kind": "video",
+      "review": "metadata_only; not_listened",
+      "rights": "creator_permission_required; no_rehost",
+      "mode": "Douyin_official_player_or_external_link",
+      "seconds": 0,
+      "related": [],
+      "recordIds": [
+        "LY-DY7702031234663457225"
+      ],
+      "ingestedAt": "2026-12-20T13:56:53.820Z",
+      "ingestDateSource": "actual_import_event",
+      "ingestBatch": 2026122012,
+      "evidence": "用户上传 阿秋在湛江.json"
     }
   ],
   "phrases": [
