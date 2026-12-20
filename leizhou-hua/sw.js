@@ -23,7 +23,7 @@ const assets = [
   "./culture.html",
   "./culture.css?v=109",
   "./culture-data.js?v=2026122001",
-  "./culture.js?v=109",
+  "./culture.js?v=2026122002",
   "./culture-covers.js?v=109",
 ];
 self.oninstall = (e) =>
