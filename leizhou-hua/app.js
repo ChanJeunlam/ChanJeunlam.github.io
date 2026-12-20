@@ -58,52 +58,43 @@ function loadCultureScript(src) {
   cultureScripts.set(src,task);return task;
 }
 async function ensureCultureUI(){
-  await Promise.all([...[0,250,500,750].map(n=>loadCultureScript("culture-extra-"+n+".js?v=131").catch(()=>{})),loadCultureScript("culture.js?v=2026122007"),loadCultureScript("culture-covers.js?v=109").catch(()=>{})]);
+  await loadCultureScript("culture.js?v=2026122007");
 }
 async function openFreshCulture() {
-  const serial = ++cultureRequestSerial;
-  if (typeof window.closeCulture === "function") window.closeCulture();
-  const cached=window.CULTURE_DATA;
+  const serial=++cultureRequestSerial;
+  const active=()=>serial===cultureRequestSerial&&page===8;
+  if(typeof window.closeCulture==="function")window.closeCulture();
   body.textContent="正在读取文化目录…";
-  const ui=ensureCultureUI().then(()=>true,()=>false);
-  if(cached?.items?.length && await ui && serial===cultureRequestSerial && page===8) window.showCulture(body);
-  let online = false;
-  const controller = new AbortController();
-  const timeout = setTimeout(() => controller.abort(), 15000);
-  try {
-    const url = new URL("culture-data.js", location.href);
-    url.searchParams.set("fresh", String(Date.now()));
-    const response = await fetch(url, {cache:"no-store", signal:controller.signal});
-    if (!response.ok) throw new Error("HTTP " + response.status);
-    const raw = (await response.text()).trim();
-    const match = /^window\.CULTURE_DATA\s*=\s*([\s\S]+);$/.exec(raw);
-    if (!match) throw new Error("Invalid catalog format");
-    const data = JSON.parse(match[1]);
-    if (!Array.isArray(data.items) || !data.items.length || !data.items.every(r=>r.id && Array.isArray(r.categories))) throw new Error("Invalid catalog");
-    if (serial !== cultureRequestSerial || page !== 8) return;
-    window.CULTURE_DATA = data;
-    online = true;
-  } catch (error) {
-    console.warn("Fresh culture catalog unavailable", error);
-  } finally {clearTimeout(timeout);}
-  if (serial !== cultureRequestSerial || page !== 8) return;
-  if (!(await ui) || typeof window.showCulture !== "function") {if(page===8&&serial===cultureRequestSerial)body.textContent = "文化目录暂未加载，请重新进入雷州文化。"; return;}
-  if(serial!==cultureRequestSerial||page!==8)return;
-  if(!window.CULTURE_DATA?.items?.length){try{await loadCultureScript("culture-data.js?v=2026122008");}catch(error){if(page===8&&serial===cultureRequestSerial)body.textContent="文化目录加载失败，请重新进入雷州文化重试。";return;}}
-  if(serial!==cultureRequestSerial||page!==8)return;
-  const catalog=window.CULTURE_DATA.items,known=new Set(catalog.map(x=>x.url.replace(/\/$/,"")));
-  for(const x of Object.values(window.leiExtras||{}).flat()){
-    const key=x.url.replace(/\/$/,"");
-    if(!known.has(key)){known.add(key);catalog.push(x)}
-  }
-  if(!cached?.items?.length)window.showCulture(body);
-  else if(online && JSON.stringify(cached.items)!==JSON.stringify(window.CULTURE_DATA.items)){
-    const state=window.captureCultureState?.();
+  const ui=ensureCultureUI();
+  const main=window.CULTURE_DATA?.items?.length?Promise.resolve():loadCultureScript("culture-data.js?v=2026122009");
+  let rendered=false;
+  function paint(){
+    if(!active()||!window.CULTURE_DATA?.items?.length||typeof window.showCulture!=="function")return;
+    const state=rendered?window.captureCultureState?.():null;
+    if(rendered)window.closeCulture?.();
     window.showCulture(body);
-    window.restoreCultureState?.(state);
+    if(state)window.restoreCultureState?.(state);
+    rendered=true;
   }
-  const status = body.querySelector(".culture-heading p");
-  if (status) status.textContent = "乡音、雷歌、雷剧与生活故事 · "+(window.CULTURE_DATA?.items?.length||0)+" 条 · "+(online?"已联网重新获取":"网络请求失败，显示上次可用目录");
+  function merge(){
+    const catalog=window.CULTURE_DATA.items,known=new Set(catalog.map(x=>x.url.replace(/\/$/,"")));
+    for(const x of Object.values(window.leiExtras||{}).flat()){
+      const key=x.url.replace(/\/$/,"");if(!known.has(key)){known.add(key);catalog.push(x);}
+    }
+  }
+  try{
+    await Promise.all([ui,main]);
+    if(!active())return;
+    merge();paint();
+    const jobs=[... [0,250,500,750].map(n=>loadCultureScript("culture-extra-"+n+".js?v=131")),loadCultureScript("culture-covers.js?v=109")];
+    let pending=false;
+    const refresh=()=>{if(!active()||pending)return;pending=true;setTimeout(()=>{pending=false;if(active()){merge();paint();}},250);};
+    await Promise.allSettled(jobs.map(job=>job.then(refresh)));
+    if(active()){merge();paint();}
+  }catch(error){
+    if(active()&&!rendered){body.textContent="文化目录加载失败，请重新进入雷州文化重试。";}
+    console.warn("Culture catalog unavailable",error);
+  }
 }
 function render(n) {
   leavePractice();
