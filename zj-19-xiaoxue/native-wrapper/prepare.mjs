@@ -30,10 +30,10 @@ if (!originalHtml.includes('"zj19:model-failed"')) {
 if (!originalHtml.includes("./offline.html")) {
   throw new Error("Original page has no automatic single-file fallback target.");
 }
-if (!offlineHtml.includes("data:model/gltf-binary;base64,")) {
+if (offlineHtml.split("data:application/gzip;base64,").length !== 3) {
   throw new Error("Single-file fallback does not contain the GLB model.");
 }
-const embeddedImages = (offlineHtml.match(/data:image\/webp;base64,/g) || []).length;
+const embeddedImages = (offlineHtml.match(/<img src="data:image\/webp;base64,/g) || []).length;
 if (embeddedImages < 12) {
   throw new Error(`Expected at least 12 embedded WebP images; found ${embeddedImages}.`);
 }
@@ -43,7 +43,7 @@ mkdirSync(resolve(target, "assets"), { recursive: true });
 writeFileSync(resolve(target, "index.html"), originalHtml, "utf8");
 writeFileSync(resolve(target, "offline.html"), offlineHtml, "utf8");
 
-for (const name of ["guide.glb", "diagnose.html"]) {
+for (const name of ["campus.bin", "leaves.bin", "diagnose.html"]) {
   copyFileSync(resolve(site, name), resolve(target, name));
 }
 for (const name of imageNames) {
@@ -55,9 +55,9 @@ const localRefs = [...originalHtml.matchAll(/(?:src|href)=["']([^"']+)["']/g)]
   .filter((value) => value.startsWith("./"));
 
 for (const reference of localRefs) {
-  const localPath = resolve(target, reference.slice(2));
+  const localPath = resolve(target, reference.slice(2).split("?")[0]);
   if (reference.startsWith("./assets/")) {
-    const assetPath = resolve(site, reference.slice(2));
+    const assetPath = resolve(site, reference.slice(2).split("?")[0]);
     if (!existsSync(assetPath)) throw new Error("Missing original JS/CSS asset: " + reference);
     copyFileSync(assetPath, localPath);
   } else if (!existsSync(localPath)) {

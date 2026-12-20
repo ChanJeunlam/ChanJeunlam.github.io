@@ -29,7 +29,7 @@
 <body>
 <main>
   <h1>湛江市第十九小学 · 网络诊断</h1>
-  <p>请在中国大陆网络环境下打开此页面，点击“开始检测”。本工具会测试当前网站的 HTML、实际引用的 JS 文件，以及 3D 模型 guide.glb 是否能完整下载。不会访问第三方统计服务。</p>
+  <p>请在中国大陆网络环境下打开此页面，点击“开始检测”。本工具会测试当前网站的 HTML、实际引用的 JS 文件，以及 3D 模型 campus.bin 是否能完整下载。不会访问第三方统计服务。</p>
   <div class="actions">
     <button id="run">开始检测</button>
     <button id="copy" class="secondary" disabled>复制诊断报告</button>
@@ -151,7 +151,7 @@
         const url = new URL(match[1], new URL("./index.html", location.href));
         const result = await request(url.href + (url.search ? "&" : "?") + "zj19diag=" + Date.now(), 25000);
         const jsText = new TextDecoder().decode(result.buffer);
-        const valid = result.buffer.byteLength > 10000 && jsText.includes("guide.glb");
+        const valid = result.buffer.byteLength > 10000 && jsText.includes("campus.bin");
         add("网页 JS", valid ? {label:"成功",className:"ok"} : {label:"异常",className:"warn"}, "HTTP 200；" + bytes(result.buffer.byteLength) + "；" + result.ms.toFixed(0) + " ms；" + result.contentType);
         report.push("JS：" + (valid ? "成功" : "异常") + "；地址 " + url.href + "；大小 " + bytes(result.buffer.byteLength) + "；耗时 " + result.ms.toFixed(0) + " ms；类型 " + result.contentType);
       } catch (error) {
@@ -165,8 +165,8 @@
 
     try {
       $("transfer").style.display = "block";
-      $("transfer-text").textContent = "正在下载 3D 模型 guide.glb…";
-      const url = new URL("./guide.glb?zj19diag=" + Date.now(), location.href);
+      $("transfer-text").textContent = "正在下载 3D 模型 campus.bin…";
+      const url = new URL("./campus.bin?zj19diag=" + Date.now(), location.href);
       const result = await request(url.href, 45000, (loaded, total) => {
         const bar = $("progress");
         if (total > 0) {
@@ -177,7 +177,8 @@
           $("transfer-text").textContent = "模型已接收：" + bytes(loaded);
         }
       });
-      const view = new DataView(result.buffer);
+      const glb = await new Response(new Blob([result.buffer]).stream().pipeThrough(new DecompressionStream("gzip"))).arrayBuffer();
+      const view = new DataView(glb);
       const valid = result.buffer.byteLength >= 12 && view.getUint32(0, true) === 0x46546c67 && view.getUint32(4, true) === 2;
       const declared = result.buffer.byteLength >= 12 ? view.getUint32(8, true) : 0;
       if (valid) {

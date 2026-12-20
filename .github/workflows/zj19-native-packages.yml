@@ -55,19 +55,21 @@ jobs:
           set -euo pipefail
           apk="release/ZJ19-android-debug.apk"
           test -s "$apk"
-          unzip -l "$apk" | grep -q 'assets/public/index.html'
-          unzip -l "$apk" | grep -q 'assets/public/offline.html'
-          unzip -l "$apk" | grep -q 'assets/public/guide.glb'
-          unzip -l "$apk" | grep -q 'assets/public/assets/index-CHLaIoZ0-autofallback.js'
-          unzip -l "$apk" | grep -q 'assets/public/assets/index-BmOV_7Lz.css'
+          unzip -Z1 "$apk" > "$RUNNER_TEMP/files"
+          grep -q 'assets/public/index.html' "$RUNNER_TEMP/files"
+          grep -q 'assets/public/offline.html' "$RUNNER_TEMP/files"
+          grep -q 'assets/public/campus.bin' "$RUNNER_TEMP/files"
+          grep -q 'assets/public/leaves.bin' "$RUNNER_TEMP/files"
+          grep -q 'assets/public/assets/index-.*[.]js' "$RUNNER_TEMP/files"
+          grep -q 'assets/public/assets/index-.*[.]css' "$RUNNER_TEMP/files"
           for image in gate hero flag court west garden overview lane sweet fish tree badminton; do
-            unzip -l "$apk" | grep -q "assets/public/$image.webp"
+            grep -q "assets/public/$image.webp" "$RUNNER_TEMP/files"
           done
           unzip -p "$apk" assets/public/index.html > "$RUNNER_TEMP/zj19-android-original.html"
           unzip -p "$apk" assets/public/offline.html > "$RUNNER_TEMP/zj19-android-offline.html"
           grep -q 'offline.html' "$RUNNER_TEMP/zj19-android-original.html"
           grep -q 'zj19:model-failed' "$RUNNER_TEMP/zj19-android-original.html"
-          grep -q 'data:model/gltf-binary;base64,' "$RUNNER_TEMP/zj19-android-offline.html"
+          grep -q 'data:application/gzip;base64,' "$RUNNER_TEMP/zj19-android-offline.html"
           count=$(grep -o 'data:image/webp;base64,' "$RUNNER_TEMP/zj19-android-offline.html" | wc -l)
           test "$count" -ge 12
           echo "APK verified: original page and local assets are packaged; embedded single-file fallback contains GLB and $count WebP images."
@@ -111,7 +113,7 @@ jobs:
             if (-not ($entries | Where-Object { $_.FullName -match '(^|/)ZJ19\.exe$' })) { throw "ZJ19.exe missing" }
             $asar = $entries | Where-Object { $_.FullName -match '(^|/)resources/app\.asar$' } | Select-Object -First 1
             if (-not $asar) { throw "resources/app.asar missing" }
-            if ($asar.Length -lt 18000000) { throw "app.asar is unexpectedly small; embedded campus HTML may be missing" }
+            if ($asar.Length -lt 12000000) { throw "app.asar is unexpectedly small; embedded campus HTML may be missing" }
           } finally {
             $archive.Dispose()
           }
