@@ -104,6 +104,10 @@ window.CULTURE_DATA = {
     },
     "wushanCategoryCorrection": {
       "changed": 20
+    },
+    "userUpload20261220Batch2": {
+      "added": 48,
+      "review": "metadata_only"
     }
   },
   "items": [
@@ -24444,6 +24448,1254 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "LY-DY7582222416860957971"
+      ],
+      "dialectStatus": "未听审，不作为训练语料"
+    },
+    {
+      "id": "LY-DY7352539688722337078",
+      "title": "搞笑，我们是认真的😂 大家可以去尝一下味道👉@启东团队423",
+      "platform": "抖音",
+      "creator": "喜剧华哥",
+      "date": "",
+      "url": "https://www.douyin.com/video/7352539688722337078",
+      "category": "搞笑短剧",
+      "subcategory": "方言喜剧候选",
+      "summary": "用户上传作品目录，依据标题及创作者资料初步分类；未听审。",
+      "dialect": "待核：未听审",
+      "evidence": "用户上传 喜剧华哥.json",
+      "kind": "video",
+      "review": "metadata_only; not_listened",
+      "rights": "creator_permission_required; no_rehost",
+      "mode": "Douyin_official_player_or_external_link",
+      "seconds": 0,
+      "categories": [
+        "搞笑短剧"
+      ],
+      "related": [],
+      "recordIds": [
+        "LY-DY7352539688722337078"
+      ],
+      "dialectStatus": "未听审，不作为训练语料"
+    },
+    {
+      "id": "LY-DY7214463287604399363",
+      "title": "搞笑我们是认真的😂",
+      "platform": "抖音",
+      "creator": "喜剧华哥",
+      "date": "",
+      "url": "https://www.douyin.com/video/7214463287604399363",
+      "category": "搞笑短剧",
+      "subcategory": "方言喜剧候选",
+      "summary": "用户上传作品目录，依据标题及创作者资料初步分类；未听审。",
+      "dialect": "待核：未听审",
+      "evidence": "用户上传 喜剧华哥.json",
+      "kind": "video",
+      "review": "metadata_only; not_listened",
+      "rights": "creator_permission_required; no_rehost",
+      "mode": "Douyin_official_player_or_external_link",
+      "seconds": 0,
+      "categories": [
+        "搞笑短剧"
+      ],
+      "related": [],
+      "recordIds": [
+        "LY-DY7214463287604399363"
+      ],
+      "dialectStatus": "未听审，不作为训练语料"
+    },
+    {
+      "id": "LY-DY7211123630158122272",
+      "title": "自从有这个驱蚊神器，蚊子再多都不怕😂#湛江 #雷州方言 #驱蚊神器 #防蚊神器推荐 @小颠颠",
+      "platform": "抖音",
+      "creator": "喜剧华哥",
+      "date": "",
+      "url": "https://www.douyin.com/video/7211123630158122272",
+      "category": "搞笑短剧",
+      "subcategory": "方言喜剧候选",
+      "summary": "用户上传作品目录，依据标题及创作者资料初步分类；未听审。",
+      "dialect": "雷州话（标题标注，未听审）",
+      "evidence": "用户上传 喜剧华哥.json",
+      "kind": "video",
+      "review": "metadata_only; not_listened",
+      "rights": "creator_permission_required; no_rehost",
+      "mode": "Douyin_official_player_or_external_link",
+      "seconds": 0,
+      "categories": [
+        "搞笑短剧"
+      ],
+      "related": [],
+      "recordIds": [
+        "LY-DY7211123630158122272"
+      ],
+      "dialectStatus": "未听审，不作为训练语料"
+    },
+    {
+      "id": "LY-DY7207392534270659873",
+      "title": "搞笑，我们是认真的😂@小颠颠 @扇子哥⚜️ #湛江 #农村搞笑段子 #专治不开心 #看一遍笑一遍 #雷州",
+      "platform": "抖音",
+      "creator": "喜剧华哥",
+      "date": "",
+      "url": "https://www.douyin.com/video/7207392534270659873",
+      "category": "搞笑短剧",
+      "subcategory": "方言喜剧候选",
+      "summary": "用户上传作品目录，依据标题及创作者资料初步分类；未听审。",
+      "dialect": "待核：未听审",
+      "evidence": "用户上传 喜剧华哥.json",
+      "kind": "video",
+      "review": "metadata_only; not_listened",
+      "rights": "creator_permission_required; no_rehost",
+      "mode": "Douyin_official_player_or_external_link",
+      "seconds": 0,
+      "categories": [
+        "搞笑短剧"
+      ],
+      "related": [],
+      "recordIds": [
+        "LY-DY7207392534270659873"
+      ],
+      "dialectStatus": "未听审，不作为训练语料"
+    },
+    {
+      "id": "LY-DY7204080594127457575",
+      "title": "搞笑，我们是认真的😂 @小颠颠 #湛江 #雷州 #雷州话 #看一遍笑一遍 #搞笑",
+      "platform": "抖音",
+      "creator": "喜剧华哥",
+      "date": "",
+      "url": "https://www.douyin.com/video/7204080594127457575",
+      "category": "搞笑短剧",
+      "subcategory": "方言喜剧候选",
+      "summary": "用户上传作品目录，依据标题及创作者资料初步分类；未听审。",
+      "dialect": "雷州话（标题标注，未听审）",
+      "evidence": "用户上传 喜剧华哥.json",
+      "kind": "video",
+      "review": "metadata_only; not_listened",
+      "rights": "creator_permission_required; no_rehost",
+      "mode": "Douyin_official_player_or_external_link",
+      "seconds": 0,
+      "categories": [
+        "搞笑短剧"
+      ],
+      "related": [],
+      "recordIds": [
+        "LY-DY7204080594127457575"
+      ],
+      "dialectStatus": "未听审，不作为训练语料"
+    },
+    {
+      "id": "LY-DY7199598912435490081",
+      "title": "搞笑，我们是认真的😂@扇子哥⚜️ #湛江 #农村搞笑段子 #村里最靓的仔 #广东靓仔",
+      "platform": "抖音",
+      "creator": "喜剧华哥",
+      "date": "",
+      "url": "https://www.douyin.com/video/7199598912435490081",
+      "category": "搞笑短剧",
+      "subcategory": "方言喜剧候选",
+      "summary": "用户上传作品目录，依据标题及创作者资料初步分类；未听审。",
+      "dialect": "待核：未听审",
+      "evidence": "用户上传 喜剧华哥.json",
+      "kind": "video",
+      "review": "metadata_only; not_listened",
+      "rights": "creator_permission_required; no_rehost",
+      "mode": "Douyin_official_player_or_external_link",
+      "seconds": 0,
+      "categories": [
+        "搞笑短剧"
+      ],
+      "related": [],
+      "recordIds": [
+        "LY-DY7199598912435490081"
+      ],
+      "dialectStatus": "未听审，不作为训练语料"
+    },
+    {
+      "id": "LY-DY7165839230604692775",
+      "title": "搞笑，我们是认真的😂 #搞笑 #搞笑视频 #湛江 @扇子哥⚜️ @启东团队",
+      "platform": "抖音",
+      "creator": "喜剧华哥",
+      "date": "",
+      "url": "https://www.douyin.com/video/7165839230604692775",
+      "category": "搞笑短剧",
+      "subcategory": "方言喜剧候选",
+      "summary": "用户上传作品目录，依据标题及创作者资料初步分类；未听审。",
+      "dialect": "待核：未听审",
+      "evidence": "用户上传 喜剧华哥.json",
+      "kind": "video",
+      "review": "metadata_only; not_listened",
+      "rights": "creator_permission_required; no_rehost",
+      "mode": "Douyin_official_player_or_external_link",
+      "seconds": 0,
+      "categories": [
+        "搞笑短剧"
+      ],
+      "related": [],
+      "recordIds": [
+        "LY-DY7165839230604692775"
+      ],
+      "dialectStatus": "未听审，不作为训练语料"
+    },
+    {
+      "id": "LY-DY7150276594186079492",
+      "title": "你们现实中遇到过这样的人吗😃@扇子哥⚜️ #湛江",
+      "platform": "抖音",
+      "creator": "喜剧华哥",
+      "date": "",
+      "url": "https://www.douyin.com/video/7150276594186079492",
+      "category": "搞笑短剧",
+      "subcategory": "方言喜剧候选",
+      "summary": "用户上传作品目录，依据标题及创作者资料初步分类；未听审。",
+      "dialect": "待核：未听审",
+      "evidence": "用户上传 喜剧华哥.json",
+      "kind": "video",
+      "review": "metadata_only; not_listened",
+      "rights": "creator_permission_required; no_rehost",
+      "mode": "Douyin_official_player_or_external_link",
+      "seconds": 0,
+      "categories": [
+        "搞笑短剧"
+      ],
+      "related": [],
+      "recordIds": [
+        "LY-DY7150276594186079492"
+      ],
+      "dialectStatus": "未听审，不作为训练语料"
+    },
+    {
+      "id": "LY-DY7136890507921198373",
+      "title": "搞笑，我们是认真的😂 现在拍搞笑视频的人，越来越少了 喜欢看搞笑视频记得双击评论哦❤️@农村☄️扇子哥",
+      "platform": "抖音",
+      "creator": "喜剧华哥",
+      "date": "",
+      "url": "https://www.douyin.com/video/7136890507921198373",
+      "category": "搞笑短剧",
+      "subcategory": "方言喜剧候选",
+      "summary": "用户上传作品目录，依据标题及创作者资料初步分类；未听审。",
+      "dialect": "待核：未听审",
+      "evidence": "用户上传 喜剧华哥.json",
+      "kind": "video",
+      "review": "metadata_only; not_listened",
+      "rights": "creator_permission_required; no_rehost",
+      "mode": "Douyin_official_player_or_external_link",
+      "seconds": 0,
+      "categories": [
+        "搞笑短剧"
+      ],
+      "related": [],
+      "recordIds": [
+        "LY-DY7136890507921198373"
+      ],
+      "dialectStatus": "未听审，不作为训练语料"
+    },
+    {
+      "id": "LY-DY7134702737425485069",
+      "title": "搞笑，我们是认真😂@启东团队",
+      "platform": "抖音",
+      "creator": "喜剧华哥",
+      "date": "",
+      "url": "https://www.douyin.com/video/7134702737425485069",
+      "category": "搞笑短剧",
+      "subcategory": "方言喜剧候选",
+      "summary": "用户上传作品目录，依据标题及创作者资料初步分类；未听审。",
+      "dialect": "待核：未听审",
+      "evidence": "用户上传 喜剧华哥.json",
+      "kind": "video",
+      "review": "metadata_only; not_listened",
+      "rights": "creator_permission_required; no_rehost",
+      "mode": "Douyin_official_player_or_external_link",
+      "seconds": 0,
+      "categories": [
+        "搞笑短剧"
+      ],
+      "related": [],
+      "recordIds": [
+        "LY-DY7134702737425485069"
+      ],
+      "dialectStatus": "未听审，不作为训练语料"
+    },
+    {
+      "id": "LY-DY7012563770430082340",
+      "title": "哈哈😄",
+      "platform": "抖音",
+      "creator": "喜剧华哥",
+      "date": "",
+      "url": "https://www.douyin.com/video/7012563770430082340",
+      "category": "搞笑短剧",
+      "subcategory": "方言喜剧候选",
+      "summary": "用户上传作品目录，依据标题及创作者资料初步分类；未听审。",
+      "dialect": "待核：未听审",
+      "evidence": "用户上传 喜剧华哥.json",
+      "kind": "video",
+      "review": "metadata_only; not_listened",
+      "rights": "creator_permission_required; no_rehost",
+      "mode": "Douyin_official_player_or_external_link",
+      "seconds": 0,
+      "categories": [
+        "搞笑短剧"
+      ],
+      "related": [],
+      "recordIds": [
+        "LY-DY7012563770430082340"
+      ],
+      "dialectStatus": "未听审，不作为训练语料"
+    },
+    {
+      "id": "LY-DY7007403079243009287",
+      "title": "哈哈😂",
+      "platform": "抖音",
+      "creator": "喜剧华哥",
+      "date": "",
+      "url": "https://www.douyin.com/video/7007403079243009287",
+      "category": "搞笑短剧",
+      "subcategory": "方言喜剧候选",
+      "summary": "用户上传作品目录，依据标题及创作者资料初步分类；未听审。",
+      "dialect": "待核：未听审",
+      "evidence": "用户上传 喜剧华哥.json",
+      "kind": "video",
+      "review": "metadata_only; not_listened",
+      "rights": "creator_permission_required; no_rehost",
+      "mode": "Douyin_official_player_or_external_link",
+      "seconds": 0,
+      "categories": [
+        "搞笑短剧"
+      ],
+      "related": [],
+      "recordIds": [
+        "LY-DY7007403079243009287"
+      ],
+      "dialectStatus": "未听审，不作为训练语料"
+    },
+    {
+      "id": "LY-DY7005554130269883661",
+      "title": "我都好家乡， 美丽的湛江 #湛江#街头采访",
+      "platform": "抖音",
+      "creator": "喜剧华哥",
+      "date": "",
+      "url": "https://www.douyin.com/video/7005554130269883661",
+      "category": "日常生活",
+      "subcategory": "家乡生活",
+      "summary": "用户上传作品目录，依据标题及创作者资料初步分类；未听审。",
+      "dialect": "待核：未听审",
+      "evidence": "用户上传 喜剧华哥.json",
+      "kind": "video",
+      "review": "metadata_only; not_listened",
+      "rights": "creator_permission_required; no_rehost",
+      "mode": "Douyin_official_player_or_external_link",
+      "seconds": 0,
+      "categories": [
+        "日常生活"
+      ],
+      "related": [],
+      "recordIds": [
+        "LY-DY7005554130269883661"
+      ],
+      "dialectStatus": "未听审，不作为训练语料"
+    },
+    {
+      "id": "LY-DY6962138941273263393",
+      "title": "有跟我一样的人吗😂#湛江 #搞笑视频 #搞笑 #原创搞笑 #搞笑段子 #一定要看到最后",
+      "platform": "抖音",
+      "creator": "喜剧华哥",
+      "date": "",
+      "url": "https://www.douyin.com/video/6962138941273263393",
+      "category": "搞笑短剧",
+      "subcategory": "方言喜剧候选",
+      "summary": "用户上传作品目录，依据标题及创作者资料初步分类；未听审。",
+      "dialect": "待核：未听审",
+      "evidence": "用户上传 喜剧华哥.json",
+      "kind": "video",
+      "review": "metadata_only; not_listened",
+      "rights": "creator_permission_required; no_rehost",
+      "mode": "Douyin_official_player_or_external_link",
+      "seconds": 0,
+      "categories": [
+        "搞笑短剧"
+      ],
+      "related": [],
+      "recordIds": [
+        "LY-DY6962138941273263393"
+      ],
+      "dialectStatus": "未听审，不作为训练语料"
+    },
+    {
+      "id": "LY-DY6901636615735708941",
+      "title": "到底是市场 还是市跳啊😂#湛江",
+      "platform": "抖音",
+      "creator": "喜剧华哥",
+      "date": "",
+      "url": "https://www.douyin.com/video/6901636615735708941",
+      "category": "搞笑短剧",
+      "subcategory": "方言喜剧候选",
+      "summary": "用户上传作品目录，依据标题及创作者资料初步分类；未听审。",
+      "dialect": "待核：未听审",
+      "evidence": "用户上传 喜剧华哥.json",
+      "kind": "video",
+      "review": "metadata_only; not_listened",
+      "rights": "creator_permission_required; no_rehost",
+      "mode": "Douyin_official_player_or_external_link",
+      "seconds": 0,
+      "categories": [
+        "搞笑短剧"
+      ],
+      "related": [],
+      "recordIds": [
+        "LY-DY6901636615735708941"
+      ],
+      "dialectStatus": "未听审，不作为训练语料"
+    },
+    {
+      "id": "LY-DY6897930539093757197",
+      "title": "#湛江 熟悉的路，回不去的童年",
+      "platform": "抖音",
+      "creator": "喜剧华哥",
+      "date": "",
+      "url": "https://www.douyin.com/video/6897930539093757197",
+      "category": "日常生活",
+      "subcategory": "家乡生活",
+      "summary": "用户上传作品目录，依据标题及创作者资料初步分类；未听审。",
+      "dialect": "待核：未听审",
+      "evidence": "用户上传 喜剧华哥.json",
+      "kind": "video",
+      "review": "metadata_only; not_listened",
+      "rights": "creator_permission_required; no_rehost",
+      "mode": "Douyin_official_player_or_external_link",
+      "seconds": 0,
+      "categories": [
+        "日常生活"
+      ],
+      "related": [],
+      "recordIds": [
+        "LY-DY6897930539093757197"
+      ],
+      "dialectStatus": "未听审，不作为训练语料"
+    },
+    {
+      "id": "LY-DY6894552297062337806",
+      "title": "😄😂#湛江 #搞笑",
+      "platform": "抖音",
+      "creator": "喜剧华哥",
+      "date": "",
+      "url": "https://www.douyin.com/video/6894552297062337806",
+      "category": "搞笑短剧",
+      "subcategory": "方言喜剧候选",
+      "summary": "用户上传作品目录，依据标题及创作者资料初步分类；未听审。",
+      "dialect": "待核：未听审",
+      "evidence": "用户上传 喜剧华哥.json",
+      "kind": "video",
+      "review": "metadata_only; not_listened",
+      "rights": "creator_permission_required; no_rehost",
+      "mode": "Douyin_official_player_or_external_link",
+      "seconds": 0,
+      "categories": [
+        "搞笑短剧"
+      ],
+      "related": [],
+      "recordIds": [
+        "LY-DY6894552297062337806"
+      ],
+      "dialectStatus": "未听审，不作为训练语料"
+    },
+    {
+      "id": "LY-DY6842267575951330567",
+      "title": "我连穷都不怕了，我还怕什么啊😂😂",
+      "platform": "抖音",
+      "creator": "喜剧华哥",
+      "date": "",
+      "url": "https://www.douyin.com/video/6842267575951330567",
+      "category": "搞笑短剧",
+      "subcategory": "方言喜剧候选",
+      "summary": "用户上传作品目录，依据标题及创作者资料初步分类；未听审。",
+      "dialect": "待核：未听审",
+      "evidence": "用户上传 喜剧华哥.json",
+      "kind": "video",
+      "review": "metadata_only; not_listened",
+      "rights": "creator_permission_required; no_rehost",
+      "mode": "Douyin_official_player_or_external_link",
+      "seconds": 0,
+      "categories": [
+        "搞笑短剧"
+      ],
+      "related": [],
+      "recordIds": [
+        "LY-DY6842267575951330567"
+      ],
+      "dialectStatus": "未听审，不作为训练语料"
+    },
+    {
+      "id": "LY-DY6835970279882181896",
+      "title": "辛苦也是你亲人啊😂😂",
+      "platform": "抖音",
+      "creator": "喜剧华哥",
+      "date": "",
+      "url": "https://www.douyin.com/video/6835970279882181896",
+      "category": "搞笑短剧",
+      "subcategory": "方言喜剧候选",
+      "summary": "用户上传作品目录，依据标题及创作者资料初步分类；未听审。",
+      "dialect": "待核：未听审",
+      "evidence": "用户上传 喜剧华哥.json",
+      "kind": "video",
+      "review": "metadata_only; not_listened",
+      "rights": "creator_permission_required; no_rehost",
+      "mode": "Douyin_official_player_or_external_link",
+      "seconds": 0,
+      "categories": [
+        "搞笑短剧"
+      ],
+      "related": [],
+      "recordIds": [
+        "LY-DY6835970279882181896"
+      ],
+      "dialectStatus": "未听审，不作为训练语料"
+    },
+    {
+      "id": "LY-DY6829689956470934788",
+      "title": "湛江农村就是好",
+      "platform": "抖音",
+      "creator": "喜剧华哥",
+      "date": "",
+      "url": "https://www.douyin.com/video/6829689956470934788",
+      "category": "日常生活",
+      "subcategory": "家乡生活",
+      "summary": "用户上传作品目录，依据标题及创作者资料初步分类；未听审。",
+      "dialect": "待核：未听审",
+      "evidence": "用户上传 喜剧华哥.json",
+      "kind": "video",
+      "review": "metadata_only; not_listened",
+      "rights": "creator_permission_required; no_rehost",
+      "mode": "Douyin_official_player_or_external_link",
+      "seconds": 0,
+      "categories": [
+        "日常生活"
+      ],
+      "related": [],
+      "recordIds": [
+        "LY-DY6829689956470934788"
+      ],
+      "dialectStatus": "未听审，不作为训练语料"
+    },
+    {
+      "id": "LY-DY6804969667321515271",
+      "title": "😂😂😂😂😂",
+      "platform": "抖音",
+      "creator": "喜剧华哥",
+      "date": "",
+      "url": "https://www.douyin.com/video/6804969667321515271",
+      "category": "搞笑短剧",
+      "subcategory": "方言喜剧候选",
+      "summary": "用户上传作品目录，依据标题及创作者资料初步分类；未听审。",
+      "dialect": "待核：未听审",
+      "evidence": "用户上传 喜剧华哥.json",
+      "kind": "video",
+      "review": "metadata_only; not_listened",
+      "rights": "creator_permission_required; no_rehost",
+      "mode": "Douyin_official_player_or_external_link",
+      "seconds": 0,
+      "categories": [
+        "搞笑短剧"
+      ],
+      "related": [],
+      "recordIds": [
+        "LY-DY6804969667321515271"
+      ],
+      "dialectStatus": "未听审，不作为训练语料"
+    },
+    {
+      "id": "LY-DY7111301601528204557",
+      "title": "在发搞笑视频之前，还是让我们再回忆一下吧！这段又是谁的记忆？#童年回忆 #雷州",
+      "platform": "抖音",
+      "creator": "导演柯淼赋（番薯大队）",
+      "date": "",
+      "url": "https://www.douyin.com/video/7111301601528204557",
+      "category": "童谣与故事",
+      "subcategory": "雷州方言微电影与生活故事",
+      "summary": "用户上传作品目录，依据标题及创作者资料初步分类；未听审。",
+      "dialect": "待核：未听审",
+      "evidence": "用户上传 导演柯淼赋（番薯大队）.json",
+      "kind": "video",
+      "review": "metadata_only; not_listened",
+      "rights": "creator_permission_required; no_rehost",
+      "mode": "Douyin_official_player_or_external_link",
+      "seconds": 0,
+      "categories": [
+        "童谣与故事"
+      ],
+      "related": [],
+      "recordIds": [
+        "LY-DY7111301601528204557"
+      ],
+      "dialectStatus": "未听审，不作为训练语料"
+    },
+    {
+      "id": "LY-DY6979198532406267150",
+      "title": "在那个年代，一个孩子能喊出的理想就是上大学，在迫切的农家生活与上学之间，谁又作出了选择。 #雷州话 #湛江",
+      "platform": "抖音",
+      "creator": "导演柯淼赋（番薯大队）",
+      "date": "",
+      "url": "https://www.douyin.com/video/6979198532406267150",
+      "category": "童谣与故事",
+      "subcategory": "雷州方言微电影与生活故事",
+      "summary": "用户上传作品目录，依据标题及创作者资料初步分类；未听审。",
+      "dialect": "雷州话（标题标注，未听审）",
+      "evidence": "用户上传 导演柯淼赋（番薯大队）.json",
+      "kind": "video",
+      "review": "metadata_only; not_listened",
+      "rights": "creator_permission_required; no_rehost",
+      "mode": "Douyin_official_player_or_external_link",
+      "seconds": 0,
+      "categories": [
+        "童谣与故事"
+      ],
+      "related": [],
+      "recordIds": [
+        "LY-DY6979198532406267150"
+      ],
+      "dialectStatus": "未听审，不作为训练语料"
+    },
+    {
+      "id": "LY-DY6985484476604239140",
+      "title": "远嫁，不是路程远了，而是，思念长了。#湛江 #远嫁 #雷州话 @抖音小助手",
+      "platform": "抖音",
+      "creator": "导演柯淼赋（番薯大队）",
+      "date": "",
+      "url": "https://www.douyin.com/video/6985484476604239140",
+      "category": "童谣与故事",
+      "subcategory": "雷州方言微电影与生活故事",
+      "summary": "用户上传作品目录，依据标题及创作者资料初步分类；未听审。",
+      "dialect": "雷州话（标题标注，未听审）",
+      "evidence": "用户上传 导演柯淼赋（番薯大队）.json",
+      "kind": "video",
+      "review": "metadata_only; not_listened",
+      "rights": "creator_permission_required; no_rehost",
+      "mode": "Douyin_official_player_or_external_link",
+      "seconds": 0,
+      "categories": [
+        "童谣与故事"
+      ],
+      "related": [],
+      "recordIds": [
+        "LY-DY6985484476604239140"
+      ],
+      "dialectStatus": "未听审，不作为训练语料"
+    },
+    {
+      "id": "LY-DY7689437239009542601",
+      "title": "管他天大地大，我们都有资格回家！#雷州 #湛江 #中秋节",
+      "platform": "抖音",
+      "creator": "导演柯淼赋（番薯大队）",
+      "date": "",
+      "url": "https://www.douyin.com/video/7689437239009542601",
+      "category": "童谣与故事",
+      "subcategory": "雷州方言微电影与生活故事",
+      "summary": "用户上传作品目录，依据标题及创作者资料初步分类；未听审。",
+      "dialect": "待核：未听审",
+      "evidence": "用户上传 导演柯淼赋（番薯大队）.json",
+      "kind": "video",
+      "review": "metadata_only; not_listened",
+      "rights": "creator_permission_required; no_rehost",
+      "mode": "Douyin_official_player_or_external_link",
+      "seconds": 0,
+      "categories": [
+        "童谣与故事"
+      ],
+      "related": [],
+      "recordIds": [
+        "LY-DY7689437239009542601"
+      ],
+      "dialectStatus": "未听审，不作为训练语料"
+    },
+    {
+      "id": "LY-DY7650097730858094257",
+      "title": "雷州方言微电影《2头6》 最近大家都喜欢看雷州方言的微电影，那就再放一部吧。十年前那时候四仔读二年级。曾获得央视举办的微电影展最佳公益微电影#雷州 #湛江 #雷州方言#未来导演扶持计划",
+      "platform": "抖音",
+      "creator": "导演柯淼赋（番薯大队）",
+      "date": "",
+      "url": "https://www.douyin.com/video/7650097730858094257",
+      "category": "童谣与故事",
+      "subcategory": "雷州方言微电影与生活故事",
+      "summary": "用户上传作品目录，依据标题及创作者资料初步分类；未听审。",
+      "dialect": "雷州话（标题标注，未听审）",
+      "evidence": "用户上传 导演柯淼赋（番薯大队）.json",
+      "kind": "video",
+      "review": "metadata_only; not_listened",
+      "rights": "creator_permission_required; no_rehost",
+      "mode": "Douyin_official_player_or_external_link",
+      "seconds": 0,
+      "categories": [
+        "童谣与故事"
+      ],
+      "related": [],
+      "recordIds": [
+        "LY-DY7650097730858094257"
+      ],
+      "dialectStatus": "未听审，不作为训练语料"
+    },
+    {
+      "id": "LY-DY7649776323058453669",
+      "title": "我没有写给阿嬷的情书，只有十年前拍的唱给阿嬷的雷戏，依旧全素人出演，曾入围海峡两岸青年影展#雷州 #湛江 #雷州方言",
+      "platform": "抖音",
+      "creator": "导演柯淼赋（番薯大队）",
+      "date": "",
+      "url": "https://www.douyin.com/video/7649776323058453669",
+      "category": "童谣与故事",
+      "subcategory": "雷州方言微电影与生活故事",
+      "summary": "用户上传作品目录，依据标题及创作者资料初步分类；未听审。",
+      "dialect": "雷州话（标题标注，未听审）",
+      "evidence": "用户上传 导演柯淼赋（番薯大队）.json",
+      "kind": "video",
+      "review": "metadata_only; not_listened",
+      "rights": "creator_permission_required; no_rehost",
+      "mode": "Douyin_official_player_or_external_link",
+      "seconds": 0,
+      "categories": [
+        "童谣与故事"
+      ],
+      "related": [],
+      "recordIds": [
+        "LY-DY7649776323058453669"
+      ],
+      "dialectStatus": "未听审，不作为训练语料"
+    },
+    {
+      "id": "LY-DY7641832054899903780",
+      "title": "雷州方言微电影《1999》 发这个片子只是想看看还有没有可能拉到，看过的朋友希望不要嫌弃我晒老片，谢谢！ #湛江 #雷州话#未来导演扶持计划",
+      "platform": "抖音",
+      "creator": "导演柯淼赋（番薯大队）",
+      "date": "",
+      "url": "https://www.douyin.com/video/7641832054899903780",
+      "category": "童谣与故事",
+      "subcategory": "雷州方言微电影与生活故事",
+      "summary": "用户上传作品目录，依据标题及创作者资料初步分类；未听审。",
+      "dialect": "雷州话（标题标注，未听审）",
+      "evidence": "用户上传 导演柯淼赋（番薯大队）.json",
+      "kind": "video",
+      "review": "metadata_only; not_listened",
+      "rights": "creator_permission_required; no_rehost",
+      "mode": "Douyin_official_player_or_external_link",
+      "seconds": 0,
+      "categories": [
+        "童谣与故事"
+      ],
+      "related": [],
+      "recordIds": [
+        "LY-DY7641832054899903780"
+      ],
+      "dialectStatus": "未听审，不作为训练语料"
+    },
+    {
+      "id": "LY-DY7623696377944514034",
+      "title": "这是一部老片，但是还是想发一下，这里面有我太多想说的话#清明 #亲人 #相见 #思念",
+      "platform": "抖音",
+      "creator": "导演柯淼赋（番薯大队）",
+      "date": "",
+      "url": "https://www.douyin.com/video/7623696377944514034",
+      "category": "童谣与故事",
+      "subcategory": "雷州方言微电影与生活故事",
+      "summary": "用户上传作品目录，依据标题及创作者资料初步分类；未听审。",
+      "dialect": "待核：未听审",
+      "evidence": "用户上传 导演柯淼赋（番薯大队）.json",
+      "kind": "video",
+      "review": "metadata_only; not_listened",
+      "rights": "creator_permission_required; no_rehost",
+      "mode": "Douyin_official_player_or_external_link",
+      "seconds": 0,
+      "categories": [
+        "童谣与故事"
+      ],
+      "related": [],
+      "recordIds": [
+        "LY-DY7623696377944514034"
+      ],
+      "dialectStatus": "未听审，不作为训练语料"
+    },
+    {
+      "id": "LY-DY7488706465851608346",
+      "title": "她，只是想妈妈了。#又是一年清明节 #雷州 #湛江",
+      "platform": "抖音",
+      "creator": "导演柯淼赋（番薯大队）",
+      "date": "",
+      "url": "https://www.douyin.com/video/7488706465851608346",
+      "category": "童谣与故事",
+      "subcategory": "雷州方言微电影与生活故事",
+      "summary": "用户上传作品目录，依据标题及创作者资料初步分类；未听审。",
+      "dialect": "待核：未听审",
+      "evidence": "用户上传 导演柯淼赋（番薯大队）.json",
+      "kind": "video",
+      "review": "metadata_only; not_listened",
+      "rights": "creator_permission_required; no_rehost",
+      "mode": "Douyin_official_player_or_external_link",
+      "seconds": 0,
+      "categories": [
+        "童谣与故事"
+      ],
+      "related": [],
+      "recordIds": [
+        "LY-DY7488706465851608346"
+      ],
+      "dialectStatus": "未听审，不作为训练语料"
+    },
+    {
+      "id": "LY-DY7481658741855685929",
+      "title": "【中集】那些陪着长大的小朋友——小黑。#番薯大队 #湛江 #雷州 @雷州柯淼赋（一个十八线导演）",
+      "platform": "抖音",
+      "creator": "导演柯淼赋（番薯大队）",
+      "date": "",
+      "url": "https://www.douyin.com/video/7481658741855685929",
+      "category": "文献与民俗",
+      "subcategory": "电影创作与演员回访",
+      "summary": "用户上传作品目录，依据标题及创作者资料初步分类；未听审。",
+      "dialect": "待核：未听审",
+      "evidence": "用户上传 导演柯淼赋（番薯大队）.json",
+      "kind": "video",
+      "review": "metadata_only; not_listened",
+      "rights": "creator_permission_required; no_rehost",
+      "mode": "Douyin_official_player_or_external_link",
+      "seconds": 0,
+      "categories": [
+        "文献与民俗"
+      ],
+      "related": [],
+      "recordIds": [
+        "LY-DY7481658741855685929"
+      ],
+      "dialectStatus": "未听审，不作为训练语料"
+    },
+    {
+      "id": "LY-DY7480157548465638710",
+      "title": "大家最近不是好奇《1999》《番薯大队》的小朋友演员怎么样了吗，那就带大家看一下吧！#湛江##雷州",
+      "platform": "抖音",
+      "creator": "导演柯淼赋（番薯大队）",
+      "date": "",
+      "url": "https://www.douyin.com/video/7480157548465638710",
+      "category": "文献与民俗",
+      "subcategory": "电影创作与演员回访",
+      "summary": "用户上传作品目录，依据标题及创作者资料初步分类；未听审。",
+      "dialect": "待核：未听审",
+      "evidence": "用户上传 导演柯淼赋（番薯大队）.json",
+      "kind": "video",
+      "review": "metadata_only; not_listened",
+      "rights": "creator_permission_required; no_rehost",
+      "mode": "Douyin_official_player_or_external_link",
+      "seconds": 0,
+      "categories": [
+        "文献与民俗"
+      ],
+      "related": [],
+      "recordIds": [
+        "LY-DY7480157548465638710"
+      ],
+      "dialectStatus": "未听审，不作为训练语料"
+    },
+    {
+      "id": "LY-DY7464592268989631785",
+      "title": "愿天下的父母亲吉祥安康！新年快乐！#湛江 雷州话#春节",
+      "platform": "抖音",
+      "creator": "导演柯淼赋（番薯大队）",
+      "date": "",
+      "url": "https://www.douyin.com/video/7464592268989631785",
+      "category": "日常生活",
+      "subcategory": "节庆祝福",
+      "summary": "用户上传作品目录，依据标题及创作者资料初步分类；未听审。",
+      "dialect": "雷州话（标题标注，未听审）",
+      "evidence": "用户上传 导演柯淼赋（番薯大队）.json",
+      "kind": "video",
+      "review": "metadata_only; not_listened",
+      "rights": "creator_permission_required; no_rehost",
+      "mode": "Douyin_official_player_or_external_link",
+      "seconds": 0,
+      "categories": [
+        "日常生活"
+      ],
+      "related": [],
+      "recordIds": [
+        "LY-DY7464592268989631785"
+      ],
+      "dialectStatus": "未听审，不作为训练语料"
+    },
+    {
+      "id": "LY-DY7451927567323368755",
+      "title": "这是真事呀！我就是这样被反驳的！#乡村生活 #湛江 #雷州方言",
+      "platform": "抖音",
+      "creator": "导演柯淼赋（番薯大队）",
+      "date": "",
+      "url": "https://www.douyin.com/video/7451927567323368755",
+      "category": "搞笑短剧",
+      "subcategory": "乡村剧情短片",
+      "summary": "用户上传作品目录，依据标题及创作者资料初步分类；未听审。",
+      "dialect": "雷州话（标题标注，未听审）",
+      "evidence": "用户上传 导演柯淼赋（番薯大队）.json",
+      "kind": "video",
+      "review": "metadata_only; not_listened",
+      "rights": "creator_permission_required; no_rehost",
+      "mode": "Douyin_official_player_or_external_link",
+      "seconds": 0,
+      "categories": [
+        "搞笑短剧"
+      ],
+      "related": [],
+      "recordIds": [
+        "LY-DY7451927567323368755"
+      ],
+      "dialectStatus": "未听审，不作为训练语料"
+    },
+    {
+      "id": "LY-DY7451555465751694602",
+      "title": "你家有没有这样？很烦恼呀！#雷州方言 #乡村生活 #湛江",
+      "platform": "抖音",
+      "creator": "导演柯淼赋（番薯大队）",
+      "date": "",
+      "url": "https://www.douyin.com/video/7451555465751694602",
+      "category": "搞笑短剧",
+      "subcategory": "乡村剧情短片",
+      "summary": "用户上传作品目录，依据标题及创作者资料初步分类；未听审。",
+      "dialect": "雷州话（标题标注，未听审）",
+      "evidence": "用户上传 导演柯淼赋（番薯大队）.json",
+      "kind": "video",
+      "review": "metadata_only; not_listened",
+      "rights": "creator_permission_required; no_rehost",
+      "mode": "Douyin_official_player_or_external_link",
+      "seconds": 0,
+      "categories": [
+        "搞笑短剧"
+      ],
+      "related": [],
+      "recordIds": [
+        "LY-DY7451555465751694602"
+      ],
+      "dialectStatus": "未听审，不作为训练语料"
+    },
+    {
+      "id": "LY-DY7439694166344437003",
+      "title": "谨以此片献给我的姆，我愿活成你的愿。#雷州话 #湛江",
+      "platform": "抖音",
+      "creator": "导演柯淼赋（番薯大队）",
+      "date": "",
+      "url": "https://www.douyin.com/video/7439694166344437003",
+      "category": "童谣与故事",
+      "subcategory": "雷州方言微电影与生活故事",
+      "summary": "用户上传作品目录，依据标题及创作者资料初步分类；未听审。",
+      "dialect": "雷州话（标题标注，未听审）",
+      "evidence": "用户上传 导演柯淼赋（番薯大队）.json",
+      "kind": "video",
+      "review": "metadata_only; not_listened",
+      "rights": "creator_permission_required; no_rehost",
+      "mode": "Douyin_official_player_or_external_link",
+      "seconds": 0,
+      "categories": [
+        "童谣与故事"
+      ],
+      "related": [],
+      "recordIds": [
+        "LY-DY7439694166344437003"
+      ],
+      "dialectStatus": "未听审，不作为训练语料"
+    },
+    {
+      "id": "LY-DY7429662436707306779",
+      "title": "雷州方言连续短剧《大嫂》预告片#雷州方言 #湛江",
+      "platform": "抖音",
+      "creator": "导演柯淼赋（番薯大队）",
+      "date": "",
+      "url": "https://www.douyin.com/video/7429662436707306779",
+      "category": "童谣与故事",
+      "subcategory": "雷州方言微电影与生活故事",
+      "summary": "用户上传作品目录，依据标题及创作者资料初步分类；未听审。",
+      "dialect": "雷州话（标题标注，未听审）",
+      "evidence": "用户上传 导演柯淼赋（番薯大队）.json",
+      "kind": "video",
+      "review": "metadata_only; not_listened",
+      "rights": "creator_permission_required; no_rehost",
+      "mode": "Douyin_official_player_or_external_link",
+      "seconds": 0,
+      "categories": [
+        "童谣与故事"
+      ],
+      "related": [],
+      "recordIds": [
+        "LY-DY7429662436707306779"
+      ],
+      "dialectStatus": "未听审，不作为训练语料"
+    },
+    {
+      "id": "LY-DY7403334685675244827",
+      "title": "我只想知道那砖头去哪了。#雷州 #湛江 #雷州话",
+      "platform": "抖音",
+      "creator": "导演柯淼赋（番薯大队）",
+      "date": "",
+      "url": "https://www.douyin.com/video/7403334685675244827",
+      "category": "搞笑短剧",
+      "subcategory": "乡村剧情短片",
+      "summary": "用户上传作品目录，依据标题及创作者资料初步分类；未听审。",
+      "dialect": "雷州话（标题标注，未听审）",
+      "evidence": "用户上传 导演柯淼赋（番薯大队）.json",
+      "kind": "video",
+      "review": "metadata_only; not_listened",
+      "rights": "creator_permission_required; no_rehost",
+      "mode": "Douyin_official_player_or_external_link",
+      "seconds": 0,
+      "categories": [
+        "搞笑短剧"
+      ],
+      "related": [],
+      "recordIds": [
+        "LY-DY7403334685675244827"
+      ],
+      "dialectStatus": "未听审，不作为训练语料"
+    },
+    {
+      "id": "LY-DY7402592437446790438",
+      "title": "我怎么感觉我和恒伯谈了一场恋爱呢？有点怪怪的#湛江 #雷州话 #雷州话搞笑",
+      "platform": "抖音",
+      "creator": "导演柯淼赋（番薯大队）",
+      "date": "",
+      "url": "https://www.douyin.com/video/7402592437446790438",
+      "category": "搞笑短剧",
+      "subcategory": "乡村剧情短片",
+      "summary": "用户上传作品目录，依据标题及创作者资料初步分类；未听审。",
+      "dialect": "雷州话（标题标注，未听审）",
+      "evidence": "用户上传 导演柯淼赋（番薯大队）.json",
+      "kind": "video",
+      "review": "metadata_only; not_listened",
+      "rights": "creator_permission_required; no_rehost",
+      "mode": "Douyin_official_player_or_external_link",
+      "seconds": 0,
+      "categories": [
+        "搞笑短剧"
+      ],
+      "related": [],
+      "recordIds": [
+        "LY-DY7402592437446790438"
+      ],
+      "dialectStatus": "未听审，不作为训练语料"
+    },
+    {
+      "id": "LY-DY7401849917951528233",
+      "title": "那天，父亲告诉我，自从姐姐远嫁后，他从未去过她的新家，那一刻，我愣住了。#雷州 #湛江#雷州话 #看着看着就哭了",
+      "platform": "抖音",
+      "creator": "导演柯淼赋（番薯大队）",
+      "date": "",
+      "url": "https://www.douyin.com/video/7401849917951528233",
+      "category": "童谣与故事",
+      "subcategory": "雷州方言微电影与生活故事",
+      "summary": "用户上传作品目录，依据标题及创作者资料初步分类；未听审。",
+      "dialect": "雷州话（标题标注，未听审）",
+      "evidence": "用户上传 导演柯淼赋（番薯大队）.json",
+      "kind": "video",
+      "review": "metadata_only; not_listened",
+      "rights": "creator_permission_required; no_rehost",
+      "mode": "Douyin_official_player_or_external_link",
+      "seconds": 0,
+      "categories": [
+        "童谣与故事"
+      ],
+      "related": [],
+      "recordIds": [
+        "LY-DY7401849917951528233"
+      ],
+      "dialectStatus": "未听审，不作为训练语料"
+    },
+    {
+      "id": "LY-DY7387409382901910838",
+      "title": "消失了3年，再次面对他们，面对这个话题，会是怎么样呢#湛江 #雷州",
+      "platform": "抖音",
+      "creator": "导演柯淼赋（番薯大队）",
+      "date": "",
+      "url": "https://www.douyin.com/video/7387409382901910838",
+      "category": "文献与民俗",
+      "subcategory": "电影创作与演员回访",
+      "summary": "用户上传作品目录，依据标题及创作者资料初步分类；未听审。",
+      "dialect": "待核：未听审",
+      "evidence": "用户上传 导演柯淼赋（番薯大队）.json",
+      "kind": "video",
+      "review": "metadata_only; not_listened",
+      "rights": "creator_permission_required; no_rehost",
+      "mode": "Douyin_official_player_or_external_link",
+      "seconds": 0,
+      "categories": [
+        "文献与民俗"
+      ],
+      "related": [],
+      "recordIds": [
+        "LY-DY7387409382901910838"
+      ],
+      "dialectStatus": "未听审，不作为训练语料"
+    },
+    {
+      "id": "LY-DY7009975535321287967",
+      "title": "总有一个人，他，虽然口袋没几个仔，也不认识几个字，但他总是倾尽所有给你。雷州五部曲，番外篇《一位\"傻\"父亲》#中秋 #湛江",
+      "platform": "抖音",
+      "creator": "导演柯淼赋（番薯大队）",
+      "date": "",
+      "url": "https://www.douyin.com/video/7009975535321287967",
+      "category": "童谣与故事",
+      "subcategory": "雷州方言微电影与生活故事",
+      "summary": "用户上传作品目录，依据标题及创作者资料初步分类；未听审。",
+      "dialect": "待核：未听审",
+      "evidence": "用户上传 导演柯淼赋（番薯大队）.json",
+      "kind": "video",
+      "review": "metadata_only; not_listened",
+      "rights": "creator_permission_required; no_rehost",
+      "mode": "Douyin_official_player_or_external_link",
+      "seconds": 0,
+      "categories": [
+        "童谣与故事"
+      ],
+      "related": [],
+      "recordIds": [
+        "LY-DY7009975535321287967"
+      ],
+      "dialectStatus": "未听审，不作为训练语料"
+    },
+    {
+      "id": "LY-DY6963596866026016012",
+      "title": "对啊，打一个比打两个好啊。#童心陪伴趣造世界 #雷州话 #湛江 @抖音小助手",
+      "platform": "抖音",
+      "creator": "导演柯淼赋（番薯大队）",
+      "date": "",
+      "url": "https://www.douyin.com/video/6963596866026016012",
+      "category": "搞笑短剧",
+      "subcategory": "乡村剧情短片",
+      "summary": "用户上传作品目录，依据标题及创作者资料初步分类；未听审。",
+      "dialect": "雷州话（标题标注，未听审）",
+      "evidence": "用户上传 导演柯淼赋（番薯大队）.json",
+      "kind": "video",
+      "review": "metadata_only; not_listened",
+      "rights": "creator_permission_required; no_rehost",
+      "mode": "Douyin_official_player_or_external_link",
+      "seconds": 0,
+      "categories": [
+        "搞笑短剧"
+      ],
+      "related": [],
+      "recordIds": [
+        "LY-DY6963596866026016012"
+      ],
+      "dialectStatus": "未听审，不作为训练语料"
+    },
+    {
+      "id": "LY-DY6953931368199965985",
+      "title": "期末考试100分满分，期中考试肯定是50分满分啊，课本才学了一半。#湛江 #雷州话 @抖音小助手",
+      "platform": "抖音",
+      "creator": "导演柯淼赋（番薯大队）",
+      "date": "",
+      "url": "https://www.douyin.com/video/6953931368199965985",
+      "category": "搞笑短剧",
+      "subcategory": "乡村剧情短片",
+      "summary": "用户上传作品目录，依据标题及创作者资料初步分类；未听审。",
+      "dialect": "雷州话（标题标注，未听审）",
+      "evidence": "用户上传 导演柯淼赋（番薯大队）.json",
+      "kind": "video",
+      "review": "metadata_only; not_listened",
+      "rights": "creator_permission_required; no_rehost",
+      "mode": "Douyin_official_player_or_external_link",
+      "seconds": 0,
+      "categories": [
+        "搞笑短剧"
+      ],
+      "related": [],
+      "recordIds": [
+        "LY-DY6953931368199965985"
+      ],
+      "dialectStatus": "未听审，不作为训练语料"
+    },
+    {
+      "id": "LY-DY6943379033497292036",
+      "title": "老大爷还是老大爷，你不要瞧不起任何人。#湛江 #雷州话 #剧情 @抖音小助手",
+      "platform": "抖音",
+      "creator": "导演柯淼赋（番薯大队）",
+      "date": "",
+      "url": "https://www.douyin.com/video/6943379033497292036",
+      "category": "搞笑短剧",
+      "subcategory": "乡村剧情短片",
+      "summary": "用户上传作品目录，依据标题及创作者资料初步分类；未听审。",
+      "dialect": "雷州话（标题标注，未听审）",
+      "evidence": "用户上传 导演柯淼赋（番薯大队）.json",
+      "kind": "video",
+      "review": "metadata_only; not_listened",
+      "rights": "creator_permission_required; no_rehost",
+      "mode": "Douyin_official_player_or_external_link",
+      "seconds": 0,
+      "categories": [
+        "搞笑短剧"
+      ],
+      "related": [],
+      "recordIds": [
+        "LY-DY6943379033497292036"
+      ],
+      "dialectStatus": "未听审，不作为训练语料"
+    },
+    {
+      "id": "LY-DY6923506256997010701",
+      "title": "春节去亲戚家，真的要补充一下知识点，要不#湛江 #雷州话 @抖音小助手",
+      "platform": "抖音",
+      "creator": "导演柯淼赋（番薯大队）",
+      "date": "",
+      "url": "https://www.douyin.com/video/6923506256997010701",
+      "category": "搞笑短剧",
+      "subcategory": "乡村剧情短片",
+      "summary": "用户上传作品目录，依据标题及创作者资料初步分类；未听审。",
+      "dialect": "雷州话（标题标注，未听审）",
+      "evidence": "用户上传 导演柯淼赋（番薯大队）.json",
+      "kind": "video",
+      "review": "metadata_only; not_listened",
+      "rights": "creator_permission_required; no_rehost",
+      "mode": "Douyin_official_player_or_external_link",
+      "seconds": 0,
+      "categories": [
+        "搞笑短剧"
+      ],
+      "related": [],
+      "recordIds": [
+        "LY-DY6923506256997010701"
+      ],
+      "dialectStatus": "未听审，不作为训练语料"
+    },
+    {
+      "id": "LY-DY6922760280497753348",
+      "title": "四仔说，今年春节所有亲戚都不要来了，尤其是带孩子的。#村里最靓的仔 #雷州话 #湛江 @抖音小助手",
+      "platform": "抖音",
+      "creator": "导演柯淼赋（番薯大队）",
+      "date": "",
+      "url": "https://www.douyin.com/video/6922760280497753348",
+      "category": "搞笑短剧",
+      "subcategory": "乡村剧情短片",
+      "summary": "用户上传作品目录，依据标题及创作者资料初步分类；未听审。",
+      "dialect": "雷州话（标题标注，未听审）",
+      "evidence": "用户上传 导演柯淼赋（番薯大队）.json",
+      "kind": "video",
+      "review": "metadata_only; not_listened",
+      "rights": "creator_permission_required; no_rehost",
+      "mode": "Douyin_official_player_or_external_link",
+      "seconds": 0,
+      "categories": [
+        "搞笑短剧"
+      ],
+      "related": [],
+      "recordIds": [
+        "LY-DY6922760280497753348"
+      ],
+      "dialectStatus": "未听审，不作为训练语料"
+    },
+    {
+      "id": "LY-DY6628500263529352451",
+      "title": "这期2头6。雷州几百万点击微电影你看过吗",
+      "platform": "抖音",
+      "creator": "导演柯淼赋（番薯大队）",
+      "date": "",
+      "url": "https://www.douyin.com/video/6628500263529352451",
+      "category": "童谣与故事",
+      "subcategory": "雷州方言微电影与生活故事",
+      "summary": "用户上传作品目录，依据标题及创作者资料初步分类；未听审。",
+      "dialect": "待核：未听审",
+      "evidence": "用户上传 导演柯淼赋（番薯大队）.json",
+      "kind": "video",
+      "review": "metadata_only; not_listened",
+      "rights": "creator_permission_required; no_rehost",
+      "mode": "Douyin_official_player_or_external_link",
+      "seconds": 0,
+      "categories": [
+        "童谣与故事"
+      ],
+      "related": [],
+      "recordIds": [
+        "LY-DY6628500263529352451"
       ],
       "dialectStatus": "未听审，不作为训练语料"
     }
