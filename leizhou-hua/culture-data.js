@@ -14855,7 +14855,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7675789920309894244"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7573355753621395657",
@@ -14881,7 +14883,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7573355753621395657"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7577071891984070858",
@@ -14907,7 +14911,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7577071891984070858"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7720994553294236905",
@@ -14933,7 +14939,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7720994553294236905"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7720983168996101459",
@@ -14959,7 +14967,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7720983168996101459"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7720972870629332726",
@@ -14985,7 +14995,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7720972870629332726"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7720888627844480996",
@@ -15011,7 +15023,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7720888627844480996"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7720859765816208362",
@@ -15037,7 +15051,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7720859765816208362"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7720824655561253011",
@@ -15063,7 +15079,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7720824655561253011"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7720739827876546815",
@@ -15089,7 +15107,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7720739827876546815"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7720694172219712511",
@@ -15115,7 +15135,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7720694172219712511"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7720690897990472100",
@@ -15141,7 +15163,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7720690897990472100"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7720686176043432042",
@@ -15167,7 +15191,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7720686176043432042"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7720585540676727722",
@@ -15193,7 +15219,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7720585540676727722"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7720490313144151507",
@@ -15219,7 +15247,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7720490313144151507"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7720436408817890154",
@@ -15245,7 +15275,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7720436408817890154"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7720313576615744420",
@@ -15271,7 +15303,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7720313576615744420"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7720306927470046099",
@@ -15297,7 +15331,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7720306927470046099"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7720300662398932863",
@@ -15323,7 +15359,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7720300662398932863"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7720298297047116991",
@@ -15349,7 +15387,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7720298297047116991"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7720197991118467830",
@@ -15375,7 +15415,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7720197991118467830"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7720092178978933887",
@@ -15401,7 +15443,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7720092178978933887"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7719942299887508691",
@@ -15427,7 +15471,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7719942299887508691"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7719934826933422052",
@@ -15453,7 +15499,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7719934826933422052"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7719932792469919593",
@@ -15479,7 +15527,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7719932792469919593"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7719927197185102820",
@@ -15505,7 +15555,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7719927197185102820"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7719922725624463595",
@@ -15531,7 +15583,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7719922725624463595"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7719883162697177491",
@@ -15557,7 +15611,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7719883162697177491"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7719859890931886931",
@@ -15583,7 +15639,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7719859890931886931"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7719843862608380790",
@@ -15609,7 +15667,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7719843862608380790"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7719798539291579903",
@@ -15635,7 +15695,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7719798539291579903"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7719796111300692650",
@@ -15661,7 +15723,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7719796111300692650"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7719761898048317523",
@@ -15687,7 +15751,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7719761898048317523"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7719757244446935787",
@@ -15713,7 +15779,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7719757244446935787"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7719713511543477439",
@@ -15739,7 +15807,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7719713511543477439"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7719565958687747563",
@@ -15765,7 +15835,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7719565958687747563"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7719563586225913259",
@@ -15791,7 +15863,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7719563586225913259"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7719562073977922282",
@@ -15817,7 +15891,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7719562073977922282"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7719557688934192467",
@@ -15843,7 +15919,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7719557688934192467"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7719502669346467307",
@@ -15869,7 +15947,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7719502669346467307"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7719491231629414783",
@@ -15895,7 +15975,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7719491231629414783"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7719485688010161590",
@@ -15921,7 +16003,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7719485688010161590"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7719397490726786409",
@@ -15947,7 +16031,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7719397490726786409"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7719391804760501395",
@@ -15973,7 +16059,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7719391804760501395"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7719388174267979475",
@@ -15999,7 +16087,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7719388174267979475"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7719354494031504233",
@@ -16025,7 +16115,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7719354494031504233"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7719342760884828265",
@@ -16051,7 +16143,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7719342760884828265"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7719338302676389311",
@@ -16077,7 +16171,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7719338302676389311"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7719313141813991507",
@@ -16103,7 +16199,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7719313141813991507"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7719174098861656162",
@@ -16129,7 +16227,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7719174098861656162"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7719115914058946667",
@@ -16155,7 +16255,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7719115914058946667"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7719111188034262377",
@@ -16181,7 +16283,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7719111188034262377"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7719109444902264255",
@@ -16207,7 +16311,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7719109444902264255"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7719104241076385385",
@@ -16233,7 +16339,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7719104241076385385"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7719094686367716991",
@@ -16259,7 +16367,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7719094686367716991"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7718960555172192182",
@@ -16285,7 +16395,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7718960555172192182"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7718810226015673590",
@@ -16311,7 +16423,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7718810226015673590"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7718728232783432939",
@@ -16337,7 +16451,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7718728232783432939"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7718669349514387108",
@@ -16363,7 +16479,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7718669349514387108"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7718664172775386176",
@@ -16389,7 +16507,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7718664172775386176"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7718654468526775466",
@@ -16415,7 +16535,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7718654468526775466"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7717698465732720612",
@@ -16441,7 +16563,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7717698465732720612"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7717695460609687734",
@@ -16467,7 +16591,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7717695460609687734"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7717690825123208356",
@@ -16493,7 +16619,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7717690825123208356"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7717685854622101430",
@@ -16519,7 +16647,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7717685854622101430"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7717536035757306751",
@@ -16545,7 +16675,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7717536035757306751"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7717464079137175158",
@@ -16571,7 +16703,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7717464079137175158"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7717338779954398547",
@@ -16597,7 +16731,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7717338779954398547"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7716980103449060587",
@@ -16623,7 +16759,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7716980103449060587"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7716842244015282795",
@@ -16649,7 +16787,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7716842244015282795"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7716816097933038315",
@@ -16675,7 +16815,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7716816097933038315"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7716762265216006121",
@@ -16701,7 +16843,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7716762265216006121"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7716607545800882025",
@@ -16727,7 +16871,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7716607545800882025"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7716601948791890687",
@@ -16753,7 +16899,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7716601948791890687"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7716593351345247594",
@@ -16779,7 +16927,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7716593351345247594"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7716586987503753060",
@@ -16805,7 +16955,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7716586987503753060"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7716033626920201835",
@@ -16831,7 +16983,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7716033626920201835"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7715854515485150377",
@@ -16857,7 +17011,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7715854515485150377"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7715835763363266665",
@@ -16883,7 +17039,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7715835763363266665"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7715779981309898678",
@@ -16909,7 +17067,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7715779981309898678"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7715759163162614378",
@@ -16935,7 +17095,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7715759163162614378"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7715716165301573995",
@@ -16961,7 +17123,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7715716165301573995"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7715486498024773284",
@@ -16987,7 +17151,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7715486498024773284"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7715475393934897535",
@@ -17013,7 +17179,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7715475393934897535"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7715328733864220927",
@@ -17039,7 +17207,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7715328733864220927"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7715313605768426731",
@@ -17065,7 +17235,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7715313605768426731"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7714732341528178358",
@@ -17091,7 +17263,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7714732341528178358"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7714665269642403958",
@@ -17117,7 +17291,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7714665269642403958"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7714662756536457961",
@@ -17143,7 +17319,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7714662756536457961"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7714546810183045481",
@@ -17169,7 +17347,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7714546810183045481"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7714490441097378978",
@@ -17195,7 +17375,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7714490441097378978"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7714381331790294655",
@@ -17221,7 +17403,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7714381331790294655"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7714375473841025508",
@@ -17247,7 +17431,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7714375473841025508"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7714365967576909737",
@@ -17273,7 +17459,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7714365967576909737"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7714362071353557097",
@@ -17299,7 +17487,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7714362071353557097"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7714247856807455059",
@@ -17325,7 +17515,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7714247856807455059"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7714222083337961919",
@@ -17351,7 +17543,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7714222083337961919"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7713903693355768553",
@@ -17377,7 +17571,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7713903693355768553"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7713813781725331071",
@@ -17403,7 +17599,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7713813781725331071"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7709465664788416122",
@@ -17429,7 +17627,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7709465664788416122"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7703916835686704101",
@@ -17455,7 +17655,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7703916835686704101"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7702820521825913722",
@@ -17481,7 +17683,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7702820521825913722"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7701681187245080441",
@@ -17507,7 +17711,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7701681187245080441"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7699475653033729913",
@@ -17533,7 +17739,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7699475653033729913"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7694622055149488305",
@@ -17559,7 +17767,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7694622055149488305"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7694259912037715451",
@@ -17585,7 +17795,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7694259912037715451"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7693882619566485733",
@@ -17611,7 +17823,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7693882619566485733"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7693519614235908857",
@@ -17637,7 +17851,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7693519614235908857"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7693152370474030245",
@@ -17663,7 +17879,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7693152370474030245"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7689067873352551867",
@@ -17689,7 +17907,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7689067873352551867"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7686457200173275505",
@@ -17715,7 +17935,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7686457200173275505"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7683495846584225509",
@@ -17741,7 +17963,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7683495846584225509"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7680878029782949817",
@@ -17767,7 +17991,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7680878029782949817"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7680158820223536384",
@@ -17793,7 +18019,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7680158820223536384"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7679771213229300474",
@@ -17819,7 +18047,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7679771213229300474"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7669378568170278373",
@@ -17845,7 +18075,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7669378568170278373"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7660485174438617573",
@@ -17871,7 +18103,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7660485174438617573"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7660146876385379557",
@@ -17897,7 +18131,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7660146876385379557"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7658637717445621605",
@@ -17923,7 +18159,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7658637717445621605"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7657887038490781056",
@@ -17949,7 +18187,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7657887038490781056"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7657531408797683579",
@@ -17975,7 +18215,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7657531408797683579"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7656771122960138361",
@@ -18001,7 +18243,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7656771122960138361"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7654575617396545637",
@@ -18027,7 +18271,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7654575617396545637"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7623404659147209445",
@@ -18053,7 +18299,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7623404659147209445"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7621903275721800421",
@@ -18079,7 +18327,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7621903275721800421"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7621514855586105841",
@@ -18105,7 +18355,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7621514855586105841"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7618177080689851001",
@@ -18131,7 +18383,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7618177080689851001"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7615983486340540581",
@@ -18157,7 +18411,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7615983486340540581"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7615615119816712101",
@@ -18183,7 +18439,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7615615119816712101"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7614864757045122277",
@@ -18209,7 +18467,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7614864757045122277"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7614471988359324901",
@@ -18235,7 +18495,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7614471988359324901"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7604120655105622437",
@@ -18261,7 +18523,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7604120655105622437"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7603272276289303269",
@@ -18287,7 +18551,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7603272276289303269"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7602614439040261105",
@@ -18313,7 +18579,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7602614439040261105"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7592580766761406693",
@@ -18339,7 +18607,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7592580766761406693"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7590693346030961253",
@@ -18365,7 +18635,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7590693346030961253"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7589261072148256357",
@@ -18391,7 +18663,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7589261072148256357"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7587775465620852025",
@@ -18417,7 +18691,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7587775465620852025"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7585541180717927717",
@@ -18443,7 +18719,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7585541180717927717"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7585188525316148538",
@@ -18469,7 +18747,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7585188525316148538"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7584024556492279097",
@@ -18495,7 +18775,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7584024556492279097"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7583626031966653711",
@@ -18521,7 +18803,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7583626031966653711"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7576622899114236529",
@@ -18547,7 +18831,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7576622899114236529"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7576246212674197946",
@@ -18573,7 +18859,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7576246212674197946"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7575534419710630629",
@@ -18599,7 +18887,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7575534419710630629"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7575137209864005797",
@@ -18625,7 +18915,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7575137209864005797"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7572922899893068517",
@@ -18651,7 +18943,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7572922899893068517"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7572196123201288443",
@@ -18677,7 +18971,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7572196123201288443"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7568456896857677413",
@@ -18703,7 +18999,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7568456896857677413"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7567370228809534769",
@@ -18729,7 +19027,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7567370228809534769"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7566603671967321402",
@@ -18755,7 +19055,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7566603671967321402"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7565856096234556709",
@@ -18781,7 +19083,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7565856096234556709"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7565514841861180709",
@@ -18807,7 +19111,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7565514841861180709"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7565115503535377723",
@@ -18833,7 +19139,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7565115503535377723"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7564772599605316913",
@@ -18859,7 +19167,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7564772599605316913"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7564373761929448753",
@@ -18885,7 +19195,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7564373761929448753"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7561032324167716153",
@@ -18911,7 +19223,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7561032324167716153"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7558834962255400251",
@@ -18937,7 +19251,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7558834962255400251"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7555093183361797436",
@@ -18963,7 +19279,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7555093183361797436"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7553624299706961212",
@@ -18989,7 +19307,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7553624299706961212"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7551016800977980731",
@@ -19015,7 +19335,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7551016800977980731"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7550275383338716475",
@@ -19041,7 +19363,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7550275383338716475"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7549910426369805625",
@@ -19067,7 +19391,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7549910426369805625"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7549188177132670267",
@@ -19093,7 +19419,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7549188177132670267"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7548422856499121465",
@@ -19119,7 +19447,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7548422856499121465"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7547680138230730044",
@@ -19145,7 +19475,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7547680138230730044"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7547307417688608057",
@@ -19171,7 +19503,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7547307417688608057"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7545822839015034169",
@@ -19197,7 +19531,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7545822839015034169"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7545447242603646267",
@@ -19223,7 +19559,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7545447242603646267"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7545077204352814395",
@@ -19249,7 +19587,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7545077204352814395"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7544335132481211708",
@@ -19275,7 +19615,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7544335132481211708"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7539513794516634940",
@@ -19301,7 +19643,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7539513794516634940"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7538038849617431867",
@@ -19327,7 +19671,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7538038849617431867"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7537667768457514297",
@@ -19353,7 +19699,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7537667768457514297"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7537289596088388922",
@@ -19379,7 +19727,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7537289596088388922"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7536912434231495995",
@@ -19405,7 +19755,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7536912434231495995"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7536171803480935737",
@@ -19431,7 +19783,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7536171803480935737"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7535807294082665785",
@@ -19457,7 +19811,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7535807294082665785"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7535080106479734075",
@@ -19483,7 +19839,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7535080106479734075"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7534319769014848828",
@@ -19509,7 +19867,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7534319769014848828"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7533950166417313082",
@@ -19535,7 +19895,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7533950166417313082"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7533579747197701434",
@@ -19561,7 +19923,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7533579747197701434"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7533207545033280826",
@@ -19587,7 +19951,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7533207545033280826"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7531716899792047417",
@@ -19613,7 +19979,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7531716899792047417"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7526904441624235322",
@@ -19639,7 +20007,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7526904441624235322"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7526171173459610939",
@@ -19665,7 +20035,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7526171173459610939"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7525790441276394809",
@@ -19691,7 +20063,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7525790441276394809"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7525431813645520186",
@@ -19717,7 +20091,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7525431813645520186"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7525036408419994940",
@@ -19743,7 +20119,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7525036408419994940"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7524697847960702265",
@@ -19769,7 +20147,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7524697847960702265"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7524321320604667196",
@@ -19795,7 +20175,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7524321320604667196"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7509469884364524857",
@@ -19821,7 +20203,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7509469884364524857"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7508352793075109179",
@@ -19847,7 +20231,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7508352793075109179"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7507990849977732410",
@@ -19873,7 +20259,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7507990849977732410"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7502784440675503419",
@@ -19899,7 +20287,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7502784440675503419"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7502428366080249146",
@@ -19925,7 +20315,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7502428366080249146"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7502050807539256636",
@@ -19951,7 +20343,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7502050807539256636"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7500954462576987449",
@@ -19977,7 +20371,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7500954462576987449"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7500553939062918457",
@@ -20003,7 +20399,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7500553939062918457"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7499467156053265723",
@@ -20029,7 +20427,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7499467156053265723"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7499073193778695481",
@@ -20055,7 +20455,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7499073193778695481"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7498703737948179769",
@@ -20081,7 +20483,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7498703737948179769"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7498334086261263674",
@@ -20107,7 +20511,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7498334086261263674"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7496491472058322233",
@@ -20133,7 +20539,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7496491472058322233"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7495362746070879545",
@@ -20159,7 +20567,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7495362746070879545"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7492784848453635387",
@@ -20185,7 +20595,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7492784848453635387"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7491640842612968763",
@@ -20211,7 +20623,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7491640842612968763"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7491284348830764347",
@@ -20237,7 +20651,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7491284348830764347"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7490903222320631100",
@@ -20263,7 +20679,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7490903222320631100"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7484991085744327994",
@@ -20289,7 +20707,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7484991085744327994"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7484595461228367161",
@@ -20315,7 +20735,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7484595461228367161"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7483858731172711740",
@@ -20341,7 +20763,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7483858731172711740"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7483470587122273593",
@@ -20367,7 +20791,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7483470587122273593"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7482750090147351868",
@@ -20393,7 +20819,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7482750090147351868"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7482005352834223420",
@@ -20419,7 +20847,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7482005352834223420"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7480545463293316410",
@@ -20445,7 +20875,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7480545463293316410"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7472752129258671420",
@@ -20471,7 +20903,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7472752129258671420"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7472375955583978809",
@@ -20497,7 +20931,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7472375955583978809"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7470097490868489529",
@@ -20523,7 +20959,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7470097490868489529"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7469745390498106682",
@@ -20549,7 +20987,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7469745390498106682"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7467926123498835259",
@@ -20575,7 +21015,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7467926123498835259"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7465333733269327163",
@@ -20601,7 +21043,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7465333733269327163"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7463107248558968122",
@@ -20627,7 +21071,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7463107248558968122"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7462334692688268604",
@@ -20653,7 +21099,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7462334692688268604"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7460484882267917627",
@@ -20679,7 +21127,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7460484882267917627"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7455291373839748409",
@@ -20705,7 +21155,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7455291373839748409"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7454925945015749948",
@@ -20731,7 +21183,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7454925945015749948"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7454530035257593147",
@@ -20757,7 +21211,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7454530035257593147"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7454171247383940410",
@@ -20783,7 +21239,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7454171247383940410"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7453796187854867772",
@@ -20809,7 +21267,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7453796187854867772"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7453401472017943867",
@@ -20835,7 +21295,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7453401472017943867"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7453054774213217593",
@@ -20861,7 +21323,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7453054774213217593"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7452669742214696250",
@@ -20887,7 +21351,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7452669742214696250"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7452309704769899834",
@@ -20913,7 +21379,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7452309704769899834"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7446003756124130620",
@@ -20939,7 +21407,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7446003756124130620"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7445632707431796028",
@@ -20965,7 +21435,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7445632707431796028"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7444536287563894074",
@@ -20991,7 +21463,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7444536287563894074"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7441935250483072316",
@@ -21017,7 +21491,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7441935250483072316"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7440098320770485561",
@@ -21043,7 +21519,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7440098320770485561"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7439345026812972346",
@@ -21069,7 +21547,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7439345026812972346"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7435626880528567612",
@@ -21095,7 +21575,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7435626880528567612"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7432625504957549883",
@@ -21121,7 +21603,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7432625504957549883"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7431147370848472379",
@@ -21147,7 +21631,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7431147370848472379"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7430437733618781499",
@@ -21173,7 +21659,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7430437733618781499"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7430052240381005114",
@@ -21199,7 +21687,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7430052240381005114"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7429692776851311932",
@@ -21225,7 +21715,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7429692776851311932"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7428940955190857018",
@@ -21251,7 +21743,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7428940955190857018"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7428553792435572027",
@@ -21277,7 +21771,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7428553792435572027"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7427812566103067961",
@@ -21303,7 +21799,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7427812566103067961"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7427441612734631228",
@@ -21329,7 +21827,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7427441612734631228"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7425577154215234873",
@@ -21355,7 +21855,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7425577154215234873"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7424850979004124443",
@@ -21381,7 +21883,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7424850979004124443"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7424507016929889546",
@@ -21407,7 +21911,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7424507016929889546"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7424101107380669754",
@@ -21433,7 +21939,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7424101107380669754"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7423726460449459493",
@@ -21459,7 +21967,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7423726460449459493"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7421160373232962853",
@@ -21485,7 +21995,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7421160373232962853"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7418536928599084325",
@@ -21511,7 +22023,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7418536928599084325"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7415563982573997350",
@@ -21537,7 +22051,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7415563982573997350"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7415200179013324069",
@@ -21563,7 +22079,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7415200179013324069"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7414090984977468682",
@@ -21589,7 +22107,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7414090984977468682"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7413361870733692211",
@@ -21615,7 +22135,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7413361870733692211"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7412990216601898266",
@@ -21641,7 +22163,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7412990216601898266"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7412617421250497843",
@@ -21667,7 +22191,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7412617421250497843"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7411867242897460517",
@@ -21693,7 +22219,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7411867242897460517"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7410744781493652786",
@@ -21719,7 +22247,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7410744781493652786"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7408907755198663946",
@@ -21745,7 +22275,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7408907755198663946"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7408179799501311266",
@@ -21771,7 +22303,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7408179799501311266"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7406665973408763136",
@@ -21797,7 +22331,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7406665973408763136"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7405558175618878754",
@@ -21823,7 +22359,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7405558175618878754"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7405222844335967503",
@@ -21849,7 +22387,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7405222844335967503"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7571854232573183411",
@@ -21875,7 +22415,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7571854232573183411"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7415486678212660480",
@@ -21901,7 +22443,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7415486678212660480"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7418537837752159538",
@@ -21927,7 +22471,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7418537837752159538"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7714730368011717888",
@@ -21953,7 +22499,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7714730368011717888"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7663157522215259438",
@@ -21979,7 +22527,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7663157522215259438"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7663151442945019146",
@@ -22005,7 +22555,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7663151442945019146"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7663130278574984457",
@@ -22031,7 +22583,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7663130278574984457"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7640484389847141659",
@@ -22057,7 +22611,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7640484389847141659"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7640148453733027107",
@@ -22083,7 +22639,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7640148453733027107"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7629035108002975002",
@@ -22109,7 +22667,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7629035108002975002"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7629028724825984266",
@@ -22135,7 +22695,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7629028724825984266"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7629023905453280563",
@@ -22161,7 +22723,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7629023905453280563"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7628281055635672370",
@@ -22187,7 +22751,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7628281055635672370"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7627885699475279144",
@@ -22213,7 +22779,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7627885699475279144"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7626782412046863679",
@@ -22239,7 +22807,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7626782412046863679"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7626769037514657043",
@@ -22265,7 +22835,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7626769037514657043"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7626046533892410674",
@@ -22291,7 +22863,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7626046533892410674"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7624821382883511433",
@@ -22317,7 +22891,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7624821382883511433"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7623795279203929353",
@@ -22343,7 +22919,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7623795279203929353"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7622683400389856558",
@@ -22369,7 +22947,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7622683400389856558"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7621202573223120170",
@@ -22395,7 +22975,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7621202573223120170"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7618275194439814406",
@@ -22421,7 +23003,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7618275194439814406"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7618198323945655595",
@@ -22447,7 +23031,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7618198323945655595"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7617493935119748390",
@@ -22473,7 +23059,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7617493935119748390"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7612672468687277327",
@@ -22499,7 +23087,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7612672468687277327"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7611568780992433442",
@@ -22525,7 +23115,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7611568780992433442"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7611560376089546019",
@@ -22551,7 +23143,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7611560376089546019"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7611197871118978342",
@@ -22577,7 +23171,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7611197871118978342"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7610092444042022170",
@@ -22603,7 +23199,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7610092444042022170"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7610088055709371689",
@@ -22629,7 +23227,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7610088055709371689"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7610083265038372159",
@@ -22655,7 +23255,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7610083265038372159"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7610071819692952832",
@@ -22681,7 +23283,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7610071819692952832"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7610067396119891243",
@@ -22707,7 +23311,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7610067396119891243"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7610060298967452954",
@@ -22733,7 +23339,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7610060298967452954"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7609355460327574794",
@@ -22759,7 +23367,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7609355460327574794"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7608976859790970155",
@@ -22785,7 +23395,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7608976859790970155"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7603763095617457427",
@@ -22811,7 +23423,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7603763095617457427"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7606347165446720810",
@@ -22837,7 +23451,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7606347165446720810"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7603753712456142143",
@@ -22863,7 +23479,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7603753712456142143"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7603415736173776178",
@@ -22889,7 +23507,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7603415736173776178"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7601924098603666730",
@@ -22915,7 +23535,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7601924098603666730"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7601918832873196863",
@@ -22941,7 +23563,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7601918832873196863"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7601909136472673590",
@@ -22967,7 +23591,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7601909136472673590"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7601906184811023622",
@@ -22993,7 +23619,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7601906184811023622"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7603432381889940762",
@@ -23019,7 +23647,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7603432381889940762"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7601403589453466914",
@@ -23045,7 +23675,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7601403589453466914"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7600038704454880562",
@@ -23071,7 +23703,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7600038704454880562"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7599956077999918386",
@@ -23097,7 +23731,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7599956077999918386"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7599951547920846106",
@@ -23123,7 +23759,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7599951547920846106"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7599946774316420387",
@@ -23149,7 +23787,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7599946774316420387"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7599951695975583026",
@@ -23175,7 +23815,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7599951695975583026"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7599708528667790601",
@@ -23201,7 +23843,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7599708528667790601"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7601212201885519140",
@@ -23227,7 +23871,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7601212201885519140"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7599698757382458675",
@@ -23253,7 +23899,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7599698757382458675"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7600816652862622995",
@@ -23279,7 +23927,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7600816652862622995"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7598192889708989734",
@@ -23305,7 +23955,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7598192889708989734"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7594869940297927988",
@@ -23331,7 +23983,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7594869940297927988"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7594864116695682304",
@@ -23357,7 +24011,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7594864116695682304"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7598912372509592873",
@@ -23383,7 +24039,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7598912372509592873"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7598904704080317739",
@@ -23409,7 +24067,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7598904704080317739"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7594856490557590818",
@@ -23435,7 +24095,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7594856490557590818"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7594853790575103284",
@@ -23461,7 +24123,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7594853790575103284"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7594482045410200841",
@@ -23487,7 +24151,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7594482045410200841"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7594479390583541030",
@@ -23513,7 +24179,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7594479390583541030"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7594475538631216411",
@@ -23539,7 +24207,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7594475538631216411"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7594113921489931566",
@@ -23565,7 +24235,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7594113921489931566"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7591468888806804745",
@@ -23591,7 +24263,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7591468888806804745"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7591462759410175258",
@@ -23617,7 +24291,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7591462759410175258"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7591421801314487579",
@@ -23643,7 +24319,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7591421801314487579"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7591399822511443210",
@@ -23669,7 +24347,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7591399822511443210"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7591151614220619018",
@@ -23695,7 +24375,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7591151614220619018"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7591145343899667763",
@@ -23721,7 +24403,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7591145343899667763"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7591139361790496009",
@@ -23747,7 +24431,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7591139361790496009"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7591048251252411694",
@@ -23773,7 +24459,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7591048251252411694"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7591043616257183002",
@@ -23799,7 +24487,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7591043616257183002"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7591034521034689843",
@@ -23825,7 +24515,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7591034521034689843"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7591020687897152819",
@@ -23851,7 +24543,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7591020687897152819"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7590805726008839487",
@@ -23877,7 +24571,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7590805726008839487"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7590803359796301099",
@@ -23903,7 +24599,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7590803359796301099"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7589305142365719808",
@@ -23929,7 +24627,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7589305142365719808"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7589296131708865792",
@@ -23955,7 +24655,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7589296131708865792"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7589287056283634978",
@@ -23981,7 +24683,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7589287056283634978"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7589261352611417378",
@@ -24007,7 +24711,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7589261352611417378"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7588915414847999247",
@@ -24033,7 +24739,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7588915414847999247"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7586666849857719562",
@@ -24059,7 +24767,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7586666849857719562"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7586327966322347305",
@@ -24085,7 +24795,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7586327966322347305"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7584839141632773427",
@@ -24111,7 +24823,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7584839141632773427"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7584829763387280649",
@@ -24137,7 +24851,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7584829763387280649"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7584828112152644874",
@@ -24163,7 +24879,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7584828112152644874"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7584487178600844584",
@@ -24189,7 +24907,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7584487178600844584"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7584825774742555914",
@@ -24215,7 +24935,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7584825774742555914"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7584817051844300083",
@@ -24241,7 +24963,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7584817051844300083"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7584807578555796762",
@@ -24267,7 +24991,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7584807578555796762"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7584501302932163874",
@@ -24293,7 +25019,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7584501302932163874"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7584489411178499343",
@@ -24319,7 +25047,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7584489411178499343"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7584440699572014376",
@@ -24345,7 +25075,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7584440699572014376"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7582229198647938310",
@@ -24371,7 +25103,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7582229198647938310"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7582227582301506852",
@@ -24397,7 +25131,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7582227582301506852"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7582224524335271187",
@@ -24423,7 +25159,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7582224524335271187"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7582222416860957971",
@@ -24449,7 +25187,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7582222416860957971"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 1
     },
     {
       "id": "LY-DY7352539688722337078",
@@ -24475,7 +25215,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7352539688722337078"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 2
     },
     {
       "id": "LY-DY7214463287604399363",
@@ -24501,7 +25243,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7214463287604399363"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 2
     },
     {
       "id": "LY-DY7211123630158122272",
@@ -24527,7 +25271,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7211123630158122272"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 2
     },
     {
       "id": "LY-DY7207392534270659873",
@@ -24553,7 +25299,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7207392534270659873"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 2
     },
     {
       "id": "LY-DY7204080594127457575",
@@ -24579,7 +25327,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7204080594127457575"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 2
     },
     {
       "id": "LY-DY7199598912435490081",
@@ -24605,7 +25355,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7199598912435490081"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 2
     },
     {
       "id": "LY-DY7165839230604692775",
@@ -24631,7 +25383,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7165839230604692775"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 2
     },
     {
       "id": "LY-DY7150276594186079492",
@@ -24657,7 +25411,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7150276594186079492"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 2
     },
     {
       "id": "LY-DY7136890507921198373",
@@ -24683,7 +25439,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7136890507921198373"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 2
     },
     {
       "id": "LY-DY7134702737425485069",
@@ -24709,7 +25467,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7134702737425485069"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 2
     },
     {
       "id": "LY-DY7012563770430082340",
@@ -24735,7 +25495,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7012563770430082340"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 2
     },
     {
       "id": "LY-DY7007403079243009287",
@@ -24761,7 +25523,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7007403079243009287"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 2
     },
     {
       "id": "LY-DY7005554130269883661",
@@ -24787,7 +25551,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7005554130269883661"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 2
     },
     {
       "id": "LY-DY6962138941273263393",
@@ -24813,7 +25579,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY6962138941273263393"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 2
     },
     {
       "id": "LY-DY6901636615735708941",
@@ -24839,7 +25607,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY6901636615735708941"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 2
     },
     {
       "id": "LY-DY6897930539093757197",
@@ -24865,7 +25635,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY6897930539093757197"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 2
     },
     {
       "id": "LY-DY6894552297062337806",
@@ -24891,7 +25663,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY6894552297062337806"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 2
     },
     {
       "id": "LY-DY6842267575951330567",
@@ -24917,7 +25691,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY6842267575951330567"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 2
     },
     {
       "id": "LY-DY6835970279882181896",
@@ -24943,7 +25719,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY6835970279882181896"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 2
     },
     {
       "id": "LY-DY6829689956470934788",
@@ -24969,7 +25747,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY6829689956470934788"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 2
     },
     {
       "id": "LY-DY6804969667321515271",
@@ -24995,7 +25775,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY6804969667321515271"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 2
     },
     {
       "id": "LY-DY7111301601528204557",
@@ -25021,7 +25803,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7111301601528204557"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 2
     },
     {
       "id": "LY-DY6979198532406267150",
@@ -25047,7 +25831,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY6979198532406267150"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 2
     },
     {
       "id": "LY-DY6985484476604239140",
@@ -25073,7 +25859,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY6985484476604239140"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 2
     },
     {
       "id": "LY-DY7689437239009542601",
@@ -25099,7 +25887,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7689437239009542601"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 2
     },
     {
       "id": "LY-DY7650097730858094257",
@@ -25125,7 +25915,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7650097730858094257"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 2
     },
     {
       "id": "LY-DY7649776323058453669",
@@ -25151,7 +25943,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7649776323058453669"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 2
     },
     {
       "id": "LY-DY7641832054899903780",
@@ -25177,7 +25971,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7641832054899903780"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 2
     },
     {
       "id": "LY-DY7623696377944514034",
@@ -25203,7 +25999,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7623696377944514034"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 2
     },
     {
       "id": "LY-DY7488706465851608346",
@@ -25229,7 +26027,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7488706465851608346"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 2
     },
     {
       "id": "LY-DY7481658741855685929",
@@ -25255,7 +26055,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7481658741855685929"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 2
     },
     {
       "id": "LY-DY7480157548465638710",
@@ -25281,7 +26083,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7480157548465638710"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 2
     },
     {
       "id": "LY-DY7464592268989631785",
@@ -25307,7 +26111,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7464592268989631785"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 2
     },
     {
       "id": "LY-DY7451927567323368755",
@@ -25333,7 +26139,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7451927567323368755"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 2
     },
     {
       "id": "LY-DY7451555465751694602",
@@ -25359,7 +26167,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7451555465751694602"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 2
     },
     {
       "id": "LY-DY7439694166344437003",
@@ -25385,7 +26195,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7439694166344437003"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 2
     },
     {
       "id": "LY-DY7429662436707306779",
@@ -25411,7 +26223,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7429662436707306779"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 2
     },
     {
       "id": "LY-DY7403334685675244827",
@@ -25437,7 +26251,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7403334685675244827"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 2
     },
     {
       "id": "LY-DY7402592437446790438",
@@ -25463,7 +26279,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7402592437446790438"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 2
     },
     {
       "id": "LY-DY7401849917951528233",
@@ -25489,7 +26307,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7401849917951528233"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 2
     },
     {
       "id": "LY-DY7387409382901910838",
@@ -25515,7 +26335,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7387409382901910838"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 2
     },
     {
       "id": "LY-DY7009975535321287967",
@@ -25541,7 +26363,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY7009975535321287967"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 2
     },
     {
       "id": "LY-DY6963596866026016012",
@@ -25567,7 +26391,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY6963596866026016012"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 2
     },
     {
       "id": "LY-DY6953931368199965985",
@@ -25593,7 +26419,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY6953931368199965985"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 2
     },
     {
       "id": "LY-DY6943379033497292036",
@@ -25619,7 +26447,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY6943379033497292036"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 2
     },
     {
       "id": "LY-DY6923506256997010701",
@@ -25645,7 +26475,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY6923506256997010701"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 2
     },
     {
       "id": "LY-DY6922760280497753348",
@@ -25671,7 +26503,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY6922760280497753348"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 2
     },
     {
       "id": "LY-DY6628500263529352451",
@@ -25697,7 +26531,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-DY6628500263529352451"
       ],
-      "dialectStatus": "未听审，不作为训练语料"
+      "dialectStatus": "未听审，不作为训练语料",
+      "ingestedAt": "2026-12-20",
+      "ingestBatch": 2
     }
   ],
   "phrases": [
