@@ -252,10 +252,11 @@ function makePhrase(seq, pace = 1) {
       previousNoise = breath;
       // Band-limit the direct consonant excitation, not the voiced signal.
       shapedNoise += (turbulence - shapedNoise) * scaled(hiss ? 0.62 : 0.48);
+      // Mild energy dip across linked syllables, without inserting silence.
       const fade =
-        (bridgeIn ? 1 - (smoothLinks ? 0.1 : 0.36) * (1 - raisedCosine(time / 0.012)) : raisedCosine(time / 0.012)) *
+        (bridgeIn ? 1 - (smoothLinks ? 0.22 : 0.36) * (1 - raisedCosine(time / 0.012)) : raisedCosine(time / 0.012)) *
         (bridgeOut
-          ? 1 - (smoothLinks ? 0.1 : 0.36) * (1 - raisedCosine(tail / 0.012))
+          ? 1 - (smoothLinks ? 0.22 : 0.36) * (1 - raisedCosine(tail / 0.012))
           : raisedCosine(tail / (stop ? 0.009 : end ? 0.048 : 0.024)));
       wave[offset++] =
         Math.tanh((sample * level + frication * shapedNoise) * 1.55) * fade;
