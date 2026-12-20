@@ -494,15 +494,19 @@ function sentence(i=0) {
  sceneQuery="";sceneRows108(sceneN,0);
 }
 const composeSubjects108=["我","汝","伊"];
-const composeActions108=[["食",["饭","鱼","粥","肉","菜"]],["买",["饭","鱼","菜","水果","月饼"]],["饮",["水","茶"]],["煮",["饭","粥","鱼"]],["看",["书","电视"]],["洗",["碗","衫"]]];
-let composeSubject108=0,composeAction108=0,composeObject108=0;
+const composeActions108=[["食",["饭","鱼","粥","肉","菜","叶搭饼","沙虫粥"]],["买",["饭","鱼","菜","水果","月饼","叶搭饼"]],["饮",["水","茶"]],["煮",["饭","粥","鱼"]],["看",["书","电视"]],["洗",["碗","衫"]],["去",["市场","学校","医院"]],["做",["工","作业"]]];
+const composeTimes108=["","今日","明日","昨日","早上","晚上"],composePlaces108=["","在家","在学校","在市场"],composeNeg108=["","无"],composeQuestions108=["","吗"];
+const composeMeasures108={"鱼":"条","饭":"碗","粥":"碗","沙虫粥":"碗","叶搭饼":"个","月饼":"个","水":"杯","茶":"杯","书":"本"};
+let composeSubject108=0,composeAction108=0,composeObject108=0,composeAdvanced108=false,composeTime108=0,composePlace108=0,composeNegative108=0,composeQuantity108=0,composeQuestion108=0;
+function composeLine108(){const [v,o]=composeActions108[composeAction108],obj=o[composeObject108],measure=composeMeasures108[obj],advanced=composeAdvanced108;return composeSubjects108[composeSubject108]+(advanced?composeTimes108[composeTime108]+(v==="去"?"":composePlaces108[composePlace108])+composeNeg108[composeNegative108]:"")+v+(advanced&&measure&&composeQuantity108?["","一","两","三"][composeQuantity108]+measure:"")+obj+(advanced?composeQuestions108[composeQuestion108]:"");}
 function composePanel108(){
- const [verb,objects]=composeActions108[composeAction108],line=composeSubjects108[composeSubject108]+verb+objects[composeObject108];
- const py=reading(line),valid=py.length>0&&py.every(x=>x&&x!=="?");
- return '<details class="sceneSentenceUnified" open><summary>自由组句 · 人称 / 动作 / 对象</summary><p>人称</p><div>'+composeSubjects108.map((v,i)=>btn(v,"composeChange108(0,"+i+")",i===composeSubject108)).join("")+'</div><p>动作</p><div>'+composeActions108.map(([v],i)=>btn(v,"composeChange108(1,"+i+")",i===composeAction108)).join("")+'</div><p>对象</p><div>'+objects.map((v,i)=>btn(v,"composeChange108(2,"+i+")",i===composeObject108)).join("")+'</div><h3>'+bottle(line)+'</h3><div>'+sceneDictionary108({text:line})+'</div><div>'+ (valid?btn("合成朗读","composeSpeak108(this)"):"<small>部分字音缺失</small>")+realExample(line)+'</div><small>自由组合为教学拟句；合成音不是真人原声，读音和连读待核。</small></details>';
+ const [verb,objects]=composeActions108[composeAction108],line=composeLine108(),py=reading(line),valid=py.length>0&&py.every(x=>x&&x!=="?");
+ const choices=(label,values,slot,selected)=>'<p>'+label+'</p><div>'+values.map((v,i)=>btn(v||"不指定","composeChange108("+slot+","+i+")",i===selected)).join("")+'</div>';
+ const measure=composeMeasures108[objects[composeObject108]];
+ return '<details class="sceneSentenceUnified" open><summary>自由组句</summary><div>'+btn("简单组句","composeChange108(8,0)",!composeAdvanced108)+btn("高级组句","composeChange108(8,1)",composeAdvanced108)+'</div>'+choices("人称",composeSubjects108,0,composeSubject108)+(composeAdvanced108?choices("时间",composeTimes108,3,composeTime108)+(verb==="去"?"":choices("地点",composePlaces108,4,composePlace108))+choices("肯定 / 否定",["肯定","无"],5,composeNegative108):"")+choices("动作",composeActions108.map(x=>x[0]),1,composeAction108)+choices("对象",objects,2,composeObject108)+(composeAdvanced108?(measure?choices("数量",["","一"+measure,"两"+measure,"三"+measure],6,composeQuantity108):"")+choices("句式",["陈述","疑问（吗）"],7,composeQuestion108):"")+'<h3>'+bottle(line)+(composeAdvanced108&&composeQuestion108?"？":"")+'</h3><div>'+sceneDictionary108({text:line})+'</div><div>'+(valid?btn("合成朗读","composeSpeak108(this)"):"<small>部分字音缺失</small>")+realExample(line)+btn("重置","composeChange108(9,0)")+'</div><small>教学拟句，语序、量词及连读待母语者核实；合成音不是真人原声。</small></details>';
 }
-function composeChange108(slot,i){if(slot===0)composeSubject108=i;if(slot===1){composeAction108=i;composeObject108=0;}if(slot===2)composeObject108=i;$("#compose108").innerHTML=composePanel108();}
-function composeSpeak108(button){const [v,o]=composeActions108[composeAction108];const py=reading(composeSubjects108[composeSubject108]+v+o[composeObject108]);if(py.length&&py.every(x=>x&&x!=="?"))playLines([py],button);}
+function composeChange108(slot,i){if(slot===0)composeSubject108=i;if(slot===1){composeAction108=i;composeObject108=0;composeQuantity108=0;}if(slot===2){composeObject108=i;composeQuantity108=0;}if(slot===3)composeTime108=i;if(slot===4)composePlace108=i;if(slot===5)composeNegative108=i;if(slot===6)composeQuantity108=i;if(slot===7)composeQuestion108=i;if(slot===8)composeAdvanced108=!!i;if(slot===9){composeSubject108=composeAction108=composeObject108=composeTime108=composePlace108=composeNegative108=composeQuantity108=composeQuestion108=0;}$("#compose108").innerHTML=composePanel108();}
+function composeSpeak108(button){const py=reading(composeLine108());if(py.length&&py.every(x=>x&&x!=="?"))playLines([py],button);}
 function sceneSpeak108(i,button){const py=reading(cueRows[i].text);if(py.length&&py.every(x=>x&&x!=="?"))playLines([py],button);}
 let poemSelection = [],
   authorFilter = "";
