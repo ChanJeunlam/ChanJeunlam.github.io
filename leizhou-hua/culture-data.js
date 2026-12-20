@@ -101,6 +101,9 @@ window.CULTURE_DATA = {
     "userUpload20261220": {
       "added": 370,
       "review": "metadata_only"
+    },
+    "wushanCategoryCorrection": {
+      "changed": 20
     }
   },
   "items": [
@@ -21955,7 +21958,7 @@ window.CULTURE_DATA = {
       "creator": "武山教雷州话",
       "date": "",
       "url": "https://www.douyin.com/video/7663157522215259438",
-      "category": "日常生活",
+      "category": "雷州话教学",
       "subcategory": "用户采集原片",
       "summary": "用户提供的创作者作品目录；按标题初步分类，尚未听审。",
       "dialect": "待核：未听审",
@@ -21966,7 +21969,7 @@ window.CULTURE_DATA = {
       "mode": "Douyin_official_player_or_external_link",
       "seconds": 0,
       "categories": [
-        "日常生活"
+        "雷州话教学"
       ],
       "related": [],
       "recordIds": [
@@ -22163,7 +22166,7 @@ window.CULTURE_DATA = {
       "creator": "武山教雷州话",
       "date": "",
       "url": "https://www.douyin.com/video/7628281055635672370",
-      "category": "日常生活",
+      "category": "雷州话教学",
       "subcategory": "用户采集原片",
       "summary": "用户提供的创作者作品目录；按标题初步分类，尚未听审。",
       "dialect": "待核：未听审",
@@ -22174,7 +22177,7 @@ window.CULTURE_DATA = {
       "mode": "Douyin_official_player_or_external_link",
       "seconds": 0,
       "categories": [
-        "日常生活"
+        "雷州话教学"
       ],
       "related": [],
       "recordIds": [
@@ -22189,7 +22192,7 @@ window.CULTURE_DATA = {
       "creator": "武山教雷州话",
       "date": "",
       "url": "https://www.douyin.com/video/7627885699475279144",
-      "category": "日常生活",
+      "category": "雷州话教学",
       "subcategory": "用户采集原片",
       "summary": "用户提供的创作者作品目录；按标题初步分类，尚未听审。",
       "dialect": "待核：未听审",
@@ -22200,7 +22203,7 @@ window.CULTURE_DATA = {
       "mode": "Douyin_official_player_or_external_link",
       "seconds": 0,
       "categories": [
-        "日常生活"
+        "雷州话教学"
       ],
       "related": [],
       "recordIds": [
@@ -22293,7 +22296,7 @@ window.CULTURE_DATA = {
       "creator": "武山教雷州话",
       "date": "",
       "url": "https://www.douyin.com/video/7624821382883511433",
-      "category": "日常生活",
+      "category": "雷州话教学",
       "subcategory": "用户采集原片",
       "summary": "用户提供的创作者作品目录；按标题初步分类，尚未听审。",
       "dialect": "待核：未听审",
@@ -22304,7 +22307,7 @@ window.CULTURE_DATA = {
       "mode": "Douyin_official_player_or_external_link",
       "seconds": 0,
       "categories": [
-        "日常生活"
+        "雷州话教学"
       ],
       "related": [],
       "recordIds": [
@@ -22345,7 +22348,7 @@ window.CULTURE_DATA = {
       "creator": "武山教雷州话",
       "date": "",
       "url": "https://www.douyin.com/video/7622683400389856558",
-      "category": "日常生活",
+      "category": "文献与民俗",
       "subcategory": "用户采集原片",
       "summary": "用户提供的创作者作品目录；按标题初步分类，尚未听审。",
       "dialect": "待核：未听审",
@@ -22356,7 +22359,7 @@ window.CULTURE_DATA = {
       "mode": "Douyin_official_player_or_external_link",
       "seconds": 0,
       "categories": [
-        "日常生活"
+        "文献与民俗"
       ],
       "related": [],
       "recordIds": [
@@ -22397,7 +22400,7 @@ window.CULTURE_DATA = {
       "creator": "武山教雷州话",
       "date": "",
       "url": "https://www.douyin.com/video/7618275194439814406",
-      "category": "日常生活",
+      "category": "雷州话教学",
       "subcategory": "用户采集原片",
       "summary": "用户提供的创作者作品目录；按标题初步分类，尚未听审。",
       "dialect": "待核：未听审",
@@ -22408,7 +22411,7 @@ window.CULTURE_DATA = {
       "mode": "Douyin_official_player_or_external_link",
       "seconds": 0,
       "categories": [
-        "日常生活"
+        "雷州话教学"
       ],
       "related": [],
       "recordIds": [
@@ -22449,7 +22452,7 @@ window.CULTURE_DATA = {
       "creator": "武山教雷州话",
       "date": "",
       "url": "https://www.douyin.com/video/7617493935119748390",
-      "category": "日常生活",
+      "category": "雷州话教学",
       "subcategory": "用户采集原片",
       "summary": "用户提供的创作者作品目录；按标题初步分类，尚未听审。",
       "dialect": "待核：未听审",
@@ -22460,7 +22463,7 @@ window.CULTURE_DATA = {
       "mode": "Douyin_official_player_or_external_link",
       "seconds": 0,
       "categories": [
-        "日常生活"
+        "雷州话教学"
       ],
       "related": [],
       "recordIds": [
@@ -22475,7 +22478,7 @@ window.CULTURE_DATA = {
       "creator": "武山教雷州话",
       "date": "",
       "url": "https://www.douyin.com/video/7612672468687277327",
-      "category": "日常生活",
+      "category": "雷州话教学",
       "subcategory": "用户采集原片",
       "summary": "用户提供的创作者作品目录；按标题初步分类，尚未听审。",
       "dialect": "待核：未听审",
@@ -22486,7 +22489,7 @@ window.CULTURE_DATA = {
       "mode": "Douyin_official_player_or_external_link",
       "seconds": 0,
       "categories": [
-        "日常生活"
+        "雷州话教学"
       ],
       "related": [],
       "recordIds": [
@@ -22657,7 +22660,7 @@ window.CULTURE_DATA = {
       "creator": "武山教雷州话",
       "date": "",
       "url": "https://www.douyin.com/video/7610071819692952832",
-      "category": "日常生活",
+      "category": "雷州话教学",
       "subcategory": "用户采集原片",
       "summary": "用户提供的创作者作品目录；按标题初步分类，尚未听审。",
       "dialect": "待核：未听审",
@@ -22668,7 +22671,7 @@ window.CULTURE_DATA = {
       "mode": "Douyin_official_player_or_external_link",
       "seconds": 0,
       "categories": [
-        "日常生活"
+        "雷州话教学"
       ],
       "related": [],
       "recordIds": [
@@ -22709,7 +22712,7 @@ window.CULTURE_DATA = {
       "creator": "武山教雷州话",
       "date": "",
       "url": "https://www.douyin.com/video/7610060298967452954",
-      "category": "日常生活",
+      "category": "俗语与俚语",
       "subcategory": "用户采集原片",
       "summary": "用户提供的创作者作品目录；按标题初步分类，尚未听审。",
       "dialect": "待核：未听审",
@@ -22720,7 +22723,7 @@ window.CULTURE_DATA = {
       "mode": "Douyin_official_player_or_external_link",
       "seconds": 0,
       "categories": [
-        "日常生活"
+        "俗语与俚语"
       ],
       "related": [],
       "recordIds": [
@@ -22943,7 +22946,7 @@ window.CULTURE_DATA = {
       "creator": "武山教雷州话",
       "date": "",
       "url": "https://www.douyin.com/video/7601909136472673590",
-      "category": "日常生活",
+      "category": "雷州话教学",
       "subcategory": "用户采集原片",
       "summary": "用户提供的创作者作品目录；按标题初步分类，尚未听审。",
       "dialect": "待核：未听审",
@@ -22954,7 +22957,7 @@ window.CULTURE_DATA = {
       "mode": "Douyin_official_player_or_external_link",
       "seconds": 0,
       "categories": [
-        "日常生活"
+        "雷州话教学"
       ],
       "related": [],
       "recordIds": [
@@ -22995,7 +22998,7 @@ window.CULTURE_DATA = {
       "creator": "武山教雷州话",
       "date": "",
       "url": "https://www.douyin.com/video/7603432381889940762",
-      "category": "日常生活",
+      "category": "雷州话教学",
       "subcategory": "用户采集原片",
       "summary": "用户提供的创作者作品目录；按标题初步分类，尚未听审。",
       "dialect": "待核：未听审",
@@ -23006,7 +23009,7 @@ window.CULTURE_DATA = {
       "mode": "Douyin_official_player_or_external_link",
       "seconds": 0,
       "categories": [
-        "日常生活"
+        "雷州话教学"
       ],
       "related": [],
       "recordIds": [
@@ -23229,7 +23232,7 @@ window.CULTURE_DATA = {
       "creator": "武山教雷州话",
       "date": "",
       "url": "https://www.douyin.com/video/7599698757382458675",
-      "category": "日常生活",
+      "category": "文献与民俗",
       "subcategory": "用户采集原片",
       "summary": "用户提供的创作者作品目录；按标题初步分类，尚未听审。",
       "dialect": "待核：未听审",
@@ -23240,7 +23243,7 @@ window.CULTURE_DATA = {
       "mode": "Douyin_official_player_or_external_link",
       "seconds": 0,
       "categories": [
-        "日常生活"
+        "文献与民俗"
       ],
       "related": [],
       "recordIds": [
@@ -23255,7 +23258,7 @@ window.CULTURE_DATA = {
       "creator": "武山教雷州话",
       "date": "",
       "url": "https://www.douyin.com/video/7600816652862622995",
-      "category": "日常生活",
+      "category": "文献与民俗",
       "subcategory": "用户采集原片",
       "summary": "用户提供的创作者作品目录；按标题初步分类，尚未听审。",
       "dialect": "待核：未听审",
@@ -23266,7 +23269,7 @@ window.CULTURE_DATA = {
       "mode": "Douyin_official_player_or_external_link",
       "seconds": 0,
       "categories": [
-        "日常生活"
+        "文献与民俗"
       ],
       "related": [],
       "recordIds": [
@@ -23307,7 +23310,7 @@ window.CULTURE_DATA = {
       "creator": "武山教雷州话",
       "date": "",
       "url": "https://www.douyin.com/video/7594869940297927988",
-      "category": "日常生活",
+      "category": "雷州话教学",
       "subcategory": "用户采集原片",
       "summary": "用户提供的创作者作品目录；按标题初步分类，尚未听审。",
       "dialect": "待核：未听审",
@@ -23318,7 +23321,7 @@ window.CULTURE_DATA = {
       "mode": "Douyin_official_player_or_external_link",
       "seconds": 0,
       "categories": [
-        "日常生活"
+        "雷州话教学"
       ],
       "related": [],
       "recordIds": [
@@ -23385,7 +23388,7 @@ window.CULTURE_DATA = {
       "creator": "武山教雷州话",
       "date": "",
       "url": "https://www.douyin.com/video/7598904704080317739",
-      "category": "日常生活",
+      "category": "雷州话教学",
       "subcategory": "用户采集原片",
       "summary": "用户提供的创作者作品目录；按标题初步分类，尚未听审。",
       "dialect": "待核：未听审",
@@ -23396,7 +23399,7 @@ window.CULTURE_DATA = {
       "mode": "Douyin_official_player_or_external_link",
       "seconds": 0,
       "categories": [
-        "日常生活"
+        "雷州话教学"
       ],
       "related": [],
       "recordIds": [
@@ -23489,7 +23492,7 @@ window.CULTURE_DATA = {
       "creator": "武山教雷州话",
       "date": "",
       "url": "https://www.douyin.com/video/7594479390583541030",
-      "category": "日常生活",
+      "category": "雷州话教学",
       "subcategory": "用户采集原片",
       "summary": "用户提供的创作者作品目录；按标题初步分类，尚未听审。",
       "dialect": "待核：未听审",
@@ -23500,7 +23503,7 @@ window.CULTURE_DATA = {
       "mode": "Douyin_official_player_or_external_link",
       "seconds": 0,
       "categories": [
-        "日常生活"
+        "雷州话教学"
       ],
       "related": [],
       "recordIds": [
@@ -24087,7 +24090,7 @@ window.CULTURE_DATA = {
       "creator": "武山教雷州话",
       "date": "",
       "url": "https://www.douyin.com/video/7584839141632773427",
-      "category": "日常生活",
+      "category": "俗语与俚语",
       "subcategory": "用户采集原片",
       "summary": "用户提供的创作者作品目录；按标题初步分类，尚未听审。",
       "dialect": "待核：未听审",
@@ -24098,7 +24101,7 @@ window.CULTURE_DATA = {
       "mode": "Douyin_official_player_or_external_link",
       "seconds": 0,
       "categories": [
-        "日常生活"
+        "俗语与俚语"
       ],
       "related": [],
       "recordIds": [
@@ -24113,7 +24116,7 @@ window.CULTURE_DATA = {
       "creator": "武山教雷州话",
       "date": "",
       "url": "https://www.douyin.com/video/7584829763387280649",
-      "category": "日常生活",
+      "category": "雷州话教学",
       "subcategory": "用户采集原片",
       "summary": "用户提供的创作者作品目录；按标题初步分类，尚未听审。",
       "dialect": "待核：未听审",
@@ -24124,7 +24127,7 @@ window.CULTURE_DATA = {
       "mode": "Douyin_official_player_or_external_link",
       "seconds": 0,
       "categories": [
-        "日常生活"
+        "雷州话教学"
       ],
       "related": [],
       "recordIds": [
@@ -24295,7 +24298,7 @@ window.CULTURE_DATA = {
       "creator": "武山教雷州话",
       "date": "",
       "url": "https://www.douyin.com/video/7584489411178499343",
-      "category": "日常生活",
+      "category": "雷州话教学",
       "subcategory": "用户采集原片",
       "summary": "用户提供的创作者作品目录；按标题初步分类，尚未听审。",
       "dialect": "待核：未听审",
@@ -24306,7 +24309,7 @@ window.CULTURE_DATA = {
       "mode": "Douyin_official_player_or_external_link",
       "seconds": 0,
       "categories": [
-        "日常生活"
+        "雷州话教学"
       ],
       "related": [],
       "recordIds": [
