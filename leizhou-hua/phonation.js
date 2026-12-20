@@ -72,7 +72,7 @@ function makePhrase(seq, pace = 1) {
   };
   const state = [0, 0, 0, 0],
     delayed = [0, 0, 0, 0],
-    poles = [],
+    poles = [], targets = [],
     radii = [75, 100, 145, 240].map((b) => Math.exp((-Math.PI * b) / rate));
   for (let j = 0; j < units.length; j++) {
     const u = units[j];
@@ -174,7 +174,7 @@ function makePhrase(seq, pace = 1) {
           }
           // 低共振峰会使共振器的增益变大，避免 i、u 等窄元音过响。
           if (k === 0) level = Math.min(1.15, Math.max(0.16, (f / 700) ** 1.5));
-          poles[k] = 2 * radii[k] * Math.cos((2 * Math.PI * f) / rate);
+          targets[k] = 2 * radii[k] * Math.cos((2 * Math.PI * f) / rate); if(poles[k]===undefined) poles[k]=targets[k];
         }
       }
       const baseHz=toneAt(pitch,clamp((t-.08)*1.3));
@@ -211,6 +211,7 @@ function makePhrase(seq, pace = 1) {
           (0.00085 * voiced + (air || o === "h" ? 0.014 * (1 - voiced) : 0));
       let sample = 0;
       for (let k = 0; k < 4; k++) {
+        poles[k] += (targets[k]-poles[k])*0.035;
         const r = radii[k],
           y = source + poles[k] * state[k] - r * r * delayed[k];
         delayed[k] = state[k];
@@ -224,8 +225,8 @@ function makePhrase(seq, pace = 1) {
       if (x < 0) {
         const a = time / lead;
         if (hiss)
-          frication = 0.115 * (o === "z" ? 0.45 : 1) * Math.sin(Math.PI * a);
-        if (plosive) frication += 0.18 * Math.exp(-time * 170);
+          frication = 0.075 * (o === "z" ? 0.45 : 1) * Math.sin(Math.PI * a);
+        if (plosive) frication += 0.085 * Math.exp(-time * 170);
         if (o === "h" || air) frication += 0.027;
       }
       // 送气与擦音分开塑形。舌尖的高频噪声比双唇爆破更强，避免不同声母只差时长。
@@ -235,7 +236,7 @@ function makePhrase(seq, pace = 1) {
           : o === "k"
             ? breath
             : hiss || o === "t"
-              ? (breath - previousNoise) * 0.85
+              ? (breath - previousNoise * 0.45) * 0.55
               : breath;
       previousNoise = breath;
       const fade =
@@ -244,7 +245,7 @@ function makePhrase(seq, pace = 1) {
           ? 1 - (smoothLinks ? 0.1 : 0.36) * (1 - clamp(tail / 0.012))
           : clamp(tail / (stop ? 0.009 : end ? 0.048 : 0.016)));
       wave[offset++] =
-        Math.tanh((sample * level + frication * turbulence) * 2.55) * fade;
+        Math.tanh((sample * level + frication * turbulence) * 1.55) * fade;
     }
     if (stop) {
       offset += Math.round((rate * 0.035) / pace);
@@ -252,7 +253,7 @@ function makePhrase(seq, pace = 1) {
         const size = Math.round((rate * 0.038) / pace);
         for (let k = 0; k < size; k++)
           wave[offset++] =
-            0.07 * noise() * Math.exp((-k * 3) / size) * clamp(k / 12);
+            0.035 * noise() * Math.exp((-k * 3) / size) * clamp(k / 32) * clamp((size-k)/64);
       }
     }
   }
