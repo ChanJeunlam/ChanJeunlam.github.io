@@ -487,57 +487,11 @@ function sentenceExample(j) {
   );
 }
 
-function sentence(i) {
-  leavePractice();
-  stopVoice();
-  speaker = i;
-  const base = i - (i % 3),
-    [text, zh, py] = drills[i];
-  body.innerHTML =
-    stageHeading("日常组句", "选一个人称和动作，看看雷州话怎么说。") +
-    '<section class="scene108"><h3>听一句，接半句</h3><input type="search" placeholder="搜原话或拼音" aria-label="搜索场景" oninput="sceneQuery=norm(this.value);sceneRows108()"><div id="scenes108"></div></section>'+
-    '<div class="builder"><section class="practice"><h3>谁在说</h3>' +
-    ["我", "汝", "伊"]
-      .map((x, j) => btn(x, "sentence(" + (base + j) + ")", i % 3 === j))
-      .join("") +
-    '<div class="verse">' +
-    rubyLine(text, py) +
-    "。</div><p>普通话　" +
-    zh +
-    "。</p>" +
-    '<div class="parallelRows"><b>换个人称听一听</b>'+drills.slice(base,base+3).map(([line],k)=>'<div><span>'+line+'</span>'+realExample(line)+btn("试读","playLines([drills["+(base+k)+"][2]],this)")+'</div>').join("")+'</div>'+
-    contextExamples(text) + practiceTools(i) +
-    '<div class="row">' +
-    realExample(text) + btn(icon + "整句合成试读", "playLines([drills[" + i + "][2]],this)") +
-    '<small>教学拟句 · 连读实验</small></div></section><section class="actions"><h3>换个说法 <small>20 组</small></h3><div class="verbs">' +
-    drills
-      .map(([t], j) =>
-        j % 3
-          ? ""
-          : btn(t.slice(1), "sentence(" + (j + (i % 3)) + ")", j === base),
-      )
-      .join("") +
-    "</div></section></div>" +
-    '<section id="slotPractice">'+slotPractice()+'</section><section id="phraseLab">'+phraseLab()+'</section>'+contrastPanel() +
-    "<h3>字典例句 · " +
-    sentenceBank.length +
-    ' 条</h3><input type="search" aria-label="查例句" placeholder="搜例句中的字词或拼音"><section id="samples"></section>';
-
-  sceneQuery="";sceneRows108(0);
-  const search = $('[aria-label="查例句"]');
-  search.oninput = () => {
-    $("#samples").innerHTML =
-      sentenceBank
-        .map(([s, p], j) =>
-          [norm(s + p), untoned(norm(p))].some((a) =>
-            a.includes(norm(canonical(search.value))),
-          )
-            ? sentenceExample(j)
-            : "",
-        )
-        .join("") || "没有匹配的例句";
-  };
-  search.oninput();
+function sentence(i=0) {
+ leavePractice();stopVoice();speaker=i;
+ body.innerHTML=stageHeading("组句","从生活场景出发，听原声，学整句。")+
+ '<section class="scene108 unifiedScene"><input type="search" placeholder="搜索雷州话、普通话或拼音" aria-label="搜索场景" oninput="sceneQuery=norm(this.value);sceneRows108(sceneN,0)"><div id="scenes108"></div></section>';
+ sceneQuery="";sceneRows108(sceneN,0);
 }
 let poemSelection = [],
   authorFilter = "";
@@ -712,7 +666,7 @@ function practiceTools(i){
   return '<section class="ear"><b>拆开听，再连起来</b><div>'+charButtons(text)+'</div>'+
     (sounds.every(x=>x&&x!=="?")?btn("逐字试读","playLines(drills["+i+"][2].map(x=>[x]),this)"):"")+
     btn("慢速连读","playLines([drills["+i+"][2]],this,null,.78)")+
-    '<details><summary>录一遍，对照听</summary><p>仅保存在当前页面，离开前可下载。请只录制本人或已获同意的声音。</p><button onclick="recordDrill(this,'+i+')">开始录音</button><div class="take"></div></details></section>';
+    '</section>';
 }
 let currentTake=null;
 function stopTake(){
@@ -801,15 +755,15 @@ function toneRows(q,choice){
 const starts=["我到","我在","我是","我会","我有","我无","无使","汝是","汝做","大家","一个","一份","今天","等下","老板","我的","这是","我们","小明","中秋"];
 function slotPractice(n=0,j=0){
   const prefix=starts[n];
-  const options=cueRows.filter(c=>c.text.startsWith(prefix)&&c.text.length>=4);
-  const c=options[j];
+  const options=uniquePracticeRows(cueRows.filter(c=>c.text.startsWith(prefix)&&c.text.length>=4));
+  const c=options[j]||options[0];
   const change=(k,m)=>"document.getElementById('slotPractice').innerHTML=slotPractice("+k+","+m+")";
   return "<h3>换半句，听整句</h3><small>先选开头，再换后半句。保留教学原字幕，部分含普通话。</small><div>"+
     starts.map((s,k)=>btn(s+"…",change(k,0),k===n)).join("")+
-    '</div><p class="slotLine">'+prefix+"<strong>"+bottle(c.text.slice(2))+"</strong></p>"+
+    '</div>'+(c?'<p class="slotLine">'+prefix+"<strong>"+bottle(c.text.slice(2))+"</strong></p>"+
     options.map((r,k)=>btn(bottle(r.text.slice(2)),change(n,k),k===j)).join("")+
     '<p>'+cueButton(c,"听这一句")+' '+btn("下一句",change(n,(j+1)%options.length))+'</p>'+
-    [...c.text].map(ch=>characters.has(ch)?btn(ch,"detail("+characters.get(ch).id+")"):"").join("");
+    [...c.text].map(ch=>characters.has(ch)?btn(ch,"detail("+characters.get(ch).id+")"):"").join(""):"<p>暂无对应原声，请选择其他开头。</p>");
 }
 
 const patterns=[
@@ -824,7 +778,7 @@ const patterns=[
 ];
 function phraseLab(n=0,offset=0){
   const [name,hint,rule]=patterns[n];
-  const rows=cueRows.filter(c=>[...c.text].length>=4 && rule.test(c.text));
+  const rows=practice108.filter(c=>rule.test(c.text));
   const go=(i)=>"phraseLab("+i+");document.getElementById('phraseLab').scrollIntoView({block:'center'})";
   return '<h3>从原话学组句</h3>'+patterns.map(([t],i)=>btn(t,"document.getElementById('phraseLab').innerHTML="+go(i),i===n)).join("")+
     '<p>'+hint+' · '+rows.length+' 条教学片段</p><div class="cueGrid">'+rows.slice(offset,offset+6).map(cueCard).join("")+'</div>'+
@@ -841,24 +795,41 @@ function stageList(n=0,offset=0){
  clips.slice(offset,offset+8).map(([a,z])=>'<a rel="noopener" target="_blank" href="https://www.bilibili.com/video/'+bv+'/?p=1&t='+Math.floor(a/1000)+'">'+fmt(a)+" — "+fmt(z)+"</a>").join("")+
  '<div>'+(offset?btn("上一组",go(n,offset-8)):"")+btn("换一组",go(n,(offset+8)%clips.length<8?0:offset+8))+"</div>";
 }
-const scenes108=[["问候",/好|见|谢|早安/],["家庭",/爸|妈|姐|兄|妹|弟|家|屋|妻|老公/],["饮食",/食|饭|餐|饼|粉|粥|饮|水|菜/],["买卖",/买|卖|钱|贵|块|斤|老板|便宜/],["出行",/来|去|车|站|路|行|到/],["天气",/热|冷|雨|风|天气/],["时间",/日|明|今|早|晚|时|年|夜/],["求助",/帮|请|借|报警|打电话/],["工作",/工|班|做|事|老板/],["渔农",/鱼|海|田|种|虾|农/],["节庆",/节|中秋|新年|月饼|红包/],["全部",/./]];
-const practice108=cueRows.filter(c=>[...c.text].length>=4);
+const scenes108=[["问候",/好|见|谢|早安/],["家庭",/爸|妈|姐|兄|妹|弟|家|屋|妻|老公/],["饮食",/食|饭|餐|饼|粉|粥|饮|水|菜/],["买卖",/买|卖|钱|贵|块|斤|老板|便宜/],["出行",/来|去|车|站|路|行|到/],["天气",/热|冷|雨|风|天气/],["时间",/日|明|今|早|晚|时|年|夜/],["求助",/帮|请|借|报警|打电话/],["工作",/工|班|做|事|老板/],["渔农",/鱼|海|田|种|虾|农/],["节庆",/节|中秋|新年|月饼|红包/],["日常交流",/./],["全部",/./]];
+// Preserve source cue IDs; short conversational subtitles are useful too.
+function uniquePracticeRows(rows){
+ const seen=new Set();
+ return rows.filter(c=>{
+   const key=String(c.text||"").replace(/[\s，。！？、,.!?]/g,"");
+   if(key.length<2||seen.has(key))return false;
+   seen.add(key);return true;
+ });
+}
+const shortPractice108=new Set(["真便宜","几点啦","好啊","保重","来啊","放手","无得","汝先","给汝","让开","注意","玩啊","我饱了","我请客","等一等","慢一点","不要紧","没问题","无担心","无客气","帮帮我","怎么样","汝呢","无使惊","太好了","我也是","我同意","让我来","我保证","我拒绝","别客气","我迷路了"]);
+const reconstructed108=[{"cue_id":"R001","parts":["H0889","H0890"],"scene":"家庭","subtitle":"这只狗无咬人","source":"BV1HL4y1H7Ug","start_cs":179614,"end_cs":179873,"status":"reconstructed_subtitle_pending_audio_review"},{"cue_id":"R002","parts":["H1105","H1106"],"scene":"工作","subtitle":"伊工作效率好高","source":"BV1HL4y1H7Ug","start_cs":224721,"end_cs":225005,"status":"reconstructed_subtitle_pending_audio_review"},{"cue_id":"R003","parts":["H1126","H1127"],"scene":"工作","subtitle":"我要做的工作太多了","source":"BV1HL4y1H7Ug","start_cs":229377,"end_cs":229641,"status":"reconstructed_subtitle_pending_audio_review"},{"cue_id":"R004","parts":["H1154","H1155"],"scene":"日常交流","subtitle":"汝是离开还是留下","source":"BV1HL4y1H7Ug","start_cs":236233,"end_cs":236467,"status":"reconstructed_subtitle_pending_audio_review"},{"cue_id":"R005","parts":["H1163","H1164"],"scene":"日常交流","subtitle":"汝要举行聚会吗","source":"BV1HL4y1H7Ug","start_cs":238578,"end_cs":238811,"status":"reconstructed_subtitle_pending_audio_review"},{"cue_id":"R006","parts":["H1205","H1206","H1207"],"scene":"工作","subtitle":"我今天上班迟到了","source":"BV1HL4y1H7Ug","start_cs":247285,"end_cs":247630,"status":"reconstructed_subtitle_pending_audio_review"},{"cue_id":"R007","parts":["H1246","H1247"],"scene":"工作","subtitle":"我想有一份兼职工作","source":"BV1HL4y1H7Ug","start_cs":255862,"end_cs":256177,"status":"reconstructed_subtitle_pending_audio_review"},{"cue_id":"R008","parts":["H1266","H1267"],"scene":"出行","subtitle":"我的行李还在上面","source":"BV1HL4y1H7Ug","start_cs":260377,"end_cs":260636,"status":"reconstructed_subtitle_pending_audio_review"},{"cue_id":"R009","parts":["H1276","H1277"],"scene":"日常交流","subtitle":"跟汝说话好愉快","source":"BV1HL4y1H7Ug","start_cs":262391,"end_cs":262647,"status":"reconstructed_subtitle_pending_audio_review"},{"cue_id":"R010","parts":["H1292","H1293"],"scene":"日常交流","subtitle":"我们意见无统一","source":"BV1HL4y1H7Ug","start_cs":265713,"end_cs":265902,"status":"reconstructed_subtitle_pending_audio_review"},{"cue_id":"R011","parts":["H1302","H1303"],"scene":"日常交流","subtitle":"汝看上去很无在乎","source":"BV1HL4y1H7Ug","start_cs":267872,"end_cs":268129,"status":"reconstructed_subtitle_pending_audio_review"},{"cue_id":"R012","parts":["H1315","H1316","H1317"],"scene":"工作","subtitle":"伊觉得我讲课很有趣","source":"BV1HL4y1H7Ug","start_cs":270945,"end_cs":271310,"status":"reconstructed_subtitle_pending_audio_review"},{"cue_id":"R013","parts":["H1339","H1340"],"scene":"饮食","subtitle":"我想食一个冰淇淋","source":"BV1HL4y1H7Ug","start_cs":275856,"end_cs":276110,"status":"reconstructed_subtitle_pending_audio_review"},{"cue_id":"R014","parts":["H1346","H1347"],"scene":"日常交流","subtitle":"我在这件事上花了不少时间","source":"BV1HL4y1H7Ug","start_cs":277453,"end_cs":277790,"status":"reconstructed_subtitle_pending_audio_review"},{"cue_id":"R015","parts":["H1349","H1350"],"scene":"求助","subtitle":"我在这附近掉了钥匙","source":"BV1HL4y1H7Ug","start_cs":278233,"end_cs":278560,"status":"reconstructed_subtitle_pending_audio_review"},{"cue_id":"R016","parts":["H1409","H1410","H1411"],"scene":"日常交流","subtitle":"我把汝当成我的朋友","source":"BV1HL4y1H7Ug","start_cs":290677,"end_cs":291027,"status":"reconstructed_subtitle_pending_audio_review"},{"cue_id":"R017","parts":["H1413","H1414","H1415"],"scene":"出行","subtitle":"我每日踩单车上落班","source":"BV1HL4y1H7Ug","start_cs":291510,"end_cs":291905,"status":"reconstructed_subtitle_pending_audio_review"},{"cue_id":"R018","parts":["H1428","H1429"],"scene":"饮食","subtitle":"瓶子里有糖吗","source":"BV1HL4y1H7Ug","start_cs":294696,"end_cs":294946,"status":"reconstructed_subtitle_pending_audio_review"},{"cue_id":"R019","parts":["D0739","D0740","D0741"],"scene":"工作","subtitle":"文科班科目除了语文数学英语还有历史政治地理体育","source":"BV1dM4y1w7MZ","start_cs":146773,"end_cs":147438,"status":"reconstructed_subtitle_pending_audio_review"},{"cue_id":"R020","parts":["D1071","D1072"],"scene":"节庆","subtitle":"十五的月亮十六圆","source":"BV1dM4y1w7MZ","start_cs":209236,"end_cs":209459,"status":"reconstructed_subtitle_pending_audio_review"},{"cue_id":"R021","parts":["D1585","D1586"],"scene":"家庭","subtitle":"不是一见钟情也不是说停就停","source":"BV1dM4y1w7MZ","start_cs":295264,"end_cs":295606,"status":"reconstructed_subtitle_pending_audio_review"},{"cue_id":"R022","parts":["H0816","H0817"],"scene":"日常交流","subtitle":"我有一个咪想给汝看","source":"BV1HL4y1H7Ug","start_cs":165644,"end_cs":165954,"status":"reconstructed_subtitle_pending_audio_review"}];
+const curatedScene108={"CH02":"问候","CH03":"问候","CH04":"问候","D0202":"问候","D0204":"问候","D0208":"问候","D0210":"问候","D0212":"问候","D0215":"问候","D0227":"问候","D0235":"问候","D0347":"问候","ci02":"家庭","H0112":"家庭","Sz01":"饮食","Sz13":"饮食","D0051":"饮食","D0058":"饮食","D0062":"饮食","D0085":"饮食","D0434":"饮食","D0447":"饮食","D0792":"饮食","H0177":"饮食","H0217":"饮食","D0120":"买卖","D0124":"买卖","D0126":"买卖","D0131":"买卖","D0133":"买卖","D0182":"买卖","D0791":"买卖","D0957":"买卖","D0958":"买卖","D0970":"买卖","D0971":"买卖","D0976":"买卖","D0977":"买卖","H0232":"买卖","ci04":"出行","ci05":"出行","ci06":"出行","ci08":"出行","ci09":"出行","ci10":"出行","ci11":"出行","D0223":"出行","D0902":"出行","D0904":"出行","D0906":"出行","D0907":"出行","D0916":"出行","D0917":"出行","ci07":"时间","D0860":"时间","H0201":"时间","ci01":"求助","D1032":"求助","D1721":"求助","D1745":"求助","H0252":"求助","D0544":"工作","D0546":"工作","D0556":"工作","D0560":"工作","D0563":"工作","D0565":"工作","D0600":"工作","D0602":"工作","D0613":"工作","D0723":"工作","D0746":"工作","D0777":"工作","H1038":"工作","D0719":"节庆","D1063":"节庆","D1074":"节庆","D1089":"节庆","gg01":"日常交流","gg02":"日常交流","gg03":"日常交流","gg04":"日常交流","D0056":"日常交流","D0057":"日常交流","D0060":"日常交流","D0061":"日常交流","D0081":"日常交流","D0083":"日常交流","D0129":"日常交流","D0237":"日常交流","D0239":"日常交流","D0241":"日常交流","D0243":"日常交流","D0252":"日常交流","D0264":"日常交流","D0649":"日常交流","D0653":"日常交流","D0661":"日常交流","D0675":"日常交流","D0779":"日常交流","D0780":"日常交流","D0787":"日常交流","D0854":"日常交流","D0862":"日常交流","D0863":"日常交流","D1014":"日常交流","D1019":"日常交流","D1022":"日常交流","D1028":"日常交流","D1036":"日常交流","D1037":"日常交流","D1039":"日常交流","D1040":"日常交流","D1794":"日常交流","D1796":"日常交流","D1812":"日常交流","D1820":"日常交流","H0191":"日常交流","H0302":"日常交流","H0416":"日常交流","D1541":"家庭","D1591":"家庭","D1593":"家庭","D1596":"家庭","D1605":"家庭","H0124":"家庭","H0300":"家庭","H0961":"家庭","H1055":"家庭","H0144":"问候","H0157":"问候","H0159":"问候","H0213":"问候","H0223":"问候","H0392":"问候","H0250":"问候","D2000":"饮食","D2001":"饮食","H0134":"饮食","H0142":"饮食","H0483":"饮食","D1910":"买卖","D1915":"买卖","H0865":"买卖","H0042":"出行","H0044":"出行","H0207":"出行","H0256":"出行","H0276":"出行","H0284":"出行","H0347":"出行","H0434":"出行","H1024":"出行","H0197":"天气","D1988":"时间","H0102":"时间","H0171":"时间","H0185":"时间","H0278":"时间","H0349":"时间","H0362":"时间","H0711":"时间","D1718":"求助","D1724":"求助","D1725":"求助","D1730":"求助","D1732":"求助","D1733":"求助","D1735":"求助","D1743":"求助","D1744":"求助","D1748":"求助","H0110":"求助","H0130":"求助","H0136":"求助","H0155":"求助","H0193":"求助","H0209":"求助","H0234":"求助","H0254":"求助","H0304":"求助","H0472":"求助","H1426":"求助","H1435":"求助","H0173":"工作","H0390":"工作","H0436":"工作","D2051":"节庆","D2074":"节庆","D2081":"节庆","D1557":"日常交流","D1579":"日常交流","D1799":"日常交流","D1806":"日常交流","D1816":"日常交流","D1822":"日常交流","D1827":"日常交流","D1975":"日常交流","D1979":"日常交流","D2006":"日常交流","D2008":"日常交流","H0001":"日常交流","H0003":"日常交流","H0032":"日常交流","H0036":"日常交流","H0048":"日常交流","H0088":"日常交流","H0090":"日常交流","H0092":"日常交流","H0094":"日常交流","H0114":"日常交流","H0116":"日常交流","H0120":"日常交流","H0122":"日常交流","H0128":"日常交流","H0149":"日常交流","H0151":"日常交流","H0153":"日常交流","H0165":"日常交流","H0167":"日常交流","H0169":"日常交流","H0175":"日常交流","H0181":"日常交流","H0187":"日常交流","H0195":"日常交流","H0199":"日常交流","H0203":"日常交流","H0205":"日常交流","H0211":"日常交流","H0215":"日常交流","H0219":"日常交流","H0221":"日常交流","H0230":"日常交流","H0243":"日常交流","H0245":"日常交流","H0258":"日常交流","H0260":"日常交流","H0267":"日常交流","H0274":"日常交流","H0280":"日常交流","H0282":"日常交流","H0289":"日常交流","H0298":"日常交流","H0306":"日常交流","H0311":"日常交流","H0330":"日常交流","H0375":"日常交流","H0463":"日常交流","H0477":"日常交流","H0479":"日常交流","H0481":"日常交流","H0542":"日常交流","H0560":"日常交流","H0617":"日常交流","H0688":"日常交流","H0814":"日常交流","H0921":"日常交流","H0956":"日常交流","H1003":"日常交流","H1006":"日常交流","H1011":"日常交流","H1013":"日常交流","H1060":"日常交流","H1074":"日常交流","H1109":"日常交流","H1132":"日常交流","H1213":"日常交流","H1309":"日常交流","H1319":"日常交流","H1352":"日常交流","H1353":"日常交流","H1421":"日常交流","CH01":"问候","CH05":"问候","H0054":"问候","H0060":"问候","H0070":"问候","H0140":"问候","H0183":"问候","D1561":"问候","D1555":"家庭","H0040":"饮食","H0046":"饮食","D0135":"饮食","D0143":"买卖","D0942":"买卖","D0875":"出行","D0877":"出行","D0881":"出行","D0885":"出行","D0887":"出行","D0891":"出行","H0050":"出行","H0068":"出行","H0360":"出行","H0076":"求助","H0108":"求助","H0161":"求助","H0381":"求助","H0096":"求助","D1079":"天气","H0034":"工作","H0324":"工作","D0040":"日常交流","D0042":"日常交流","D0044":"日常交流","D0114":"日常交流","D0122":"日常交流","D0554":"日常交流","D1559":"日常交流","D1795":"日常交流","D1815":"日常交流","H0005":"日常交流","H0007":"日常交流","H0009":"日常交流","H0011":"日常交流","H0013":"日常交流","H0015":"日常交流","H0017":"日常交流","H0019":"日常交流","H0026":"日常交流","H0028":"日常交流","H0030":"日常交流","H0052":"日常交流","H0058":"日常交流","H0062":"日常交流","H0064":"日常交流","H0066":"日常交流","H0074":"日常交流","H0082":"日常交流","H0084":"日常交流","H0086":"日常交流","H0098":"日常交流","H0100":"日常交流","H0106":"日常交流","H0118":"日常交流","H0126":"日常交流","H0163":"日常交流","H0179":"日常交流","H0862":"日常交流","H0954":"日常交流","H1437":"日常交流","R001":"家庭","R002":"工作","R003":"工作","R004":"日常交流","R005":"日常交流","R006":"工作","R007":"工作","R008":"出行","R009":"日常交流","R010":"日常交流","R011":"日常交流","R012":"工作","R013":"饮食","R014":"日常交流","R015":"求助","R016":"日常交流","R017":"出行","R018":"饮食","D1016":"日常交流","H0225":"日常交流","H1407":"日常交流","D1567":"家庭","D2064":"节庆","D2069":"节庆","R019":"工作","R020":"节庆","R021":"家庭","R022":"日常交流"};
+for(const r of reconstructed108){const first=cueByCode.get(r.parts[0]);const c={...first,code:r.cue_id,i:cueRows.length,text:r.subtitle,gloss:"连续字幕整理，尚待听审",start:r.start_cs,end:r.end_cs,value:norm(reading(r.subtitle).filter(Boolean).join(" "))};c.plain=untoned(c.value);cueRows.push(c);cueByCode.set(c.code,c);}
+const practice108=uniquePracticeRows(cueRows.filter(c=>curatedScene108[c.code]));
+function sceneDictionary108(c){
+ const found=words.filter(w=>w.word.length>1&&c.text.includes(w.word)).sort((a,b)=>b.word.length-a.word.length).slice(0,8);
+ const singles=[...new Set([...c.text])].map(ch=>characters.get(ch)).filter(Boolean);
+ return [...new Map([...found,...singles].map(w=>[w.word,w])).values()].map(w=>btn(bottle(w.word),"detail("+w.id+")")).join("");
+}
 let sceneQuery="",sceneN=0,chosen108=read("practice108",[]);
 function sceneRows108(n=sceneN,k=0){
  sceneN=n;
- const list=practice108.filter(c=>(n===-1?chosen108.includes(c.code):scenes108[n][1].test(c.text))&&(c.text+c.gloss+c.value+c.plain).includes(sceneQuery));
- const c=list[k],go=(i,j=0)=>"sceneRows108("+i+","+j+")";
- $("#scenes108").innerHTML=scenes108.map(([t],i)=>btn(t,go(i),i===n)).join("")+btn("收藏复习",go(-1),n===-1)+
- (c?'<p>听原话，再试着补全后半句　'+(k+1)+' / '+list.length+'</p>'+cueButton(c,"听原话")+'<details><summary>'+bottle([...c.text].slice(0,2).join(""))+'＿＿</summary><h3>'+bottle(c.text)+'</h3>'+bottle(c.gloss||"教学原字幕，可能包含普通话")+'</details>'+
- btn(chosen108.includes(c.code)?"取消收藏":"收藏","toggle108("+c.i+","+k+")")+btn("上一句",go(n,(k+list.length-1)%list.length))+btn("下一句",go(n,(k+1)%list.length)):"<p>暂无匹配的原话，试试其他关键词或场景。</p>");
+ const list=practice108.filter(c=>(n===-1?chosen108.includes(c.code):n===scenes108.length-1||curatedScene108[c.code]===scenes108[n][0])&&norm(c.text+(c.gloss||"")+c.value+c.plain).includes(sceneQuery));
+ const size=12,offset=Math.max(0,Math.min(k,Math.max(0,Math.ceil(list.length/size)-1)));
+ const go=(i,j=0)=>"sceneRows108("+i+","+j+")";
+ const tabs=scenes108.map(([t],i)=>btn(t+" · "+practice108.filter(c=>i===scenes108.length-1||curatedScene108[c.code]===t).length,go(i),i===n)).join("");
+ $("#scenes108").innerHTML='<div class="sceneTabsUnified">'+tabs+'</div><div class="sceneListHead"><h3>'+(n===-1?"收藏复习":scenes108[n][0])+' <small>'+list.length+' 句</small></h3>'+btn("收藏复习",go(-1),n===-1)+'</div>'+
+ (list.length?list.slice(offset*size,(offset+1)*size).map(c=>'<article class="sceneSentenceUnified"><div class="sceneSentenceTop"><strong>'+bottle(c.text)+'</strong>'+cueButton(c,"听原声")+'</div>'+(c.gloss?'<p>'+bottle(c.gloss)+'</p>':'')+'<details><summary>字词与相关表达</summary><div>'+sceneDictionary108(c)+'</div><small>字典文本匹配，义项与连读待核。</small><div>'+practice108.filter(v=>v.code!==c.code&&curatedScene108[v.code]===curatedScene108[c.code]).slice(0,3).map(v=>cueButton(v,bottle(v.text))).join("")+'</div><small>'+bottle(c.topic)+' · '+stamp(c.start)+' · 教学字幕待听审</small></details>'+btn(chosen108.includes(c.code)?"取消收藏":"收藏","toggle108("+c.i+","+offset+")")+'</article>').join("")+'<div class="scenePagerUnified">'+(offset?btn("上一页",go(n,offset-1)):"")+'<small>'+(offset+1)+' / '+Math.ceil(list.length/size)+'</small>'+(offset+1<Math.ceil(list.length/size)?btn("下一页",go(n,offset+1)):"")+'</div>':'<p>暂无匹配的语句。</p>');
 }
 function toggle108(i,k){
  const id=cueRows[i].code;
  chosen108=chosen108.includes(id)?chosen108.filter(x=>x!==id):[...chosen108,id];
- localStorage.setItem("practice108",JSON.stringify(chosen108));
- sceneRows108(sceneN,sceneN===-1?0:k);
+ localStorage.setItem("practice108",JSON.stringify(chosen108));sceneRows108(sceneN,k);
 }
-
 const historyHashes=["#history","#history-geology","#history-human"];
 function route109(){
   render(historyHashes.includes(location.hash)?9:location.hash==="#culture"?8:location.hash==="#listen"?7:0);
