@@ -133,8 +133,8 @@ function makePhrase(seq, pace = 1) {
         x = (time - lead) / length,
         t = clamp(x),
         tail = length + lead - time;
-      const transition = clamp((x + 0.05) * 4.3);
-      const closing = nasal ? clamp((t - 0.65) * 4) : 0;
+      const transition = raisedCosine((x + 0.05) * 4.3);
+      const closing = nasal ? raisedCosine((t - 0.65) * 4) : 0;
       const block = stop ? clamp(1 - tail / Math.min(0.049, length * 0.26)) : 0;
       // ia、ua 等先短暂经过介音再进入韵腹，ai、au 等保留前段韵腹。
       const progress = clamp((t - 0.055) / (nasal ? 0.65 : stop ? 0.7 : 0.87));
@@ -164,12 +164,12 @@ function makePhrase(seq, pace = 1) {
             f = o ? from[k] + (fmid - from[k]) * transition : fmid;
             if (bridgeIn && !o)
               f +=
-                (vowels[prev.body.at(-1)][k] - f) * (1 - clamp(t * 7)) * 0.45;
+                (vowels[prev.body.at(-1)][k] - f) * (1 - raisedCosine(t * 7)) * 0.45;
             if (bridgeOut)
               f +=
                 ((vowels[following.onset] || vowels[following.body[0]])[k] -
                   f) *
-                clamp(1 - tail / 0.037) *
+                raisedCosine(1 - tail / 0.045) *
                 0.55;
             if (nasal) f += (vowels[c][k] - f) * closing;
             if (stop) f += (closure[k] - f) * block * block * (3 - 2 * block);
@@ -217,7 +217,7 @@ function makePhrase(seq, pace = 1) {
           (0.00085 * voiced + (air || o === "h" ? 0.014 * (1 - voiced) : 0));
       let sample = 0;
       for (let k = 0; k < 4; k++) {
-        poles[k] += (targets[k]-poles[k])*0.035;
+        poles[k] += (targets[k]-poles[k])*0.022;
         const r = radii[k],
           y = source + poles[k] * state[k] - r * r * delayed[k];
         delayed[k] = state[k];
@@ -233,7 +233,7 @@ function makePhrase(seq, pace = 1) {
         if (hiss)
           frication = 0.075 * (o === "z" ? 0.45 : 1) * Math.sin(Math.PI * a);
         if (plosive) frication += 0.085 * Math.exp(-time * 170) * raisedCosine(time / 0.0015);
-        if (o === "h" || air) frication += 0.027 * raisedCosine((1-a)/0.25);
+        if (o === "h" || air) frication += 0.027 * raisedCosine(a/0.12) * raisedCosine((1-a)/0.25);
       }
       // 送气与擦音分开塑形。舌尖的高频噪声比双唇爆破更强，避免不同声母只差时长。
       const turbulence =
@@ -246,7 +246,7 @@ function makePhrase(seq, pace = 1) {
               : breath;
       previousNoise = breath;
       // Band-limit the direct consonant excitation, not the voiced signal.
-      shapedNoise += (turbulence - shapedNoise) * 0.62;
+      shapedNoise += (turbulence - shapedNoise) * (hiss ? 0.62 : 0.48);
       const fade =
         (bridgeIn ? 1 - (smoothLinks ? 0.1 : 0.36) * (1 - raisedCosine(time / 0.012)) : raisedCosine(time / 0.012)) *
         (bridgeOut
