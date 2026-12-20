@@ -8,3 +8,11 @@ Colors and display offsets added in browser. Not for manufacturing.
 Blade section data derived from WT_Ontology/IEA-15-240-RWT.yaml in the same repository
 Git blob 64d7f0e4dbdfceaf23e386a2f077b894dd3994c2. Extracted airfoil coordinates at 10
 stations, rounded, interpolated chord, twist, position and 18 regional thickness fields.
+
+yaw2019.bin, L15.svg and WT15-D05.svg derive from yaw_spring.STEP in
+https://github.com/IEAWindSystems/IEA-15-240-RWT/tree/master/CAD/deprecated
+IEA-15-240-RWT_Solidworks.zip, blob 1a1cb961cc5dc1289bef295c0c946536a1857cc7.
+Apache-2.0. Modified by tessellation, axis remapping, quantization, projection
+and plane intersection. Deprecated analysis assembly, not current design data.
+profile.json, tower and monopile meshes and WT15-D04.svg use the above WindIO
+source, extracted shell intervals and reference-axis offsets.
