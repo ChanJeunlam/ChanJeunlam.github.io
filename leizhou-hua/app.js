@@ -502,6 +502,7 @@ function composeLine108(){
  const [v,os]=composeActions108[composeAction108],o=os[composeObject108],e=composeAdvanced108?composeExtra108.map((x,i)=>composeExtras108[i][1][x]):["","","",""],m=composeMeasures108[o],q=composeAdvanced108&&m&&composeNumber108?["","一","两","三"][composeNumber108]+m:"";
  return composeSubjects108[composeSubject108]+e[0]+e[1]+e[2]+v+q+o+e[3];
 }
+const relatedTerms108={鱼:["鱼肉"],粥:["一碗粥","番薯粥","沙虫粥"],菜:["买菜","炒菜","白菜"],肉:["鸡肉","牛肉","鱼肉"],饭:["食饭","煮饭"],茶:["饮茶","喝茶"],水:["饮水","喝水"],衫:["洗衫","衣服"],书:["看书","读书"],车:["开车","坐车"],蛋:["鸡蛋"],汤:["煲汤","鸡汤"],鸭:["白切鸭","鸭肉"],鸡:["白切鸡","鸡肉"],虾:["油炸虾饼"],药:["买药","食药"]};
 function composeVoices108(line,verb,object){
  const key=clean(line),phrase=clean(verb+object);
  const hits=[],seen=new Set();
@@ -509,7 +510,7 @@ function composeVoices108(line,verb,object){
   const t=clean(c.text);
   if(!t||seen.has(t))continue;
   const gloss=c.layer==="mandarin";
-  const rank=t===key?0:t.includes(key)?1:t===phrase?2:t.includes(phrase)?3:t===object?4:t.includes(object)&&object.length>1?5:t===verb?6:99;
+  const rank=t===key?0:t.includes(key)?1:t===phrase?2:t.includes(phrase)?3:t===object?4:t.includes(object)&&object.length>1?5:t===verb?6:relatedTerms108[object]?.includes(t)?7:99;
   if(rank===99)continue;
   seen.add(t);
   hits.push({c,rank,gloss});
@@ -517,7 +518,7 @@ function composeVoices108(line,verb,object){
  hits.sort((a,b)=>a.rank-b.rank||a.c.text.length-b.c.text.length);
  if(!hits.length)return '<p>暂无匹配原声</p>';
  return '<div class="composeRecordings">'+hits.slice(0,3).map(({c,rank,gloss})=>{
-  const kind=gloss?"相关释义":rank===0?"整句原声":rank===1||rank===3||rank===5?"相关原句":"词语原声";
+  const kind=rank===7?"相关词句":gloss?"相关释义":rank===0?"整句原声":rank===1||rank===3||rank===5?"相关原句":"词语原声";
   return '<div class="sceneRelatedAudio"><span>'+kind+' · '+bottle(c.text)+'</span>'+cueButton(c,"听原声")+'</div>';
  }).join("")+'</div>';
 }

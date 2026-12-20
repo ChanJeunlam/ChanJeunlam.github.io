@@ -73,3 +73,10 @@
 .timeChoice a{flex:1;text-align:center;padding:12px 0;border-radius:12px;background:#e5eee9;color:#145b50;text-decoration:none}
 .geology .timeChoice a:first-child,.human .timeChoice a:last-child{background:#145b50;color:white}
 .voice109 select{display:block;width:100%;min-width:0;max-width:100%;margin:10px 0}.voice109 a{max-width:100%;overflow-wrap:anywhere}.voice109 #vTimes>a:first-child{background:none;font-weight:bold;margin:0;padding:0}
+
+#historyView .timeDoor.roots{background:#124b4c url(roots.svg) right center/min(48%,440px) auto no-repeat;color:#e8f7ee}
+#historyView .timeDoor.roots h2{color:white}
+#historyView .timeDoor.roots small{color:#ffdb98}
+@media(max-width:650px){
+ #historyView .timeDoor.roots{padding-bottom:132px;background-position:right bottom;background-size:auto 136px}
+}
