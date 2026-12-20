@@ -135,7 +135,10 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-BV1pbMX6kEzm"
       ],
-      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料"
+      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料",
+      "ingestedAt": "2026-12-19T02:25:11.000Z",
+      "ingestCommit": "25bf7fda619c6d2f57b46d416e52659da5122187",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-BV1mqkfBnEpp",
@@ -161,7 +164,10 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-BV1mqkfBnEpp"
       ],
-      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料"
+      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料",
+      "ingestedAt": "2026-12-19T02:25:11.000Z",
+      "ingestCommit": "25bf7fda619c6d2f57b46d416e52659da5122187",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-BV17tXQB6EFr",
@@ -187,7 +193,10 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-BV17tXQB6EFr"
       ],
-      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料"
+      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料",
+      "ingestedAt": "2026-12-19T02:25:11.000Z",
+      "ingestCommit": "25bf7fda619c6d2f57b46d416e52659da5122187",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-BV1bmooY4EVo",
@@ -213,7 +222,10 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-BV1bmooY4EVo"
       ],
-      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料"
+      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料",
+      "ingestedAt": "2026-12-19T02:25:11.000Z",
+      "ingestCommit": "25bf7fda619c6d2f57b46d416e52659da5122187",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-BV1B7UdYUEWx",
@@ -239,7 +251,10 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-BV1B7UdYUEWx"
       ],
-      "dialectStatus": "标题仅说明方言主题，未确认具体语言"
+      "dialectStatus": "标题仅说明方言主题，未确认具体语言",
+      "ingestedAt": "2026-12-19T02:25:11.000Z",
+      "ingestCommit": "25bf7fda619c6d2f57b46d416e52659da5122187",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-BV1Mj421R7rM",
@@ -265,7 +280,10 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-BV1Mj421R7rM"
       ],
-      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料"
+      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料",
+      "ingestedAt": "2026-12-19T02:25:11.000Z",
+      "ingestCommit": "25bf7fda619c6d2f57b46d416e52659da5122187",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-BV1AKAaznEUA",
@@ -291,7 +309,10 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-BV1AKAaznEUA"
       ],
-      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料"
+      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料",
+      "ingestedAt": "2026-12-19T02:25:11.000Z",
+      "ingestCommit": "25bf7fda619c6d2f57b46d416e52659da5122187",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-BV1uaAazaEym",
@@ -317,7 +338,10 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-BV1uaAazaEym"
       ],
-      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料"
+      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料",
+      "ingestedAt": "2026-12-19T02:25:11.000Z",
+      "ingestCommit": "25bf7fda619c6d2f57b46d416e52659da5122187",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-BV1BVAXzNErj",
@@ -343,7 +367,10 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-BV1BVAXzNErj"
       ],
-      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料"
+      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料",
+      "ingestedAt": "2026-12-19T02:25:11.000Z",
+      "ingestCommit": "25bf7fda619c6d2f57b46d416e52659da5122187",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-BV1oULs66Ett",
@@ -369,7 +396,10 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-BV1oULs66Ett"
       ],
-      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料"
+      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料",
+      "ingestedAt": "2026-12-19T02:25:11.000Z",
+      "ingestCommit": "25bf7fda619c6d2f57b46d416e52659da5122187",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-BV19xYK6sEGs",
@@ -395,7 +425,10 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-BV19xYK6sEGs"
       ],
-      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料"
+      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料",
+      "ingestedAt": "2026-12-19T02:25:11.000Z",
+      "ingestCommit": "25bf7fda619c6d2f57b46d416e52659da5122187",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-BV1iJ4m1J7aF",
@@ -420,7 +453,10 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "LY-BV1iJ4m1J7aF"
-      ]
+      ],
+      "ingestedAt": "2026-12-19T02:25:11.000Z",
+      "ingestCommit": "25bf7fda619c6d2f57b46d416e52659da5122187",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-BV1w94y157PC",
@@ -445,7 +481,10 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "LY-BV1w94y157PC"
-      ]
+      ],
+      "ingestedAt": "2026-12-19T02:25:11.000Z",
+      "ingestCommit": "25bf7fda619c6d2f57b46d416e52659da5122187",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-BV1684y1E7JP",
@@ -470,7 +509,10 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "LY-BV1684y1E7JP"
-      ]
+      ],
+      "ingestedAt": "2026-12-19T02:25:11.000Z",
+      "ingestCommit": "25bf7fda619c6d2f57b46d416e52659da5122187",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-BV1UG4y1P7Se",
@@ -495,7 +537,10 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "LY-BV1UG4y1P7Se"
-      ]
+      ],
+      "ingestedAt": "2026-12-19T02:25:11.000Z",
+      "ingestCommit": "25bf7fda619c6d2f57b46d416e52659da5122187",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-BV1WC4y197ms",
@@ -520,7 +565,10 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "LY-BV1WC4y197ms"
-      ]
+      ],
+      "ingestedAt": "2026-12-19T02:25:11.000Z",
+      "ingestCommit": "25bf7fda619c6d2f57b46d416e52659da5122187",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-BV16u4y1H7NX",
@@ -545,7 +593,10 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "LY-BV16u4y1H7NX"
-      ]
+      ],
+      "ingestedAt": "2026-12-19T02:25:11.000Z",
+      "ingestCommit": "25bf7fda619c6d2f57b46d416e52659da5122187",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-BV1ek4y1w7J2",
@@ -570,7 +621,10 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "LY-BV1ek4y1w7J2"
-      ]
+      ],
+      "ingestedAt": "2026-12-19T02:25:11.000Z",
+      "ingestCommit": "25bf7fda619c6d2f57b46d416e52659da5122187",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-BV1v84y1p7gP",
@@ -595,7 +649,10 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "LY-BV1v84y1p7gP"
-      ]
+      ],
+      "ingestedAt": "2026-12-19T02:25:11.000Z",
+      "ingestCommit": "25bf7fda619c6d2f57b46d416e52659da5122187",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-BV1KQ4y147qN",
@@ -620,7 +677,10 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "LY-BV1KQ4y147qN"
-      ]
+      ],
+      "ingestedAt": "2026-12-19T02:25:11.000Z",
+      "ingestCommit": "25bf7fda619c6d2f57b46d416e52659da5122187",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-BV1Nw411T7r8",
@@ -645,7 +705,10 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "LY-BV1Nw411T7r8"
-      ]
+      ],
+      "ingestedAt": "2026-12-19T02:25:11.000Z",
+      "ingestCommit": "25bf7fda619c6d2f57b46d416e52659da5122187",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-BV1P94y1J7Sr",
@@ -670,7 +733,10 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "LY-BV1P94y1J7Sr"
-      ]
+      ],
+      "ingestedAt": "2026-12-19T02:25:11.000Z",
+      "ingestCommit": "25bf7fda619c6d2f57b46d416e52659da5122187",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-BV1gj411L7b3",
@@ -695,7 +761,10 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "LY-BV1gj411L7b3"
-      ]
+      ],
+      "ingestedAt": "2026-12-19T02:25:11.000Z",
+      "ingestCommit": "25bf7fda619c6d2f57b46d416e52659da5122187",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-BV11p4y1f79V",
@@ -720,7 +789,10 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "LY-BV11p4y1f79V"
-      ]
+      ],
+      "ingestedAt": "2026-12-19T02:25:11.000Z",
+      "ingestCommit": "25bf7fda619c6d2f57b46d416e52659da5122187",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-BV1894y1E7w9",
@@ -745,7 +817,10 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "LY-BV1894y1E7w9"
-      ]
+      ],
+      "ingestedAt": "2026-12-19T02:25:11.000Z",
+      "ingestCommit": "25bf7fda619c6d2f57b46d416e52659da5122187",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-BV1za4y1o7cP",
@@ -770,7 +845,10 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "LY-BV1za4y1o7cP"
-      ]
+      ],
+      "ingestedAt": "2026-12-19T02:25:11.000Z",
+      "ingestCommit": "25bf7fda619c6d2f57b46d416e52659da5122187",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-BV1Kc411B7vU",
@@ -795,7 +873,10 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "LY-BV1Kc411B7vU"
-      ]
+      ],
+      "ingestedAt": "2026-12-19T02:25:11.000Z",
+      "ingestCommit": "25bf7fda619c6d2f57b46d416e52659da5122187",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-BV1aW411z7vx",
@@ -820,7 +901,10 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "LY-BV1aW411z7vx"
-      ]
+      ],
+      "ingestedAt": "2026-12-19T02:25:11.000Z",
+      "ingestCommit": "25bf7fda619c6d2f57b46d416e52659da5122187",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-BV1hw411n7p9",
@@ -845,7 +929,10 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "LY-BV1hw411n7p9"
-      ]
+      ],
+      "ingestedAt": "2026-12-19T02:25:11.000Z",
+      "ingestCommit": "25bf7fda619c6d2f57b46d416e52659da5122187",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-BV1NF411A7Mi",
@@ -870,7 +957,10 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "LY-BV1NF411A7Mi"
-      ]
+      ],
+      "ingestedAt": "2026-12-19T02:25:11.000Z",
+      "ingestCommit": "25bf7fda619c6d2f57b46d416e52659da5122187",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-BV14U4y1v7WU",
@@ -895,7 +985,10 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "LY-BV14U4y1v7WU"
-      ]
+      ],
+      "ingestedAt": "2026-12-19T02:25:11.000Z",
+      "ingestCommit": "25bf7fda619c6d2f57b46d416e52659da5122187",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-BV1Xr4y1V779",
@@ -920,7 +1013,10 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "LY-BV1Xr4y1V779"
-      ]
+      ],
+      "ingestedAt": "2026-12-19T02:25:11.000Z",
+      "ingestCommit": "25bf7fda619c6d2f57b46d416e52659da5122187",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-BV1YB4y157Ur",
@@ -945,7 +1041,10 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "LY-BV1YB4y157Ur"
-      ]
+      ],
+      "ingestedAt": "2026-12-19T02:25:11.000Z",
+      "ingestCommit": "25bf7fda619c6d2f57b46d416e52659da5122187",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-BV1JS4y1t7NV",
@@ -970,7 +1069,10 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "LY-BV1JS4y1t7NV"
-      ]
+      ],
+      "ingestedAt": "2026-12-19T02:25:11.000Z",
+      "ingestCommit": "25bf7fda619c6d2f57b46d416e52659da5122187",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-BV1834y1E7Yv",
@@ -996,7 +1098,10 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-BV1834y1E7Yv"
       ],
-      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料"
+      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料",
+      "ingestedAt": "2026-12-19T02:25:11.000Z",
+      "ingestCommit": "25bf7fda619c6d2f57b46d416e52659da5122187",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-BV1bU4y1v735",
@@ -1021,7 +1126,10 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "LY-BV1bU4y1v735"
-      ]
+      ],
+      "ingestedAt": "2026-12-19T02:25:11.000Z",
+      "ingestCommit": "25bf7fda619c6d2f57b46d416e52659da5122187",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-BV1oe4y1Q7AA",
@@ -1046,7 +1154,10 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "LY-BV1oe4y1Q7AA"
-      ]
+      ],
+      "ingestedAt": "2026-12-19T02:25:11.000Z",
+      "ingestCommit": "25bf7fda619c6d2f57b46d416e52659da5122187",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-BV1ZM411a7et",
@@ -1071,7 +1182,10 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "LY-BV1ZM411a7et"
-      ]
+      ],
+      "ingestedAt": "2026-12-19T02:25:11.000Z",
+      "ingestCommit": "25bf7fda619c6d2f57b46d416e52659da5122187",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-BV12Y4111725",
@@ -1096,7 +1210,10 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "LY-BV12Y4111725"
-      ]
+      ],
+      "ingestedAt": "2026-12-19T02:25:11.000Z",
+      "ingestCommit": "25bf7fda619c6d2f57b46d416e52659da5122187",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-BV1yB4y1k7ZX",
@@ -1121,7 +1238,10 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "LY-BV1yB4y1k7ZX"
-      ]
+      ],
+      "ingestedAt": "2026-12-19T02:25:11.000Z",
+      "ingestCommit": "25bf7fda619c6d2f57b46d416e52659da5122187",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-BV1kG41187Ee",
@@ -1146,7 +1266,10 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "LY-BV1kG41187Ee"
-      ]
+      ],
+      "ingestedAt": "2026-12-19T02:25:11.000Z",
+      "ingestCommit": "25bf7fda619c6d2f57b46d416e52659da5122187",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-BV1UM411a7vn",
@@ -1171,7 +1294,10 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "LY-BV1UM411a7vn"
-      ]
+      ],
+      "ingestedAt": "2026-12-19T02:25:11.000Z",
+      "ingestCommit": "25bf7fda619c6d2f57b46d416e52659da5122187",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-BV1cG411h72Y",
@@ -1196,7 +1322,10 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "LY-BV1cG411h72Y"
-      ]
+      ],
+      "ingestedAt": "2026-12-19T02:25:11.000Z",
+      "ingestCommit": "25bf7fda619c6d2f57b46d416e52659da5122187",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-post_160602.html",
@@ -1222,7 +1351,10 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-post_160602.html"
       ],
-      "dialectStatus": "文献元数据不足以判定音频口音"
+      "dialectStatus": "文献元数据不足以判定音频口音",
+      "ingestedAt": "2026-12-19T02:25:11.000Z",
+      "ingestCommit": "25bf7fda619c6d2f57b46d416e52659da5122187",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-201467363_494484",
@@ -1248,7 +1380,10 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-201467363_494484"
       ],
-      "dialectStatus": "文献元数据不足以判定音频口音"
+      "dialectStatus": "文献元数据不足以判定音频口音",
+      "ingestedAt": "2026-12-19T02:25:11.000Z",
+      "ingestCommit": "25bf7fda619c6d2f57b46d416e52659da5122187",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-post_33067.html",
@@ -1274,7 +1409,10 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-post_33067.html"
       ],
-      "dialectStatus": "文献元数据不足以判定音频口音"
+      "dialectStatus": "文献元数据不足以判定音频口音",
+      "ingestedAt": "2026-12-19T02:25:11.000Z",
+      "ingestCommit": "25bf7fda619c6d2f57b46d416e52659da5122187",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-post_22109.html",
@@ -1300,7 +1438,10 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-post_22109.html"
       ],
-      "dialectStatus": "文献元数据不足以判定音频口音"
+      "dialectStatus": "文献元数据不足以判定音频口音",
+      "ingestedAt": "2026-12-19T02:25:11.000Z",
+      "ingestCommit": "25bf7fda619c6d2f57b46d416e52659da5122187",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "PORTAL-AUDIO-001",
@@ -1338,7 +1479,10 @@ window.CULTURE_DATA = {
         "PORTAL-AUDIO-001",
         "PORTAL-B08-AUDIO-001",
         "PORTAL-B17-RED-SOIL-100"
-      ]
+      ],
+      "ingestedAt": "2026-12-17T01:36:15.000Z",
+      "ingestCommit": "dee621b149195128e156e5aa3b87c27367477c19",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "PORTAL-SLANG-001",
@@ -1382,7 +1526,10 @@ window.CULTURE_DATA = {
           "p": 3,
           "seconds": 177
         }
-      ]
+      ],
+      "ingestedAt": "2026-12-17T01:36:15.000Z",
+      "ingestCommit": "dee621b149195128e156e5aa3b87c27367477c19",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "PORTAL-LEARN-001",
@@ -1414,7 +1561,10 @@ window.CULTURE_DATA = {
       "recordIds": [
         "PORTAL-LEARN-001",
         "BV1auuQz6Exh"
-      ]
+      ],
+      "ingestedAt": "2026-12-17T01:36:15.000Z",
+      "ingestCommit": "dee621b149195128e156e5aa3b87c27367477c19",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "PORTAL-LEARN-002",
@@ -1446,7 +1596,10 @@ window.CULTURE_DATA = {
       "recordIds": [
         "PORTAL-LEARN-002",
         "BV1mj3EzCExs"
-      ]
+      ],
+      "ingestedAt": "2026-12-17T01:36:15.000Z",
+      "ingestCommit": "dee621b149195128e156e5aa3b87c27367477c19",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "PORTAL-LEARN-003",
@@ -1484,7 +1637,10 @@ window.CULTURE_DATA = {
         "PORTAL-LEARN-003",
         "PORTAL-AUD-05",
         "BV1E68LzKEey"
-      ]
+      ],
+      "ingestedAt": "2026-12-17T01:36:15.000Z",
+      "ingestCommit": "dee621b149195128e156e5aa3b87c27367477c19",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "PORTAL-LEARN-004",
@@ -1516,7 +1672,10 @@ window.CULTURE_DATA = {
       "recordIds": [
         "PORTAL-LEARN-004",
         "BV1QY411p7HY"
-      ]
+      ],
+      "ingestedAt": "2026-12-17T01:36:15.000Z",
+      "ingestCommit": "dee621b149195128e156e5aa3b87c27367477c19",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "PORTAL-LEARN-005",
@@ -1548,7 +1707,10 @@ window.CULTURE_DATA = {
       "recordIds": [
         "PORTAL-LEARN-005",
         "BV1SY411p7Hw"
-      ]
+      ],
+      "ingestedAt": "2026-12-17T01:36:15.000Z",
+      "ingestCommit": "dee621b149195128e156e5aa3b87c27367477c19",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "PORTAL-LEARN-006",
@@ -1580,7 +1742,10 @@ window.CULTURE_DATA = {
       "recordIds": [
         "PORTAL-LEARN-006",
         "BV1tg411P79p"
-      ]
+      ],
+      "ingestedAt": "2026-12-17T01:36:15.000Z",
+      "ingestCommit": "dee621b149195128e156e5aa3b87c27367477c19",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "PORTAL-LEARN-007",
@@ -1612,7 +1777,10 @@ window.CULTURE_DATA = {
       "recordIds": [
         "PORTAL-LEARN-007",
         "BV1hq8tzdEwd"
-      ]
+      ],
+      "ingestedAt": "2026-12-17T01:36:15.000Z",
+      "ingestCommit": "dee621b149195128e156e5aa3b87c27367477c19",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "PORTAL-STORY-001",
@@ -1644,7 +1812,10 @@ window.CULTURE_DATA = {
       "recordIds": [
         "PORTAL-STORY-001",
         "BV18n4y1R7Uf"
-      ]
+      ],
+      "ingestedAt": "2026-12-17T01:36:15.000Z",
+      "ingestCommit": "dee621b149195128e156e5aa3b87c27367477c19",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "PORTAL-STORY-002",
@@ -1676,7 +1847,10 @@ window.CULTURE_DATA = {
       "recordIds": [
         "PORTAL-STORY-002",
         "BV1Wi33zmENQ"
-      ]
+      ],
+      "ingestedAt": "2026-12-17T01:36:15.000Z",
+      "ingestCommit": "dee621b149195128e156e5aa3b87c27367477c19",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "PORTAL-ENT-001",
@@ -1709,7 +1883,10 @@ window.CULTURE_DATA = {
         "PORTAL-ENT-001",
         "PORTAL-B08-DOUYIN-012"
       ],
-      "dialectStatus": "来源元数据标注，尚未逐段听审"
+      "dialectStatus": "来源元数据标注，尚未逐段听审",
+      "ingestedAt": "2026-12-17T01:36:15.000Z",
+      "ingestCommit": "dee621b149195128e156e5aa3b87c27367477c19",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "PORTAL-ENT-002",
@@ -1743,7 +1920,10 @@ window.CULTURE_DATA = {
         "PORTAL-ENT-002",
         "PORTAL-B08-DOUYIN-013"
       ],
-      "dialectStatus": "来源元数据标注，尚未逐段听审"
+      "dialectStatus": "来源元数据标注，尚未逐段听审",
+      "ingestedAt": "2026-12-17T01:36:15.000Z",
+      "ingestCommit": "dee621b149195128e156e5aa3b87c27367477c19",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "PORTAL-ENT-003",
@@ -1776,7 +1956,10 @@ window.CULTURE_DATA = {
         "PORTAL-ENT-003",
         "PORTAL-B08-DOUYIN-014"
       ],
-      "dialectStatus": "来源元数据标注，尚未逐段听审"
+      "dialectStatus": "来源元数据标注，尚未逐段听审",
+      "ingestedAt": "2026-12-17T01:36:15.000Z",
+      "ingestCommit": "dee621b149195128e156e5aa3b87c27367477c19",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "PORTAL-ENT-004",
@@ -1809,7 +1992,10 @@ window.CULTURE_DATA = {
         "PORTAL-ENT-004",
         "PORTAL-AUD-06"
       ],
-      "dialectStatus": "来源元数据标注，尚未逐段听审"
+      "dialectStatus": "来源元数据标注，尚未逐段听审",
+      "ingestedAt": "2026-12-17T01:36:15.000Z",
+      "ingestCommit": "dee621b149195128e156e5aa3b87c27367477c19",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "PORTAL-ENT-005",
@@ -1835,7 +2021,10 @@ window.CULTURE_DATA = {
       "recordIds": [
         "PORTAL-ENT-005"
       ],
-      "dialectStatus": "来源元数据标注，尚未逐段听审"
+      "dialectStatus": "来源元数据标注，尚未逐段听审",
+      "ingestedAt": "2026-12-17T01:36:15.000Z",
+      "ingestCommit": "dee621b149195128e156e5aa3b87c27367477c19",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "PORTAL-ENT-006",
@@ -1862,7 +2051,10 @@ window.CULTURE_DATA = {
         "PORTAL-ENT-006"
       ],
       "creatorStatus": "待核原始作品页；不得据标题推定作者",
-      "dialectStatus": "来源元数据标注，尚未逐段听审"
+      "dialectStatus": "来源元数据标注，尚未逐段听审",
+      "ingestedAt": "2026-12-17T01:36:15.000Z",
+      "ingestCommit": "dee621b149195128e156e5aa3b87c27367477c19",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "PORTAL-SONG-001",
@@ -1895,7 +2087,10 @@ window.CULTURE_DATA = {
         "PORTAL-SONG-001",
         "PORTAL-B08-DOUYIN-008"
       ],
-      "dialectStatus": "来源元数据标注，尚未逐段听审"
+      "dialectStatus": "来源元数据标注，尚未逐段听审",
+      "ingestedAt": "2026-12-17T01:36:15.000Z",
+      "ingestCommit": "dee621b149195128e156e5aa3b87c27367477c19",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "PORTAL-SONG-002",
@@ -1922,7 +2117,10 @@ window.CULTURE_DATA = {
         "PORTAL-SONG-002",
         "PORTAL-B08-DOUYIN-009"
       ],
-      "creatorStatus": "待核原始作品页；不得据标题推定作者"
+      "creatorStatus": "待核原始作品页；不得据标题推定作者",
+      "ingestedAt": "2026-12-17T01:36:15.000Z",
+      "ingestCommit": "dee621b149195128e156e5aa3b87c27367477c19",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "PORTAL-SONG-003",
@@ -1948,7 +2146,10 @@ window.CULTURE_DATA = {
       "recordIds": [
         "PORTAL-SONG-003"
       ],
-      "dialectStatus": "来源元数据标注，尚未逐段听审"
+      "dialectStatus": "来源元数据标注，尚未逐段听审",
+      "ingestedAt": "2026-12-17T01:36:15.000Z",
+      "ingestCommit": "dee621b149195128e156e5aa3b87c27367477c19",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "PORTAL-SONG-004",
@@ -1974,7 +2175,10 @@ window.CULTURE_DATA = {
       "recordIds": [
         "PORTAL-SONG-004"
       ],
-      "dialectStatus": "来源元数据标注，尚未逐段听审"
+      "dialectStatus": "来源元数据标注，尚未逐段听审",
+      "ingestedAt": "2026-12-17T01:36:15.000Z",
+      "ingestCommit": "dee621b149195128e156e5aa3b87c27367477c19",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "PORTAL-SONG-005",
@@ -1999,7 +2203,10 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "PORTAL-SONG-005"
-      ]
+      ],
+      "ingestedAt": "2026-12-17T01:36:15.000Z",
+      "ingestCommit": "dee621b149195128e156e5aa3b87c27367477c19",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "PORTAL-SONG-006",
@@ -2079,7 +2286,10 @@ window.CULTURE_DATA = {
         "PORTAL-B08-SONG-007",
         "PORTAL-B08-SONG-008",
         "PORTAL-B08-SONG-009"
-      ]
+      ],
+      "ingestedAt": "2026-12-17T01:36:15.000Z",
+      "ingestCommit": "dee621b149195128e156e5aa3b87c27367477c19",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "PORTAL-SONG-007",
@@ -2111,7 +2321,10 @@ window.CULTURE_DATA = {
       "recordIds": [
         "PORTAL-SONG-007",
         "BV1DS4y1i7rH"
-      ]
+      ],
+      "ingestedAt": "2026-12-17T01:36:15.000Z",
+      "ingestCommit": "dee621b149195128e156e5aa3b87c27367477c19",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "PORTAL-SONG-008",
@@ -2144,7 +2357,10 @@ window.CULTURE_DATA = {
         "PORTAL-SONG-008",
         "BV1RW4y1N79V"
       ],
-      "dialectStatus": "来源元数据标注，尚未逐段听审"
+      "dialectStatus": "来源元数据标注，尚未逐段听审",
+      "ingestedAt": "2026-12-17T01:36:15.000Z",
+      "ingestCommit": "dee621b149195128e156e5aa3b87c27367477c19",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "PORTAL-CULTURE-001",
@@ -2170,7 +2386,10 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "PORTAL-CULTURE-001"
-      ]
+      ],
+      "ingestedAt": "2026-12-17T01:36:15.000Z",
+      "ingestCommit": "dee621b149195128e156e5aa3b87c27367477c19",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "PORTAL-CULTURE-002",
@@ -2195,7 +2414,10 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "PORTAL-CULTURE-002"
-      ]
+      ],
+      "ingestedAt": "2026-12-17T01:36:15.000Z",
+      "ingestCommit": "dee621b149195128e156e5aa3b87c27367477c19",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "PORTAL-READ-001",
@@ -2229,7 +2451,10 @@ window.CULTURE_DATA = {
       "recordIds": [
         "PORTAL-READ-001",
         "PORTAL-AUD-11"
-      ]
+      ],
+      "ingestedAt": "2026-12-17T01:36:15.000Z",
+      "ingestCommit": "dee621b149195128e156e5aa3b87c27367477c19",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "PORTAL-READ-002",
@@ -2254,7 +2479,10 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "PORTAL-READ-002"
-      ]
+      ],
+      "ingestedAt": "2026-12-17T01:36:15.000Z",
+      "ingestCommit": "dee621b149195128e156e5aa3b87c27367477c19",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "PORTAL-READ-003",
@@ -2279,7 +2507,10 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "PORTAL-READ-003"
-      ]
+      ],
+      "ingestedAt": "2026-12-17T01:36:15.000Z",
+      "ingestCommit": "dee621b149195128e156e5aa3b87c27367477c19",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "PORTAL-READ-004",
@@ -2305,7 +2536,10 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "PORTAL-READ-004"
-      ]
+      ],
+      "ingestedAt": "2026-12-17T01:36:15.000Z",
+      "ingestCommit": "dee621b149195128e156e5aa3b87c27367477c19",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "PORTAL-READ-005",
@@ -2330,7 +2564,10 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "PORTAL-READ-005"
-      ]
+      ],
+      "ingestedAt": "2026-12-17T01:36:15.000Z",
+      "ingestCommit": "dee621b149195128e156e5aa3b87c27367477c19",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "PORTAL-READ-006",
@@ -2355,7 +2592,10 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "PORTAL-READ-006"
-      ]
+      ],
+      "ingestedAt": "2026-12-17T01:36:15.000Z",
+      "ingestCommit": "dee621b149195128e156e5aa3b87c27367477c19",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "PORTAL-LEARN-008",
@@ -2387,7 +2627,10 @@ window.CULTURE_DATA = {
       "recordIds": [
         "PORTAL-LEARN-008",
         "BV1BbT1eKEVj"
-      ]
+      ],
+      "ingestedAt": "2026-12-17T01:36:15.000Z",
+      "ingestCommit": "dee621b149195128e156e5aa3b87c27367477c19",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "PORTAL-LEARN-009",
@@ -2419,7 +2662,10 @@ window.CULTURE_DATA = {
       "recordIds": [
         "PORTAL-LEARN-009",
         "BV1e2pwzuEad"
-      ]
+      ],
+      "ingestedAt": "2026-12-17T01:36:15.000Z",
+      "ingestCommit": "dee621b149195128e156e5aa3b87c27367477c19",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "PORTAL-LEARN-010",
@@ -2451,7 +2697,10 @@ window.CULTURE_DATA = {
       "recordIds": [
         "PORTAL-LEARN-010",
         "BV1hLs6eHEg9"
-      ]
+      ],
+      "ingestedAt": "2026-12-17T01:36:15.000Z",
+      "ingestCommit": "dee621b149195128e156e5aa3b87c27367477c19",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "PORTAL-LEARN-011",
@@ -2483,7 +2732,10 @@ window.CULTURE_DATA = {
       "recordIds": [
         "PORTAL-LEARN-011",
         "BV1TrNH6pE4u"
-      ]
+      ],
+      "ingestedAt": "2026-12-17T01:36:15.000Z",
+      "ingestCommit": "dee621b149195128e156e5aa3b87c27367477c19",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "PORTAL-COMPARE-001",
@@ -2515,7 +2767,10 @@ window.CULTURE_DATA = {
       "recordIds": [
         "PORTAL-COMPARE-001",
         "BV1hM411z7QU"
-      ]
+      ],
+      "ingestedAt": "2026-12-17T01:36:15.000Z",
+      "ingestCommit": "dee621b149195128e156e5aa3b87c27367477c19",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "PORTAL-COMPARE-002",
@@ -2547,7 +2802,10 @@ window.CULTURE_DATA = {
       "recordIds": [
         "PORTAL-COMPARE-002",
         "BV1X6421T7F2"
-      ]
+      ],
+      "ingestedAt": "2026-12-17T01:36:15.000Z",
+      "ingestCommit": "dee621b149195128e156e5aa3b87c27367477c19",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "PORTAL-LISTEN-001",
@@ -2579,7 +2837,10 @@ window.CULTURE_DATA = {
       "recordIds": [
         "PORTAL-LISTEN-001",
         "BV1p24BegE6U"
-      ]
+      ],
+      "ingestedAt": "2026-12-17T01:36:15.000Z",
+      "ingestCommit": "dee621b149195128e156e5aa3b87c27367477c19",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "PORTAL-LISTEN-002",
@@ -2605,7 +2866,10 @@ window.CULTURE_DATA = {
       "recordIds": [
         "PORTAL-LISTEN-002",
         "BV1pYdGByE5S"
-      ]
+      ],
+      "ingestedAt": "2026-12-17T01:36:15.000Z",
+      "ingestCommit": "dee621b149195128e156e5aa3b87c27367477c19",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "PORTAL-ENT-007",
@@ -2637,7 +2901,10 @@ window.CULTURE_DATA = {
       "recordIds": [
         "PORTAL-ENT-007",
         "BV1kiGB6LENV"
-      ]
+      ],
+      "ingestedAt": "2026-12-17T01:36:15.000Z",
+      "ingestCommit": "dee621b149195128e156e5aa3b87c27367477c19",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "PORTAL-STORY-004",
@@ -2670,7 +2937,10 @@ window.CULTURE_DATA = {
       "recordIds": [
         "PORTAL-STORY-004",
         "BV1T5411s7SC"
-      ]
+      ],
+      "ingestedAt": "2026-12-17T01:36:15.000Z",
+      "ingestCommit": "dee621b149195128e156e5aa3b87c27367477c19",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "PORTAL-B08-READ-001",
@@ -2695,7 +2965,10 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "PORTAL-B08-READ-001"
-      ]
+      ],
+      "ingestedAt": "2026-12-17T01:36:15.000Z",
+      "ingestCommit": "dee621b149195128e156e5aa3b87c27367477c19",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "PORTAL-B08-AUDIO-002",
@@ -2720,7 +2993,10 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "PORTAL-B08-AUDIO-002"
-      ]
+      ],
+      "ingestedAt": "2026-12-17T01:36:15.000Z",
+      "ingestCommit": "dee621b149195128e156e5aa3b87c27367477c19",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "PORTAL-B08-AUDIO-003",
@@ -2745,7 +3021,10 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "PORTAL-B08-AUDIO-003"
-      ]
+      ],
+      "ingestedAt": "2026-12-17T01:36:15.000Z",
+      "ingestCommit": "dee621b149195128e156e5aa3b87c27367477c19",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "PORTAL-B08-HISTORY-001",
@@ -2772,7 +3051,10 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "PORTAL-B08-HISTORY-001"
-      ]
+      ],
+      "ingestedAt": "2026-12-17T01:36:15.000Z",
+      "ingestCommit": "dee621b149195128e156e5aa3b87c27367477c19",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "PORTAL-B08-DOUYIN-001",
@@ -2799,7 +3081,10 @@ window.CULTURE_DATA = {
         "PORTAL-B08-DOUYIN-001"
       ],
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestedAt": "2026-12-17T01:36:15.000Z",
+      "ingestCommit": "dee621b149195128e156e5aa3b87c27367477c19",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "PORTAL-B08-DOUYIN-002",
@@ -2826,7 +3111,10 @@ window.CULTURE_DATA = {
         "PORTAL-B08-DOUYIN-002"
       ],
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestedAt": "2026-12-17T01:36:15.000Z",
+      "ingestCommit": "dee621b149195128e156e5aa3b87c27367477c19",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "PORTAL-B08-DOUYIN-003",
@@ -2853,7 +3141,10 @@ window.CULTURE_DATA = {
         "PORTAL-B08-DOUYIN-003"
       ],
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestedAt": "2026-12-17T01:36:15.000Z",
+      "ingestCommit": "dee621b149195128e156e5aa3b87c27367477c19",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "PORTAL-B08-DOUYIN-004",
@@ -2880,7 +3171,10 @@ window.CULTURE_DATA = {
         "PORTAL-B08-DOUYIN-004"
       ],
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestedAt": "2026-12-17T01:36:15.000Z",
+      "ingestCommit": "dee621b149195128e156e5aa3b87c27367477c19",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "PORTAL-B08-DOUYIN-005",
@@ -2907,7 +3201,10 @@ window.CULTURE_DATA = {
         "PORTAL-B08-DOUYIN-005"
       ],
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestedAt": "2026-12-17T01:36:15.000Z",
+      "ingestCommit": "dee621b149195128e156e5aa3b87c27367477c19",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "PORTAL-B08-DOUYIN-006",
@@ -2932,7 +3229,10 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "PORTAL-B08-DOUYIN-006"
-      ]
+      ],
+      "ingestedAt": "2026-12-17T01:36:15.000Z",
+      "ingestCommit": "dee621b149195128e156e5aa3b87c27367477c19",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "PORTAL-B08-DOUYIN-007",
@@ -2957,7 +3257,10 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "PORTAL-B08-DOUYIN-007"
-      ]
+      ],
+      "ingestedAt": "2026-12-17T01:36:15.000Z",
+      "ingestCommit": "dee621b149195128e156e5aa3b87c27367477c19",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "PORTAL-B08-DOUYIN-010",
@@ -2983,7 +3286,10 @@ window.CULTURE_DATA = {
       "recordIds": [
         "PORTAL-B08-DOUYIN-010"
       ],
-      "creatorStatus": "待核原始作品页；不得据标题推定作者"
+      "creatorStatus": "待核原始作品页；不得据标题推定作者",
+      "ingestedAt": "2026-12-17T01:36:15.000Z",
+      "ingestCommit": "dee621b149195128e156e5aa3b87c27367477c19",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "PORTAL-B08-DOUYIN-011",
@@ -3008,7 +3314,10 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "PORTAL-B08-DOUYIN-011"
-      ]
+      ],
+      "ingestedAt": "2026-12-17T01:36:15.000Z",
+      "ingestCommit": "dee621b149195128e156e5aa3b87c27367477c19",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "PORTAL-B08-DOUYIN-015",
@@ -3033,7 +3342,10 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "PORTAL-B08-DOUYIN-015"
-      ]
+      ],
+      "ingestedAt": "2026-12-17T01:36:15.000Z",
+      "ingestCommit": "dee621b149195128e156e5aa3b87c27367477c19",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "PORTAL-B08-DOUYIN-016",
@@ -3058,7 +3370,10 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "PORTAL-B08-DOUYIN-016"
-      ]
+      ],
+      "ingestedAt": "2026-12-17T01:36:15.000Z",
+      "ingestCommit": "dee621b149195128e156e5aa3b87c27367477c19",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "PORTAL-AUD-02",
@@ -3083,7 +3398,10 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "PORTAL-AUD-02"
-      ]
+      ],
+      "ingestedAt": "2026-12-17T01:36:15.000Z",
+      "ingestCommit": "dee621b149195128e156e5aa3b87c27367477c19",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "PORTAL-AUD-03",
@@ -3108,7 +3426,10 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "PORTAL-AUD-03"
-      ]
+      ],
+      "ingestedAt": "2026-12-17T01:36:15.000Z",
+      "ingestCommit": "dee621b149195128e156e5aa3b87c27367477c19",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "PORTAL-AUD-04",
@@ -3133,7 +3454,10 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "PORTAL-AUD-04"
-      ]
+      ],
+      "ingestedAt": "2026-12-17T01:36:15.000Z",
+      "ingestCommit": "dee621b149195128e156e5aa3b87c27367477c19",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "PORTAL-AUD-07",
@@ -3160,7 +3484,10 @@ window.CULTURE_DATA = {
         "PORTAL-AUD-07"
       ],
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestedAt": "2026-12-17T01:36:15.000Z",
+      "ingestCommit": "dee621b149195128e156e5aa3b87c27367477c19",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "PORTAL-AUD-08",
@@ -3186,7 +3513,10 @@ window.CULTURE_DATA = {
       "recordIds": [
         "PORTAL-AUD-08"
       ],
-      "creatorStatus": "待核原始作品页；不得据标题推定作者"
+      "creatorStatus": "待核原始作品页；不得据标题推定作者",
+      "ingestedAt": "2026-12-17T01:36:15.000Z",
+      "ingestCommit": "dee621b149195128e156e5aa3b87c27367477c19",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "PORTAL-AUD-09",
@@ -3212,7 +3542,10 @@ window.CULTURE_DATA = {
       "recordIds": [
         "PORTAL-AUD-09"
       ],
-      "creatorStatus": "待核原始作品页；不得据标题推定作者"
+      "creatorStatus": "待核原始作品页；不得据标题推定作者",
+      "ingestedAt": "2026-12-17T01:36:15.000Z",
+      "ingestCommit": "dee621b149195128e156e5aa3b87c27367477c19",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "PORTAL-B12-XIMIGE-41",
@@ -3238,7 +3571,10 @@ window.CULTURE_DATA = {
       "recordIds": [
         "PORTAL-B12-XIMIGE-41"
       ],
-      "creatorStatus": "待核原始作品页；不得据标题推定作者"
+      "creatorStatus": "待核原始作品页；不得据标题推定作者",
+      "ingestedAt": "2026-12-17T01:36:15.000Z",
+      "ingestCommit": "dee621b149195128e156e5aa3b87c27367477c19",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "PORTAL-B12-XIMIGE-LUOSHENFU",
@@ -3264,7 +3600,10 @@ window.CULTURE_DATA = {
       "recordIds": [
         "PORTAL-B12-XIMIGE-LUOSHENFU"
       ],
-      "creatorStatus": "待核原始作品页；不得据标题推定作者"
+      "creatorStatus": "待核原始作品页；不得据标题推定作者",
+      "ingestedAt": "2026-12-17T01:36:15.000Z",
+      "ingestCommit": "dee621b149195128e156e5aa3b87c27367477c19",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "PORTAL-B12-XIMIGE-LINGNAN",
@@ -3289,7 +3628,10 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "PORTAL-B12-XIMIGE-LINGNAN"
-      ]
+      ],
+      "ingestedAt": "2026-12-17T01:36:15.000Z",
+      "ingestCommit": "dee621b149195128e156e5aa3b87c27367477c19",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "PORTAL-B12-CHINA144-33",
@@ -3315,7 +3657,10 @@ window.CULTURE_DATA = {
       "recordIds": [
         "PORTAL-B12-CHINA144-33"
       ],
-      "creatorStatus": "待核原始作品页；不得据标题推定作者"
+      "creatorStatus": "待核原始作品页；不得据标题推定作者",
+      "ingestedAt": "2026-12-17T01:36:15.000Z",
+      "ingestCommit": "dee621b149195128e156e5aa3b87c27367477c19",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "PORTAL-B13-LINXING-ORAL",
@@ -3340,7 +3685,10 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "PORTAL-B13-LINXING-ORAL"
-      ]
+      ],
+      "ingestedAt": "2026-12-17T01:36:15.000Z",
+      "ingestCommit": "dee621b149195128e156e5aa3b87c27367477c19",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "PORTAL-B13-ORAL-BOOK",
@@ -3365,7 +3713,10 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "PORTAL-B13-ORAL-BOOK"
-      ]
+      ],
+      "ingestedAt": "2026-12-17T01:36:15.000Z",
+      "ingestCommit": "dee621b149195128e156e5aa3b87c27367477c19",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "PORTAL-B13-CCTV-EP1",
@@ -3390,7 +3741,10 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "PORTAL-B13-CCTV-EP1"
-      ]
+      ],
+      "ingestedAt": "2026-12-17T01:36:15.000Z",
+      "ingestCommit": "dee621b149195128e156e5aa3b87c27367477c19",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "PORTAL-B13-CCTV-EP2",
@@ -3415,7 +3769,10 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "PORTAL-B13-CCTV-EP2"
-      ]
+      ],
+      "ingestedAt": "2026-12-17T01:36:15.000Z",
+      "ingestCommit": "dee621b149195128e156e5aa3b87c27367477c19",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "PORTAL-B13-CCTV-EP3",
@@ -3440,7 +3797,10 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "PORTAL-B13-CCTV-EP3"
-      ]
+      ],
+      "ingestedAt": "2026-12-17T01:36:15.000Z",
+      "ingestCommit": "dee621b149195128e156e5aa3b87c27367477c19",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "PORTAL-B14-PHONEMICA-LEIZHOU",
@@ -3465,7 +3825,10 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "PORTAL-B14-PHONEMICA-LEIZHOU"
-      ]
+      ],
+      "ingestedAt": "2026-12-17T01:36:15.000Z",
+      "ingestCommit": "dee621b149195128e156e5aa3b87c27367477c19",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "PORTAL-B14-ZHONGGUOYUYAN",
@@ -3491,7 +3854,10 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "PORTAL-B14-ZHONGGUOYUYAN"
-      ]
+      ],
+      "ingestedAt": "2026-12-17T01:36:15.000Z",
+      "ingestCommit": "dee621b149195128e156e5aa3b87c27367477c19",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "PORTAL-B14-SINCOMP",
@@ -3517,7 +3883,10 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "PORTAL-B14-SINCOMP"
-      ]
+      ],
+      "ingestedAt": "2026-12-17T01:36:15.000Z",
+      "ingestCommit": "dee621b149195128e156e5aa3b87c27367477c19",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "PORTAL-B15-PHONEMICA-29",
@@ -3542,7 +3911,10 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "PORTAL-B15-PHONEMICA-29"
-      ]
+      ],
+      "ingestedAt": "2026-12-17T01:36:15.000Z",
+      "ingestCommit": "dee621b149195128e156e5aa3b87c27367477c19",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "PORTAL-B15-WESTGUANGDONG",
@@ -3567,7 +3939,10 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "PORTAL-B15-WESTGUANGDONG"
-      ]
+      ],
+      "ingestedAt": "2026-12-17T01:36:15.000Z",
+      "ingestCommit": "dee621b149195128e156e5aa3b87c27367477c19",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "PORTAL-B16-SUIXI-DIALECT-POINTS",
@@ -3592,7 +3967,10 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "PORTAL-B16-SUIXI-DIALECT-POINTS"
-      ]
+      ],
+      "ingestedAt": "2026-12-17T01:36:15.000Z",
+      "ingestCommit": "dee621b149195128e156e5aa3b87c27367477c19",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "BV114411P7JQ",
@@ -3618,7 +3996,10 @@ window.CULTURE_DATA = {
       "recordIds": [
         "BV114411P7JQ"
       ],
-      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料"
+      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料",
+      "ingestedAt": "2026-12-17T01:36:15.000Z",
+      "ingestCommit": "dee621b149195128e156e5aa3b87c27367477c19",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "BV115411H72G",
@@ -3644,7 +4025,10 @@ window.CULTURE_DATA = {
       "recordIds": [
         "BV115411H72G"
       ],
-      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料"
+      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料",
+      "ingestedAt": "2026-12-17T01:36:15.000Z",
+      "ingestCommit": "dee621b149195128e156e5aa3b87c27367477c19",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "BV13Wgnz9ERX",
@@ -3669,7 +4053,10 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "BV13Wgnz9ERX"
-      ]
+      ],
+      "ingestedAt": "2026-12-17T01:36:15.000Z",
+      "ingestCommit": "dee621b149195128e156e5aa3b87c27367477c19",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "BV17H4y1L7T9",
@@ -3695,7 +4082,10 @@ window.CULTURE_DATA = {
       "recordIds": [
         "BV17H4y1L7T9"
       ],
-      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料"
+      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料",
+      "ingestedAt": "2026-12-17T01:36:15.000Z",
+      "ingestCommit": "dee621b149195128e156e5aa3b87c27367477c19",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "BV17TEizFEAR",
@@ -3721,7 +4111,10 @@ window.CULTURE_DATA = {
       "recordIds": [
         "BV17TEizFEAR"
       ],
-      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料"
+      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料",
+      "ingestedAt": "2026-12-17T01:36:15.000Z",
+      "ingestCommit": "dee621b149195128e156e5aa3b87c27367477c19",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "BV17ugEzxEna",
@@ -3746,7 +4139,10 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "BV17ugEzxEna"
-      ]
+      ],
+      "ingestedAt": "2026-12-17T01:36:15.000Z",
+      "ingestCommit": "dee621b149195128e156e5aa3b87c27367477c19",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "BV1834y1E7se",
@@ -3771,7 +4167,10 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "BV1834y1E7se"
-      ]
+      ],
+      "ingestedAt": "2026-12-17T01:36:15.000Z",
+      "ingestCommit": "dee621b149195128e156e5aa3b87c27367477c19",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "BV18D8ez3E96",
@@ -3796,7 +4195,10 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "BV18D8ez3E96"
-      ]
+      ],
+      "ingestedAt": "2026-12-17T01:36:15.000Z",
+      "ingestCommit": "dee621b149195128e156e5aa3b87c27367477c19",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "BV19W4y1B7JV",
@@ -3822,7 +4224,10 @@ window.CULTURE_DATA = {
       "recordIds": [
         "BV19W4y1B7JV"
       ],
-      "dialectStatus": "标题仅说明方言主题，未确认具体语言"
+      "dialectStatus": "标题仅说明方言主题，未确认具体语言",
+      "ingestedAt": "2026-12-17T01:36:15.000Z",
+      "ingestCommit": "dee621b149195128e156e5aa3b87c27367477c19",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "BV1BGH167EgP",
@@ -3847,7 +4252,10 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "BV1BGH167EgP"
-      ]
+      ],
+      "ingestedAt": "2026-12-17T01:36:15.000Z",
+      "ingestCommit": "dee621b149195128e156e5aa3b87c27367477c19",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "BV1Ba411A7AA",
@@ -3872,7 +4280,10 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "BV1Ba411A7AA"
-      ]
+      ],
+      "ingestedAt": "2026-12-17T01:36:15.000Z",
+      "ingestCommit": "dee621b149195128e156e5aa3b87c27367477c19",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "BV1CHgyzGEZC",
@@ -3897,7 +4308,10 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "BV1CHgyzGEZC"
-      ]
+      ],
+      "ingestedAt": "2026-12-17T01:36:15.000Z",
+      "ingestCommit": "dee621b149195128e156e5aa3b87c27367477c19",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "BV1Cr4y1S7Zp",
@@ -3922,7 +4336,10 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "BV1Cr4y1S7Zp"
-      ]
+      ],
+      "ingestedAt": "2026-12-17T01:36:15.000Z",
+      "ingestCommit": "dee621b149195128e156e5aa3b87c27367477c19",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "BV1D2WmzfEFc",
@@ -3947,7 +4364,10 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "BV1D2WmzfEFc"
-      ]
+      ],
+      "ingestedAt": "2026-12-17T01:36:15.000Z",
+      "ingestCommit": "dee621b149195128e156e5aa3b87c27367477c19",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "BV1EwK2zFEmh",
@@ -3972,7 +4392,10 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "BV1EwK2zFEmh"
-      ]
+      ],
+      "ingestedAt": "2026-12-17T01:36:15.000Z",
+      "ingestCommit": "dee621b149195128e156e5aa3b87c27367477c19",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "BV1FF4m157gC",
@@ -3998,7 +4421,10 @@ window.CULTURE_DATA = {
       "recordIds": [
         "BV1FF4m157gC"
       ],
-      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料"
+      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料",
+      "ingestedAt": "2026-12-17T01:36:15.000Z",
+      "ingestCommit": "dee621b149195128e156e5aa3b87c27367477c19",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "BV1GU4y1m7Vu",
@@ -4023,7 +4449,10 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "BV1GU4y1m7Vu"
-      ]
+      ],
+      "ingestedAt": "2026-12-17T01:36:15.000Z",
+      "ingestCommit": "dee621b149195128e156e5aa3b87c27367477c19",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "BV1J14y197PW",
@@ -4048,7 +4477,10 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "BV1J14y197PW"
-      ]
+      ],
+      "ingestedAt": "2026-12-17T01:36:15.000Z",
+      "ingestCommit": "dee621b149195128e156e5aa3b87c27367477c19",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "BV1JQ4y1q7He",
@@ -4073,7 +4505,10 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "BV1JQ4y1q7He"
-      ]
+      ],
+      "ingestedAt": "2026-12-17T01:36:15.000Z",
+      "ingestCommit": "dee621b149195128e156e5aa3b87c27367477c19",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "BV1K3411k7Gy",
@@ -4098,7 +4533,10 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "BV1K3411k7Gy"
-      ]
+      ],
+      "ingestedAt": "2026-12-17T01:36:15.000Z",
+      "ingestCommit": "dee621b149195128e156e5aa3b87c27367477c19",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "BV1KZ4y197p1",
@@ -4123,7 +4561,10 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "BV1KZ4y197p1"
-      ]
+      ],
+      "ingestedAt": "2026-12-17T01:36:15.000Z",
+      "ingestCommit": "dee621b149195128e156e5aa3b87c27367477c19",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "BV1Kw4m1q77h",
@@ -4148,7 +4589,10 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "BV1Kw4m1q77h"
-      ]
+      ],
+      "ingestedAt": "2026-12-17T01:36:15.000Z",
+      "ingestCommit": "dee621b149195128e156e5aa3b87c27367477c19",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "BV1Mcxse6EBu",
@@ -4174,7 +4618,10 @@ window.CULTURE_DATA = {
       "recordIds": [
         "BV1Mcxse6EBu"
       ],
-      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料"
+      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料",
+      "ingestedAt": "2026-12-17T01:36:15.000Z",
+      "ingestCommit": "dee621b149195128e156e5aa3b87c27367477c19",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "BV1Nq34zAEgP",
@@ -4199,7 +4646,10 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "BV1Nq34zAEgP"
-      ]
+      ],
+      "ingestedAt": "2026-12-17T01:36:15.000Z",
+      "ingestCommit": "dee621b149195128e156e5aa3b87c27367477c19",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "BV1QDgczYETP",
@@ -4224,7 +4674,10 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "BV1QDgczYETP"
-      ]
+      ],
+      "ingestedAt": "2026-12-17T01:36:15.000Z",
+      "ingestCommit": "dee621b149195128e156e5aa3b87c27367477c19",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "BV1SP4y1375N",
@@ -4249,7 +4702,10 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "BV1SP4y1375N"
-      ]
+      ],
+      "ingestedAt": "2026-12-17T01:36:15.000Z",
+      "ingestCommit": "dee621b149195128e156e5aa3b87c27367477c19",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "BV1UwgKzrEbF",
@@ -4274,7 +4730,10 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "BV1UwgKzrEbF"
-      ]
+      ],
+      "ingestedAt": "2026-12-17T01:36:15.000Z",
+      "ingestCommit": "dee621b149195128e156e5aa3b87c27367477c19",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "BV1YY411K7j1",
@@ -4299,7 +4758,10 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "BV1YY411K7j1"
-      ]
+      ],
+      "ingestedAt": "2026-12-17T01:36:15.000Z",
+      "ingestCommit": "dee621b149195128e156e5aa3b87c27367477c19",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "BV1Z6421c73w",
@@ -4324,7 +4786,10 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "BV1Z6421c73w"
-      ]
+      ],
+      "ingestedAt": "2026-12-17T01:36:15.000Z",
+      "ingestCommit": "dee621b149195128e156e5aa3b87c27367477c19",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "BV1eZ8kzBEFD",
@@ -4349,7 +4814,10 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "BV1eZ8kzBEFD"
-      ]
+      ],
+      "ingestedAt": "2026-12-17T01:36:15.000Z",
+      "ingestCommit": "dee621b149195128e156e5aa3b87c27367477c19",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "BV1ecqqYtE5U",
@@ -4375,7 +4843,10 @@ window.CULTURE_DATA = {
       "recordIds": [
         "BV1ecqqYtE5U"
       ],
-      "dialectStatus": "标题仅说明方言主题，未确认具体语言"
+      "dialectStatus": "标题仅说明方言主题，未确认具体语言",
+      "ingestedAt": "2026-12-17T01:36:15.000Z",
+      "ingestCommit": "dee621b149195128e156e5aa3b87c27367477c19",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "BV1fRxCeLEtK",
@@ -4401,7 +4872,10 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "BV1fRxCeLEtK"
-      ]
+      ],
+      "ingestedAt": "2026-12-17T01:36:15.000Z",
+      "ingestCommit": "dee621b149195128e156e5aa3b87c27367477c19",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "BV1gogxziEB6",
@@ -4426,7 +4900,10 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "BV1gogxziEB6"
-      ]
+      ],
+      "ingestedAt": "2026-12-17T01:36:15.000Z",
+      "ingestCommit": "dee621b149195128e156e5aa3b87c27367477c19",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "BV1hB4y1S7oa",
@@ -4451,7 +4928,10 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "BV1hB4y1S7oa"
-      ]
+      ],
+      "ingestedAt": "2026-12-17T01:36:15.000Z",
+      "ingestCommit": "dee621b149195128e156e5aa3b87c27367477c19",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "BV1hP4y1b7Qw",
@@ -4476,7 +4956,10 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "BV1hP4y1b7Qw"
-      ]
+      ],
+      "ingestedAt": "2026-12-17T01:36:15.000Z",
+      "ingestCommit": "dee621b149195128e156e5aa3b87c27367477c19",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "BV1hi421X7T3",
@@ -4502,7 +4985,10 @@ window.CULTURE_DATA = {
       "recordIds": [
         "BV1hi421X7T3"
       ],
-      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料"
+      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料",
+      "ingestedAt": "2026-12-17T01:36:15.000Z",
+      "ingestCommit": "dee621b149195128e156e5aa3b87c27367477c19",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "BV1iy4y1G7JQ",
@@ -4528,7 +5014,10 @@ window.CULTURE_DATA = {
       "recordIds": [
         "BV1iy4y1G7JQ"
       ],
-      "dialectStatus": "来源元数据标注，尚未逐段听审"
+      "dialectStatus": "来源元数据标注，尚未逐段听审",
+      "ingestedAt": "2026-12-17T01:36:15.000Z",
+      "ingestCommit": "dee621b149195128e156e5aa3b87c27367477c19",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "BV1jWGQeaEZm",
@@ -4554,7 +5043,10 @@ window.CULTURE_DATA = {
       "recordIds": [
         "BV1jWGQeaEZm"
       ],
-      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料"
+      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料",
+      "ingestedAt": "2026-12-17T01:36:15.000Z",
+      "ingestCommit": "dee621b149195128e156e5aa3b87c27367477c19",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "BV1mAxseMEcp",
@@ -4579,7 +5071,10 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "BV1mAxseMEcp"
-      ]
+      ],
+      "ingestedAt": "2026-12-17T01:36:15.000Z",
+      "ingestCommit": "dee621b149195128e156e5aa3b87c27367477c19",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "BV1mQ4y1q7bc",
@@ -4604,7 +5099,10 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "BV1mQ4y1q7bc"
-      ]
+      ],
+      "ingestedAt": "2026-12-17T01:36:15.000Z",
+      "ingestCommit": "dee621b149195128e156e5aa3b87c27367477c19",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "BV1ny4y1q7TP",
@@ -4630,7 +5128,10 @@ window.CULTURE_DATA = {
       "recordIds": [
         "BV1ny4y1q7TP"
       ],
-      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料"
+      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料",
+      "ingestedAt": "2026-12-17T01:36:15.000Z",
+      "ingestCommit": "dee621b149195128e156e5aa3b87c27367477c19",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "BV1o4u86BEG5",
@@ -4655,7 +5156,10 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "BV1o4u86BEG5"
-      ]
+      ],
+      "ingestedAt": "2026-12-17T01:36:15.000Z",
+      "ingestCommit": "dee621b149195128e156e5aa3b87c27367477c19",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "BV1ofxCekESj",
@@ -4680,7 +5184,10 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "BV1ofxCekESj"
-      ]
+      ],
+      "ingestedAt": "2026-12-17T01:36:15.000Z",
+      "ingestCommit": "dee621b149195128e156e5aa3b87c27367477c19",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "BV1ox8DzaERG",
@@ -4705,7 +5212,10 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "BV1ox8DzaERG"
-      ]
+      ],
+      "ingestedAt": "2026-12-17T01:36:15.000Z",
+      "ingestCommit": "dee621b149195128e156e5aa3b87c27367477c19",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "BV1pH4y1G7bW",
@@ -4730,7 +5240,10 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "BV1pH4y1G7bW"
-      ]
+      ],
+      "ingestedAt": "2026-12-17T01:36:15.000Z",
+      "ingestCommit": "dee621b149195128e156e5aa3b87c27367477c19",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "BV1ph41187QY",
@@ -4755,7 +5268,10 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "BV1ph41187QY"
-      ]
+      ],
+      "ingestedAt": "2026-12-17T01:36:15.000Z",
+      "ingestCommit": "dee621b149195128e156e5aa3b87c27367477c19",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "BV1pq4y1R7vQ",
@@ -4780,7 +5296,10 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "BV1pq4y1R7vQ"
-      ]
+      ],
+      "ingestedAt": "2026-12-17T01:36:15.000Z",
+      "ingestCommit": "dee621b149195128e156e5aa3b87c27367477c19",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "BV1pr421p7DA",
@@ -4806,7 +5325,10 @@ window.CULTURE_DATA = {
       "recordIds": [
         "BV1pr421p7DA"
       ],
-      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料"
+      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料",
+      "ingestedAt": "2026-12-17T01:36:15.000Z",
+      "ingestCommit": "dee621b149195128e156e5aa3b87c27367477c19",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "BV1pt421K7fh",
@@ -4831,7 +5353,10 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "BV1pt421K7fh"
-      ]
+      ],
+      "ingestedAt": "2026-12-17T01:36:15.000Z",
+      "ingestCommit": "dee621b149195128e156e5aa3b87c27367477c19",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "BV1pyuxzDEgE",
@@ -4856,7 +5381,10 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "BV1pyuxzDEgE"
-      ]
+      ],
+      "ingestedAt": "2026-12-17T01:36:15.000Z",
+      "ingestCommit": "dee621b149195128e156e5aa3b87c27367477c19",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "BV1qdgpzzE9i",
@@ -4881,7 +5409,10 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "BV1qdgpzzE9i"
-      ]
+      ],
+      "ingestedAt": "2026-12-17T01:36:15.000Z",
+      "ingestCommit": "dee621b149195128e156e5aa3b87c27367477c19",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "BV1qtuezeE6F",
@@ -4906,7 +5437,10 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "BV1qtuezeE6F"
-      ]
+      ],
+      "ingestedAt": "2026-12-17T01:36:15.000Z",
+      "ingestCommit": "dee621b149195128e156e5aa3b87c27367477c19",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "BV1qzxYe1Emb",
@@ -4932,7 +5466,10 @@ window.CULTURE_DATA = {
       "recordIds": [
         "BV1qzxYe1Emb"
       ],
-      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料"
+      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料",
+      "ingestedAt": "2026-12-17T01:36:15.000Z",
+      "ingestCommit": "dee621b149195128e156e5aa3b87c27367477c19",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "BV1rSxCeUEod",
@@ -4957,7 +5494,10 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "BV1rSxCeUEod"
-      ]
+      ],
+      "ingestedAt": "2026-12-17T01:36:15.000Z",
+      "ingestCommit": "dee621b149195128e156e5aa3b87c27367477c19",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "BV1rn4y1R7v8",
@@ -4982,7 +5522,10 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "BV1rn4y1R7v8"
-      ]
+      ],
+      "ingestedAt": "2026-12-17T01:36:15.000Z",
+      "ingestCommit": "dee621b149195128e156e5aa3b87c27367477c19",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "BV1sF411V7tB",
@@ -5007,7 +5550,10 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "BV1sF411V7tB"
-      ]
+      ],
+      "ingestedAt": "2026-12-17T01:36:15.000Z",
+      "ingestCommit": "dee621b149195128e156e5aa3b87c27367477c19",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "BV1suxseNEtU",
@@ -5032,7 +5578,10 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "BV1suxseNEtU"
-      ]
+      ],
+      "ingestedAt": "2026-12-17T01:36:15.000Z",
+      "ingestCommit": "dee621b149195128e156e5aa3b87c27367477c19",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "BV1t2x4e2ExG",
@@ -5058,7 +5607,10 @@ window.CULTURE_DATA = {
       "recordIds": [
         "BV1t2x4e2ExG"
       ],
-      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料"
+      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料",
+      "ingestedAt": "2026-12-17T01:36:15.000Z",
+      "ingestCommit": "dee621b149195128e156e5aa3b87c27367477c19",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "BV1te411N7RE",
@@ -5084,7 +5636,10 @@ window.CULTURE_DATA = {
       "recordIds": [
         "BV1te411N7RE"
       ],
-      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料"
+      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料",
+      "ingestedAt": "2026-12-17T01:36:15.000Z",
+      "ingestCommit": "dee621b149195128e156e5aa3b87c27367477c19",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "BV1uFgBzPEiP",
@@ -5109,7 +5664,10 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "BV1uFgBzPEiP"
-      ]
+      ],
+      "ingestedAt": "2026-12-17T01:36:15.000Z",
+      "ingestCommit": "dee621b149195128e156e5aa3b87c27367477c19",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "BV1v4421X73p",
@@ -5134,7 +5692,10 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "BV1v4421X73p"
-      ]
+      ],
+      "ingestedAt": "2026-12-17T01:36:15.000Z",
+      "ingestCommit": "dee621b149195128e156e5aa3b87c27367477c19",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "BV1v9uyz4Eck",
@@ -5159,7 +5720,10 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "BV1v9uyz4Eck"
-      ]
+      ],
+      "ingestedAt": "2026-12-17T01:36:15.000Z",
+      "ingestCommit": "dee621b149195128e156e5aa3b87c27367477c19",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "BV1vD4y1S7rv",
@@ -5185,7 +5749,10 @@ window.CULTURE_DATA = {
       "recordIds": [
         "BV1vD4y1S7rv"
       ],
-      "dialectStatus": "标题仅说明方言主题，未确认具体语言"
+      "dialectStatus": "标题仅说明方言主题，未确认具体语言",
+      "ingestedAt": "2026-12-17T01:36:15.000Z",
+      "ingestCommit": "dee621b149195128e156e5aa3b87c27367477c19",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "BV1wS4y1q7di",
@@ -5210,7 +5777,10 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "BV1wS4y1q7di"
-      ]
+      ],
+      "ingestedAt": "2026-12-17T01:36:15.000Z",
+      "ingestCommit": "dee621b149195128e156e5aa3b87c27367477c19",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "BV1xKxseTEvK",
@@ -5235,7 +5805,10 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "BV1xKxseTEvK"
-      ]
+      ],
+      "ingestedAt": "2026-12-17T01:36:15.000Z",
+      "ingestCommit": "dee621b149195128e156e5aa3b87c27367477c19",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "BV1xz421Q7vS",
@@ -5261,7 +5834,10 @@ window.CULTURE_DATA = {
       "recordIds": [
         "BV1xz421Q7vS"
       ],
-      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料"
+      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料",
+      "ingestedAt": "2026-12-17T01:36:15.000Z",
+      "ingestCommit": "dee621b149195128e156e5aa3b87c27367477c19",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "BV1yY8MzoEYw",
@@ -5286,7 +5862,10 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "BV1yY8MzoEYw"
-      ]
+      ],
+      "ingestedAt": "2026-12-17T01:36:15.000Z",
+      "ingestCommit": "dee621b149195128e156e5aa3b87c27367477c19",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "BV1yv4y157ad",
@@ -5312,7 +5891,10 @@ window.CULTURE_DATA = {
       "recordIds": [
         "BV1yv4y157ad"
       ],
-      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料"
+      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料",
+      "ingestedAt": "2026-12-17T01:36:15.000Z",
+      "ingestCommit": "dee621b149195128e156e5aa3b87c27367477c19",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "BV1zRxCeLE5N",
@@ -5337,7 +5919,10 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "BV1zRxCeLE5N"
-      ]
+      ],
+      "ingestedAt": "2026-12-17T01:36:15.000Z",
+      "ingestCommit": "dee621b149195128e156e5aa3b87c27367477c19",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "BV1zZ42187o6",
@@ -5363,7 +5948,10 @@ window.CULTURE_DATA = {
       "recordIds": [
         "BV1zZ42187o6"
       ],
-      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料"
+      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料",
+      "ingestedAt": "2026-12-17T01:36:15.000Z",
+      "ingestCommit": "dee621b149195128e156e5aa3b87c27367477c19",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "OMNY-8WORLD-LZ-001",
@@ -5389,7 +5977,10 @@ window.CULTURE_DATA = {
       "recordIds": [
         "OMNY-8WORLD-LZ-001"
       ],
-      "cover": "https://www.omnycontent.com/d/clips/7740012e-e1bd-4f85-81c4-a7f50047134a/e8f12ed4-5e65-4c37-9e86-a8400057488f/0eb287af-747f-4bce-a1a7-b0f200ceeb48/image.jpg?size=Medium&t=1704803669"
+      "cover": "https://www.omnycontent.com/d/clips/7740012e-e1bd-4f85-81c4-a7f50047134a/e8f12ed4-5e65-4c37-9e86-a8400057488f/0eb287af-747f-4bce-a1a7-b0f200ceeb48/image.jpg?size=Medium&t=1704803669",
+      "ingestedAt": "2026-12-17T01:36:15.000Z",
+      "ingestCommit": "dee621b149195128e156e5aa3b87c27367477c19",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "OMNY-8WORLD-LZ-002",
@@ -5415,7 +6006,10 @@ window.CULTURE_DATA = {
       "recordIds": [
         "OMNY-8WORLD-LZ-002"
       ],
-      "cover": "https://www.omnycontent.com/d/clips/7740012e-e1bd-4f85-81c4-a7f50047134a/e8f12ed4-5e65-4c37-9e86-a8400057488f/9bb6aa20-f055-45ae-9cde-b0f200cf5cee/image.jpg?size=Medium&t=1704803785"
+      "cover": "https://www.omnycontent.com/d/clips/7740012e-e1bd-4f85-81c4-a7f50047134a/e8f12ed4-5e65-4c37-9e86-a8400057488f/9bb6aa20-f055-45ae-9cde-b0f200cf5cee/image.jpg?size=Medium&t=1704803785",
+      "ingestedAt": "2026-12-17T01:36:15.000Z",
+      "ingestCommit": "dee621b149195128e156e5aa3b87c27367477c19",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "OMNY-8WORLD-LZ-003",
@@ -5442,7 +6036,10 @@ window.CULTURE_DATA = {
       "recordIds": [
         "OMNY-8WORLD-LZ-003"
       ],
-      "cover": "https://www.omnycontent.com/d/clips/7740012e-e1bd-4f85-81c4-a7f50047134a/e8f12ed4-5e65-4c37-9e86-a8400057488f/26836ae6-2442-4457-bdbb-b0f200cff490/image.jpg?size=Medium&t=1704803887"
+      "cover": "https://www.omnycontent.com/d/clips/7740012e-e1bd-4f85-81c4-a7f50047134a/e8f12ed4-5e65-4c37-9e86-a8400057488f/26836ae6-2442-4457-bdbb-b0f200cff490/image.jpg?size=Medium&t=1704803887",
+      "ingestedAt": "2026-12-17T01:36:15.000Z",
+      "ingestCommit": "dee621b149195128e156e5aa3b87c27367477c19",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "WEB-LEIJU-41",
@@ -5469,7 +6066,10 @@ window.CULTURE_DATA = {
         "WEB-LEIJU-41"
       ],
       "creatorStatus": "待核原始作品页；不得据标题推定作者",
-      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料"
+      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料",
+      "ingestedAt": "2026-12-17T01:50:01.000Z",
+      "ingestCommit": "305ba7c7edae78b3de811c9d295553e57f77fb29",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "WEB-LEIJU-50",
@@ -5496,7 +6096,10 @@ window.CULTURE_DATA = {
         "WEB-LEIJU-50"
       ],
       "creatorStatus": "待核原始作品页；不得据标题推定作者",
-      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料"
+      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料",
+      "ingestedAt": "2026-12-17T01:50:01.000Z",
+      "ingestCommit": "305ba7c7edae78b3de811c9d295553e57f77fb29",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "WEB-LEIJU-CAI",
@@ -5522,7 +6125,10 @@ window.CULTURE_DATA = {
       "recordIds": [
         "WEB-LEIJU-CAI"
       ],
-      "creatorStatus": "待核原始作品页；不得据标题推定作者"
+      "creatorStatus": "待核原始作品页；不得据标题推定作者",
+      "ingestedAt": "2026-12-17T01:50:01.000Z",
+      "ingestCommit": "305ba7c7edae78b3de811c9d295553e57f77fb29",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "WEB-LEIJU-ZHEN",
@@ -5548,7 +6154,10 @@ window.CULTURE_DATA = {
       "recordIds": [
         "WEB-LEIJU-ZHEN"
       ],
-      "creatorStatus": "待核原始作品页；不得据标题推定作者"
+      "creatorStatus": "待核原始作品页；不得据标题推定作者",
+      "ingestedAt": "2026-12-17T01:50:01.000Z",
+      "ingestCommit": "305ba7c7edae78b3de811c9d295553e57f77fb29",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "WEB-DOUYIN-001",
@@ -5576,7 +6185,10 @@ window.CULTURE_DATA = {
       ],
       "creatorStatus": "待核原始作品页；不得据标题推定作者",
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestedAt": "2026-12-17T01:50:01.000Z",
+      "ingestCommit": "305ba7c7edae78b3de811c9d295553e57f77fb29",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "WEB-DOUYIN-002",
@@ -5604,7 +6216,10 @@ window.CULTURE_DATA = {
       ],
       "creatorStatus": "待核原始作品页；不得据标题推定作者",
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestedAt": "2026-12-17T01:50:01.000Z",
+      "ingestCommit": "305ba7c7edae78b3de811c9d295553e57f77fb29",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "WEB-YUBAO-MOE",
@@ -5631,7 +6246,10 @@ window.CULTURE_DATA = {
         "WEB-YUBAO-MOE"
       ],
       "creatorStatus": "待核原始作品页；不得据标题推定作者",
-      "dialectStatus": "文献元数据不足以判定音频口音"
+      "dialectStatus": "文献元数据不足以判定音频口音",
+      "ingestedAt": "2026-12-17T01:50:01.000Z",
+      "ingestCommit": "305ba7c7edae78b3de811c9d295553e57f77fb29",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "BILI-NEW-001",
@@ -5657,7 +6275,10 @@ window.CULTURE_DATA = {
       "recordIds": [
         "BILI-NEW-001"
       ],
-      "creatorStatus": "待核原始作品页；不得据标题推定作者"
+      "creatorStatus": "待核原始作品页；不得据标题推定作者",
+      "ingestedAt": "2026-12-17T01:50:01.000Z",
+      "ingestCommit": "305ba7c7edae78b3de811c9d295553e57f77fb29",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "BILI-NEW-002",
@@ -5683,7 +6304,10 @@ window.CULTURE_DATA = {
       "recordIds": [
         "BILI-NEW-002"
       ],
-      "creatorStatus": "待核原始作品页；不得据标题推定作者"
+      "creatorStatus": "待核原始作品页；不得据标题推定作者",
+      "ingestedAt": "2026-12-17T01:50:01.000Z",
+      "ingestCommit": "305ba7c7edae78b3de811c9d295553e57f77fb29",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "BILI-NEW-003",
@@ -5709,7 +6333,10 @@ window.CULTURE_DATA = {
       "recordIds": [
         "BILI-NEW-003"
       ],
-      "creatorStatus": "待核原始作品页；不得据标题推定作者"
+      "creatorStatus": "待核原始作品页；不得据标题推定作者",
+      "ingestedAt": "2026-12-17T01:50:01.000Z",
+      "ingestCommit": "305ba7c7edae78b3de811c9d295553e57f77fb29",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "BILI-NEW-004",
@@ -5734,7 +6361,10 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "BILI-NEW-004"
-      ]
+      ],
+      "ingestedAt": "2026-12-17T01:50:01.000Z",
+      "ingestCommit": "305ba7c7edae78b3de811c9d295553e57f77fb29",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "BILI-NEW-005",
@@ -5759,7 +6389,10 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "BILI-NEW-005"
-      ]
+      ],
+      "ingestedAt": "2026-12-17T01:50:01.000Z",
+      "ingestCommit": "305ba7c7edae78b3de811c9d295553e57f77fb29",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "BILI-NEW-006",
@@ -5784,7 +6417,10 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "BILI-NEW-006"
-      ]
+      ],
+      "ingestedAt": "2026-12-17T01:50:01.000Z",
+      "ingestCommit": "305ba7c7edae78b3de811c9d295553e57f77fb29",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "YOUTUBE-NEW-009",
@@ -5809,7 +6445,10 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "YOUTUBE-NEW-009"
-      ]
+      ],
+      "ingestedAt": "2026-12-17T01:50:01.000Z",
+      "ingestCommit": "305ba7c7edae78b3de811c9d295553e57f77fb29",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "YOUTUBE-NEW-010",
@@ -5834,7 +6473,10 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "YOUTUBE-NEW-010"
-      ]
+      ],
+      "ingestedAt": "2026-12-17T01:50:01.000Z",
+      "ingestCommit": "305ba7c7edae78b3de811c9d295553e57f77fb29",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "YOUTUBE-NEW-011",
@@ -5859,7 +6501,10 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "YOUTUBE-NEW-011"
-      ]
+      ],
+      "ingestedAt": "2026-12-17T01:50:01.000Z",
+      "ingestCommit": "305ba7c7edae78b3de811c9d295553e57f77fb29",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "ZJTV-NEW-015",
@@ -5884,7 +6529,10 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "ZJTV-NEW-015"
-      ]
+      ],
+      "ingestedAt": "2026-12-17T01:50:01.000Z",
+      "ingestCommit": "305ba7c7edae78b3de811c9d295553e57f77fb29",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "YOUTUBE-NEW-016",
@@ -5909,7 +6557,10 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "YOUTUBE-NEW-016"
-      ]
+      ],
+      "ingestedAt": "2026-12-17T01:50:01.000Z",
+      "ingestCommit": "305ba7c7edae78b3de811c9d295553e57f77fb29",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "YOUTUBE-NEW-017",
@@ -5934,7 +6585,10 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "YOUTUBE-NEW-017"
-      ]
+      ],
+      "ingestedAt": "2026-12-17T01:50:01.000Z",
+      "ingestCommit": "305ba7c7edae78b3de811c9d295553e57f77fb29",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "YOUTUBE-NEW-018",
@@ -5959,7 +6613,10 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "YOUTUBE-NEW-018"
-      ]
+      ],
+      "ingestedAt": "2026-12-17T01:50:01.000Z",
+      "ingestCommit": "305ba7c7edae78b3de811c9d295553e57f77fb29",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "DOUYIN-NEW-021",
@@ -5984,7 +6641,10 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "DOUYIN-NEW-021"
-      ]
+      ],
+      "ingestedAt": "2026-12-17T01:50:01.000Z",
+      "ingestCommit": "305ba7c7edae78b3de811c9d295553e57f77fb29",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "GDOU-AUDIO-NEW-023",
@@ -6009,7 +6669,10 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "GDOU-AUDIO-NEW-023"
-      ]
+      ],
+      "ingestedAt": "2026-12-17T01:50:01.000Z",
+      "ingestCommit": "305ba7c7edae78b3de811c9d295553e57f77fb29",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "SOUTHPLUS-NEW-024",
@@ -6034,7 +6697,10 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "SOUTHPLUS-NEW-024"
-      ]
+      ],
+      "ingestedAt": "2026-12-17T01:50:01.000Z",
+      "ingestCommit": "305ba7c7edae78b3de811c9d295553e57f77fb29",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "SDU-NEW-025",
@@ -6059,7 +6725,10 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "SDU-NEW-025"
-      ]
+      ],
+      "ingestedAt": "2026-12-17T01:50:01.000Z",
+      "ingestCommit": "305ba7c7edae78b3de811c9d295553e57f77fb29",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "SINA-NEW-026",
@@ -6084,7 +6753,10 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "SINA-NEW-026"
-      ]
+      ],
+      "ingestedAt": "2026-12-17T01:50:01.000Z",
+      "ingestCommit": "305ba7c7edae78b3de811c9d295553e57f77fb29",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "MCT-NEW-027",
@@ -6109,7 +6781,10 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "MCT-NEW-027"
-      ]
+      ],
+      "ingestedAt": "2026-12-17T01:50:01.000Z",
+      "ingestCommit": "305ba7c7edae78b3de811c9d295553e57f77fb29",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "ZJTV-NEW-028",
@@ -6134,7 +6809,10 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "ZJTV-NEW-028"
-      ]
+      ],
+      "ingestedAt": "2026-12-17T01:50:01.000Z",
+      "ingestCommit": "305ba7c7edae78b3de811c9d295553e57f77fb29",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "ZJTV-NEW-029",
@@ -6159,7 +6837,10 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "ZJTV-NEW-029"
-      ]
+      ],
+      "ingestedAt": "2026-12-17T01:50:01.000Z",
+      "ingestCommit": "305ba7c7edae78b3de811c9d295553e57f77fb29",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "ZJ-GOV-NEW-030",
@@ -6184,7 +6865,10 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "ZJ-GOV-NEW-030"
-      ]
+      ],
+      "ingestedAt": "2026-12-17T01:50:01.000Z",
+      "ingestCommit": "305ba7c7edae78b3de811c9d295553e57f77fb29",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "ZJ-GOV-NEW-031",
@@ -6209,7 +6893,10 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "ZJ-GOV-NEW-031"
-      ]
+      ],
+      "ingestedAt": "2026-12-17T01:50:01.000Z",
+      "ingestCommit": "305ba7c7edae78b3de811c9d295553e57f77fb29",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "SOHU-NEW-032",
@@ -6234,7 +6921,10 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "SOHU-NEW-032"
-      ]
+      ],
+      "ingestedAt": "2026-12-17T01:50:01.000Z",
+      "ingestCommit": "305ba7c7edae78b3de811c9d295553e57f77fb29",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "ZJTV-NEW-033",
@@ -6259,7 +6949,10 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "ZJTV-NEW-033"
-      ]
+      ],
+      "ingestedAt": "2026-12-17T01:50:01.000Z",
+      "ingestCommit": "305ba7c7edae78b3de811c9d295553e57f77fb29",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "YOUTUBE-NEW-047",
@@ -6284,7 +6977,10 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "YOUTUBE-NEW-047"
-      ]
+      ],
+      "ingestedAt": "2026-12-17T01:50:01.000Z",
+      "ingestCommit": "305ba7c7edae78b3de811c9d295553e57f77fb29",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "B08-DOUYIN-ORANGE",
@@ -6309,7 +7005,10 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "B08-DOUYIN-ORANGE"
-      ]
+      ],
+      "ingestedAt": "2026-12-17T01:50:01.000Z",
+      "ingestCommit": "305ba7c7edae78b3de811c9d295553e57f77fb29",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "BV17s421u7X6",
@@ -6334,7 +7033,10 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "BV17s421u7X6"
-      ]
+      ],
+      "ingestedAt": "2026-12-17T01:50:01.000Z",
+      "ingestCommit": "305ba7c7edae78b3de811c9d295553e57f77fb29",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "BV1CHgyzGED1",
@@ -6359,7 +7061,10 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "BV1CHgyzGED1"
-      ]
+      ],
+      "ingestedAt": "2026-12-17T01:50:01.000Z",
+      "ingestCommit": "305ba7c7edae78b3de811c9d295553e57f77fb29",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "BV1cihcziEsr",
@@ -6384,7 +7089,10 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "BV1cihcziEsr"
-      ]
+      ],
+      "ingestedAt": "2026-12-17T01:50:01.000Z",
+      "ingestCommit": "305ba7c7edae78b3de811c9d295553e57f77fb29",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "BV1Sz8jzRE6U",
@@ -6409,7 +7117,10 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "BV1Sz8jzRE6U"
-      ]
+      ],
+      "ingestedAt": "2026-12-17T01:50:01.000Z",
+      "ingestCommit": "305ba7c7edae78b3de811c9d295553e57f77fb29",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "BV1BZbQziE4K",
@@ -6434,7 +7145,10 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "BV1BZbQziE4K"
-      ]
+      ],
+      "ingestedAt": "2026-12-17T01:50:01.000Z",
+      "ingestCommit": "305ba7c7edae78b3de811c9d295553e57f77fb29",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "BV1jfmLYvEk6",
@@ -6459,7 +7173,10 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "BV1jfmLYvEk6"
-      ]
+      ],
+      "ingestedAt": "2026-12-17T01:50:01.000Z",
+      "ingestCommit": "305ba7c7edae78b3de811c9d295553e57f77fb29",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "BV1HL4y1H7Ug",
@@ -6484,7 +7201,10 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "BV1HL4y1H7Ug"
-      ]
+      ],
+      "ingestedAt": "2026-12-17T01:50:01.000Z",
+      "ingestCommit": "305ba7c7edae78b3de811c9d295553e57f77fb29",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "BV1dM4y1w7MZ",
@@ -6509,7 +7229,10 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "BV1dM4y1w7MZ"
-      ]
+      ],
+      "ingestedAt": "2026-12-17T01:50:01.000Z",
+      "ingestCommit": "305ba7c7edae78b3de811c9d295553e57f77fb29",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "BV1inxCezE33",
@@ -6534,7 +7257,10 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "BV1inxCezE33"
-      ]
+      ],
+      "ingestedAt": "2026-12-17T01:50:01.000Z",
+      "ingestCommit": "305ba7c7edae78b3de811c9d295553e57f77fb29",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "BV1o7xCe6Ebp",
@@ -6559,7 +7285,10 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "BV1o7xCe6Ebp"
-      ]
+      ],
+      "ingestedAt": "2026-12-17T01:50:01.000Z",
+      "ingestCommit": "305ba7c7edae78b3de811c9d295553e57f77fb29",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "BV1DW4y1r7CG",
@@ -6584,7 +7313,10 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "BV1DW4y1r7CG"
-      ]
+      ],
+      "ingestedAt": "2026-12-17T01:50:01.000Z",
+      "ingestCommit": "305ba7c7edae78b3de811c9d295553e57f77fb29",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "BV1qZxCeVEhh",
@@ -6609,7 +7341,10 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "BV1qZxCeVEhh"
-      ]
+      ],
+      "ingestedAt": "2026-12-17T01:50:01.000Z",
+      "ingestCommit": "305ba7c7edae78b3de811c9d295553e57f77fb29",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "B08-ORAL-HISTORY-EXHIBIT-2023",
@@ -6634,7 +7369,10 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "B08-ORAL-HISTORY-EXHIBIT-2023"
-      ]
+      ],
+      "ingestedAt": "2026-12-17T01:50:01.000Z",
+      "ingestCommit": "305ba7c7edae78b3de811c9d295553e57f77fb29",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "MALACCA-LEIZHOU-FIELD",
@@ -6661,7 +7399,10 @@ window.CULTURE_DATA = {
         "MALACCA-LEIZHOU-FIELD"
       ],
       "creatorStatus": "待核原始作品页；不得据标题推定作者",
-      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料"
+      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料",
+      "ingestedAt": "2026-12-17T01:50:01.000Z",
+      "ingestCommit": "305ba7c7edae78b3de811c9d295553e57f77fb29",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "BILI-DRAMA-41A",
@@ -6687,7 +7428,10 @@ window.CULTURE_DATA = {
       "recordIds": [
         "BILI-DRAMA-41A"
       ],
-      "creatorStatus": "待核原始作品页；不得据标题推定作者"
+      "creatorStatus": "待核原始作品页；不得据标题推定作者",
+      "ingestedAt": "2026-12-17T01:50:01.000Z",
+      "ingestCommit": "305ba7c7edae78b3de811c9d295553e57f77fb29",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "DOUYIN-LEIZHOU-SONG-01",
@@ -6715,7 +7459,10 @@ window.CULTURE_DATA = {
       ],
       "creatorStatus": "待核原始作品页；不得据标题推定作者",
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestedAt": "2026-12-17T01:50:01.000Z",
+      "ingestCommit": "305ba7c7edae78b3de811c9d295553e57f77fb29",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "DOUYIN-LEIZHOU-SPEECH-01",
@@ -6744,7 +7491,10 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "来源元数据标注，尚未逐段听审",
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestedAt": "2026-12-17T01:50:01.000Z",
+      "ingestCommit": "305ba7c7edae78b3de811c9d295553e57f77fb29",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "YOUTUBE-LANGUAGE-DEMO",
@@ -6770,7 +7520,10 @@ window.CULTURE_DATA = {
       "recordIds": [
         "YOUTUBE-LANGUAGE-DEMO"
       ],
-      "creatorStatus": "待核原始作品页；不得据标题推定作者"
+      "creatorStatus": "待核原始作品页；不得据标题推定作者",
+      "ingestedAt": "2026-12-17T01:50:01.000Z",
+      "ingestCommit": "305ba7c7edae78b3de811c9d295553e57f77fb29",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "HERITAGE-LEIJU",
@@ -6796,7 +7549,10 @@ window.CULTURE_DATA = {
       "recordIds": [
         "HERITAGE-LEIJU"
       ],
-      "creatorStatus": "待核原始作品页；不得据标题推定作者"
+      "creatorStatus": "待核原始作品页；不得据标题推定作者",
+      "ingestedAt": "2026-12-17T01:50:01.000Z",
+      "ingestCommit": "305ba7c7edae78b3de811c9d295553e57f77fb29",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "BOOK-LEIZHOU-GE-JIANSHANG",
@@ -6822,7 +7578,10 @@ window.CULTURE_DATA = {
       "recordIds": [
         "BOOK-LEIZHOU-GE-JIANSHANG"
       ],
-      "creatorStatus": "待核原始作品页；不得据标题推定作者"
+      "creatorStatus": "待核原始作品页；不得据标题推定作者",
+      "ingestedAt": "2026-12-17T01:50:01.000Z",
+      "ingestCommit": "305ba7c7edae78b3de811c9d295553e57f77fb29",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "BOOK-CAI-SHANKUI-COLLECTED",
@@ -6849,7 +7608,10 @@ window.CULTURE_DATA = {
         "BOOK-CAI-SHANKUI-COLLECTED"
       ],
       "creatorStatus": "待核原始作品页；不得据标题推定作者",
-      "dialectStatus": "文献元数据不足以判定音频口音"
+      "dialectStatus": "文献元数据不足以判定音频口音",
+      "ingestedAt": "2026-12-17T01:50:01.000Z",
+      "ingestCommit": "305ba7c7edae78b3de811c9d295553e57f77fb29",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "CCTV-LEIJU-DOC",
@@ -6875,7 +7637,10 @@ window.CULTURE_DATA = {
       "recordIds": [
         "CCTV-LEIJU-DOC"
       ],
-      "creatorStatus": "待核原始作品页；不得据标题推定作者"
+      "creatorStatus": "待核原始作品页；不得据标题推定作者",
+      "ingestedAt": "2026-12-17T01:50:01.000Z",
+      "ingestCommit": "305ba7c7edae78b3de811c9d295553e57f77fb29",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "CCTV-LEIZHOU-NEWYEAR",
@@ -6902,7 +7667,10 @@ window.CULTURE_DATA = {
         "CCTV-LEIZHOU-NEWYEAR"
       ],
       "creatorStatus": "待核原始作品页；不得据标题推定作者",
-      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料"
+      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料",
+      "ingestedAt": "2026-12-17T01:50:01.000Z",
+      "ingestCommit": "305ba7c7edae78b3de811c9d295553e57f77fb29",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "CCTV-LEIZHOU-COAST-2026",
@@ -6929,7 +7697,10 @@ window.CULTURE_DATA = {
         "CCTV-LEIZHOU-COAST-2026"
       ],
       "creatorStatus": "待核原始作品页；不得据标题推定作者",
-      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料"
+      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料",
+      "ingestedAt": "2026-12-17T01:50:01.000Z",
+      "ingestCommit": "305ba7c7edae78b3de811c9d295553e57f77fb29",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "CCTV-LEIZHOU-REGEN",
@@ -6956,7 +7727,10 @@ window.CULTURE_DATA = {
         "CCTV-LEIZHOU-REGEN"
       ],
       "creatorStatus": "待核原始作品页；不得据标题推定作者",
-      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料"
+      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料",
+      "ingestedAt": "2026-12-17T01:50:01.000Z",
+      "ingestCommit": "305ba7c7edae78b3de811c9d295553e57f77fb29",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "CCTV-LEIZHOU-GEBU",
@@ -6983,7 +7757,10 @@ window.CULTURE_DATA = {
         "CCTV-LEIZHOU-GEBU"
       ],
       "creatorStatus": "待核原始作品页；不得据标题推定作者",
-      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料"
+      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料",
+      "ingestedAt": "2026-12-17T01:50:01.000Z",
+      "ingestCommit": "305ba7c7edae78b3de811c9d295553e57f77fb29",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "CCTV-LEIZHOU-NAME",
@@ -7010,7 +7787,10 @@ window.CULTURE_DATA = {
         "CCTV-LEIZHOU-NAME"
       ],
       "creatorStatus": "待核原始作品页；不得据标题推定作者",
-      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料"
+      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料",
+      "ingestedAt": "2026-12-17T01:50:01.000Z",
+      "ingestCommit": "305ba7c7edae78b3de811c9d295553e57f77fb29",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "PROJECT-2018GWTSCX078",
@@ -7037,7 +7817,10 @@ window.CULTURE_DATA = {
       "recordIds": [
         "PROJECT-2018GWTSCX078"
       ],
-      "creatorStatus": "待核原始作品页；不得据标题推定作者"
+      "creatorStatus": "待核原始作品页；不得据标题推定作者",
+      "ingestedAt": "2026-12-17T01:50:01.000Z",
+      "ingestCommit": "305ba7c7edae78b3de811c9d295553e57f77fb29",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "PROJECT-2022WQNCX234",
@@ -7064,7 +7847,10 @@ window.CULTURE_DATA = {
       "recordIds": [
         "PROJECT-2022WQNCX234"
       ],
-      "creatorStatus": "待核原始作品页；不得据标题推定作者"
+      "creatorStatus": "待核原始作品页；不得据标题推定作者",
+      "ingestedAt": "2026-12-17T01:50:01.000Z",
+      "ingestCommit": "305ba7c7edae78b3de811c9d295553e57f77fb29",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "TUFS-NAOZHOU-2026",
@@ -7090,7 +7876,10 @@ window.CULTURE_DATA = {
       "recordIds": [
         "TUFS-NAOZHOU-2026"
       ],
-      "creatorStatus": "待核原始作品页；不得据标题推定作者"
+      "creatorStatus": "待核原始作品页；不得据标题推定作者",
+      "ingestedAt": "2026-12-17T01:50:01.000Z",
+      "ingestCommit": "305ba7c7edae78b3de811c9d295553e57f77fb29",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "ARTICLE-2025-LEIJU-PROSODY",
@@ -7117,7 +7906,10 @@ window.CULTURE_DATA = {
       "recordIds": [
         "ARTICLE-2025-LEIJU-PROSODY"
       ],
-      "creatorStatus": "待核原始作品页；不得据标题推定作者"
+      "creatorStatus": "待核原始作品页；不得据标题推定作者",
+      "ingestedAt": "2026-12-17T01:50:01.000Z",
+      "ingestCommit": "305ba7c7edae78b3de811c9d295553e57f77fb29",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "ARTICLE-2020-VOWEL-STRUCTURE",
@@ -7143,7 +7935,10 @@ window.CULTURE_DATA = {
       "recordIds": [
         "ARTICLE-2020-VOWEL-STRUCTURE"
       ],
-      "creatorStatus": "待核原始作品页；不得据标题推定作者"
+      "creatorStatus": "待核原始作品页；不得据标题推定作者",
+      "ingestedAt": "2026-12-17T01:50:01.000Z",
+      "ingestCommit": "305ba7c7edae78b3de811c9d295553e57f77fb29",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "BOOK-SUIXI-DIALECT-1985",
@@ -7170,7 +7965,10 @@ window.CULTURE_DATA = {
         "BOOK-SUIXI-DIALECT-1985"
       ],
       "creatorStatus": "待核原始作品页；不得据标题推定作者",
-      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料"
+      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料",
+      "ingestedAt": "2026-12-17T01:50:01.000Z",
+      "ingestCommit": "305ba7c7edae78b3de811c9d295553e57f77fb29",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "ARTICLE-XUWEN-GRAMMAR-1983-P1",
@@ -7197,7 +7995,10 @@ window.CULTURE_DATA = {
         "ARTICLE-XUWEN-GRAMMAR-1983-P1"
       ],
       "creatorStatus": "待核原始作品页；不得据标题推定作者",
-      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料"
+      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料",
+      "ingestedAt": "2026-12-17T01:50:01.000Z",
+      "ingestCommit": "305ba7c7edae78b3de811c9d295553e57f77fb29",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "ARTICLE-XUWEN-GRAMMAR-1983-P2",
@@ -7224,7 +8025,10 @@ window.CULTURE_DATA = {
         "ARTICLE-XUWEN-GRAMMAR-1983-P2"
       ],
       "creatorStatus": "待核原始作品页；不得据标题推定作者",
-      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料"
+      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料",
+      "ingestedAt": "2026-12-17T01:50:01.000Z",
+      "ingestCommit": "305ba7c7edae78b3de811c9d295553e57f77fb29",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LEIJU-ARCHIVE-OFFICIAL-2026",
@@ -7250,7 +8054,10 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LEIJU-ARCHIVE-OFFICIAL-2026"
       ],
-      "creatorStatus": "待核原始作品页；不得据标题推定作者"
+      "creatorStatus": "待核原始作品页；不得据标题推定作者",
+      "ingestedAt": "2026-12-17T01:50:01.000Z",
+      "ingestCommit": "305ba7c7edae78b3de811c9d295553e57f77fb29",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LEIJU-126-VIDEO-STUDY",
@@ -7276,7 +8083,10 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LEIJU-126-VIDEO-STUDY"
       ],
-      "creatorStatus": "待核原始作品页；不得据标题推定作者"
+      "creatorStatus": "待核原始作品页；不得据标题推定作者",
+      "ingestedAt": "2026-12-17T01:50:01.000Z",
+      "ingestCommit": "305ba7c7edae78b3de811c9d295553e57f77fb29",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LEIZHOU-YOUTH-CANAL-ORAL-HISTORY",
@@ -7303,7 +8113,10 @@ window.CULTURE_DATA = {
         "LEIZHOU-YOUTH-CANAL-ORAL-HISTORY"
       ],
       "creatorStatus": "待核原始作品页；不得据标题推定作者",
-      "dialectStatus": "文献元数据不足以判定音频口音"
+      "dialectStatus": "文献元数据不足以判定音频口音",
+      "ingestedAt": "2026-12-17T01:50:01.000Z",
+      "ingestCommit": "305ba7c7edae78b3de811c9d295553e57f77fb29",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "SOUTHCHINA-FU-HAIYAN-2021",
@@ -7329,7 +8142,10 @@ window.CULTURE_DATA = {
       "recordIds": [
         "SOUTHCHINA-FU-HAIYAN-2021"
       ],
-      "creatorStatus": "待核原始作品页；不得据标题推定作者"
+      "creatorStatus": "待核原始作品页；不得据标题推定作者",
+      "ingestedAt": "2026-12-17T01:50:01.000Z",
+      "ingestCommit": "305ba7c7edae78b3de811c9d295553e57f77fb29",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "PEOPLE-DAILY-LEIZHOU-SONG-2025",
@@ -7355,7 +8171,10 @@ window.CULTURE_DATA = {
       "recordIds": [
         "PEOPLE-DAILY-LEIZHOU-SONG-2025"
       ],
-      "creatorStatus": "待核原始作品页；不得据标题推定作者"
+      "creatorStatus": "待核原始作品页；不得据标题推定作者",
+      "ingestedAt": "2026-12-17T01:50:01.000Z",
+      "ingestCommit": "305ba7c7edae78b3de811c9d295553e57f77fb29",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "PRD-CULTURE-LEIZHOU-SONG-2025",
@@ -7381,7 +8200,10 @@ window.CULTURE_DATA = {
       "recordIds": [
         "PRD-CULTURE-LEIZHOU-SONG-2025"
       ],
-      "creatorStatus": "待核原始作品页；不得据标题推定作者"
+      "creatorStatus": "待核原始作品页；不得据标题推定作者",
+      "ingestedAt": "2026-12-17T01:50:01.000Z",
+      "ingestCommit": "305ba7c7edae78b3de811c9d295553e57f77fb29",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "GDOU-VILLAGE-HISTORY-2026",
@@ -7408,7 +8230,10 @@ window.CULTURE_DATA = {
         "GDOU-VILLAGE-HISTORY-2026"
       ],
       "creatorStatus": "待核原始作品页；不得据标题推定作者",
-      "dialectStatus": "文献元数据不足以判定音频口音"
+      "dialectStatus": "文献元数据不足以判定音频口音",
+      "ingestedAt": "2026-12-17T01:50:01.000Z",
+      "ingestCommit": "305ba7c7edae78b3de811c9d295553e57f77fb29",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "GDOU-LEIZHOU-CORPUS-RESEARCH-2014-2020",
@@ -7436,7 +8261,10 @@ window.CULTURE_DATA = {
       "recordIds": [
         "GDOU-LEIZHOU-CORPUS-RESEARCH-2014-2020"
       ],
-      "creatorStatus": "待核原始作品页；不得据标题推定作者"
+      "creatorStatus": "待核原始作品页；不得据标题推定作者",
+      "ingestedAt": "2026-12-17T01:50:01.000Z",
+      "ingestCommit": "305ba7c7edae78b3de811c9d295553e57f77fb29",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LEIJU-ARCHIVE-2019-OFFICIAL",
@@ -7462,7 +8290,10 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LEIJU-ARCHIVE-2019-OFFICIAL"
       ],
-      "creatorStatus": "待核原始作品页；不得据标题推定作者"
+      "creatorStatus": "待核原始作品页；不得据标题推定作者",
+      "ingestedAt": "2026-12-17T01:50:01.000Z",
+      "ingestCommit": "305ba7c7edae78b3de811c9d295553e57f77fb29",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "DY-7718228268453162856",
@@ -7489,7 +8320,10 @@ window.CULTURE_DATA = {
         "DY-7718228268453162856"
       ],
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestedAt": "2026-12-17T01:55:29.000Z",
+      "ingestCommit": "990a78a54707a5b1db3395bbc5cacb33d39bbaf5",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "DY-7690583334040598409",
@@ -7516,7 +8350,10 @@ window.CULTURE_DATA = {
         "DY-7690583334040598409"
       ],
       "creatorStatus": "原始作品页面公开作者名称已核",
-      "dialectStatus": "来源元数据标注，尚未逐段听审"
+      "dialectStatus": "来源元数据标注，尚未逐段听审",
+      "ingestedAt": "2026-12-17T01:55:29.000Z",
+      "ingestCommit": "990a78a54707a5b1db3395bbc5cacb33d39bbaf5",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "DY-7710260201342007283",
@@ -7541,7 +8378,10 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "DY-7710260201342007283"
-      ]
+      ],
+      "ingestedAt": "2026-12-17T01:55:29.000Z",
+      "ingestCommit": "990a78a54707a5b1db3395bbc5cacb33d39bbaf5",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "DY-7711542737782852495",
@@ -7570,7 +8410,10 @@ window.CULTURE_DATA = {
       "creatorStatus": "待核原始作品页；不得据标题推定作者",
       "dialectStatus": "来源元数据标注，尚未逐段听审",
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestedAt": "2026-12-17T01:55:29.000Z",
+      "ingestCommit": "990a78a54707a5b1db3395bbc5cacb33d39bbaf5",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "DY-7689854888302347502",
@@ -7595,7 +8438,10 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "DY-7689854888302347502"
-      ]
+      ],
+      "ingestedAt": "2026-12-17T01:55:29.000Z",
+      "ingestCommit": "990a78a54707a5b1db3395bbc5cacb33d39bbaf5",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "DY-7675229439705369908",
@@ -7620,7 +8466,10 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "DY-7675229439705369908"
-      ]
+      ],
+      "ingestedAt": "2026-12-17T01:55:29.000Z",
+      "ingestCommit": "990a78a54707a5b1db3395bbc5cacb33d39bbaf5",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "DY-7636360074935623333",
@@ -7648,7 +8497,10 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "来源元数据标注，尚未逐段听审",
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestedAt": "2026-12-17T01:55:29.000Z",
+      "ingestCommit": "990a78a54707a5b1db3395bbc5cacb33d39bbaf5",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "DY-7635249513880393573",
@@ -7676,7 +8528,10 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "来源元数据标注，尚未逐段听审",
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestedAt": "2026-12-17T01:55:29.000Z",
+      "ingestCommit": "990a78a54707a5b1db3395bbc5cacb33d39bbaf5",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "DY-7634884586129117285",
@@ -7704,7 +8559,10 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "来源元数据标注，尚未逐段听审",
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestedAt": "2026-12-17T01:55:29.000Z",
+      "ingestCommit": "990a78a54707a5b1db3395bbc5cacb33d39bbaf5",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "DY-7579839792263843078",
@@ -7729,7 +8587,10 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "DY-7579839792263843078"
-      ]
+      ],
+      "ingestedAt": "2026-12-17T01:55:29.000Z",
+      "ingestCommit": "990a78a54707a5b1db3395bbc5cacb33d39bbaf5",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "DY-7710810848735069850",
@@ -7757,7 +8618,10 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "来源元数据标注，尚未逐段听审",
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestedAt": "2026-12-17T01:55:29.000Z",
+      "ingestCommit": "990a78a54707a5b1db3395bbc5cacb33d39bbaf5",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "DY-7711350600685293750",
@@ -7785,7 +8649,10 @@ window.CULTURE_DATA = {
       ],
       "creatorStatus": "待核原始作品页；不得据标题推定作者",
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestedAt": "2026-12-17T01:55:29.000Z",
+      "ingestCommit": "990a78a54707a5b1db3395bbc5cacb33d39bbaf5",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "DY-7583121939624496443",
@@ -7812,7 +8679,10 @@ window.CULTURE_DATA = {
         "DY-7583121939624496443"
       ],
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestedAt": "2026-12-17T01:55:29.000Z",
+      "ingestCommit": "990a78a54707a5b1db3395bbc5cacb33d39bbaf5",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "DY-7711654403430443430",
@@ -7839,7 +8709,10 @@ window.CULTURE_DATA = {
         "DY-7711654403430443430"
       ],
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestedAt": "2026-12-17T01:55:29.000Z",
+      "ingestCommit": "990a78a54707a5b1db3395bbc5cacb33d39bbaf5",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "DY-7714524044733170394",
@@ -7867,7 +8740,10 @@ window.CULTURE_DATA = {
       ],
       "creatorStatus": "待核原始作品页；不得据标题推定作者",
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestedAt": "2026-12-17T01:55:29.000Z",
+      "ingestCommit": "990a78a54707a5b1db3395bbc5cacb33d39bbaf5",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "DY-7148263830051654942",
@@ -7892,7 +8768,10 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "DY-7148263830051654942"
-      ]
+      ],
+      "ingestedAt": "2026-12-17T01:55:29.000Z",
+      "ingestCommit": "990a78a54707a5b1db3395bbc5cacb33d39bbaf5",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "DY-7558866091217636668",
@@ -7917,7 +8796,10 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "DY-7558866091217636668"
-      ]
+      ],
+      "ingestedAt": "2026-12-17T01:55:29.000Z",
+      "ingestCommit": "990a78a54707a5b1db3395bbc5cacb33d39bbaf5",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "DY-7717349739167212915",
@@ -7945,7 +8827,10 @@ window.CULTURE_DATA = {
       ],
       "creatorStatus": "待核原始作品页；不得据标题推定作者",
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestedAt": "2026-12-17T01:55:29.000Z",
+      "ingestCommit": "990a78a54707a5b1db3395bbc5cacb33d39bbaf5",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "DY-7710239308071121512",
@@ -7973,7 +8858,10 @@ window.CULTURE_DATA = {
       ],
       "creatorStatus": "待核原始作品页；不得据标题推定作者",
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestedAt": "2026-12-17T01:55:29.000Z",
+      "ingestCommit": "990a78a54707a5b1db3395bbc5cacb33d39bbaf5",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "DY-7564005611765255483",
@@ -8001,7 +8889,10 @@ window.CULTURE_DATA = {
       ],
       "creatorStatus": "原始作品页面公开作者名称已核",
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestedAt": "2026-12-17T01:55:29.000Z",
+      "ingestCommit": "990a78a54707a5b1db3395bbc5cacb33d39bbaf5",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "DY-7327302735458553128",
@@ -8029,7 +8920,10 @@ window.CULTURE_DATA = {
         "DY-7327302735458553128"
       ],
       "creatorStatus": "原始作品页面公开作者名称已核",
-      "dialectStatus": "原始作品标题及标签明确，未听审"
+      "dialectStatus": "原始作品标题及标签明确，未听审",
+      "ingestedAt": "2026-12-17T01:55:29.000Z",
+      "ingestCommit": "990a78a54707a5b1db3395bbc5cacb33d39bbaf5",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "DY-7582238873381309745",
@@ -8055,7 +8949,10 @@ window.CULTURE_DATA = {
       "recordIds": [
         "DY-7582238873381309745"
       ],
-      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料"
+      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料",
+      "ingestedAt": "2026-12-17T01:55:29.000Z",
+      "ingestCommit": "990a78a54707a5b1db3395bbc5cacb33d39bbaf5",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "DY-7700229477813106425",
@@ -8081,7 +8978,10 @@ window.CULTURE_DATA = {
       "recordIds": [
         "DY-7700229477813106425"
       ],
-      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料"
+      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料",
+      "ingestedAt": "2026-12-17T01:55:29.000Z",
+      "ingestCommit": "990a78a54707a5b1db3395bbc5cacb33d39bbaf5",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "DY-7695288172049308145",
@@ -8106,7 +9006,10 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "DY-7695288172049308145"
-      ]
+      ],
+      "ingestedAt": "2026-12-17T01:55:29.000Z",
+      "ingestCommit": "990a78a54707a5b1db3395bbc5cacb33d39bbaf5",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "DY-7666438080170510949",
@@ -8131,7 +9034,10 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "DY-7666438080170510949"
-      ]
+      ],
+      "ingestedAt": "2026-12-17T01:55:29.000Z",
+      "ingestCommit": "990a78a54707a5b1db3395bbc5cacb33d39bbaf5",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "DY-7660546996583912057",
@@ -8157,7 +9063,10 @@ window.CULTURE_DATA = {
       "recordIds": [
         "DY-7660546996583912057"
       ],
-      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料"
+      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料",
+      "ingestedAt": "2026-12-17T01:55:29.000Z",
+      "ingestCommit": "990a78a54707a5b1db3395bbc5cacb33d39bbaf5",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "DY-7719118200717463482",
@@ -8183,7 +9092,10 @@ window.CULTURE_DATA = {
       "recordIds": [
         "DY-7719118200717463482"
       ],
-      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料"
+      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料",
+      "ingestedAt": "2026-12-17T01:55:29.000Z",
+      "ingestCommit": "990a78a54707a5b1db3395bbc5cacb33d39bbaf5",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "DY-7717642560802739569",
@@ -8209,7 +9121,10 @@ window.CULTURE_DATA = {
       "recordIds": [
         "DY-7717642560802739569"
       ],
-      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料"
+      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料",
+      "ingestedAt": "2026-12-17T01:55:29.000Z",
+      "ingestCommit": "990a78a54707a5b1db3395bbc5cacb33d39bbaf5",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "DY-7717608373919850737",
@@ -8237,7 +9152,10 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审原始音视频，不作为雷州话训练语料",
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestedAt": "2026-12-17T01:55:29.000Z",
+      "ingestCommit": "990a78a54707a5b1db3395bbc5cacb33d39bbaf5",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "DY-7717262088984527217",
@@ -8265,7 +9183,10 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审原始音视频，不作为雷州话训练语料",
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestedAt": "2026-12-17T01:55:29.000Z",
+      "ingestCommit": "990a78a54707a5b1db3395bbc5cacb33d39bbaf5",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "DY-7717158208352190939",
@@ -8293,7 +9214,10 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审原始音视频，不作为雷州话训练语料",
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestedAt": "2026-12-17T01:55:29.000Z",
+      "ingestCommit": "990a78a54707a5b1db3395bbc5cacb33d39bbaf5",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "DY-7716765914855329499",
@@ -8321,7 +9245,10 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审原始音视频，不作为雷州话训练语料",
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestedAt": "2026-12-17T01:55:29.000Z",
+      "ingestCommit": "990a78a54707a5b1db3395bbc5cacb33d39bbaf5",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "DY-7709872601543716965",
@@ -8348,7 +9275,10 @@ window.CULTURE_DATA = {
         "DY-7709872601543716965"
       ],
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestedAt": "2026-12-17T01:55:29.000Z",
+      "ingestCommit": "990a78a54707a5b1db3395bbc5cacb33d39bbaf5",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "DY-7709839149389441913",
@@ -8375,7 +9305,10 @@ window.CULTURE_DATA = {
         "DY-7709839149389441913"
       ],
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestedAt": "2026-12-17T01:55:29.000Z",
+      "ingestCommit": "990a78a54707a5b1db3395bbc5cacb33d39bbaf5",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "DY-7709482294130684069",
@@ -8401,7 +9334,10 @@ window.CULTURE_DATA = {
       "recordIds": [
         "DY-7709482294130684069"
       ],
-      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料"
+      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料",
+      "ingestedAt": "2026-12-17T01:55:29.000Z",
+      "ingestCommit": "990a78a54707a5b1db3395bbc5cacb33d39bbaf5",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "DY-7709780191073582842",
@@ -8427,7 +9363,10 @@ window.CULTURE_DATA = {
       "recordIds": [
         "DY-7709780191073582842"
       ],
-      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料"
+      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料",
+      "ingestedAt": "2026-12-17T01:55:29.000Z",
+      "ingestCommit": "990a78a54707a5b1db3395bbc5cacb33d39bbaf5",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "DY-7709485387882342257",
@@ -8452,7 +9391,10 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "DY-7709485387882342257"
-      ]
+      ],
+      "ingestedAt": "2026-12-17T01:55:29.000Z",
+      "ingestCommit": "990a78a54707a5b1db3395bbc5cacb33d39bbaf5",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "DY-7711213895679589625",
@@ -8478,7 +9420,10 @@ window.CULTURE_DATA = {
       "recordIds": [
         "DY-7711213895679589625"
       ],
-      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料"
+      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料",
+      "ingestedAt": "2026-12-17T01:55:29.000Z",
+      "ingestCommit": "990a78a54707a5b1db3395bbc5cacb33d39bbaf5",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "DY-7709711107330395003",
@@ -8504,7 +9449,10 @@ window.CULTURE_DATA = {
       "recordIds": [
         "DY-7709711107330395003"
       ],
-      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料"
+      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料",
+      "ingestedAt": "2026-12-17T01:55:29.000Z",
+      "ingestCommit": "990a78a54707a5b1db3395bbc5cacb33d39bbaf5",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "DY-7709513821916636330",
@@ -8530,7 +9478,10 @@ window.CULTURE_DATA = {
       "recordIds": [
         "DY-7709513821916636330"
       ],
-      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料"
+      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料",
+      "ingestedAt": "2026-12-17T01:55:29.000Z",
+      "ingestCommit": "990a78a54707a5b1db3395bbc5cacb33d39bbaf5",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "DY-7713554749304369833",
@@ -8558,7 +9509,10 @@ window.CULTURE_DATA = {
       ],
       "creatorStatus": "待核原始作品页；不得据标题推定作者",
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestedAt": "2026-12-17T01:55:29.000Z",
+      "ingestCommit": "990a78a54707a5b1db3395bbc5cacb33d39bbaf5",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "DY-7719385579255347434",
@@ -8586,7 +9540,10 @@ window.CULTURE_DATA = {
       ],
       "creatorStatus": "待核原始作品页；不得据标题推定作者",
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestedAt": "2026-12-17T01:55:29.000Z",
+      "ingestCommit": "990a78a54707a5b1db3395bbc5cacb33d39bbaf5",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "SLANG-DY-7085107821603343649",
@@ -8613,7 +9570,10 @@ window.CULTURE_DATA = {
       ],
       "subcategory": "俗语讲解",
       "creatorStatus": "待核原始作品页；不得据标题推定作者",
-      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料"
+      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料",
+      "ingestedAt": "2026-12-17T02:04:50.000Z",
+      "ingestCommit": "7be4ac10826ad1d4039d915b1ee0a3adb6c2a587",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LEARN-DY-7265248934203821364",
@@ -8638,7 +9598,10 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LEARN-DY-7265248934203821364"
       ],
-      "subcategory": "发音"
+      "subcategory": "发音",
+      "ingestedAt": "2026-12-17T02:04:50.000Z",
+      "ingestCommit": "7be4ac10826ad1d4039d915b1ee0a3adb6c2a587",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "SLANG-BILI-BV1p5LUzwEWY",
@@ -8665,7 +9628,10 @@ window.CULTURE_DATA = {
         "SLANG-BILI-BV1p5LUzwEWY"
       ],
       "subcategory": "俗语讲解",
-      "creatorStatus": "待核原始作品页；不得据标题推定作者"
+      "creatorStatus": "待核原始作品页；不得据标题推定作者",
+      "ingestedAt": "2026-12-17T02:04:50.000Z",
+      "ingestCommit": "7be4ac10826ad1d4039d915b1ee0a3adb6c2a587",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "SLANG-ND-2021",
@@ -8691,7 +9657,10 @@ window.CULTURE_DATA = {
         "SLANG-ND-2021"
       ],
       "subcategory": "俗语讲解",
-      "creatorStatus": "待核原始作品页；不得据标题推定作者"
+      "creatorStatus": "待核原始作品页；不得据标题推定作者",
+      "ingestedAt": "2026-12-17T02:04:50.000Z",
+      "ingestCommit": "7be4ac10826ad1d4039d915b1ee0a3adb6c2a587",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "SLANG-WORDS-2020",
@@ -8717,7 +9686,10 @@ window.CULTURE_DATA = {
         "SLANG-WORDS-2020"
       ],
       "subcategory": "日常口语",
-      "creatorStatus": "待核原始作品页；不得据标题推定作者"
+      "creatorStatus": "待核原始作品页；不得据标题推定作者",
+      "ingestedAt": "2026-12-17T02:04:50.000Z",
+      "ingestCommit": "7be4ac10826ad1d4039d915b1ee0a3adb6c2a587",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LEARN-WORDS-2018",
@@ -8743,7 +9715,10 @@ window.CULTURE_DATA = {
         "LEARN-WORDS-2018"
       ],
       "subcategory": "日常口语",
-      "creatorStatus": "待核原始作品页；不得据标题推定作者"
+      "creatorStatus": "待核原始作品页；不得据标题推定作者",
+      "ingestedAt": "2026-12-17T02:04:50.000Z",
+      "ingestCommit": "7be4ac10826ad1d4039d915b1ee0a3adb6c2a587",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LEARN-WEIBO-2020",
@@ -8768,7 +9743,10 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LEARN-WEIBO-2020"
       ],
-      "subcategory": "称谓"
+      "subcategory": "称谓",
+      "ingestedAt": "2026-12-17T02:04:50.000Z",
+      "ingestCommit": "7be4ac10826ad1d4039d915b1ee0a3adb6c2a587",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LEARN-WIKT",
@@ -8795,7 +9773,10 @@ window.CULTURE_DATA = {
         "LEARN-WIKT"
       ],
       "subcategory": "日常口语",
-      "creatorStatus": "待核原始作品页；不得据标题推定作者"
+      "creatorStatus": "待核原始作品页；不得据标题推定作者",
+      "ingestedAt": "2026-12-17T02:04:50.000Z",
+      "ingestCommit": "7be4ac10826ad1d4039d915b1ee0a3adb6c2a587",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "SLANG-CFLAS",
@@ -8822,7 +9803,10 @@ window.CULTURE_DATA = {
       ],
       "subcategory": "俗语讲解",
       "creatorStatus": "待核原始作品页；不得据标题推定作者",
-      "dialectStatus": "文献元数据不足以判定音频口音"
+      "dialectStatus": "文献元数据不足以判定音频口音",
+      "ingestedAt": "2026-12-17T02:04:50.000Z",
+      "ingestCommit": "7be4ac10826ad1d4039d915b1ee0a3adb6c2a587",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "CULTURE-NF-LEIJU",
@@ -8847,7 +9831,10 @@ window.CULTURE_DATA = {
       "recordIds": [
         "CULTURE-NF-LEIJU"
       ],
-      "subcategory": "雷剧唱段"
+      "subcategory": "雷剧唱段",
+      "ingestedAt": "2026-12-17T02:04:50.000Z",
+      "ingestCommit": "7be4ac10826ad1d4039d915b1ee0a3adb6c2a587",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "DISC-20261217-01",
@@ -8873,7 +9860,10 @@ window.CULTURE_DATA = {
       "recordIds": [
         "DISC-20261217-01"
       ],
-      "creatorStatus": "待核原始作品页；不得据标题推定作者"
+      "creatorStatus": "待核原始作品页；不得据标题推定作者",
+      "ingestedAt": "2026-12-17T02:51:07.000Z",
+      "ingestCommit": "953fc0201ba37c6739c10046d5993b0997a003cb",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "DISC-20261217-02",
@@ -8901,7 +9891,10 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "来源元数据标注，尚未逐段听审",
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestedAt": "2026-12-17T02:51:07.000Z",
+      "ingestCommit": "953fc0201ba37c6739c10046d5993b0997a003cb",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "DISC-20261217-03",
@@ -8930,7 +9923,10 @@ window.CULTURE_DATA = {
       "creatorStatus": "待核原始作品页；不得据标题推定作者",
       "dialectStatus": "来源元数据标注，尚未逐段听审",
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestedAt": "2026-12-17T02:51:07.000Z",
+      "ingestCommit": "953fc0201ba37c6739c10046d5993b0997a003cb",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "DISC-20261217-04",
@@ -8958,7 +9954,10 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审原始音视频，不作为雷州话训练语料",
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestedAt": "2026-12-17T02:51:07.000Z",
+      "ingestCommit": "953fc0201ba37c6739c10046d5993b0997a003cb",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "DISC-20261217-05",
@@ -8983,7 +9982,10 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "DISC-20261217-05"
-      ]
+      ],
+      "ingestedAt": "2026-12-17T02:51:07.000Z",
+      "ingestCommit": "953fc0201ba37c6739c10046d5993b0997a003cb",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "DISC-20261217-06",
@@ -9008,7 +10010,10 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "DISC-20261217-06"
-      ]
+      ],
+      "ingestedAt": "2026-12-17T02:51:07.000Z",
+      "ingestCommit": "953fc0201ba37c6739c10046d5993b0997a003cb",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "DISC-20261217-07",
@@ -9037,7 +10042,10 @@ window.CULTURE_DATA = {
       "creatorStatus": "待核原始作品页；不得据标题推定作者",
       "dialectStatus": "来源元数据标注，尚未逐段听审",
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestedAt": "2026-12-17T02:51:07.000Z",
+      "ingestCommit": "953fc0201ba37c6739c10046d5993b0997a003cb",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "DISC-20261217-08",
@@ -9062,7 +10070,10 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "DISC-20261217-08"
-      ]
+      ],
+      "ingestedAt": "2026-12-17T02:51:07.000Z",
+      "ingestCommit": "953fc0201ba37c6739c10046d5993b0997a003cb",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "DISC-20261217-09",
@@ -9088,7 +10099,10 @@ window.CULTURE_DATA = {
       "recordIds": [
         "DISC-20261217-09"
       ],
-      "creatorStatus": "待核原始作品页；不得据标题推定作者"
+      "creatorStatus": "待核原始作品页；不得据标题推定作者",
+      "ingestedAt": "2026-12-17T02:51:07.000Z",
+      "ingestCommit": "953fc0201ba37c6739c10046d5993b0997a003cb",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "DISC-20261217-10",
@@ -9114,7 +10128,10 @@ window.CULTURE_DATA = {
       "recordIds": [
         "DISC-20261217-10"
       ],
-      "creatorStatus": "待核原始作品页；不得据标题推定作者"
+      "creatorStatus": "待核原始作品页；不得据标题推定作者",
+      "ingestedAt": "2026-12-17T02:51:07.000Z",
+      "ingestCommit": "953fc0201ba37c6739c10046d5993b0997a003cb",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "DISC-20261217-11",
@@ -9140,7 +10157,10 @@ window.CULTURE_DATA = {
       "recordIds": [
         "DISC-20261217-11"
       ],
-      "creatorStatus": "待核原始作品页；不得据标题推定作者"
+      "creatorStatus": "待核原始作品页；不得据标题推定作者",
+      "ingestedAt": "2026-12-17T02:51:07.000Z",
+      "ingestCommit": "953fc0201ba37c6739c10046d5993b0997a003cb",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "DISC-20261217-12",
@@ -9166,7 +10186,10 @@ window.CULTURE_DATA = {
       "recordIds": [
         "DISC-20261217-12"
       ],
-      "creatorStatus": "待核原始作品页；不得据标题推定作者"
+      "creatorStatus": "待核原始作品页；不得据标题推定作者",
+      "ingestedAt": "2026-12-17T02:51:07.000Z",
+      "ingestCommit": "953fc0201ba37c6739c10046d5993b0997a003cb",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "DISC-20261217-13",
@@ -9192,7 +10215,10 @@ window.CULTURE_DATA = {
       "recordIds": [
         "DISC-20261217-13"
       ],
-      "dialectStatus": "文献元数据不足以判定音频口音"
+      "dialectStatus": "文献元数据不足以判定音频口音",
+      "ingestedAt": "2026-12-17T02:51:07.000Z",
+      "ingestCommit": "953fc0201ba37c6739c10046d5993b0997a003cb",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "DISC-20261217-14",
@@ -9221,7 +10247,10 @@ window.CULTURE_DATA = {
       "creatorUrl": "https://www.douyin.com/user/MS4wLjABAAAAlFtoEy62tg7yBSllu6jkn9q0b5E2qxJPU61veX1UpBhgpq-IYKyXuqlkb7UZnnqU",
       "dialectStatus": "未听审原始音视频，不作为雷州话训练语料",
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestedAt": "2026-12-17T02:51:07.000Z",
+      "ingestCommit": "953fc0201ba37c6739c10046d5993b0997a003cb",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "DISC-20261217-15",
@@ -9250,7 +10279,10 @@ window.CULTURE_DATA = {
       "creatorStatus": "待核原始作品页；不得据标题推定作者",
       "dialectStatus": "未听审原始音视频，不作为雷州话训练语料",
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestedAt": "2026-12-17T02:51:07.000Z",
+      "ingestCommit": "953fc0201ba37c6739c10046d5993b0997a003cb",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "SPEECH-DY-7638185533084077322",
@@ -9280,7 +10312,10 @@ window.CULTURE_DATA = {
       "cover": "https://p3-pc-sign.douyinpic.com/image-cut-tos-priv/89b3cd34d37c21d8d6fc9d5d128f155e~tplv-dy-resize-origshort-autoq-75%3A330.jpeg?biz_tag=pcweb_cover&from=327834062&l=20261104214224E05436C68175364A152F&lk3s=138a59ce&s=PackSourceEnum_AWEME_DETAIL&sc=cover&se=false&x-expires=2109157200&x-signature=aVXfAnqs%2FG0PlC71Lwo4bfW9VyY%3D",
       "dialectStatus": "来源元数据标注，尚未逐段听审",
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestedAt": "2026-12-17T02:51:07.000Z",
+      "ingestCommit": "953fc0201ba37c6739c10046d5993b0997a003cb",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "SPEECH-DY-7642290099455192905",
@@ -9309,7 +10344,10 @@ window.CULTURE_DATA = {
       ],
       "cover": "https://p3-pc-sign.douyinpic.com/image-cut-tos-priv/8660ce196f959d1a63de3c306a5a01d0~tplv-dy-resize-origshort-autoq-75%3A330.jpeg?biz_tag=pcweb_cover&from=327834062&l=20260529095521CBCA627A2C96AE6CD75C&lk3s=138a59ce&s=PackSourceEnum_AWEME_DETAIL&sc=cover&se=false&x-expires=2095376400&x-signature=zCni56Esur1uNKg4bKEOdr1qVdU%3D",
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestedAt": "2026-12-17T02:51:07.000Z",
+      "ingestCommit": "953fc0201ba37c6739c10046d5993b0997a003cb",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "SPEECH-DY-7707075048817364130",
@@ -9336,7 +10374,10 @@ window.CULTURE_DATA = {
       "recordIds": [
         "SPEECH-DY-7707075048817364130"
       ],
-      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料"
+      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料",
+      "ingestedAt": "2026-12-17T02:51:07.000Z",
+      "ingestCommit": "953fc0201ba37c6739c10046d5993b0997a003cb",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "DY-PUBLIC-7689311421092437222",
@@ -9365,7 +10406,10 @@ window.CULTURE_DATA = {
       "creatorStatus": "待核原始作品页；不得据标题推定作者",
       "dialectStatus": "来源元数据标注，尚未逐段听审",
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestedAt": "2026-12-17T02:51:07.000Z",
+      "ingestCommit": "953fc0201ba37c6739c10046d5993b0997a003cb",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "DY-PUBLIC-7684953682101973669",
@@ -9394,7 +10438,10 @@ window.CULTURE_DATA = {
       "creatorStatus": "待核原始作品页；不得据标题推定作者",
       "dialectStatus": "来源元数据标注，尚未逐段听审",
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestedAt": "2026-12-17T02:51:07.000Z",
+      "ingestCommit": "953fc0201ba37c6739c10046d5993b0997a003cb",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "DY-PUBLIC-7692012179588143336",
@@ -9420,7 +10467,10 @@ window.CULTURE_DATA = {
       "recordIds": [
         "DY-PUBLIC-7692012179588143336"
       ],
-      "dialectStatus": "来源元数据标注，尚未逐段听审"
+      "dialectStatus": "来源元数据标注，尚未逐段听审",
+      "ingestedAt": "2026-12-17T02:51:07.000Z",
+      "ingestCommit": "953fc0201ba37c6739c10046d5993b0997a003cb",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "DY-PUBLIC-7689765105605412978",
@@ -9448,7 +10498,10 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审原始音视频，不作为雷州话训练语料",
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestedAt": "2026-12-17T02:51:07.000Z",
+      "ingestCommit": "953fc0201ba37c6739c10046d5993b0997a003cb",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "DY-PUBLIC-7682607155245933030",
@@ -9477,7 +10530,10 @@ window.CULTURE_DATA = {
       "creatorStatus": "待核原始作品页；不得据标题推定作者",
       "dialectStatus": "来源元数据标注，尚未逐段听审",
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestedAt": "2026-12-17T02:51:07.000Z",
+      "ingestCommit": "953fc0201ba37c6739c10046d5993b0997a003cb",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "DY-PUBLIC-7684261685125305811",
@@ -9506,7 +10562,10 @@ window.CULTURE_DATA = {
       "creatorStatus": "原始作品页公开作者已核",
       "dialectStatus": "来源元数据标注，尚未逐段听审",
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestedAt": "2026-12-17T02:51:07.000Z",
+      "ingestCommit": "953fc0201ba37c6739c10046d5993b0997a003cb",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "DY-ROLL-7703521917089430643",
@@ -9532,7 +10591,10 @@ window.CULTURE_DATA = {
       "recordIds": [
         "DY-ROLL-7703521917089430643"
       ],
-      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料"
+      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料",
+      "ingestedAt": "2026-12-17T02:51:07.000Z",
+      "ingestCommit": "953fc0201ba37c6739c10046d5993b0997a003cb",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "DY-ROLL-7530169630456827195",
@@ -9561,7 +10623,10 @@ window.CULTURE_DATA = {
       "creatorStatus": "待核原始作品页；不得据标题推定作者",
       "dialectStatus": "来源元数据标注，尚未逐段听审",
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestedAt": "2026-12-17T02:51:07.000Z",
+      "ingestCommit": "953fc0201ba37c6739c10046d5993b0997a003cb",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "DY-ROLL-7460076442789956876",
@@ -9590,7 +10655,10 @@ window.CULTURE_DATA = {
       "creatorStatus": "待核原始作品页；不得据标题推定作者",
       "dialectStatus": "来源元数据标注，尚未逐段听审",
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestedAt": "2026-12-17T02:51:07.000Z",
+      "ingestCommit": "953fc0201ba37c6739c10046d5993b0997a003cb",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "DY-ROLL-7713774628162558450",
@@ -9619,7 +10687,10 @@ window.CULTURE_DATA = {
       "creatorStatus": "待核原始作品页；不得据标题推定作者",
       "dialectStatus": "来源元数据标注，尚未逐段听审",
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestedAt": "2026-12-17T02:51:07.000Z",
+      "ingestCommit": "953fc0201ba37c6739c10046d5993b0997a003cb",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "DY-ROLL-7706859056934059241",
@@ -9648,7 +10719,10 @@ window.CULTURE_DATA = {
       "creatorStatus": "待核原始作品页；不得据标题推定作者",
       "dialectStatus": "来源元数据标注，尚未逐段听审",
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestedAt": "2026-12-17T02:51:07.000Z",
+      "ingestCommit": "953fc0201ba37c6739c10046d5993b0997a003cb",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "DY-ROLL-7642355344228319601",
@@ -9674,7 +10748,10 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "DY-ROLL-7642355344228319601"
-      ]
+      ],
+      "ingestedAt": "2026-12-17T02:58:10.000Z",
+      "ingestCommit": "e66f2d16a06fdc05ad1c259f7de96e54e872a034",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "DY-ROLL-7577941131926598565",
@@ -9703,7 +10780,10 @@ window.CULTURE_DATA = {
       ],
       "cover": "https://p3-pc-sign.douyinpic.com/image-cut-tos-priv/3dd55ea1e8be55888f68bfe4875898c1~tplv-dy-resize-origshort-autoq-75%3A330.jpeg?biz_tag=pcweb_cover&from=327834062&l=20261217105700229F1EFC856C5159BDC2&lk3s=138a59ce&s=PackSourceEnum_AWEME_DETAIL&sc=cover&se=false&x-expires=2112832800&x-signature=6PrcPsJzCYOirbsg2g4Ym74ZKsg%3D",
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestedAt": "2026-12-17T02:58:10.000Z",
+      "ingestCommit": "e66f2d16a06fdc05ad1c259f7de96e54e872a034",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "DY-ROLL-7575957731102772521",
@@ -9732,7 +10812,10 @@ window.CULTURE_DATA = {
       ],
       "cover": "https://p3-pc-sign.douyinpic.com/image-cut-tos-priv/a6e9aa2bc0269ca6497f4fd3d31bf0b2~tplv-dy-resize-origshort-autoq-75%3A330.jpeg?biz_tag=pcweb_cover&from=327834062&l=20261217105700229F1EFC856C5159BDC2&lk3s=138a59ce&s=PackSourceEnum_AWEME_DETAIL&sc=cover&se=false&x-expires=2112832800&x-signature=Q1rriUl5HUkh%2BLwaRABvOXdsad0%3D",
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestedAt": "2026-12-17T02:58:10.000Z",
+      "ingestCommit": "e66f2d16a06fdc05ad1c259f7de96e54e872a034",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "DY-ROLL-7635428897396452474",
@@ -9762,7 +10845,10 @@ window.CULTURE_DATA = {
       "cover": "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/osH9oIOQDalkoCEbwEfhAxAAbFR6ApEARuk9ft~tplv-dy-resize-origshort-autoq-75%3A330.jpeg?biz_tag=pcweb_cover&from=327834062&l=2026112908594437362D42EA5A7E1A7BF0&lk3s=138a59ce&s=PackSourceEnum_AWEME_DETAIL&sc=cover&se=false&x-expires=2111270400&x-signature=grXSPZ7MRy2tfu479W4kYkeCq48%3D",
       "dialectStatus": "来源元数据标注，尚未逐段听审",
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestedAt": "2026-12-17T03:10:45.000Z",
+      "ingestCommit": "68c9fb865c8baa0e9b9c092bd8918db034c3ba37",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "DY-ROLL-7632644279366287603",
@@ -9793,7 +10879,10 @@ window.CULTURE_DATA = {
       "creatorUrl": "https://www.douyin.com/user/MS4wLjABAAAAWldO1FBKpnORyqvQ1hG_zmUN59fHdc2lRu6TVqQXe3HnlacK2poSw02iTIu99nrR",
       "dialectStatus": "未听审原始音视频，不作为雷州话训练语料",
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestedAt": "2026-12-17T03:10:45.000Z",
+      "ingestCommit": "68c9fb865c8baa0e9b9c092bd8918db034c3ba37",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "DY-ROLL-7622308186343170458",
@@ -9824,7 +10913,10 @@ window.CULTURE_DATA = {
       "creatorUrl": "https://www.douyin.com/user/MS4wLjABAAAAWldO1FBKpnORyqvQ1hG_zmUN59fHdc2lRu6TVqQXe3HnlacK2poSw02iTIu99nrR",
       "dialectStatus": "未听审原始音视频，不作为雷州话训练语料",
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestedAt": "2026-12-17T03:10:45.000Z",
+      "ingestCommit": "68c9fb865c8baa0e9b9c092bd8918db034c3ba37",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "DY-ROLL-7626357049896004730",
@@ -9854,7 +10946,10 @@ window.CULTURE_DATA = {
       "cover": "https://p3-pc-sign.douyinpic.com/image-cut-tos-priv/bc672f8671e85bb88970c7fb7e01c862~tplv-dy-resize-origshort-autoq-75%3A330.jpeg?biz_tag=pcweb_cover&from=327834062&l=2026112908594437362D42EA5A7E1A7BF0&lk3s=138a59ce&s=PackSourceEnum_AWEME_DETAIL&sc=cover&se=false&x-expires=2111270400&x-signature=PKav61Gdd8Vx4MTNo3gPqdnLSuo%3D",
       "dialectStatus": "来源元数据标注，尚未逐段听审",
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestedAt": "2026-12-17T03:10:45.000Z",
+      "ingestCommit": "68c9fb865c8baa0e9b9c092bd8918db034c3ba37",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "DY-ROLL-7644131525068872558",
@@ -9885,7 +10980,10 @@ window.CULTURE_DATA = {
       "creatorUrl": "https://www.douyin.com/user/MS4wLjABAAAAWldO1FBKpnORyqvQ1hG_zmUN59fHdc2lRu6TVqQXe3HnlacK2poSw02iTIu99nrR",
       "dialectStatus": "来源元数据标注，尚未逐段听审",
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestedAt": "2026-12-17T03:10:45.000Z",
+      "ingestCommit": "68c9fb865c8baa0e9b9c092bd8918db034c3ba37",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "DY-ROLL-7691510888046257865",
@@ -9913,7 +11011,10 @@ window.CULTURE_DATA = {
         "DY-ROLL-7691510888046257865"
       ],
       "creatorUrl": "https://www.douyin.com/user/MS4wLjABAAAAWldO1FBKpnORyqvQ1hG_zmUN59fHdc2lRu6TVqQXe3HnlacK2poSw02iTIu99nrR",
-      "dialectStatus": "来源元数据标注，尚未逐段听审"
+      "dialectStatus": "来源元数据标注，尚未逐段听审",
+      "ingestedAt": "2026-12-17T03:10:45.000Z",
+      "ingestCommit": "68c9fb865c8baa0e9b9c092bd8918db034c3ba37",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "DY-ROLL-7690919280854597466",
@@ -9941,7 +11042,10 @@ window.CULTURE_DATA = {
         "DY-ROLL-7690919280854597466"
       ],
       "creatorUrl": "https://www.douyin.com/user/MS4wLjABAAAAWldO1FBKpnORyqvQ1hG_zmUN59fHdc2lRu6TVqQXe3HnlacK2poSw02iTIu99nrR",
-      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料"
+      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料",
+      "ingestedAt": "2026-12-17T03:10:45.000Z",
+      "ingestCommit": "68c9fb865c8baa0e9b9c092bd8918db034c3ba37",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "DY-ROLL-7593295980468940873",
@@ -9972,7 +11076,10 @@ window.CULTURE_DATA = {
       "creatorUrl": "https://www.douyin.com/user/MS4wLjABAAAAWldO1FBKpnORyqvQ1hG_zmUN59fHdc2lRu6TVqQXe3HnlacK2poSw02iTIu99nrR",
       "dialectStatus": "未听审原始音视频，不作为雷州话训练语料",
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestedAt": "2026-12-17T03:10:45.000Z",
+      "ingestCommit": "68c9fb865c8baa0e9b9c092bd8918db034c3ba37",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "DY-ROLL-7642594093662941065",
@@ -10003,7 +11110,10 @@ window.CULTURE_DATA = {
       "creatorUrl": "https://www.douyin.com/user/MS4wLjABAAAAWldO1FBKpnORyqvQ1hG_zmUN59fHdc2lRu6TVqQXe3HnlacK2poSw02iTIu99nrR",
       "dialectStatus": "未听审原始音视频，不作为雷州话训练语料",
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestedAt": "2026-12-17T03:10:45.000Z",
+      "ingestCommit": "68c9fb865c8baa0e9b9c092bd8918db034c3ba37",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "DY-ROLL-7529493659616709929",
@@ -10033,7 +11143,10 @@ window.CULTURE_DATA = {
       "cover": "https://p3-pc-sign.douyinpic.com/image-cut-tos-priv/d5a2eab9fccbd62b59e191e9c312c9f3~tplv-dy-resize-origshort-autoq-75%3A330.jpeg?biz_tag=pcweb_cover&from=327834062&l=2026112908594437362D42EA5A7E1A7BF0&lk3s=138a59ce&s=PackSourceEnum_AWEME_DETAIL&sc=cover&se=false&x-expires=2111270400&x-signature=C8znjMMSTZOGacs321%2BUaKX9zuU%3D",
       "dialectStatus": "未听审原始音视频，不作为雷州话训练语料",
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestedAt": "2026-12-17T03:10:45.000Z",
+      "ingestCommit": "68c9fb865c8baa0e9b9c092bd8918db034c3ba37",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "DY-ROLL-7675662480513525618",
@@ -10061,7 +11174,10 @@ window.CULTURE_DATA = {
         "DY-ROLL-7675662480513525618"
       ],
       "creatorStatus": "待核原始作品页；不得据标题推定作者",
-      "dialectStatus": "来源元数据标注，尚未逐段听审"
+      "dialectStatus": "来源元数据标注，尚未逐段听审",
+      "ingestedAt": "2026-12-17T03:10:45.000Z",
+      "ingestCommit": "68c9fb865c8baa0e9b9c092bd8918db034c3ba37",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "DY-ROLL-7644554838722009023",
@@ -10090,7 +11206,10 @@ window.CULTURE_DATA = {
       ],
       "cover": "https://p3-pc-sign.douyinpic.com/image-cut-tos-priv/604ffca27aadfe8425aa55be9ee9818f~tplv-dy-resize-origshort-autoq-75%3A330.jpeg?biz_tag=pcweb_cover&from=327834062&l=202612171107380FD4F3F703826377A887&lk3s=138a59ce&s=PackSourceEnum_AWEME_DETAIL&sc=cover&se=false&x-expires=2112836400&x-signature=SKeI1dOMdxOAaJbJOrRzkgktd9U%3D",
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestedAt": "2026-12-17T03:10:45.000Z",
+      "ingestCommit": "68c9fb865c8baa0e9b9c092bd8918db034c3ba37",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "DY-ROLL-7650076145060354792",
@@ -10118,7 +11237,10 @@ window.CULTURE_DATA = {
         "DY-ROLL-7650076145060354792"
       ],
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestedAt": "2026-12-17T03:10:45.000Z",
+      "ingestCommit": "68c9fb865c8baa0e9b9c092bd8918db034c3ba37",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "DY-PROFILE-7684943919973029298",
@@ -10148,7 +11270,10 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "来源元数据标注，尚未逐段听审",
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestedAt": "2026-12-17T05:58:46.000Z",
+      "ingestCommit": "6bee6b6d9199e3f0dea754f10bde81eeb776d555",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "DY-PROFILE-7695334398170206537",
@@ -10178,7 +11303,10 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "来源元数据标注，尚未逐段听审",
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestedAt": "2026-12-17T05:58:46.000Z",
+      "ingestCommit": "6bee6b6d9199e3f0dea754f10bde81eeb776d555",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "DY-PROFILE-7666414259136145865",
@@ -10208,7 +11336,10 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "来源元数据标注，尚未逐段听审",
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestedAt": "2026-12-17T05:58:46.000Z",
+      "ingestCommit": "6bee6b6d9199e3f0dea754f10bde81eeb776d555",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "DY-PROFILE-7719088616765048934",
@@ -10238,7 +11369,10 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "来源元数据标注，尚未逐段听审",
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestedAt": "2026-12-17T05:58:46.000Z",
+      "ingestCommit": "6bee6b6d9199e3f0dea754f10bde81eeb776d555",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "DY-PROFILE-7717604364189479386",
@@ -10268,7 +11402,10 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "来源元数据标注，尚未逐段听审",
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestedAt": "2026-12-17T05:58:46.000Z",
+      "ingestCommit": "6bee6b6d9199e3f0dea754f10bde81eeb776d555",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "DY-PROFILE-7716115563587761842",
@@ -10298,7 +11435,10 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "来源元数据标注，尚未逐段听审",
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestedAt": "2026-12-17T05:58:46.000Z",
+      "ingestCommit": "6bee6b6d9199e3f0dea754f10bde81eeb776d555",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "DY-PROFILE-7714652359578975474",
@@ -10328,7 +11468,10 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "来源元数据标注，尚未逐段听审",
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestedAt": "2026-12-17T05:58:46.000Z",
+      "ingestCommit": "6bee6b6d9199e3f0dea754f10bde81eeb776d555",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "DY-PROFILE-7711664104192856922",
@@ -10358,7 +11501,10 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "来源元数据标注，尚未逐段听审",
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestedAt": "2026-12-17T05:58:46.000Z",
+      "ingestCommit": "6bee6b6d9199e3f0dea754f10bde81eeb776d555",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "DY-PROFILE-7710184172049291698",
@@ -10388,7 +11534,10 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "来源元数据标注，尚未逐段听审",
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestedAt": "2026-12-17T05:58:46.000Z",
+      "ingestCommit": "6bee6b6d9199e3f0dea754f10bde81eeb776d555",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "DY-PROFILE-7708688996940169097",
@@ -10418,7 +11567,10 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "来源元数据标注，尚未逐段听审",
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestedAt": "2026-12-17T05:58:46.000Z",
+      "ingestCommit": "6bee6b6d9199e3f0dea754f10bde81eeb776d555",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "DY-PROFILE-7707208318276613193",
@@ -10448,7 +11600,10 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "来源元数据标注，尚未逐段听审",
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestedAt": "2026-12-17T05:58:46.000Z",
+      "ingestCommit": "6bee6b6d9199e3f0dea754f10bde81eeb776d555",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "DY-PROFILE-7705719034180339889",
@@ -10478,7 +11633,10 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "来源元数据标注，尚未逐段听审",
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestedAt": "2026-12-17T05:58:46.000Z",
+      "ingestCommit": "6bee6b6d9199e3f0dea754f10bde81eeb776d555",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "DY-PROFILE-7704236455769669491",
@@ -10508,7 +11666,10 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "来源元数据标注，尚未逐段听审",
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestedAt": "2026-12-17T05:58:46.000Z",
+      "ingestCommit": "6bee6b6d9199e3f0dea754f10bde81eeb776d555",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "DY-PROFILE-7702756732623410278",
@@ -10538,7 +11699,10 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "来源元数据标注，尚未逐段听审",
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestedAt": "2026-12-17T05:58:46.000Z",
+      "ingestCommit": "6bee6b6d9199e3f0dea754f10bde81eeb776d555",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "DY-PROFILE-7701273213075424882",
@@ -10568,7 +11732,10 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "来源元数据标注，尚未逐段听审",
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestedAt": "2026-12-17T05:58:46.000Z",
+      "ingestCommit": "6bee6b6d9199e3f0dea754f10bde81eeb776d555",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "DY-PROFILE-7699781247426188186",
@@ -10598,7 +11765,10 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "来源元数据标注，尚未逐段听审",
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestedAt": "2026-12-17T05:58:46.000Z",
+      "ingestCommit": "6bee6b6d9199e3f0dea754f10bde81eeb776d555",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "DY-PROFILE-7698314562614311091",
@@ -10628,7 +11798,10 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "来源元数据标注，尚未逐段听审",
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestedAt": "2026-12-17T05:58:46.000Z",
+      "ingestCommit": "6bee6b6d9199e3f0dea754f10bde81eeb776d555",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "DY-PROFILE-7686071682578438886",
@@ -10658,7 +11831,10 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审原始音视频，不作为雷州话训练语料",
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestedAt": "2026-12-17T05:58:46.000Z",
+      "ingestCommit": "6bee6b6d9199e3f0dea754f10bde81eeb776d555",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "DY-PROFILE-7683841539265623131",
@@ -10688,7 +11864,10 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审原始音视频，不作为雷州话训练语料",
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestedAt": "2026-12-17T05:58:46.000Z",
+      "ingestCommit": "6bee6b6d9199e3f0dea754f10bde81eeb776d555",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "DY-PROFILE-7682734020962782554",
@@ -10718,7 +11897,10 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审原始音视频，不作为雷州话训练语料",
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestedAt": "2026-12-17T05:58:46.000Z",
+      "ingestCommit": "6bee6b6d9199e3f0dea754f10bde81eeb776d555",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "DY-PROFILE-7681606934551055433",
@@ -10748,7 +11930,10 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审原始音视频，不作为雷州话训练语料",
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestedAt": "2026-12-17T05:58:46.000Z",
+      "ingestCommit": "6bee6b6d9199e3f0dea754f10bde81eeb776d555",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "DY-PROFILE-7680534407526551386",
@@ -10778,7 +11963,10 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审原始音视频，不作为雷州话训练语料",
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestedAt": "2026-12-17T05:58:46.000Z",
+      "ingestCommit": "6bee6b6d9199e3f0dea754f10bde81eeb776d555",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "DY-PROFILE-7679298546063807602",
@@ -10808,7 +11996,10 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "来源元数据标注，尚未逐段听审",
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestedAt": "2026-12-17T05:58:46.000Z",
+      "ingestCommit": "6bee6b6d9199e3f0dea754f10bde81eeb776d555",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "DY-PROFILE-7677916085097896283",
@@ -10838,7 +12029,10 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审原始音视频，不作为雷州话训练语料",
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestedAt": "2026-12-17T05:58:46.000Z",
+      "ingestCommit": "6bee6b6d9199e3f0dea754f10bde81eeb776d555",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "DY-PROFILE-7676816533453353715",
@@ -10868,7 +12062,10 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审原始音视频，不作为雷州话训练语料",
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestedAt": "2026-12-17T05:58:46.000Z",
+      "ingestCommit": "6bee6b6d9199e3f0dea754f10bde81eeb776d555",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "DY-PROFILE-7675697544014836617",
@@ -10898,7 +12095,10 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "来源元数据标注，尚未逐段听审",
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestedAt": "2026-12-17T05:58:46.000Z",
+      "ingestCommit": "6bee6b6d9199e3f0dea754f10bde81eeb776d555",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "DY-PROFILE-7674197376273685577",
@@ -10928,7 +12128,10 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "来源元数据标注，尚未逐段听审",
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestedAt": "2026-12-17T05:58:46.000Z",
+      "ingestCommit": "6bee6b6d9199e3f0dea754f10bde81eeb776d555",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "DY-PROFILE-7671979294394999946",
@@ -10958,7 +12161,10 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审原始音视频，不作为雷州话训练语料",
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestedAt": "2026-12-17T05:58:46.000Z",
+      "ingestCommit": "6bee6b6d9199e3f0dea754f10bde81eeb776d555",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "DY-PROFILE-7670875422469772123",
@@ -10988,7 +12194,10 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "来源元数据标注，尚未逐段听审",
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestedAt": "2026-12-17T05:58:46.000Z",
+      "ingestCommit": "6bee6b6d9199e3f0dea754f10bde81eeb776d555",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "DY-PROFILE-7669744392903653550",
@@ -11018,7 +12227,10 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "来源元数据标注，尚未逐段听审",
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestedAt": "2026-12-17T05:58:46.000Z",
+      "ingestCommit": "6bee6b6d9199e3f0dea754f10bde81eeb776d555",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "DY-PROFILE-7668655484552222538",
@@ -11048,7 +12260,10 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审原始音视频，不作为雷州话训练语料",
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestedAt": "2026-12-17T05:58:46.000Z",
+      "ingestCommit": "6bee6b6d9199e3f0dea754f10bde81eeb776d555",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "DY-PROFILE-7667900130947442286",
@@ -11078,7 +12293,10 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "来源元数据标注，尚未逐段听审",
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestedAt": "2026-12-17T05:58:46.000Z",
+      "ingestCommit": "6bee6b6d9199e3f0dea754f10bde81eeb776d555",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "DY-PROFILE-7667164853903909450",
@@ -11108,7 +12326,10 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审原始音视频，不作为雷州话训练语料",
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestedAt": "2026-12-17T05:58:46.000Z",
+      "ingestCommit": "6bee6b6d9199e3f0dea754f10bde81eeb776d555",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "DY-PROFILE-7665663930299304010",
@@ -11138,7 +12359,10 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审原始音视频，不作为雷州话训练语料",
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestedAt": "2026-12-17T05:58:46.000Z",
+      "ingestCommit": "6bee6b6d9199e3f0dea754f10bde81eeb776d555",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "DY-PROFILE-7664909651469594478",
@@ -11168,7 +12392,10 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审原始音视频，不作为雷州话训练语料",
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestedAt": "2026-12-17T05:58:46.000Z",
+      "ingestCommit": "6bee6b6d9199e3f0dea754f10bde81eeb776d555",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "DY-PROFILE-7664181164433632242",
@@ -11198,7 +12425,10 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审原始音视频，不作为雷州话训练语料",
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestedAt": "2026-12-17T05:58:46.000Z",
+      "ingestCommit": "6bee6b6d9199e3f0dea754f10bde81eeb776d555",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "DY-PROFILE-7663443575896974310",
@@ -11228,7 +12458,10 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审原始音视频，不作为雷州话训练语料",
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestedAt": "2026-12-17T05:58:46.000Z",
+      "ingestCommit": "6bee6b6d9199e3f0dea754f10bde81eeb776d555",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "DY-CREATOR-7712805835415958506",
@@ -11255,7 +12488,10 @@ window.CULTURE_DATA = {
       "recordIds": [
         "DY-CREATOR-7712805835415958506"
       ],
-      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料"
+      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料",
+      "ingestedAt": "2026-12-17T05:58:46.000Z",
+      "ingestCommit": "6bee6b6d9199e3f0dea754f10bde81eeb776d555",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "DY-CREATOR-7273650894946831677",
@@ -11282,7 +12518,10 @@ window.CULTURE_DATA = {
       "recordIds": [
         "DY-CREATOR-7273650894946831677"
       ],
-      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料"
+      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料",
+      "ingestedAt": "2026-12-17T05:58:46.000Z",
+      "ingestCommit": "6bee6b6d9199e3f0dea754f10bde81eeb776d555",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "DY-CREATOR-7489088473572445492",
@@ -11309,7 +12548,10 @@ window.CULTURE_DATA = {
       "recordIds": [
         "DY-CREATOR-7489088473572445492"
       ],
-      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料"
+      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料",
+      "ingestedAt": "2026-12-17T05:58:46.000Z",
+      "ingestCommit": "6bee6b6d9199e3f0dea754f10bde81eeb776d555",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "DY-HUOLANG-7654118114778549504",
@@ -11339,7 +12581,10 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审原始音视频，不作为雷州话训练语料",
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestedAt": "2026-12-18T06:22:40.000Z",
+      "ingestCommit": "3ffb58b7c6c5ec24f2aa0539707ceae00043e032",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "DY-HUOLANG-7630757465671339310",
@@ -11369,7 +12614,10 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审原始音视频，不作为雷州话训练语料",
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestedAt": "2026-12-18T06:22:40.000Z",
+      "ingestCommit": "3ffb58b7c6c5ec24f2aa0539707ceae00043e032",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "DY-HUOLANG-7625951971911994660",
@@ -11399,7 +12647,10 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审原始音视频，不作为雷州话训练语料",
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestedAt": "2026-12-18T06:22:40.000Z",
+      "ingestCommit": "3ffb58b7c6c5ec24f2aa0539707ceae00043e032",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "DY-HUOLANG-7714182589375941942",
@@ -11429,7 +12680,10 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审原始音视频，不作为雷州话训练语料",
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestedAt": "2026-12-18T06:22:40.000Z",
+      "ingestCommit": "3ffb58b7c6c5ec24f2aa0539707ceae00043e032",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "DY-HUOLANG-7710501088100666633",
@@ -11459,7 +12713,10 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审原始音视频，不作为雷州话训练语料",
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestedAt": "2026-12-18T06:22:40.000Z",
+      "ingestCommit": "3ffb58b7c6c5ec24f2aa0539707ceae00043e032",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "DY-HUOLANG-7706695540876086568",
@@ -11489,7 +12746,10 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审原始音视频，不作为雷州话训练语料",
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestedAt": "2026-12-18T06:22:40.000Z",
+      "ingestCommit": "3ffb58b7c6c5ec24f2aa0539707ceae00043e032",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "DY-HUOLANG-7703188729812356378",
@@ -11519,7 +12779,10 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审原始音视频，不作为雷州话训练语料",
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestedAt": "2026-12-18T06:22:40.000Z",
+      "ingestCommit": "3ffb58b7c6c5ec24f2aa0539707ceae00043e032",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "DY-HUOLANG-7700400707257519386",
@@ -11549,7 +12812,10 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审原始音视频，不作为雷州话训练语料",
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestedAt": "2026-12-18T06:22:40.000Z",
+      "ingestCommit": "3ffb58b7c6c5ec24f2aa0539707ceae00043e032",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "DY-HUOLANG-7698327515995049267",
@@ -11579,7 +12845,10 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审原始音视频，不作为雷州话训练语料",
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestedAt": "2026-12-18T06:22:40.000Z",
+      "ingestCommit": "3ffb58b7c6c5ec24f2aa0539707ceae00043e032",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "DY-HUOLANG-7686087583494982946",
@@ -11609,7 +12878,10 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审原始音视频，不作为雷州话训练语料",
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestedAt": "2026-12-18T06:22:40.000Z",
+      "ingestCommit": "3ffb58b7c6c5ec24f2aa0539707ceae00043e032",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "DY-HUOLANG-7683006524913896713",
@@ -11639,7 +12911,10 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审原始音视频，不作为雷州话训练语料",
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestedAt": "2026-12-18T06:22:40.000Z",
+      "ingestCommit": "3ffb58b7c6c5ec24f2aa0539707ceae00043e032",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "DY-HUOLANG-7680060870088461606",
@@ -11669,7 +12944,10 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审原始音视频，不作为雷州话训练语料",
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestedAt": "2026-12-18T06:22:40.000Z",
+      "ingestCommit": "3ffb58b7c6c5ec24f2aa0539707ceae00043e032",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "DY-HUOLANG-7679352126233005375",
@@ -11699,7 +12977,10 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审原始音视频，不作为雷州话训练语料",
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestedAt": "2026-12-18T06:22:40.000Z",
+      "ingestCommit": "3ffb58b7c6c5ec24f2aa0539707ceae00043e032",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "DY-HUOLANG-7675701484566138162",
@@ -11729,7 +13010,10 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审原始音视频，不作为雷州话训练语料",
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestedAt": "2026-12-18T06:22:40.000Z",
+      "ingestCommit": "3ffb58b7c6c5ec24f2aa0539707ceae00043e032",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "DY-HUOLANG-7672737517996690703",
@@ -11759,7 +13043,10 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审原始音视频，不作为雷州话训练语料",
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestedAt": "2026-12-18T06:22:40.000Z",
+      "ingestCommit": "3ffb58b7c6c5ec24f2aa0539707ceae00043e032",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "DY-HUOLANG-7668553749681442074",
@@ -11789,7 +13076,10 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审原始音视频，不作为雷州话训练语料",
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestedAt": "2026-12-18T06:22:40.000Z",
+      "ingestCommit": "3ffb58b7c6c5ec24f2aa0539707ceae00043e032",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "DY-HUOLANG-7665329785714806062",
@@ -11819,7 +13109,10 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审原始音视频，不作为雷州话训练语料",
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestedAt": "2026-12-18T06:22:40.000Z",
+      "ingestCommit": "3ffb58b7c6c5ec24f2aa0539707ceae00043e032",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "DY-HUOLANG-7661975641532681506",
@@ -11849,7 +13142,10 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审原始音视频，不作为雷州话训练语料",
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestedAt": "2026-12-18T06:22:40.000Z",
+      "ingestCommit": "3ffb58b7c6c5ec24f2aa0539707ceae00043e032",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "DY-HUOLANG-7657830252655234358",
@@ -11879,7 +13175,10 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审原始音视频，不作为雷州话训练语料",
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestedAt": "2026-12-18T06:22:40.000Z",
+      "ingestCommit": "3ffb58b7c6c5ec24f2aa0539707ceae00043e032",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "DY-HUOLANG-7650435637169999139",
@@ -11909,7 +13208,10 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审原始音视频，不作为雷州话训练语料",
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestedAt": "2026-12-18T06:22:40.000Z",
+      "ingestCommit": "3ffb58b7c6c5ec24f2aa0539707ceae00043e032",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "DY-HUOLANG-7647193904898460968",
@@ -11939,7 +13241,10 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审原始音视频，不作为雷州话训练语料",
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestedAt": "2026-12-18T06:22:40.000Z",
+      "ingestCommit": "3ffb58b7c6c5ec24f2aa0539707ceae00043e032",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "DY-HUOLANG-7643387534805912832",
@@ -11969,7 +13274,10 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审原始音视频，不作为雷州话训练语料",
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestedAt": "2026-12-18T06:22:40.000Z",
+      "ingestCommit": "3ffb58b7c6c5ec24f2aa0539707ceae00043e032",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "DY-HUOLANG-7638260554255142144",
@@ -11999,7 +13307,10 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审原始音视频，不作为雷州话训练语料",
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestedAt": "2026-12-18T06:22:40.000Z",
+      "ingestCommit": "3ffb58b7c6c5ec24f2aa0539707ceae00043e032",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "DY-HUOLANG-7633796872473300270",
@@ -12029,7 +13340,10 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审原始音视频，不作为雷州话训练语料",
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestedAt": "2026-12-18T06:22:40.000Z",
+      "ingestCommit": "3ffb58b7c6c5ec24f2aa0539707ceae00043e032",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "DY-HUOLANG-7622610197613251894",
@@ -12059,7 +13373,10 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审原始音视频，不作为雷州话训练语料",
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestedAt": "2026-12-18T06:22:40.000Z",
+      "ingestCommit": "3ffb58b7c6c5ec24f2aa0539707ceae00043e032",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "DY-HUOLANG-7606305286277664019",
@@ -12089,7 +13406,10 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审原始音视频，不作为雷州话训练语料",
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestedAt": "2026-12-18T06:22:40.000Z",
+      "ingestCommit": "3ffb58b7c6c5ec24f2aa0539707ceae00043e032",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "DY-HUOLANG-7601852550282874147",
@@ -12119,7 +13439,10 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审原始音视频，不作为雷州话训练语料",
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestedAt": "2026-12-18T06:22:40.000Z",
+      "ingestCommit": "3ffb58b7c6c5ec24f2aa0539707ceae00043e032",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "DY-HUOLANG-7598366776262397247",
@@ -12149,7 +13472,10 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审原始音视频，不作为雷州话训练语料",
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestedAt": "2026-12-18T06:22:40.000Z",
+      "ingestCommit": "3ffb58b7c6c5ec24f2aa0539707ceae00043e032",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "DY-HUOLANG-7593573266212670760",
@@ -12179,7 +13505,10 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审原始音视频，不作为雷州话训练语料",
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestedAt": "2026-12-18T06:22:40.000Z",
+      "ingestCommit": "3ffb58b7c6c5ec24f2aa0539707ceae00043e032",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "DY-HUOLANG-7590391519723474191",
@@ -12209,7 +13538,10 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审原始音视频，不作为雷州话训练语料",
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestedAt": "2026-12-18T06:22:40.000Z",
+      "ingestCommit": "3ffb58b7c6c5ec24f2aa0539707ceae00043e032",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LEI-BV13f4y137mq",
@@ -12235,7 +13567,10 @@ window.CULTURE_DATA = {
       "recordIds": [
         "BV13f4y137mq"
       ],
-      "parts": []
+      "parts": [],
+      "ingestedAt": "2026-12-18T06:22:40.000Z",
+      "ingestCommit": "3ffb58b7c6c5ec24f2aa0539707ceae00043e032",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LEI-BV15ZGgzqEBR",
@@ -12261,7 +13596,10 @@ window.CULTURE_DATA = {
       "recordIds": [
         "BV15ZGgzqEBR"
       ],
-      "parts": []
+      "parts": [],
+      "ingestedAt": "2026-12-18T06:22:40.000Z",
+      "ingestCommit": "3ffb58b7c6c5ec24f2aa0539707ceae00043e032",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LEI-BV15r421F77z",
@@ -12287,7 +13625,10 @@ window.CULTURE_DATA = {
       "recordIds": [
         "BV15r421F77z"
       ],
-      "parts": []
+      "parts": [],
+      "ingestedAt": "2026-12-18T06:22:40.000Z",
+      "ingestCommit": "3ffb58b7c6c5ec24f2aa0539707ceae00043e032",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LEI-BV16d4y1S7XE",
@@ -12313,7 +13654,10 @@ window.CULTURE_DATA = {
       "recordIds": [
         "BV16d4y1S7XE"
       ],
-      "parts": []
+      "parts": [],
+      "ingestedAt": "2026-12-18T06:22:40.000Z",
+      "ingestCommit": "3ffb58b7c6c5ec24f2aa0539707ceae00043e032",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LEI-BV16t4y1D7Zh",
@@ -12339,7 +13683,10 @@ window.CULTURE_DATA = {
       "recordIds": [
         "BV16t4y1D7Zh"
       ],
-      "parts": []
+      "parts": [],
+      "ingestedAt": "2026-12-18T06:22:40.000Z",
+      "ingestCommit": "3ffb58b7c6c5ec24f2aa0539707ceae00043e032",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LEI-BV1725t61EsZ",
@@ -12365,7 +13712,10 @@ window.CULTURE_DATA = {
       "recordIds": [
         "BV1725t61EsZ"
       ],
-      "parts": []
+      "parts": [],
+      "ingestedAt": "2026-12-18T06:22:40.000Z",
+      "ingestCommit": "3ffb58b7c6c5ec24f2aa0539707ceae00043e032",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LEI-BV18wRXBPEAn",
@@ -12391,7 +13741,10 @@ window.CULTURE_DATA = {
       "recordIds": [
         "BV18wRXBPEAn"
       ],
-      "parts": []
+      "parts": [],
+      "ingestedAt": "2026-12-18T06:22:40.000Z",
+      "ingestCommit": "3ffb58b7c6c5ec24f2aa0539707ceae00043e032",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LEI-BV1Ca4y1x7Dc",
@@ -12417,7 +13770,10 @@ window.CULTURE_DATA = {
       "recordIds": [
         "BV1Ca4y1x7Dc"
       ],
-      "parts": []
+      "parts": [],
+      "ingestedAt": "2026-12-18T06:22:40.000Z",
+      "ingestCommit": "3ffb58b7c6c5ec24f2aa0539707ceae00043e032",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LEI-BV1HZ32zJEfF",
@@ -12443,7 +13799,10 @@ window.CULTURE_DATA = {
       "recordIds": [
         "BV1HZ32zJEfF"
       ],
-      "parts": []
+      "parts": [],
+      "ingestedAt": "2026-12-18T06:22:40.000Z",
+      "ingestCommit": "3ffb58b7c6c5ec24f2aa0539707ceae00043e032",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LEI-BV1HdMZzzEh8",
@@ -12469,7 +13828,10 @@ window.CULTURE_DATA = {
       "recordIds": [
         "BV1HdMZzzEh8"
       ],
-      "parts": []
+      "parts": [],
+      "ingestedAt": "2026-12-18T06:22:40.000Z",
+      "ingestCommit": "3ffb58b7c6c5ec24f2aa0539707ceae00043e032",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LEI-BV1NsEt6vEuR",
@@ -12495,7 +13857,10 @@ window.CULTURE_DATA = {
       "recordIds": [
         "BV1NsEt6vEuR"
       ],
-      "parts": []
+      "parts": [],
+      "ingestedAt": "2026-12-18T06:22:40.000Z",
+      "ingestCommit": "3ffb58b7c6c5ec24f2aa0539707ceae00043e032",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LEI-BV1PQ4y1o7yC",
@@ -12521,7 +13886,10 @@ window.CULTURE_DATA = {
       "recordIds": [
         "BV1PQ4y1o7yC"
       ],
-      "parts": []
+      "parts": [],
+      "ingestedAt": "2026-12-18T06:22:40.000Z",
+      "ingestCommit": "3ffb58b7c6c5ec24f2aa0539707ceae00043e032",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LEI-BV1QJ3izvEaC",
@@ -12547,7 +13915,10 @@ window.CULTURE_DATA = {
       "recordIds": [
         "BV1QJ3izvEaC"
       ],
-      "parts": []
+      "parts": [],
+      "ingestedAt": "2026-12-18T06:22:40.000Z",
+      "ingestCommit": "3ffb58b7c6c5ec24f2aa0539707ceae00043e032",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LEI-BV1QVGw6sECw",
@@ -12573,7 +13944,10 @@ window.CULTURE_DATA = {
       "recordIds": [
         "BV1QVGw6sECw"
       ],
-      "parts": []
+      "parts": [],
+      "ingestedAt": "2026-12-18T06:22:40.000Z",
+      "ingestCommit": "3ffb58b7c6c5ec24f2aa0539707ceae00043e032",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LEI-BV1R5ADzdEfw",
@@ -12599,7 +13973,10 @@ window.CULTURE_DATA = {
       "recordIds": [
         "BV1R5ADzdEfw"
       ],
-      "parts": []
+      "parts": [],
+      "ingestedAt": "2026-12-18T06:22:40.000Z",
+      "ingestCommit": "3ffb58b7c6c5ec24f2aa0539707ceae00043e032",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LEI-BV1Xk4y1B7hV",
@@ -12625,7 +14002,10 @@ window.CULTURE_DATA = {
       "recordIds": [
         "BV1Xk4y1B7hV"
       ],
-      "parts": []
+      "parts": [],
+      "ingestedAt": "2026-12-18T06:22:40.000Z",
+      "ingestCommit": "3ffb58b7c6c5ec24f2aa0539707ceae00043e032",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LEI-BV1emG4zEE8L",
@@ -12651,7 +14031,10 @@ window.CULTURE_DATA = {
       "recordIds": [
         "BV1emG4zEE8L"
       ],
-      "parts": []
+      "parts": [],
+      "ingestedAt": "2026-12-18T06:22:40.000Z",
+      "ingestCommit": "3ffb58b7c6c5ec24f2aa0539707ceae00043e032",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LEI-BV1fQ5u6bEwc",
@@ -12677,7 +14060,10 @@ window.CULTURE_DATA = {
       "recordIds": [
         "BV1fQ5u6bEwc"
       ],
-      "parts": []
+      "parts": [],
+      "ingestedAt": "2026-12-18T06:22:40.000Z",
+      "ingestCommit": "3ffb58b7c6c5ec24f2aa0539707ceae00043e032",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LEI-BV1gA411E75y",
@@ -12703,7 +14089,10 @@ window.CULTURE_DATA = {
       "recordIds": [
         "BV1gA411E75y"
       ],
-      "parts": []
+      "parts": [],
+      "ingestedAt": "2026-12-18T06:22:40.000Z",
+      "ingestCommit": "3ffb58b7c6c5ec24f2aa0539707ceae00043e032",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LEI-BV1gb4y1f7cP",
@@ -12729,7 +14118,10 @@ window.CULTURE_DATA = {
       "recordIds": [
         "BV1gb4y1f7cP"
       ],
-      "parts": []
+      "parts": [],
+      "ingestedAt": "2026-12-18T06:22:40.000Z",
+      "ingestCommit": "3ffb58b7c6c5ec24f2aa0539707ceae00043e032",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LEI-BV1i6uKzQENV",
@@ -12755,7 +14147,10 @@ window.CULTURE_DATA = {
       "recordIds": [
         "BV1i6uKzQENV"
       ],
-      "parts": []
+      "parts": [],
+      "ingestedAt": "2026-12-18T06:22:40.000Z",
+      "ingestCommit": "3ffb58b7c6c5ec24f2aa0539707ceae00043e032",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LEI-BV1iY4y1976T",
@@ -12781,7 +14176,10 @@ window.CULTURE_DATA = {
       "recordIds": [
         "BV1iY4y1976T"
       ],
-      "parts": []
+      "parts": [],
+      "ingestedAt": "2026-12-18T06:22:40.000Z",
+      "ingestCommit": "3ffb58b7c6c5ec24f2aa0539707ceae00043e032",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LEI-BV1j5411u7vr",
@@ -12807,7 +14205,10 @@ window.CULTURE_DATA = {
       "recordIds": [
         "BV1j5411u7vr"
       ],
-      "parts": []
+      "parts": [],
+      "ingestedAt": "2026-12-18T06:22:40.000Z",
+      "ingestCommit": "3ffb58b7c6c5ec24f2aa0539707ceae00043e032",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LEI-BV1mMgQzNERc",
@@ -12833,7 +14234,10 @@ window.CULTURE_DATA = {
       "recordIds": [
         "BV1mMgQzNERc"
       ],
-      "parts": []
+      "parts": [],
+      "ingestedAt": "2026-12-18T06:22:40.000Z",
+      "ingestCommit": "3ffb58b7c6c5ec24f2aa0539707ceae00043e032",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LEI-BV1nV39zYEYL",
@@ -12859,7 +14263,10 @@ window.CULTURE_DATA = {
       "recordIds": [
         "BV1nV39zYEYL"
       ],
-      "parts": []
+      "parts": [],
+      "ingestedAt": "2026-12-18T06:22:40.000Z",
+      "ingestCommit": "3ffb58b7c6c5ec24f2aa0539707ceae00043e032",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LEI-BV1o3nv65EJh",
@@ -12885,7 +14292,10 @@ window.CULTURE_DATA = {
       "recordIds": [
         "BV1o3nv65EJh"
       ],
-      "parts": []
+      "parts": [],
+      "ingestedAt": "2026-12-18T06:22:40.000Z",
+      "ingestCommit": "3ffb58b7c6c5ec24f2aa0539707ceae00043e032",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LEI-BV1paLF6LER4",
@@ -12911,7 +14321,10 @@ window.CULTURE_DATA = {
       "recordIds": [
         "BV1paLF6LER4"
       ],
-      "parts": []
+      "parts": [],
+      "ingestedAt": "2026-12-18T06:22:40.000Z",
+      "ingestCommit": "3ffb58b7c6c5ec24f2aa0539707ceae00043e032",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LEI-BV1piGJzCEpj",
@@ -12937,7 +14350,10 @@ window.CULTURE_DATA = {
       "recordIds": [
         "BV1piGJzCEpj"
       ],
-      "parts": []
+      "parts": [],
+      "ingestedAt": "2026-12-18T06:22:40.000Z",
+      "ingestCommit": "3ffb58b7c6c5ec24f2aa0539707ceae00043e032",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LEI-BV1uM411X7Km",
@@ -12963,7 +14379,10 @@ window.CULTURE_DATA = {
       "recordIds": [
         "BV1uM411X7Km"
       ],
-      "parts": []
+      "parts": [],
+      "ingestedAt": "2026-12-18T06:22:40.000Z",
+      "ingestCommit": "3ffb58b7c6c5ec24f2aa0539707ceae00043e032",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LEI-BV1ue4y1o7zM",
@@ -12989,7 +14408,10 @@ window.CULTURE_DATA = {
       "recordIds": [
         "BV1ue4y1o7zM"
       ],
-      "parts": []
+      "parts": [],
+      "ingestedAt": "2026-12-18T06:22:40.000Z",
+      "ingestCommit": "3ffb58b7c6c5ec24f2aa0539707ceae00043e032",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LEI-BV1vbrCBmENd",
@@ -13015,7 +14437,10 @@ window.CULTURE_DATA = {
       "recordIds": [
         "BV1vbrCBmENd"
       ],
-      "parts": []
+      "parts": [],
+      "ingestedAt": "2026-12-18T06:22:40.000Z",
+      "ingestCommit": "3ffb58b7c6c5ec24f2aa0539707ceae00043e032",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LEI-BV1xb4y177Ss",
@@ -13041,7 +14466,10 @@ window.CULTURE_DATA = {
       "recordIds": [
         "BV1xb4y177Ss"
       ],
-      "parts": []
+      "parts": [],
+      "ingestedAt": "2026-12-18T06:22:40.000Z",
+      "ingestCommit": "3ffb58b7c6c5ec24f2aa0539707ceae00043e032",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LEI-BV1xe4y1g764",
@@ -13067,7 +14495,10 @@ window.CULTURE_DATA = {
       "recordIds": [
         "BV1xe4y1g764"
       ],
-      "parts": []
+      "parts": [],
+      "ingestedAt": "2026-12-18T06:22:40.000Z",
+      "ingestCommit": "3ffb58b7c6c5ec24f2aa0539707ceae00043e032",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LEI-BV1yb4y1f7mQ",
@@ -13093,7 +14524,10 @@ window.CULTURE_DATA = {
       "recordIds": [
         "BV1yb4y1f7mQ"
       ],
-      "parts": []
+      "parts": [],
+      "ingestedAt": "2026-12-18T06:22:40.000Z",
+      "ingestCommit": "3ffb58b7c6c5ec24f2aa0539707ceae00043e032",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LEI-BV1zZ4y157Qe",
@@ -13119,7 +14553,10 @@ window.CULTURE_DATA = {
       "recordIds": [
         "BV1zZ4y157Qe"
       ],
-      "parts": []
+      "parts": [],
+      "ingestedAt": "2026-12-18T06:22:40.000Z",
+      "ingestCommit": "3ffb58b7c6c5ec24f2aa0539707ceae00043e032",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-BV1gS4y1Z75L",
@@ -13145,7 +14582,10 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-BV1gS4y1Z75L"
       ],
-      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料"
+      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料",
+      "ingestedAt": "2026-12-19T02:25:11.000Z",
+      "ingestCommit": "25bf7fda619c6d2f57b46d416e52659da5122187",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-BV16b4y147X1",
@@ -13170,7 +14610,10 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "LY-BV16b4y147X1"
-      ]
+      ],
+      "ingestedAt": "2026-12-19T02:25:11.000Z",
+      "ingestCommit": "25bf7fda619c6d2f57b46d416e52659da5122187",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-BV1kp4y117jk",
@@ -13196,7 +14639,10 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-BV1kp4y117jk"
       ],
-      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料"
+      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料",
+      "ingestedAt": "2026-12-19T02:25:11.000Z",
+      "ingestCommit": "25bf7fda619c6d2f57b46d416e52659da5122187",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-BV1fa4y1v7Fb",
@@ -13222,7 +14668,10 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-BV1fa4y1v7Fb"
       ],
-      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料"
+      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料",
+      "ingestedAt": "2026-12-19T02:25:11.000Z",
+      "ingestCommit": "25bf7fda619c6d2f57b46d416e52659da5122187",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-BV1kS4y1E7aX",
@@ -13248,7 +14697,10 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-BV1kS4y1E7aX"
       ],
-      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料"
+      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料",
+      "ingestedAt": "2026-12-19T02:25:11.000Z",
+      "ingestCommit": "25bf7fda619c6d2f57b46d416e52659da5122187",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-BV1VT4y1B7Fd",
@@ -13273,7 +14725,10 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "LY-BV1VT4y1B7Fd"
-      ]
+      ],
+      "ingestedAt": "2026-12-19T02:25:11.000Z",
+      "ingestCommit": "25bf7fda619c6d2f57b46d416e52659da5122187",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-BV1cV4y1s71F",
@@ -13299,7 +14754,10 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-BV1cV4y1s71F"
       ],
-      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料"
+      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料",
+      "ingestedAt": "2026-12-19T02:25:11.000Z",
+      "ingestCommit": "25bf7fda619c6d2f57b46d416e52659da5122187",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-BV1t44y1n7Mf",
@@ -13325,7 +14783,10 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-BV1t44y1n7Mf"
       ],
-      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料"
+      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料",
+      "ingestedAt": "2026-12-19T02:25:11.000Z",
+      "ingestCommit": "25bf7fda619c6d2f57b46d416e52659da5122187",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-BV1Kr4y1F764",
@@ -13351,7 +14812,10 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-BV1Kr4y1F764"
       ],
-      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料"
+      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料",
+      "ingestedAt": "2026-12-19T02:25:11.000Z",
+      "ingestCommit": "25bf7fda619c6d2f57b46d416e52659da5122187",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-BV1Ea411M7Ca",
@@ -13377,7 +14841,10 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-BV1Ea411M7Ca"
       ],
-      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料"
+      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料",
+      "ingestedAt": "2026-12-19T02:25:11.000Z",
+      "ingestCommit": "25bf7fda619c6d2f57b46d416e52659da5122187",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-BV1yAX5YQEfk",
@@ -13403,7 +14870,10 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-BV1yAX5YQEfk"
       ],
-      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料"
+      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料",
+      "ingestedAt": "2026-12-19T02:25:11.000Z",
+      "ingestCommit": "25bf7fda619c6d2f57b46d416e52659da5122187",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-BV1ko4y1p78f",
@@ -13429,7 +14899,10 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-BV1ko4y1p78f"
       ],
-      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料"
+      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料",
+      "ingestedAt": "2026-12-19T02:25:11.000Z",
+      "ingestCommit": "25bf7fda619c6d2f57b46d416e52659da5122187",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-BV1eQ4y1U7Vf",
@@ -13454,7 +14927,10 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "LY-BV1eQ4y1U7Vf"
-      ]
+      ],
+      "ingestedAt": "2026-12-19T02:25:11.000Z",
+      "ingestCommit": "25bf7fda619c6d2f57b46d416e52659da5122187",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-BV1At421h7RK",
@@ -13479,7 +14955,10 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "LY-BV1At421h7RK"
-      ]
+      ],
+      "ingestedAt": "2026-12-19T02:25:11.000Z",
+      "ingestCommit": "25bf7fda619c6d2f57b46d416e52659da5122187",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-BV1hZ421y7Bb",
@@ -13504,7 +14983,10 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "LY-BV1hZ421y7Bb"
-      ]
+      ],
+      "ingestedAt": "2026-12-19T02:25:11.000Z",
+      "ingestCommit": "25bf7fda619c6d2f57b46d416e52659da5122187",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-BV1jb411D7ha",
@@ -13529,7 +15011,10 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "LY-BV1jb411D7ha"
-      ]
+      ],
+      "ingestedAt": "2026-12-19T02:25:11.000Z",
+      "ingestCommit": "25bf7fda619c6d2f57b46d416e52659da5122187",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-BV17s411g7J2",
@@ -13554,7 +15039,10 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "LY-BV17s411g7J2"
-      ]
+      ],
+      "ingestedAt": "2026-12-19T02:25:11.000Z",
+      "ingestCommit": "25bf7fda619c6d2f57b46d416e52659da5122187",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-BV1WuUcYiEWX",
@@ -13579,7 +15067,10 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "LY-BV1WuUcYiEWX"
-      ]
+      ],
+      "ingestedAt": "2026-12-19T02:25:11.000Z",
+      "ingestCommit": "25bf7fda619c6d2f57b46d416e52659da5122187",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-BV1ibzyBUEyZ",
@@ -13604,7 +15095,10 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "LY-BV1ibzyBUEyZ"
-      ]
+      ],
+      "ingestedAt": "2026-12-19T02:25:11.000Z",
+      "ingestCommit": "25bf7fda619c6d2f57b46d416e52659da5122187",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-BV1dT4y1g7Tu",
@@ -13629,7 +15123,10 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "LY-BV1dT4y1g7Tu"
-      ]
+      ],
+      "ingestedAt": "2026-12-19T02:25:11.000Z",
+      "ingestCommit": "25bf7fda619c6d2f57b46d416e52659da5122187",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-BV1HA411B7cJ",
@@ -13654,7 +15151,10 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "LY-BV1HA411B7cJ"
-      ]
+      ],
+      "ingestedAt": "2026-12-19T02:25:11.000Z",
+      "ingestCommit": "25bf7fda619c6d2f57b46d416e52659da5122187",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-BV1EM411D7HH",
@@ -13679,7 +15179,10 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "LY-BV1EM411D7HH"
-      ]
+      ],
+      "ingestedAt": "2026-12-19T02:25:11.000Z",
+      "ingestCommit": "25bf7fda619c6d2f57b46d416e52659da5122187",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-BV1VW4y1y7dB",
@@ -13704,7 +15207,10 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "LY-BV1VW4y1y7dB"
-      ]
+      ],
+      "ingestedAt": "2026-12-19T02:25:11.000Z",
+      "ingestCommit": "25bf7fda619c6d2f57b46d416e52659da5122187",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-BV18D4y1q7Fq",
@@ -13729,7 +15235,10 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "LY-BV18D4y1q7Fq"
-      ]
+      ],
+      "ingestedAt": "2026-12-19T02:25:11.000Z",
+      "ingestCommit": "25bf7fda619c6d2f57b46d416e52659da5122187",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-BV1NB4y1C79c",
@@ -13754,7 +15263,10 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "LY-BV1NB4y1C79c"
-      ]
+      ],
+      "ingestedAt": "2026-12-19T02:25:11.000Z",
+      "ingestCommit": "25bf7fda619c6d2f57b46d416e52659da5122187",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-BV1XbgezoEX1",
@@ -13779,7 +15291,10 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "LY-BV1XbgezoEX1"
-      ]
+      ],
+      "ingestedAt": "2026-12-19T02:25:11.000Z",
+      "ingestCommit": "25bf7fda619c6d2f57b46d416e52659da5122187",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-BV1eF411A7z4",
@@ -13804,7 +15319,10 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "LY-BV1eF411A7z4"
-      ]
+      ],
+      "ingestedAt": "2026-12-19T02:25:11.000Z",
+      "ingestCommit": "25bf7fda619c6d2f57b46d416e52659da5122187",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-BV17B4y1C7oU",
@@ -13829,7 +15347,10 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "LY-BV17B4y1C7oU"
-      ]
+      ],
+      "ingestedAt": "2026-12-19T02:25:11.000Z",
+      "ingestCommit": "25bf7fda619c6d2f57b46d416e52659da5122187",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-BV1hc41197pJ",
@@ -13854,7 +15375,10 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "LY-BV1hc41197pJ"
-      ]
+      ],
+      "ingestedAt": "2026-12-19T02:25:11.000Z",
+      "ingestCommit": "25bf7fda619c6d2f57b46d416e52659da5122187",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-BV1TS4y1t7mz",
@@ -13879,7 +15403,10 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "LY-BV1TS4y1t7mz"
-      ]
+      ],
+      "ingestedAt": "2026-12-19T02:25:11.000Z",
+      "ingestCommit": "25bf7fda619c6d2f57b46d416e52659da5122187",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-BV1xN4y117kv",
@@ -13904,7 +15431,10 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "LY-BV1xN4y117kv"
-      ]
+      ],
+      "ingestedAt": "2026-12-19T02:25:11.000Z",
+      "ingestCommit": "25bf7fda619c6d2f57b46d416e52659da5122187",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-BV1pu4y187Qx",
@@ -13929,7 +15459,10 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "LY-BV1pu4y187Qx"
-      ]
+      ],
+      "ingestedAt": "2026-12-19T02:25:11.000Z",
+      "ingestCommit": "25bf7fda619c6d2f57b46d416e52659da5122187",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-BV1BE411R77g",
@@ -13954,7 +15487,10 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "LY-BV1BE411R77g"
-      ]
+      ],
+      "ingestedAt": "2026-12-19T02:25:11.000Z",
+      "ingestCommit": "25bf7fda619c6d2f57b46d416e52659da5122187",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-BV1Pj411N7F3",
@@ -13979,7 +15515,10 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "LY-BV1Pj411N7F3"
-      ]
+      ],
+      "ingestedAt": "2026-12-19T02:25:11.000Z",
+      "ingestCommit": "25bf7fda619c6d2f57b46d416e52659da5122187",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-BV1FU4y1k7BW",
@@ -14004,7 +15543,10 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "LY-BV1FU4y1k7BW"
-      ]
+      ],
+      "ingestedAt": "2026-12-19T02:25:11.000Z",
+      "ingestCommit": "25bf7fda619c6d2f57b46d416e52659da5122187",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-BV13e4y1X7Rt",
@@ -14029,7 +15571,10 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "LY-BV13e4y1X7Rt"
-      ]
+      ],
+      "ingestedAt": "2026-12-19T02:25:11.000Z",
+      "ingestCommit": "25bf7fda619c6d2f57b46d416e52659da5122187",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-BV14N411g7pK",
@@ -14054,7 +15599,10 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "LY-BV14N411g7pK"
-      ]
+      ],
+      "ingestedAt": "2026-12-19T02:25:11.000Z",
+      "ingestCommit": "25bf7fda619c6d2f57b46d416e52659da5122187",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-BV1B2RnYeEEw",
@@ -14079,7 +15627,10 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "LY-BV1B2RnYeEEw"
-      ]
+      ],
+      "ingestedAt": "2026-12-19T02:25:11.000Z",
+      "ingestCommit": "25bf7fda619c6d2f57b46d416e52659da5122187",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-BV1aW4y1x7eT",
@@ -14105,7 +15656,10 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-BV1aW4y1x7eT"
       ],
-      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料"
+      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料",
+      "ingestedAt": "2026-12-19T02:25:11.000Z",
+      "ingestCommit": "25bf7fda619c6d2f57b46d416e52659da5122187",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-BV1YW4y1G7c9",
@@ -14130,7 +15684,10 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "LY-BV1YW4y1G7c9"
-      ]
+      ],
+      "ingestedAt": "2026-12-19T02:25:11.000Z",
+      "ingestCommit": "25bf7fda619c6d2f57b46d416e52659da5122187",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-BV17W4y1i7BX",
@@ -14155,7 +15712,10 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "LY-BV17W4y1i7BX"
-      ]
+      ],
+      "ingestedAt": "2026-12-19T02:25:11.000Z",
+      "ingestCommit": "25bf7fda619c6d2f57b46d416e52659da5122187",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-BV1cg4y1d7gY",
@@ -14180,7 +15740,10 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "LY-BV1cg4y1d7gY"
-      ]
+      ],
+      "ingestedAt": "2026-12-19T02:25:11.000Z",
+      "ingestCommit": "25bf7fda619c6d2f57b46d416e52659da5122187",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-BV13r4y1j7oj",
@@ -14205,7 +15768,10 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "LY-BV13r4y1j7oj"
-      ]
+      ],
+      "ingestedAt": "2026-12-19T02:25:11.000Z",
+      "ingestCommit": "25bf7fda619c6d2f57b46d416e52659da5122187",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-BV1Su4y1P7c5",
@@ -14230,7 +15796,10 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "LY-BV1Su4y1P7c5"
-      ]
+      ],
+      "ingestedAt": "2026-12-19T02:25:11.000Z",
+      "ingestCommit": "25bf7fda619c6d2f57b46d416e52659da5122187",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-BV1N3zgBPEhT",
@@ -14255,7 +15824,10 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "LY-BV1N3zgBPEhT"
-      ]
+      ],
+      "ingestedAt": "2026-12-19T02:25:11.000Z",
+      "ingestCommit": "25bf7fda619c6d2f57b46d416e52659da5122187",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-BV1zW4y1G7oR",
@@ -14280,7 +15852,10 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "LY-BV1zW4y1G7oR"
-      ]
+      ],
+      "ingestedAt": "2026-12-19T02:25:11.000Z",
+      "ingestCommit": "25bf7fda619c6d2f57b46d416e52659da5122187",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-BV1cPmRY2EuJ",
@@ -14305,7 +15880,10 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "LY-BV1cPmRY2EuJ"
-      ]
+      ],
+      "ingestedAt": "2026-12-19T02:25:11.000Z",
+      "ingestCommit": "25bf7fda619c6d2f57b46d416e52659da5122187",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-BV1VD4y1572z",
@@ -14330,7 +15908,10 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "LY-BV1VD4y1572z"
-      ]
+      ],
+      "ingestedAt": "2026-12-19T02:25:11.000Z",
+      "ingestCommit": "25bf7fda619c6d2f57b46d416e52659da5122187",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-BV1294y1D7CM",
@@ -14355,7 +15936,10 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "LY-BV1294y1D7CM"
-      ]
+      ],
+      "ingestedAt": "2026-12-19T02:25:11.000Z",
+      "ingestCommit": "25bf7fda619c6d2f57b46d416e52659da5122187",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-BV1V65J6mENb",
@@ -14381,7 +15965,10 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-BV1V65J6mENb"
       ],
-      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料"
+      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料",
+      "ingestedAt": "2026-12-19T02:25:11.000Z",
+      "ingestCommit": "25bf7fda619c6d2f57b46d416e52659da5122187",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-BV1pC8b6hEtU",
@@ -14407,7 +15994,10 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-BV1pC8b6hEtU"
       ],
-      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料"
+      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料",
+      "ingestedAt": "2026-12-19T02:25:11.000Z",
+      "ingestCommit": "25bf7fda619c6d2f57b46d416e52659da5122187",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-BV1D5SEBbE85",
@@ -14433,7 +16023,10 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-BV1D5SEBbE85"
       ],
-      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料"
+      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料",
+      "ingestedAt": "2026-12-19T02:25:11.000Z",
+      "ingestCommit": "25bf7fda619c6d2f57b46d416e52659da5122187",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-BV1kj421m7Kf",
@@ -14459,7 +16052,10 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-BV1kj421m7Kf"
       ],
-      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料"
+      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料",
+      "ingestedAt": "2026-12-19T02:25:11.000Z",
+      "ingestCommit": "25bf7fda619c6d2f57b46d416e52659da5122187",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-7718645702683224562",
@@ -14487,7 +16083,10 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审原始音视频，不作为雷州话训练语料",
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestedAt": "2026-12-19T02:25:11.000Z",
+      "ingestCommit": "25bf7fda619c6d2f57b46d416e52659da5122187",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-7718097614419589238",
@@ -14514,7 +16113,10 @@ window.CULTURE_DATA = {
         "LY-7718097614419589238"
       ],
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestedAt": "2026-12-19T02:25:11.000Z",
+      "ingestCommit": "25bf7fda619c6d2f57b46d416e52659da5122187",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-BV1mSrsBnEgK",
@@ -14540,7 +16142,10 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-BV1mSrsBnEgK"
       ],
-      "dialectStatus": "标题仅说明方言主题，未确认具体语言"
+      "dialectStatus": "标题仅说明方言主题，未确认具体语言",
+      "ingestedAt": "2026-12-19T02:25:11.000Z",
+      "ingestCommit": "25bf7fda619c6d2f57b46d416e52659da5122187",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "CULTURE-1218-7531932176469560633",
@@ -14561,7 +16166,10 @@ window.CULTURE_DATA = {
       "seconds": 0,
       "categories": [
         "雷歌与雷剧"
-      ]
+      ],
+      "ingestedAt": "2026-12-19T02:25:11.000Z",
+      "ingestCommit": "25bf7fda619c6d2f57b46d416e52659da5122187",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "CULTURE-1218-BV1im411d7QC",
@@ -14583,7 +16191,10 @@ window.CULTURE_DATA = {
       "categories": [
         "文献与民俗"
       ],
-      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料"
+      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料",
+      "ingestedAt": "2026-12-19T02:25:11.000Z",
+      "ingestCommit": "25bf7fda619c6d2f57b46d416e52659da5122187",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "CULTURE-1218-BV12s4y1b7wq",
@@ -14605,7 +16216,10 @@ window.CULTURE_DATA = {
       "categories": [
         "文献与民俗"
       ],
-      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料"
+      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料",
+      "ingestedAt": "2026-12-19T02:25:11.000Z",
+      "ingestCommit": "25bf7fda619c6d2f57b46d416e52659da5122187",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "CULTURE-1218-7553840626916298044",
@@ -14627,7 +16241,10 @@ window.CULTURE_DATA = {
       "categories": [
         "文献与民俗"
       ],
-      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料"
+      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料",
+      "ingestedAt": "2026-12-19T02:25:11.000Z",
+      "ingestCommit": "25bf7fda619c6d2f57b46d416e52659da5122187",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-BV1LzN86dEuz",
@@ -14650,7 +16267,10 @@ window.CULTURE_DATA = {
       "review": "metadata_only",
       "rights": "external_link_only",
       "mode": "external_link",
-      "summary": "雷州人咩咩来！一起学汉语拼音！三拼音节和复韵母"
+      "summary": "雷州人咩咩来！一起学汉语拼音！三拼音节和复韵母",
+      "ingestedAt": "2026-12-20T05:15:40.000Z",
+      "ingestCommit": "77b24c135b13290aea952b924a180f490a38c370",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-BV1PHUKzAEdj",
@@ -14673,7 +16293,10 @@ window.CULTURE_DATA = {
       "review": "metadata_only",
       "rights": "external_link_only",
       "mode": "external_link",
-      "summary": "雷州行之英利大烧猪vlog"
+      "summary": "雷州行之英利大烧猪vlog",
+      "ingestedAt": "2026-12-20T05:15:40.000Z",
+      "ingestCommit": "77b24c135b13290aea952b924a180f490a38c370",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-BV1wj2WBXEum",
@@ -14696,7 +16319,10 @@ window.CULTURE_DATA = {
       "review": "metadata_only",
       "rights": "external_link_only",
       "mode": "external_link",
-      "summary": "广东徐闻特色白切，尝尝怎么样？"
+      "summary": "广东徐闻特色白切，尝尝怎么样？",
+      "ingestedAt": "2026-12-20T05:15:40.000Z",
+      "ingestCommit": "77b24c135b13290aea952b924a180f490a38c370",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-BV1cb411o7PN",
@@ -14719,7 +16345,10 @@ window.CULTURE_DATA = {
       "review": "metadata_only",
       "rights": "external_link_only",
       "mode": "external_link",
-      "summary": "广东人教你在家做“雷州羊肉煲”，汤鲜肉香，蘸上这种酱料更好吃"
+      "summary": "广东人教你在家做“雷州羊肉煲”，汤鲜肉香，蘸上这种酱料更好吃",
+      "ingestedAt": "2026-12-20T05:15:40.000Z",
+      "ingestCommit": "77b24c135b13290aea952b924a180f490a38c370",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-BV1BukazyE4h",
@@ -14742,7 +16371,10 @@ window.CULTURE_DATA = {
       "review": "metadata_only",
       "rights": "external_link_only",
       "mode": "external_link",
-      "summary": "雷州美食行之清汤腩羊肉煲vlog"
+      "summary": "雷州美食行之清汤腩羊肉煲vlog",
+      "ingestedAt": "2026-12-20T05:15:40.000Z",
+      "ingestCommit": "77b24c135b13290aea952b924a180f490a38c370",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-BV1he411D74m",
@@ -14765,7 +16397,10 @@ window.CULTURE_DATA = {
       "review": "metadata_only",
       "rights": "external_link_only",
       "mode": "external_link",
-      "summary": "雷州结婚传统习俗 打外茶(雷歌)"
+      "summary": "雷州结婚传统习俗 打外茶(雷歌)",
+      "ingestedAt": "2026-12-20T05:15:40.000Z",
+      "ingestCommit": "77b24c135b13290aea952b924a180f490a38c370",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-BV1DH4y1i7jc",
@@ -14788,7 +16423,10 @@ window.CULTURE_DATA = {
       "review": "metadata_only",
       "rights": "external_link_only",
       "mode": "external_link",
-      "summary": "过年“围炉”，雷州人的标配 一年四季行好运"
+      "summary": "过年“围炉”，雷州人的标配 一年四季行好运",
+      "ingestedAt": "2026-12-20T05:15:40.000Z",
+      "ingestCommit": "77b24c135b13290aea952b924a180f490a38c370",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-BV1Lx4y1y7iH",
@@ -14811,7 +16449,10 @@ window.CULTURE_DATA = {
       "review": "metadata_only",
       "rights": "external_link_only",
       "mode": "external_link",
-      "summary": "雷州海上交通，北部湾海康港「吴蓬渡船」"
+      "summary": "雷州海上交通，北部湾海康港「吴蓬渡船」",
+      "ingestedAt": "2026-12-20T05:15:40.000Z",
+      "ingestCommit": "77b24c135b13290aea952b924a180f490a38c370",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-BV1vC4y157Vr",
@@ -14834,7 +16475,10 @@ window.CULTURE_DATA = {
       "review": "metadata_only",
       "rights": "external_link_only",
       "mode": "external_link",
-      "summary": "《中国影像方志》 第447集 广东雷州篇"
+      "summary": "《中国影像方志》 第447集 广东雷州篇",
+      "ingestedAt": "2026-12-20T05:15:40.000Z",
+      "ingestCommit": "77b24c135b13290aea952b924a180f490a38c370",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-BV1kpCEBaE5D",
@@ -14857,7 +16501,10 @@ window.CULTURE_DATA = {
       "review": "metadata_only",
       "rights": "external_link_only",
       "mode": "external_link",
-      "summary": "广东雷州特色清水羊，尝尝怎么样？"
+      "summary": "广东雷州特色清水羊，尝尝怎么样？",
+      "ingestedAt": "2026-12-20T05:15:40.000Z",
+      "ingestCommit": "77b24c135b13290aea952b924a180f490a38c370",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-BV1654y1W7DF",
@@ -14880,7 +16527,10 @@ window.CULTURE_DATA = {
       "review": "metadata_only",
       "rights": "external_link_only",
       "mode": "external_link",
-      "summary": "“闽南语[潮汕话/泉漳话/琼雷话]”听起来是什么感觉?"
+      "summary": "“闽南语[潮汕话/泉漳话/琼雷话]”听起来是什么感觉?",
+      "ingestedAt": "2026-12-20T05:15:40.000Z",
+      "ingestCommit": "77b24c135b13290aea952b924a180f490a38c370",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-BV1JH4y1q7kS",
@@ -14903,7 +16553,10 @@ window.CULTURE_DATA = {
       "review": "metadata_only",
       "rights": "external_link_only",
       "mode": "external_link",
-      "summary": "雷州市辖区乡镇街道地图"
+      "summary": "雷州市辖区乡镇街道地图",
+      "ingestedAt": "2026-12-20T05:15:40.000Z",
+      "ingestCommit": "77b24c135b13290aea952b924a180f490a38c370",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-BV1AK5LzvEws",
@@ -14926,7 +16579,10 @@ window.CULTURE_DATA = {
       "review": "metadata_only",
       "rights": "external_link_only",
       "mode": "external_link",
-      "summary": "雷州半岛中国三大半岛之一"
+      "summary": "雷州半岛中国三大半岛之一",
+      "ingestedAt": "2026-12-20T05:15:40.000Z",
+      "ingestCommit": "77b24c135b13290aea952b924a180f490a38c370",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-BV1rc411S7B3",
@@ -14949,7 +16605,10 @@ window.CULTURE_DATA = {
       "review": "metadata_only",
       "rights": "external_link_only",
       "mode": "external_link",
-      "summary": "雷剧-乞丐皇帝"
+      "summary": "雷剧-乞丐皇帝",
+      "ingestedAt": "2026-12-20T05:15:40.000Z",
+      "ingestCommit": "77b24c135b13290aea952b924a180f490a38c370",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-BV1qC4y1u7UQ",
@@ -14972,7 +16631,10 @@ window.CULTURE_DATA = {
       "review": "metadata_only",
       "rights": "external_link_only",
       "mode": "external_link",
-      "summary": "新编雷剧《挂帅》我不挂帅谁挂帅！"
+      "summary": "新编雷剧《挂帅》我不挂帅谁挂帅！",
+      "ingestedAt": "2026-12-20T05:15:40.000Z",
+      "ingestCommit": "77b24c135b13290aea952b924a180f490a38c370",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-BV1se411z74j",
@@ -14995,7 +16657,10 @@ window.CULTURE_DATA = {
       "review": "metadata_only",
       "rights": "external_link_only",
       "mode": "external_link",
-      "summary": "雷剧《春草闯堂·闹轿》陈忠生 徐娇艳 湛江市实验雷剧团"
+      "summary": "雷剧《春草闯堂·闹轿》陈忠生 徐娇艳 湛江市实验雷剧团",
+      "ingestedAt": "2026-12-20T05:15:40.000Z",
+      "ingestCommit": "77b24c135b13290aea952b924a180f490a38c370",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-BV1ou4y1P7BD",
@@ -15018,7 +16683,10 @@ window.CULTURE_DATA = {
       "review": "metadata_only",
       "rights": "external_link_only",
       "mode": "external_link",
-      "summary": "雷州雷剧唱段《那一日战三英如雷霆轰动》"
+      "summary": "雷州雷剧唱段《那一日战三英如雷霆轰动》",
+      "ingestedAt": "2026-12-20T05:15:40.000Z",
+      "ingestCommit": "77b24c135b13290aea952b924a180f490a38c370",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-BV1qb411S7C5",
@@ -15041,7 +16709,10 @@ window.CULTURE_DATA = {
       "review": "metadata_only",
       "rights": "external_link_only",
       "mode": "external_link",
-      "summary": "雷剧《岭南圣母》选段 表演：林奋"
+      "summary": "雷剧《岭南圣母》选段 表演：林奋",
+      "ingestedAt": "2026-12-20T05:15:40.000Z",
+      "ingestCommit": "77b24c135b13290aea952b924a180f490a38c370",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-BV1pKhU6HEqb",
@@ -15064,7 +16735,10 @@ window.CULTURE_DATA = {
       "review": "metadata_only",
       "rights": "external_link_only",
       "mode": "external_link",
-      "summary": "雷剧《伦文叙传奇》选段"
+      "summary": "雷剧《伦文叙传奇》选段",
+      "ingestedAt": "2026-12-20T05:15:40.000Z",
+      "ingestCommit": "77b24c135b13290aea952b924a180f490a38c370",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-BV1fT411j76z",
@@ -15087,7 +16761,10 @@ window.CULTURE_DATA = {
       "review": "metadata_only",
       "rights": "external_link_only",
       "mode": "external_link",
-      "summary": "雷州 雷剧 半岁公主招驸马"
+      "summary": "雷州 雷剧 半岁公主招驸马",
+      "ingestedAt": "2026-12-20T05:15:40.000Z",
+      "ingestCommit": "77b24c135b13290aea952b924a180f490a38c370",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7675789920309894244",
@@ -15114,10 +16791,12 @@ window.CULTURE_DATA = {
         "LY-DY7675789920309894244"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7573355753621395657",
@@ -15144,10 +16823,12 @@ window.CULTURE_DATA = {
         "LY-DY7573355753621395657"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7577071891984070858",
@@ -15174,10 +16855,12 @@ window.CULTURE_DATA = {
         "LY-DY7577071891984070858"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7720994553294236905",
@@ -15204,10 +16887,12 @@ window.CULTURE_DATA = {
         "LY-DY7720994553294236905"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7720983168996101459",
@@ -15234,10 +16919,12 @@ window.CULTURE_DATA = {
         "LY-DY7720983168996101459"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7720972870629332726",
@@ -15264,10 +16951,12 @@ window.CULTURE_DATA = {
         "LY-DY7720972870629332726"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7720888627844480996",
@@ -15294,10 +16983,12 @@ window.CULTURE_DATA = {
         "LY-DY7720888627844480996"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7720859765816208362",
@@ -15324,10 +17015,12 @@ window.CULTURE_DATA = {
         "LY-DY7720859765816208362"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7720824655561253011",
@@ -15354,10 +17047,12 @@ window.CULTURE_DATA = {
         "LY-DY7720824655561253011"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7720739827876546815",
@@ -15384,10 +17079,12 @@ window.CULTURE_DATA = {
         "LY-DY7720739827876546815"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7720694172219712511",
@@ -15414,10 +17111,12 @@ window.CULTURE_DATA = {
         "LY-DY7720694172219712511"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7720690897990472100",
@@ -15444,10 +17143,12 @@ window.CULTURE_DATA = {
         "LY-DY7720690897990472100"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7720686176043432042",
@@ -15474,10 +17175,12 @@ window.CULTURE_DATA = {
         "LY-DY7720686176043432042"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7720585540676727722",
@@ -15504,10 +17207,12 @@ window.CULTURE_DATA = {
         "LY-DY7720585540676727722"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7720490313144151507",
@@ -15534,10 +17239,12 @@ window.CULTURE_DATA = {
         "LY-DY7720490313144151507"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7720436408817890154",
@@ -15564,10 +17271,12 @@ window.CULTURE_DATA = {
         "LY-DY7720436408817890154"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7720313576615744420",
@@ -15594,10 +17303,12 @@ window.CULTURE_DATA = {
         "LY-DY7720313576615744420"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7720306927470046099",
@@ -15624,10 +17335,12 @@ window.CULTURE_DATA = {
         "LY-DY7720306927470046099"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7720300662398932863",
@@ -15654,10 +17367,12 @@ window.CULTURE_DATA = {
         "LY-DY7720300662398932863"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7720298297047116991",
@@ -15684,10 +17399,12 @@ window.CULTURE_DATA = {
         "LY-DY7720298297047116991"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7720197991118467830",
@@ -15714,10 +17431,12 @@ window.CULTURE_DATA = {
         "LY-DY7720197991118467830"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7720092178978933887",
@@ -15744,10 +17463,12 @@ window.CULTURE_DATA = {
         "LY-DY7720092178978933887"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7719942299887508691",
@@ -15774,10 +17495,12 @@ window.CULTURE_DATA = {
         "LY-DY7719942299887508691"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7719934826933422052",
@@ -15804,10 +17527,12 @@ window.CULTURE_DATA = {
         "LY-DY7719934826933422052"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7719932792469919593",
@@ -15834,10 +17559,12 @@ window.CULTURE_DATA = {
         "LY-DY7719932792469919593"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7719927197185102820",
@@ -15864,10 +17591,12 @@ window.CULTURE_DATA = {
         "LY-DY7719927197185102820"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7719922725624463595",
@@ -15894,10 +17623,12 @@ window.CULTURE_DATA = {
         "LY-DY7719922725624463595"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7719883162697177491",
@@ -15924,10 +17655,12 @@ window.CULTURE_DATA = {
         "LY-DY7719883162697177491"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7719859890931886931",
@@ -15954,10 +17687,12 @@ window.CULTURE_DATA = {
         "LY-DY7719859890931886931"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7719843862608380790",
@@ -15984,10 +17719,12 @@ window.CULTURE_DATA = {
         "LY-DY7719843862608380790"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7719798539291579903",
@@ -16014,10 +17751,12 @@ window.CULTURE_DATA = {
         "LY-DY7719798539291579903"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7719796111300692650",
@@ -16044,10 +17783,12 @@ window.CULTURE_DATA = {
         "LY-DY7719796111300692650"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7719761898048317523",
@@ -16074,10 +17815,12 @@ window.CULTURE_DATA = {
         "LY-DY7719761898048317523"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7719757244446935787",
@@ -16104,10 +17847,12 @@ window.CULTURE_DATA = {
         "LY-DY7719757244446935787"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7719713511543477439",
@@ -16134,10 +17879,12 @@ window.CULTURE_DATA = {
         "LY-DY7719713511543477439"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7719565958687747563",
@@ -16164,10 +17911,12 @@ window.CULTURE_DATA = {
         "LY-DY7719565958687747563"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7719563586225913259",
@@ -16194,10 +17943,12 @@ window.CULTURE_DATA = {
         "LY-DY7719563586225913259"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7719562073977922282",
@@ -16224,10 +17975,12 @@ window.CULTURE_DATA = {
         "LY-DY7719562073977922282"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7719557688934192467",
@@ -16254,10 +18007,12 @@ window.CULTURE_DATA = {
         "LY-DY7719557688934192467"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7719502669346467307",
@@ -16284,10 +18039,12 @@ window.CULTURE_DATA = {
         "LY-DY7719502669346467307"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7719491231629414783",
@@ -16314,10 +18071,12 @@ window.CULTURE_DATA = {
         "LY-DY7719491231629414783"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7719485688010161590",
@@ -16344,10 +18103,12 @@ window.CULTURE_DATA = {
         "LY-DY7719485688010161590"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7719397490726786409",
@@ -16374,10 +18135,12 @@ window.CULTURE_DATA = {
         "LY-DY7719397490726786409"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7719391804760501395",
@@ -16404,10 +18167,12 @@ window.CULTURE_DATA = {
         "LY-DY7719391804760501395"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7719388174267979475",
@@ -16434,10 +18199,12 @@ window.CULTURE_DATA = {
         "LY-DY7719388174267979475"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7719354494031504233",
@@ -16464,10 +18231,12 @@ window.CULTURE_DATA = {
         "LY-DY7719354494031504233"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7719342760884828265",
@@ -16494,10 +18263,12 @@ window.CULTURE_DATA = {
         "LY-DY7719342760884828265"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7719338302676389311",
@@ -16524,10 +18295,12 @@ window.CULTURE_DATA = {
         "LY-DY7719338302676389311"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7719313141813991507",
@@ -16554,10 +18327,12 @@ window.CULTURE_DATA = {
         "LY-DY7719313141813991507"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7719174098861656162",
@@ -16584,10 +18359,12 @@ window.CULTURE_DATA = {
         "LY-DY7719174098861656162"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7719115914058946667",
@@ -16614,10 +18391,12 @@ window.CULTURE_DATA = {
         "LY-DY7719115914058946667"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7719111188034262377",
@@ -16644,10 +18423,12 @@ window.CULTURE_DATA = {
         "LY-DY7719111188034262377"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7719109444902264255",
@@ -16674,10 +18455,12 @@ window.CULTURE_DATA = {
         "LY-DY7719109444902264255"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7719104241076385385",
@@ -16704,10 +18487,12 @@ window.CULTURE_DATA = {
         "LY-DY7719104241076385385"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7719094686367716991",
@@ -16734,10 +18519,12 @@ window.CULTURE_DATA = {
         "LY-DY7719094686367716991"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7718960555172192182",
@@ -16764,10 +18551,12 @@ window.CULTURE_DATA = {
         "LY-DY7718960555172192182"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7718810226015673590",
@@ -16794,10 +18583,12 @@ window.CULTURE_DATA = {
         "LY-DY7718810226015673590"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7718728232783432939",
@@ -16824,10 +18615,12 @@ window.CULTURE_DATA = {
         "LY-DY7718728232783432939"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7718669349514387108",
@@ -16854,10 +18647,12 @@ window.CULTURE_DATA = {
         "LY-DY7718669349514387108"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7718664172775386176",
@@ -16884,10 +18679,12 @@ window.CULTURE_DATA = {
         "LY-DY7718664172775386176"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7718654468526775466",
@@ -16914,10 +18711,12 @@ window.CULTURE_DATA = {
         "LY-DY7718654468526775466"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7717698465732720612",
@@ -16944,10 +18743,12 @@ window.CULTURE_DATA = {
         "LY-DY7717698465732720612"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7717695460609687734",
@@ -16974,10 +18775,12 @@ window.CULTURE_DATA = {
         "LY-DY7717695460609687734"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7717690825123208356",
@@ -17004,10 +18807,12 @@ window.CULTURE_DATA = {
         "LY-DY7717690825123208356"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7717685854622101430",
@@ -17034,10 +18839,12 @@ window.CULTURE_DATA = {
         "LY-DY7717685854622101430"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7717536035757306751",
@@ -17064,10 +18871,12 @@ window.CULTURE_DATA = {
         "LY-DY7717536035757306751"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7717464079137175158",
@@ -17094,10 +18903,12 @@ window.CULTURE_DATA = {
         "LY-DY7717464079137175158"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7717338779954398547",
@@ -17124,10 +18935,12 @@ window.CULTURE_DATA = {
         "LY-DY7717338779954398547"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7716980103449060587",
@@ -17154,10 +18967,12 @@ window.CULTURE_DATA = {
         "LY-DY7716980103449060587"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7716842244015282795",
@@ -17184,10 +18999,12 @@ window.CULTURE_DATA = {
         "LY-DY7716842244015282795"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7716816097933038315",
@@ -17214,10 +19031,12 @@ window.CULTURE_DATA = {
         "LY-DY7716816097933038315"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7716762265216006121",
@@ -17244,10 +19063,12 @@ window.CULTURE_DATA = {
         "LY-DY7716762265216006121"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7716607545800882025",
@@ -17274,10 +19095,12 @@ window.CULTURE_DATA = {
         "LY-DY7716607545800882025"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7716601948791890687",
@@ -17304,10 +19127,12 @@ window.CULTURE_DATA = {
         "LY-DY7716601948791890687"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7716593351345247594",
@@ -17334,10 +19159,12 @@ window.CULTURE_DATA = {
         "LY-DY7716593351345247594"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7716586987503753060",
@@ -17364,10 +19191,12 @@ window.CULTURE_DATA = {
         "LY-DY7716586987503753060"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7716033626920201835",
@@ -17394,10 +19223,12 @@ window.CULTURE_DATA = {
         "LY-DY7716033626920201835"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7715854515485150377",
@@ -17424,10 +19255,12 @@ window.CULTURE_DATA = {
         "LY-DY7715854515485150377"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7715835763363266665",
@@ -17454,10 +19287,12 @@ window.CULTURE_DATA = {
         "LY-DY7715835763363266665"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7715779981309898678",
@@ -17484,10 +19319,12 @@ window.CULTURE_DATA = {
         "LY-DY7715779981309898678"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7715759163162614378",
@@ -17514,10 +19351,12 @@ window.CULTURE_DATA = {
         "LY-DY7715759163162614378"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7715716165301573995",
@@ -17544,10 +19383,12 @@ window.CULTURE_DATA = {
         "LY-DY7715716165301573995"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7715486498024773284",
@@ -17574,10 +19415,12 @@ window.CULTURE_DATA = {
         "LY-DY7715486498024773284"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7715475393934897535",
@@ -17604,10 +19447,12 @@ window.CULTURE_DATA = {
         "LY-DY7715475393934897535"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7715328733864220927",
@@ -17634,10 +19479,12 @@ window.CULTURE_DATA = {
         "LY-DY7715328733864220927"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7715313605768426731",
@@ -17664,10 +19511,12 @@ window.CULTURE_DATA = {
         "LY-DY7715313605768426731"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7714732341528178358",
@@ -17694,10 +19543,12 @@ window.CULTURE_DATA = {
         "LY-DY7714732341528178358"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7714665269642403958",
@@ -17724,10 +19575,12 @@ window.CULTURE_DATA = {
         "LY-DY7714665269642403958"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7714662756536457961",
@@ -17754,10 +19607,12 @@ window.CULTURE_DATA = {
         "LY-DY7714662756536457961"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7714546810183045481",
@@ -17784,10 +19639,12 @@ window.CULTURE_DATA = {
         "LY-DY7714546810183045481"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7714490441097378978",
@@ -17814,10 +19671,12 @@ window.CULTURE_DATA = {
         "LY-DY7714490441097378978"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7714381331790294655",
@@ -17844,10 +19703,12 @@ window.CULTURE_DATA = {
         "LY-DY7714381331790294655"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7714375473841025508",
@@ -17874,10 +19735,12 @@ window.CULTURE_DATA = {
         "LY-DY7714375473841025508"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7714365967576909737",
@@ -17904,10 +19767,12 @@ window.CULTURE_DATA = {
         "LY-DY7714365967576909737"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7714362071353557097",
@@ -17934,10 +19799,12 @@ window.CULTURE_DATA = {
         "LY-DY7714362071353557097"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7714247856807455059",
@@ -17964,10 +19831,12 @@ window.CULTURE_DATA = {
         "LY-DY7714247856807455059"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7714222083337961919",
@@ -17994,10 +19863,12 @@ window.CULTURE_DATA = {
         "LY-DY7714222083337961919"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7713903693355768553",
@@ -18024,10 +19895,12 @@ window.CULTURE_DATA = {
         "LY-DY7713903693355768553"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7713813781725331071",
@@ -18054,10 +19927,12 @@ window.CULTURE_DATA = {
         "LY-DY7713813781725331071"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7709465664788416122",
@@ -18084,10 +19959,12 @@ window.CULTURE_DATA = {
         "LY-DY7709465664788416122"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7703916835686704101",
@@ -18114,10 +19991,12 @@ window.CULTURE_DATA = {
         "LY-DY7703916835686704101"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7702820521825913722",
@@ -18144,10 +20023,12 @@ window.CULTURE_DATA = {
         "LY-DY7702820521825913722"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7701681187245080441",
@@ -18174,10 +20055,12 @@ window.CULTURE_DATA = {
         "LY-DY7701681187245080441"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7699475653033729913",
@@ -18204,10 +20087,12 @@ window.CULTURE_DATA = {
         "LY-DY7699475653033729913"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7694622055149488305",
@@ -18234,10 +20119,12 @@ window.CULTURE_DATA = {
         "LY-DY7694622055149488305"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7694259912037715451",
@@ -18264,10 +20151,12 @@ window.CULTURE_DATA = {
         "LY-DY7694259912037715451"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7693882619566485733",
@@ -18294,10 +20183,12 @@ window.CULTURE_DATA = {
         "LY-DY7693882619566485733"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7693519614235908857",
@@ -18324,10 +20215,12 @@ window.CULTURE_DATA = {
         "LY-DY7693519614235908857"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7693152370474030245",
@@ -18354,10 +20247,12 @@ window.CULTURE_DATA = {
         "LY-DY7693152370474030245"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7689067873352551867",
@@ -18384,10 +20279,12 @@ window.CULTURE_DATA = {
         "LY-DY7689067873352551867"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7686457200173275505",
@@ -18414,10 +20311,12 @@ window.CULTURE_DATA = {
         "LY-DY7686457200173275505"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7683495846584225509",
@@ -18444,10 +20343,12 @@ window.CULTURE_DATA = {
         "LY-DY7683495846584225509"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7680878029782949817",
@@ -18474,10 +20375,12 @@ window.CULTURE_DATA = {
         "LY-DY7680878029782949817"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7680158820223536384",
@@ -18504,10 +20407,12 @@ window.CULTURE_DATA = {
         "LY-DY7680158820223536384"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7679771213229300474",
@@ -18534,10 +20439,12 @@ window.CULTURE_DATA = {
         "LY-DY7679771213229300474"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7669378568170278373",
@@ -18564,10 +20471,12 @@ window.CULTURE_DATA = {
         "LY-DY7669378568170278373"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7660485174438617573",
@@ -18594,10 +20503,12 @@ window.CULTURE_DATA = {
         "LY-DY7660485174438617573"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7660146876385379557",
@@ -18624,10 +20535,12 @@ window.CULTURE_DATA = {
         "LY-DY7660146876385379557"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7658637717445621605",
@@ -18654,10 +20567,12 @@ window.CULTURE_DATA = {
         "LY-DY7658637717445621605"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7657887038490781056",
@@ -18684,10 +20599,12 @@ window.CULTURE_DATA = {
         "LY-DY7657887038490781056"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7657531408797683579",
@@ -18714,10 +20631,12 @@ window.CULTURE_DATA = {
         "LY-DY7657531408797683579"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7656771122960138361",
@@ -18744,10 +20663,12 @@ window.CULTURE_DATA = {
         "LY-DY7656771122960138361"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7654575617396545637",
@@ -18774,10 +20695,12 @@ window.CULTURE_DATA = {
         "LY-DY7654575617396545637"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7623404659147209445",
@@ -18804,10 +20727,12 @@ window.CULTURE_DATA = {
         "LY-DY7623404659147209445"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7621903275721800421",
@@ -18834,10 +20759,12 @@ window.CULTURE_DATA = {
         "LY-DY7621903275721800421"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7621514855586105841",
@@ -18864,10 +20791,12 @@ window.CULTURE_DATA = {
         "LY-DY7621514855586105841"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7618177080689851001",
@@ -18894,10 +20823,12 @@ window.CULTURE_DATA = {
         "LY-DY7618177080689851001"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7615983486340540581",
@@ -18924,10 +20855,12 @@ window.CULTURE_DATA = {
         "LY-DY7615983486340540581"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7615615119816712101",
@@ -18954,10 +20887,12 @@ window.CULTURE_DATA = {
         "LY-DY7615615119816712101"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7614864757045122277",
@@ -18984,10 +20919,12 @@ window.CULTURE_DATA = {
         "LY-DY7614864757045122277"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7614471988359324901",
@@ -19014,10 +20951,12 @@ window.CULTURE_DATA = {
         "LY-DY7614471988359324901"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7604120655105622437",
@@ -19044,10 +20983,12 @@ window.CULTURE_DATA = {
         "LY-DY7604120655105622437"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7603272276289303269",
@@ -19074,10 +21015,12 @@ window.CULTURE_DATA = {
         "LY-DY7603272276289303269"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7602614439040261105",
@@ -19104,10 +21047,12 @@ window.CULTURE_DATA = {
         "LY-DY7602614439040261105"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7592580766761406693",
@@ -19134,10 +21079,12 @@ window.CULTURE_DATA = {
         "LY-DY7592580766761406693"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7590693346030961253",
@@ -19164,10 +21111,12 @@ window.CULTURE_DATA = {
         "LY-DY7590693346030961253"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7589261072148256357",
@@ -19194,10 +21143,12 @@ window.CULTURE_DATA = {
         "LY-DY7589261072148256357"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7587775465620852025",
@@ -19224,10 +21175,12 @@ window.CULTURE_DATA = {
         "LY-DY7587775465620852025"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7585541180717927717",
@@ -19254,10 +21207,12 @@ window.CULTURE_DATA = {
         "LY-DY7585541180717927717"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7585188525316148538",
@@ -19284,10 +21239,12 @@ window.CULTURE_DATA = {
         "LY-DY7585188525316148538"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7584024556492279097",
@@ -19314,10 +21271,12 @@ window.CULTURE_DATA = {
         "LY-DY7584024556492279097"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7583626031966653711",
@@ -19344,10 +21303,12 @@ window.CULTURE_DATA = {
         "LY-DY7583626031966653711"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7576622899114236529",
@@ -19374,10 +21335,12 @@ window.CULTURE_DATA = {
         "LY-DY7576622899114236529"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7576246212674197946",
@@ -19404,10 +21367,12 @@ window.CULTURE_DATA = {
         "LY-DY7576246212674197946"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7575534419710630629",
@@ -19434,10 +21399,12 @@ window.CULTURE_DATA = {
         "LY-DY7575534419710630629"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7575137209864005797",
@@ -19464,10 +21431,12 @@ window.CULTURE_DATA = {
         "LY-DY7575137209864005797"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7572922899893068517",
@@ -19494,10 +21463,12 @@ window.CULTURE_DATA = {
         "LY-DY7572922899893068517"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7572196123201288443",
@@ -19524,10 +21495,12 @@ window.CULTURE_DATA = {
         "LY-DY7572196123201288443"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7568456896857677413",
@@ -19554,10 +21527,12 @@ window.CULTURE_DATA = {
         "LY-DY7568456896857677413"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7567370228809534769",
@@ -19584,10 +21559,12 @@ window.CULTURE_DATA = {
         "LY-DY7567370228809534769"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7566603671967321402",
@@ -19614,10 +21591,12 @@ window.CULTURE_DATA = {
         "LY-DY7566603671967321402"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7565856096234556709",
@@ -19644,10 +21623,12 @@ window.CULTURE_DATA = {
         "LY-DY7565856096234556709"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7565514841861180709",
@@ -19674,10 +21655,12 @@ window.CULTURE_DATA = {
         "LY-DY7565514841861180709"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7565115503535377723",
@@ -19704,10 +21687,12 @@ window.CULTURE_DATA = {
         "LY-DY7565115503535377723"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7564772599605316913",
@@ -19734,10 +21719,12 @@ window.CULTURE_DATA = {
         "LY-DY7564772599605316913"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7564373761929448753",
@@ -19764,10 +21751,12 @@ window.CULTURE_DATA = {
         "LY-DY7564373761929448753"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7561032324167716153",
@@ -19794,10 +21783,12 @@ window.CULTURE_DATA = {
         "LY-DY7561032324167716153"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7558834962255400251",
@@ -19824,10 +21815,12 @@ window.CULTURE_DATA = {
         "LY-DY7558834962255400251"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7555093183361797436",
@@ -19854,10 +21847,12 @@ window.CULTURE_DATA = {
         "LY-DY7555093183361797436"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7553624299706961212",
@@ -19884,10 +21879,12 @@ window.CULTURE_DATA = {
         "LY-DY7553624299706961212"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7551016800977980731",
@@ -19914,10 +21911,12 @@ window.CULTURE_DATA = {
         "LY-DY7551016800977980731"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7550275383338716475",
@@ -19944,10 +21943,12 @@ window.CULTURE_DATA = {
         "LY-DY7550275383338716475"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7549910426369805625",
@@ -19974,10 +21975,12 @@ window.CULTURE_DATA = {
         "LY-DY7549910426369805625"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7549188177132670267",
@@ -20004,10 +22007,12 @@ window.CULTURE_DATA = {
         "LY-DY7549188177132670267"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7548422856499121465",
@@ -20034,10 +22039,12 @@ window.CULTURE_DATA = {
         "LY-DY7548422856499121465"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7547680138230730044",
@@ -20064,10 +22071,12 @@ window.CULTURE_DATA = {
         "LY-DY7547680138230730044"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7547307417688608057",
@@ -20094,10 +22103,12 @@ window.CULTURE_DATA = {
         "LY-DY7547307417688608057"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7545822839015034169",
@@ -20124,10 +22135,12 @@ window.CULTURE_DATA = {
         "LY-DY7545822839015034169"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7545447242603646267",
@@ -20154,10 +22167,12 @@ window.CULTURE_DATA = {
         "LY-DY7545447242603646267"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7545077204352814395",
@@ -20184,10 +22199,12 @@ window.CULTURE_DATA = {
         "LY-DY7545077204352814395"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7544335132481211708",
@@ -20214,10 +22231,12 @@ window.CULTURE_DATA = {
         "LY-DY7544335132481211708"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7539513794516634940",
@@ -20244,10 +22263,12 @@ window.CULTURE_DATA = {
         "LY-DY7539513794516634940"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7538038849617431867",
@@ -20274,10 +22295,12 @@ window.CULTURE_DATA = {
         "LY-DY7538038849617431867"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7537667768457514297",
@@ -20304,10 +22327,12 @@ window.CULTURE_DATA = {
         "LY-DY7537667768457514297"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7537289596088388922",
@@ -20334,10 +22359,12 @@ window.CULTURE_DATA = {
         "LY-DY7537289596088388922"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7536912434231495995",
@@ -20364,10 +22391,12 @@ window.CULTURE_DATA = {
         "LY-DY7536912434231495995"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7536171803480935737",
@@ -20394,10 +22423,12 @@ window.CULTURE_DATA = {
         "LY-DY7536171803480935737"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7535807294082665785",
@@ -20424,10 +22455,12 @@ window.CULTURE_DATA = {
         "LY-DY7535807294082665785"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7535080106479734075",
@@ -20454,10 +22487,12 @@ window.CULTURE_DATA = {
         "LY-DY7535080106479734075"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7534319769014848828",
@@ -20484,10 +22519,12 @@ window.CULTURE_DATA = {
         "LY-DY7534319769014848828"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7533950166417313082",
@@ -20514,10 +22551,12 @@ window.CULTURE_DATA = {
         "LY-DY7533950166417313082"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7533579747197701434",
@@ -20544,10 +22583,12 @@ window.CULTURE_DATA = {
         "LY-DY7533579747197701434"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7533207545033280826",
@@ -20574,10 +22615,12 @@ window.CULTURE_DATA = {
         "LY-DY7533207545033280826"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7531716899792047417",
@@ -20604,10 +22647,12 @@ window.CULTURE_DATA = {
         "LY-DY7531716899792047417"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7526904441624235322",
@@ -20634,10 +22679,12 @@ window.CULTURE_DATA = {
         "LY-DY7526904441624235322"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7526171173459610939",
@@ -20664,10 +22711,12 @@ window.CULTURE_DATA = {
         "LY-DY7526171173459610939"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7525790441276394809",
@@ -20694,10 +22743,12 @@ window.CULTURE_DATA = {
         "LY-DY7525790441276394809"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7525431813645520186",
@@ -20724,10 +22775,12 @@ window.CULTURE_DATA = {
         "LY-DY7525431813645520186"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7525036408419994940",
@@ -20754,10 +22807,12 @@ window.CULTURE_DATA = {
         "LY-DY7525036408419994940"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7524697847960702265",
@@ -20784,10 +22839,12 @@ window.CULTURE_DATA = {
         "LY-DY7524697847960702265"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7524321320604667196",
@@ -20814,10 +22871,12 @@ window.CULTURE_DATA = {
         "LY-DY7524321320604667196"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7509469884364524857",
@@ -20844,10 +22903,12 @@ window.CULTURE_DATA = {
         "LY-DY7509469884364524857"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7508352793075109179",
@@ -20874,10 +22935,12 @@ window.CULTURE_DATA = {
         "LY-DY7508352793075109179"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7507990849977732410",
@@ -20904,10 +22967,12 @@ window.CULTURE_DATA = {
         "LY-DY7507990849977732410"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7502784440675503419",
@@ -20934,10 +22999,12 @@ window.CULTURE_DATA = {
         "LY-DY7502784440675503419"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7502428366080249146",
@@ -20964,10 +23031,12 @@ window.CULTURE_DATA = {
         "LY-DY7502428366080249146"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7502050807539256636",
@@ -20994,10 +23063,12 @@ window.CULTURE_DATA = {
         "LY-DY7502050807539256636"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7500954462576987449",
@@ -21024,10 +23095,12 @@ window.CULTURE_DATA = {
         "LY-DY7500954462576987449"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7500553939062918457",
@@ -21054,10 +23127,12 @@ window.CULTURE_DATA = {
         "LY-DY7500553939062918457"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7499467156053265723",
@@ -21084,10 +23159,12 @@ window.CULTURE_DATA = {
         "LY-DY7499467156053265723"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7499073193778695481",
@@ -21114,10 +23191,12 @@ window.CULTURE_DATA = {
         "LY-DY7499073193778695481"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7498703737948179769",
@@ -21144,10 +23223,12 @@ window.CULTURE_DATA = {
         "LY-DY7498703737948179769"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7498334086261263674",
@@ -21174,10 +23255,12 @@ window.CULTURE_DATA = {
         "LY-DY7498334086261263674"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7496491472058322233",
@@ -21204,10 +23287,12 @@ window.CULTURE_DATA = {
         "LY-DY7496491472058322233"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7495362746070879545",
@@ -21234,10 +23319,12 @@ window.CULTURE_DATA = {
         "LY-DY7495362746070879545"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7492784848453635387",
@@ -21264,10 +23351,12 @@ window.CULTURE_DATA = {
         "LY-DY7492784848453635387"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7491640842612968763",
@@ -21294,10 +23383,12 @@ window.CULTURE_DATA = {
         "LY-DY7491640842612968763"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7491284348830764347",
@@ -21324,10 +23415,12 @@ window.CULTURE_DATA = {
         "LY-DY7491284348830764347"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7490903222320631100",
@@ -21354,10 +23447,12 @@ window.CULTURE_DATA = {
         "LY-DY7490903222320631100"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7484991085744327994",
@@ -21384,10 +23479,12 @@ window.CULTURE_DATA = {
         "LY-DY7484991085744327994"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7484595461228367161",
@@ -21414,10 +23511,12 @@ window.CULTURE_DATA = {
         "LY-DY7484595461228367161"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7483858731172711740",
@@ -21444,10 +23543,12 @@ window.CULTURE_DATA = {
         "LY-DY7483858731172711740"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7483470587122273593",
@@ -21474,10 +23575,12 @@ window.CULTURE_DATA = {
         "LY-DY7483470587122273593"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7482750090147351868",
@@ -21504,10 +23607,12 @@ window.CULTURE_DATA = {
         "LY-DY7482750090147351868"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7482005352834223420",
@@ -21534,10 +23639,12 @@ window.CULTURE_DATA = {
         "LY-DY7482005352834223420"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7480545463293316410",
@@ -21564,10 +23671,12 @@ window.CULTURE_DATA = {
         "LY-DY7480545463293316410"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7472752129258671420",
@@ -21594,10 +23703,12 @@ window.CULTURE_DATA = {
         "LY-DY7472752129258671420"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7472375955583978809",
@@ -21624,10 +23735,12 @@ window.CULTURE_DATA = {
         "LY-DY7472375955583978809"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7470097490868489529",
@@ -21654,10 +23767,12 @@ window.CULTURE_DATA = {
         "LY-DY7470097490868489529"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7469745390498106682",
@@ -21684,10 +23799,12 @@ window.CULTURE_DATA = {
         "LY-DY7469745390498106682"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7467926123498835259",
@@ -21714,10 +23831,12 @@ window.CULTURE_DATA = {
         "LY-DY7467926123498835259"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7465333733269327163",
@@ -21744,10 +23863,12 @@ window.CULTURE_DATA = {
         "LY-DY7465333733269327163"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7463107248558968122",
@@ -21774,10 +23895,12 @@ window.CULTURE_DATA = {
         "LY-DY7463107248558968122"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7462334692688268604",
@@ -21804,10 +23927,12 @@ window.CULTURE_DATA = {
         "LY-DY7462334692688268604"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7460484882267917627",
@@ -21834,10 +23959,12 @@ window.CULTURE_DATA = {
         "LY-DY7460484882267917627"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7455291373839748409",
@@ -21864,10 +23991,12 @@ window.CULTURE_DATA = {
         "LY-DY7455291373839748409"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7454925945015749948",
@@ -21894,10 +24023,12 @@ window.CULTURE_DATA = {
         "LY-DY7454925945015749948"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7454530035257593147",
@@ -21924,10 +24055,12 @@ window.CULTURE_DATA = {
         "LY-DY7454530035257593147"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7454171247383940410",
@@ -21954,10 +24087,12 @@ window.CULTURE_DATA = {
         "LY-DY7454171247383940410"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7453796187854867772",
@@ -21984,10 +24119,12 @@ window.CULTURE_DATA = {
         "LY-DY7453796187854867772"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7453401472017943867",
@@ -22014,10 +24151,12 @@ window.CULTURE_DATA = {
         "LY-DY7453401472017943867"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7453054774213217593",
@@ -22044,10 +24183,12 @@ window.CULTURE_DATA = {
         "LY-DY7453054774213217593"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7452669742214696250",
@@ -22074,10 +24215,12 @@ window.CULTURE_DATA = {
         "LY-DY7452669742214696250"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7452309704769899834",
@@ -22104,10 +24247,12 @@ window.CULTURE_DATA = {
         "LY-DY7452309704769899834"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7446003756124130620",
@@ -22134,10 +24279,12 @@ window.CULTURE_DATA = {
         "LY-DY7446003756124130620"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7445632707431796028",
@@ -22164,10 +24311,12 @@ window.CULTURE_DATA = {
         "LY-DY7445632707431796028"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7444536287563894074",
@@ -22194,10 +24343,12 @@ window.CULTURE_DATA = {
         "LY-DY7444536287563894074"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7441935250483072316",
@@ -22224,10 +24375,12 @@ window.CULTURE_DATA = {
         "LY-DY7441935250483072316"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7440098320770485561",
@@ -22254,10 +24407,12 @@ window.CULTURE_DATA = {
         "LY-DY7440098320770485561"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7439345026812972346",
@@ -22284,10 +24439,12 @@ window.CULTURE_DATA = {
         "LY-DY7439345026812972346"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7435626880528567612",
@@ -22314,10 +24471,12 @@ window.CULTURE_DATA = {
         "LY-DY7435626880528567612"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7432625504957549883",
@@ -22344,10 +24503,12 @@ window.CULTURE_DATA = {
         "LY-DY7432625504957549883"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7431147370848472379",
@@ -22374,10 +24535,12 @@ window.CULTURE_DATA = {
         "LY-DY7431147370848472379"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7430437733618781499",
@@ -22404,10 +24567,12 @@ window.CULTURE_DATA = {
         "LY-DY7430437733618781499"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7430052240381005114",
@@ -22434,10 +24599,12 @@ window.CULTURE_DATA = {
         "LY-DY7430052240381005114"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7429692776851311932",
@@ -22464,10 +24631,12 @@ window.CULTURE_DATA = {
         "LY-DY7429692776851311932"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7428940955190857018",
@@ -22494,10 +24663,12 @@ window.CULTURE_DATA = {
         "LY-DY7428940955190857018"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7428553792435572027",
@@ -22524,10 +24695,12 @@ window.CULTURE_DATA = {
         "LY-DY7428553792435572027"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7427812566103067961",
@@ -22554,10 +24727,12 @@ window.CULTURE_DATA = {
         "LY-DY7427812566103067961"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7427441612734631228",
@@ -22584,10 +24759,12 @@ window.CULTURE_DATA = {
         "LY-DY7427441612734631228"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7425577154215234873",
@@ -22614,10 +24791,12 @@ window.CULTURE_DATA = {
         "LY-DY7425577154215234873"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7424850979004124443",
@@ -22644,10 +24823,12 @@ window.CULTURE_DATA = {
         "LY-DY7424850979004124443"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7424507016929889546",
@@ -22674,10 +24855,12 @@ window.CULTURE_DATA = {
         "LY-DY7424507016929889546"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7424101107380669754",
@@ -22704,10 +24887,12 @@ window.CULTURE_DATA = {
         "LY-DY7424101107380669754"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7423726460449459493",
@@ -22734,10 +24919,12 @@ window.CULTURE_DATA = {
         "LY-DY7423726460449459493"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7421160373232962853",
@@ -22764,10 +24951,12 @@ window.CULTURE_DATA = {
         "LY-DY7421160373232962853"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7418536928599084325",
@@ -22794,10 +24983,12 @@ window.CULTURE_DATA = {
         "LY-DY7418536928599084325"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7415563982573997350",
@@ -22824,10 +25015,12 @@ window.CULTURE_DATA = {
         "LY-DY7415563982573997350"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7415200179013324069",
@@ -22854,10 +25047,12 @@ window.CULTURE_DATA = {
         "LY-DY7415200179013324069"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7414090984977468682",
@@ -22884,10 +25079,12 @@ window.CULTURE_DATA = {
         "LY-DY7414090984977468682"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7413361870733692211",
@@ -22914,10 +25111,12 @@ window.CULTURE_DATA = {
         "LY-DY7413361870733692211"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7412990216601898266",
@@ -22944,10 +25143,12 @@ window.CULTURE_DATA = {
         "LY-DY7412990216601898266"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7412617421250497843",
@@ -22974,10 +25175,12 @@ window.CULTURE_DATA = {
         "LY-DY7412617421250497843"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7411867242897460517",
@@ -23004,10 +25207,12 @@ window.CULTURE_DATA = {
         "LY-DY7411867242897460517"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7410744781493652786",
@@ -23034,10 +25239,12 @@ window.CULTURE_DATA = {
         "LY-DY7410744781493652786"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7408907755198663946",
@@ -23064,10 +25271,12 @@ window.CULTURE_DATA = {
         "LY-DY7408907755198663946"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7408179799501311266",
@@ -23094,10 +25303,12 @@ window.CULTURE_DATA = {
         "LY-DY7408179799501311266"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7406665973408763136",
@@ -23124,10 +25335,12 @@ window.CULTURE_DATA = {
         "LY-DY7406665973408763136"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7405558175618878754",
@@ -23154,10 +25367,12 @@ window.CULTURE_DATA = {
         "LY-DY7405558175618878754"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7405222844335967503",
@@ -23184,10 +25399,12 @@ window.CULTURE_DATA = {
         "LY-DY7405222844335967503"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7571854232573183411",
@@ -23214,10 +25431,12 @@ window.CULTURE_DATA = {
         "LY-DY7571854232573183411"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7415486678212660480",
@@ -23244,10 +25463,12 @@ window.CULTURE_DATA = {
         "LY-DY7415486678212660480"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7418537837752159538",
@@ -23274,10 +25495,12 @@ window.CULTURE_DATA = {
         "LY-DY7418537837752159538"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7714730368011717888",
@@ -23304,10 +25527,12 @@ window.CULTURE_DATA = {
         "LY-DY7714730368011717888"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7663157522215259438",
@@ -23334,10 +25559,12 @@ window.CULTURE_DATA = {
         "LY-DY7663157522215259438"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7663151442945019146",
@@ -23364,10 +25591,12 @@ window.CULTURE_DATA = {
         "LY-DY7663151442945019146"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7663130278574984457",
@@ -23394,10 +25623,12 @@ window.CULTURE_DATA = {
         "LY-DY7663130278574984457"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7640484389847141659",
@@ -23424,10 +25655,12 @@ window.CULTURE_DATA = {
         "LY-DY7640484389847141659"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7640148453733027107",
@@ -23454,10 +25687,12 @@ window.CULTURE_DATA = {
         "LY-DY7640148453733027107"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7629035108002975002",
@@ -23484,10 +25719,12 @@ window.CULTURE_DATA = {
         "LY-DY7629035108002975002"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7629028724825984266",
@@ -23514,10 +25751,12 @@ window.CULTURE_DATA = {
         "LY-DY7629028724825984266"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7629023905453280563",
@@ -23544,10 +25783,12 @@ window.CULTURE_DATA = {
         "LY-DY7629023905453280563"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7628281055635672370",
@@ -23574,10 +25815,12 @@ window.CULTURE_DATA = {
         "LY-DY7628281055635672370"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7627885699475279144",
@@ -23604,10 +25847,12 @@ window.CULTURE_DATA = {
         "LY-DY7627885699475279144"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7626782412046863679",
@@ -23634,10 +25879,12 @@ window.CULTURE_DATA = {
         "LY-DY7626782412046863679"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7626769037514657043",
@@ -23664,10 +25911,12 @@ window.CULTURE_DATA = {
         "LY-DY7626769037514657043"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7626046533892410674",
@@ -23694,10 +25943,12 @@ window.CULTURE_DATA = {
         "LY-DY7626046533892410674"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7624821382883511433",
@@ -23724,10 +25975,12 @@ window.CULTURE_DATA = {
         "LY-DY7624821382883511433"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7623795279203929353",
@@ -23754,10 +26007,12 @@ window.CULTURE_DATA = {
         "LY-DY7623795279203929353"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7622683400389856558",
@@ -23784,10 +26039,12 @@ window.CULTURE_DATA = {
         "LY-DY7622683400389856558"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7621202573223120170",
@@ -23814,10 +26071,12 @@ window.CULTURE_DATA = {
         "LY-DY7621202573223120170"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7618275194439814406",
@@ -23844,10 +26103,12 @@ window.CULTURE_DATA = {
         "LY-DY7618275194439814406"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7618198323945655595",
@@ -23874,10 +26135,12 @@ window.CULTURE_DATA = {
         "LY-DY7618198323945655595"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7617493935119748390",
@@ -23904,10 +26167,12 @@ window.CULTURE_DATA = {
         "LY-DY7617493935119748390"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7612672468687277327",
@@ -23934,10 +26199,12 @@ window.CULTURE_DATA = {
         "LY-DY7612672468687277327"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7611568780992433442",
@@ -23964,10 +26231,12 @@ window.CULTURE_DATA = {
         "LY-DY7611568780992433442"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7611560376089546019",
@@ -23994,10 +26263,12 @@ window.CULTURE_DATA = {
         "LY-DY7611560376089546019"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7611197871118978342",
@@ -24024,10 +26295,12 @@ window.CULTURE_DATA = {
         "LY-DY7611197871118978342"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7610092444042022170",
@@ -24054,10 +26327,12 @@ window.CULTURE_DATA = {
         "LY-DY7610092444042022170"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7610088055709371689",
@@ -24084,10 +26359,12 @@ window.CULTURE_DATA = {
         "LY-DY7610088055709371689"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7610083265038372159",
@@ -24114,10 +26391,12 @@ window.CULTURE_DATA = {
         "LY-DY7610083265038372159"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7610071819692952832",
@@ -24144,10 +26423,12 @@ window.CULTURE_DATA = {
         "LY-DY7610071819692952832"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7610067396119891243",
@@ -24174,10 +26455,12 @@ window.CULTURE_DATA = {
         "LY-DY7610067396119891243"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7610060298967452954",
@@ -24204,10 +26487,12 @@ window.CULTURE_DATA = {
         "LY-DY7610060298967452954"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7609355460327574794",
@@ -24234,10 +26519,12 @@ window.CULTURE_DATA = {
         "LY-DY7609355460327574794"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7608976859790970155",
@@ -24264,10 +26551,12 @@ window.CULTURE_DATA = {
         "LY-DY7608976859790970155"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7603763095617457427",
@@ -24294,10 +26583,12 @@ window.CULTURE_DATA = {
         "LY-DY7603763095617457427"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7606347165446720810",
@@ -24324,10 +26615,12 @@ window.CULTURE_DATA = {
         "LY-DY7606347165446720810"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7603753712456142143",
@@ -24354,10 +26647,12 @@ window.CULTURE_DATA = {
         "LY-DY7603753712456142143"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7603415736173776178",
@@ -24384,10 +26679,12 @@ window.CULTURE_DATA = {
         "LY-DY7603415736173776178"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7601924098603666730",
@@ -24414,10 +26711,12 @@ window.CULTURE_DATA = {
         "LY-DY7601924098603666730"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7601918832873196863",
@@ -24444,10 +26743,12 @@ window.CULTURE_DATA = {
         "LY-DY7601918832873196863"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7601909136472673590",
@@ -24474,10 +26775,12 @@ window.CULTURE_DATA = {
         "LY-DY7601909136472673590"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7601906184811023622",
@@ -24504,10 +26807,12 @@ window.CULTURE_DATA = {
         "LY-DY7601906184811023622"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7603432381889940762",
@@ -24534,10 +26839,12 @@ window.CULTURE_DATA = {
         "LY-DY7603432381889940762"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7601403589453466914",
@@ -24564,10 +26871,12 @@ window.CULTURE_DATA = {
         "LY-DY7601403589453466914"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7600038704454880562",
@@ -24594,10 +26903,12 @@ window.CULTURE_DATA = {
         "LY-DY7600038704454880562"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7599956077999918386",
@@ -24624,10 +26935,12 @@ window.CULTURE_DATA = {
         "LY-DY7599956077999918386"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7599951547920846106",
@@ -24654,10 +26967,12 @@ window.CULTURE_DATA = {
         "LY-DY7599951547920846106"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7599946774316420387",
@@ -24684,10 +26999,12 @@ window.CULTURE_DATA = {
         "LY-DY7599946774316420387"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7599951695975583026",
@@ -24714,10 +27031,12 @@ window.CULTURE_DATA = {
         "LY-DY7599951695975583026"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7599708528667790601",
@@ -24744,10 +27063,12 @@ window.CULTURE_DATA = {
         "LY-DY7599708528667790601"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7601212201885519140",
@@ -24774,10 +27095,12 @@ window.CULTURE_DATA = {
         "LY-DY7601212201885519140"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7599698757382458675",
@@ -24804,10 +27127,12 @@ window.CULTURE_DATA = {
         "LY-DY7599698757382458675"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7600816652862622995",
@@ -24834,10 +27159,12 @@ window.CULTURE_DATA = {
         "LY-DY7600816652862622995"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7598192889708989734",
@@ -24864,10 +27191,12 @@ window.CULTURE_DATA = {
         "LY-DY7598192889708989734"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7594869940297927988",
@@ -24894,10 +27223,12 @@ window.CULTURE_DATA = {
         "LY-DY7594869940297927988"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7594864116695682304",
@@ -24924,10 +27255,12 @@ window.CULTURE_DATA = {
         "LY-DY7594864116695682304"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7598912372509592873",
@@ -24954,10 +27287,12 @@ window.CULTURE_DATA = {
         "LY-DY7598912372509592873"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7598904704080317739",
@@ -24984,10 +27319,12 @@ window.CULTURE_DATA = {
         "LY-DY7598904704080317739"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7594856490557590818",
@@ -25014,10 +27351,12 @@ window.CULTURE_DATA = {
         "LY-DY7594856490557590818"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7594853790575103284",
@@ -25044,10 +27383,12 @@ window.CULTURE_DATA = {
         "LY-DY7594853790575103284"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7594482045410200841",
@@ -25074,10 +27415,12 @@ window.CULTURE_DATA = {
         "LY-DY7594482045410200841"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7594479390583541030",
@@ -25104,10 +27447,12 @@ window.CULTURE_DATA = {
         "LY-DY7594479390583541030"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7594475538631216411",
@@ -25134,10 +27479,12 @@ window.CULTURE_DATA = {
         "LY-DY7594475538631216411"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7594113921489931566",
@@ -25164,10 +27511,12 @@ window.CULTURE_DATA = {
         "LY-DY7594113921489931566"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7591468888806804745",
@@ -25194,10 +27543,12 @@ window.CULTURE_DATA = {
         "LY-DY7591468888806804745"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7591462759410175258",
@@ -25224,10 +27575,12 @@ window.CULTURE_DATA = {
         "LY-DY7591462759410175258"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7591421801314487579",
@@ -25254,10 +27607,12 @@ window.CULTURE_DATA = {
         "LY-DY7591421801314487579"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7591399822511443210",
@@ -25284,10 +27639,12 @@ window.CULTURE_DATA = {
         "LY-DY7591399822511443210"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7591151614220619018",
@@ -25314,10 +27671,12 @@ window.CULTURE_DATA = {
         "LY-DY7591151614220619018"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7591145343899667763",
@@ -25344,10 +27703,12 @@ window.CULTURE_DATA = {
         "LY-DY7591145343899667763"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7591139361790496009",
@@ -25374,10 +27735,12 @@ window.CULTURE_DATA = {
         "LY-DY7591139361790496009"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7591048251252411694",
@@ -25404,10 +27767,12 @@ window.CULTURE_DATA = {
         "LY-DY7591048251252411694"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7591043616257183002",
@@ -25434,10 +27799,12 @@ window.CULTURE_DATA = {
         "LY-DY7591043616257183002"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7591034521034689843",
@@ -25464,10 +27831,12 @@ window.CULTURE_DATA = {
         "LY-DY7591034521034689843"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7591020687897152819",
@@ -25494,10 +27863,12 @@ window.CULTURE_DATA = {
         "LY-DY7591020687897152819"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7590805726008839487",
@@ -25524,10 +27895,12 @@ window.CULTURE_DATA = {
         "LY-DY7590805726008839487"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7590803359796301099",
@@ -25554,10 +27927,12 @@ window.CULTURE_DATA = {
         "LY-DY7590803359796301099"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7589305142365719808",
@@ -25584,10 +27959,12 @@ window.CULTURE_DATA = {
         "LY-DY7589305142365719808"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7589296131708865792",
@@ -25614,10 +27991,12 @@ window.CULTURE_DATA = {
         "LY-DY7589296131708865792"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7589287056283634978",
@@ -25644,10 +28023,12 @@ window.CULTURE_DATA = {
         "LY-DY7589287056283634978"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7589261352611417378",
@@ -25674,10 +28055,12 @@ window.CULTURE_DATA = {
         "LY-DY7589261352611417378"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7588915414847999247",
@@ -25704,10 +28087,12 @@ window.CULTURE_DATA = {
         "LY-DY7588915414847999247"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7586666849857719562",
@@ -25734,10 +28119,12 @@ window.CULTURE_DATA = {
         "LY-DY7586666849857719562"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7586327966322347305",
@@ -25764,10 +28151,12 @@ window.CULTURE_DATA = {
         "LY-DY7586327966322347305"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7584839141632773427",
@@ -25794,10 +28183,12 @@ window.CULTURE_DATA = {
         "LY-DY7584839141632773427"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7584829763387280649",
@@ -25824,10 +28215,12 @@ window.CULTURE_DATA = {
         "LY-DY7584829763387280649"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7584828112152644874",
@@ -25854,10 +28247,12 @@ window.CULTURE_DATA = {
         "LY-DY7584828112152644874"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7584487178600844584",
@@ -25884,10 +28279,12 @@ window.CULTURE_DATA = {
         "LY-DY7584487178600844584"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7584825774742555914",
@@ -25914,10 +28311,12 @@ window.CULTURE_DATA = {
         "LY-DY7584825774742555914"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7584817051844300083",
@@ -25944,10 +28343,12 @@ window.CULTURE_DATA = {
         "LY-DY7584817051844300083"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7584807578555796762",
@@ -25974,10 +28375,12 @@ window.CULTURE_DATA = {
         "LY-DY7584807578555796762"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7584501302932163874",
@@ -26004,10 +28407,12 @@ window.CULTURE_DATA = {
         "LY-DY7584501302932163874"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7584489411178499343",
@@ -26034,10 +28439,12 @@ window.CULTURE_DATA = {
         "LY-DY7584489411178499343"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7584440699572014376",
@@ -26064,10 +28471,12 @@ window.CULTURE_DATA = {
         "LY-DY7584440699572014376"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7582229198647938310",
@@ -26094,10 +28503,12 @@ window.CULTURE_DATA = {
         "LY-DY7582229198647938310"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7582227582301506852",
@@ -26124,10 +28535,12 @@ window.CULTURE_DATA = {
         "LY-DY7582227582301506852"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7582224524335271187",
@@ -26154,10 +28567,12 @@ window.CULTURE_DATA = {
         "LY-DY7582224524335271187"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7582222416860957971",
@@ -26184,10 +28599,12 @@ window.CULTURE_DATA = {
         "LY-DY7582222416860957971"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:21:01.000Z",
       "ingestBatch": 1,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "d6c32b427a520c966d95877875555e620896e16a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7352539688722337078",
@@ -26214,10 +28631,12 @@ window.CULTURE_DATA = {
         "LY-DY7352539688722337078"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:25:59.000Z",
       "ingestBatch": 2,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "1a9aeb0cd98547d8847aabe698ede9e65b84596a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7214463287604399363",
@@ -26244,10 +28663,12 @@ window.CULTURE_DATA = {
         "LY-DY7214463287604399363"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:25:59.000Z",
       "ingestBatch": 2,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "1a9aeb0cd98547d8847aabe698ede9e65b84596a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7211123630158122272",
@@ -26274,10 +28695,12 @@ window.CULTURE_DATA = {
         "LY-DY7211123630158122272"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:25:59.000Z",
       "ingestBatch": 2,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "1a9aeb0cd98547d8847aabe698ede9e65b84596a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7207392534270659873",
@@ -26304,10 +28727,12 @@ window.CULTURE_DATA = {
         "LY-DY7207392534270659873"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:25:59.000Z",
       "ingestBatch": 2,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "1a9aeb0cd98547d8847aabe698ede9e65b84596a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7204080594127457575",
@@ -26334,10 +28759,12 @@ window.CULTURE_DATA = {
         "LY-DY7204080594127457575"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:25:59.000Z",
       "ingestBatch": 2,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "1a9aeb0cd98547d8847aabe698ede9e65b84596a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7199598912435490081",
@@ -26364,10 +28791,12 @@ window.CULTURE_DATA = {
         "LY-DY7199598912435490081"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:25:59.000Z",
       "ingestBatch": 2,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "1a9aeb0cd98547d8847aabe698ede9e65b84596a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7165839230604692775",
@@ -26394,10 +28823,12 @@ window.CULTURE_DATA = {
         "LY-DY7165839230604692775"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:25:59.000Z",
       "ingestBatch": 2,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "1a9aeb0cd98547d8847aabe698ede9e65b84596a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7150276594186079492",
@@ -26424,10 +28855,12 @@ window.CULTURE_DATA = {
         "LY-DY7150276594186079492"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:25:59.000Z",
       "ingestBatch": 2,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "1a9aeb0cd98547d8847aabe698ede9e65b84596a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7136890507921198373",
@@ -26454,10 +28887,12 @@ window.CULTURE_DATA = {
         "LY-DY7136890507921198373"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:25:59.000Z",
       "ingestBatch": 2,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "1a9aeb0cd98547d8847aabe698ede9e65b84596a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7134702737425485069",
@@ -26484,10 +28919,12 @@ window.CULTURE_DATA = {
         "LY-DY7134702737425485069"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:25:59.000Z",
       "ingestBatch": 2,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "1a9aeb0cd98547d8847aabe698ede9e65b84596a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7012563770430082340",
@@ -26514,10 +28951,12 @@ window.CULTURE_DATA = {
         "LY-DY7012563770430082340"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:25:59.000Z",
       "ingestBatch": 2,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "1a9aeb0cd98547d8847aabe698ede9e65b84596a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7007403079243009287",
@@ -26544,10 +28983,12 @@ window.CULTURE_DATA = {
         "LY-DY7007403079243009287"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:25:59.000Z",
       "ingestBatch": 2,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "1a9aeb0cd98547d8847aabe698ede9e65b84596a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7005554130269883661",
@@ -26574,10 +29015,12 @@ window.CULTURE_DATA = {
         "LY-DY7005554130269883661"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:25:59.000Z",
       "ingestBatch": 2,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "1a9aeb0cd98547d8847aabe698ede9e65b84596a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY6962138941273263393",
@@ -26604,10 +29047,12 @@ window.CULTURE_DATA = {
         "LY-DY6962138941273263393"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:25:59.000Z",
       "ingestBatch": 2,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "1a9aeb0cd98547d8847aabe698ede9e65b84596a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY6901636615735708941",
@@ -26634,10 +29079,12 @@ window.CULTURE_DATA = {
         "LY-DY6901636615735708941"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:25:59.000Z",
       "ingestBatch": 2,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "1a9aeb0cd98547d8847aabe698ede9e65b84596a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY6897930539093757197",
@@ -26664,10 +29111,12 @@ window.CULTURE_DATA = {
         "LY-DY6897930539093757197"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:25:59.000Z",
       "ingestBatch": 2,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "1a9aeb0cd98547d8847aabe698ede9e65b84596a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY6894552297062337806",
@@ -26694,10 +29143,12 @@ window.CULTURE_DATA = {
         "LY-DY6894552297062337806"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:25:59.000Z",
       "ingestBatch": 2,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "1a9aeb0cd98547d8847aabe698ede9e65b84596a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY6842267575951330567",
@@ -26724,10 +29175,12 @@ window.CULTURE_DATA = {
         "LY-DY6842267575951330567"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:25:59.000Z",
       "ingestBatch": 2,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "1a9aeb0cd98547d8847aabe698ede9e65b84596a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY6835970279882181896",
@@ -26754,10 +29207,12 @@ window.CULTURE_DATA = {
         "LY-DY6835970279882181896"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:25:59.000Z",
       "ingestBatch": 2,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "1a9aeb0cd98547d8847aabe698ede9e65b84596a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY6829689956470934788",
@@ -26784,10 +29239,12 @@ window.CULTURE_DATA = {
         "LY-DY6829689956470934788"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:25:59.000Z",
       "ingestBatch": 2,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "1a9aeb0cd98547d8847aabe698ede9e65b84596a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY6804969667321515271",
@@ -26814,10 +29271,12 @@ window.CULTURE_DATA = {
         "LY-DY6804969667321515271"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:25:59.000Z",
       "ingestBatch": 2,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "1a9aeb0cd98547d8847aabe698ede9e65b84596a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7111301601528204557",
@@ -26844,10 +29303,12 @@ window.CULTURE_DATA = {
         "LY-DY7111301601528204557"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:25:59.000Z",
       "ingestBatch": 2,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "1a9aeb0cd98547d8847aabe698ede9e65b84596a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY6979198532406267150",
@@ -26874,10 +29335,12 @@ window.CULTURE_DATA = {
         "LY-DY6979198532406267150"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:25:59.000Z",
       "ingestBatch": 2,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "1a9aeb0cd98547d8847aabe698ede9e65b84596a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY6985484476604239140",
@@ -26904,10 +29367,12 @@ window.CULTURE_DATA = {
         "LY-DY6985484476604239140"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:25:59.000Z",
       "ingestBatch": 2,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "1a9aeb0cd98547d8847aabe698ede9e65b84596a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7689437239009542601",
@@ -26934,10 +29399,12 @@ window.CULTURE_DATA = {
         "LY-DY7689437239009542601"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:25:59.000Z",
       "ingestBatch": 2,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "1a9aeb0cd98547d8847aabe698ede9e65b84596a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7650097730858094257",
@@ -26964,10 +29431,12 @@ window.CULTURE_DATA = {
         "LY-DY7650097730858094257"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:25:59.000Z",
       "ingestBatch": 2,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "1a9aeb0cd98547d8847aabe698ede9e65b84596a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7649776323058453669",
@@ -26994,10 +29463,12 @@ window.CULTURE_DATA = {
         "LY-DY7649776323058453669"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:25:59.000Z",
       "ingestBatch": 2,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "1a9aeb0cd98547d8847aabe698ede9e65b84596a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7641832054899903780",
@@ -27024,10 +29495,12 @@ window.CULTURE_DATA = {
         "LY-DY7641832054899903780"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:25:59.000Z",
       "ingestBatch": 2,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "1a9aeb0cd98547d8847aabe698ede9e65b84596a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7623696377944514034",
@@ -27054,10 +29527,12 @@ window.CULTURE_DATA = {
         "LY-DY7623696377944514034"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:25:59.000Z",
       "ingestBatch": 2,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "1a9aeb0cd98547d8847aabe698ede9e65b84596a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7488706465851608346",
@@ -27084,10 +29559,12 @@ window.CULTURE_DATA = {
         "LY-DY7488706465851608346"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:25:59.000Z",
       "ingestBatch": 2,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "1a9aeb0cd98547d8847aabe698ede9e65b84596a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7481658741855685929",
@@ -27114,10 +29591,12 @@ window.CULTURE_DATA = {
         "LY-DY7481658741855685929"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:25:59.000Z",
       "ingestBatch": 2,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "1a9aeb0cd98547d8847aabe698ede9e65b84596a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7480157548465638710",
@@ -27144,10 +29623,12 @@ window.CULTURE_DATA = {
         "LY-DY7480157548465638710"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:25:59.000Z",
       "ingestBatch": 2,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "1a9aeb0cd98547d8847aabe698ede9e65b84596a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7464592268989631785",
@@ -27174,10 +29655,12 @@ window.CULTURE_DATA = {
         "LY-DY7464592268989631785"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:25:59.000Z",
       "ingestBatch": 2,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "1a9aeb0cd98547d8847aabe698ede9e65b84596a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7451927567323368755",
@@ -27204,10 +29687,12 @@ window.CULTURE_DATA = {
         "LY-DY7451927567323368755"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:25:59.000Z",
       "ingestBatch": 2,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "1a9aeb0cd98547d8847aabe698ede9e65b84596a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7451555465751694602",
@@ -27234,10 +29719,12 @@ window.CULTURE_DATA = {
         "LY-DY7451555465751694602"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:25:59.000Z",
       "ingestBatch": 2,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "1a9aeb0cd98547d8847aabe698ede9e65b84596a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7439694166344437003",
@@ -27264,10 +29751,12 @@ window.CULTURE_DATA = {
         "LY-DY7439694166344437003"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:25:59.000Z",
       "ingestBatch": 2,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "1a9aeb0cd98547d8847aabe698ede9e65b84596a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7429662436707306779",
@@ -27294,10 +29783,12 @@ window.CULTURE_DATA = {
         "LY-DY7429662436707306779"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:25:59.000Z",
       "ingestBatch": 2,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "1a9aeb0cd98547d8847aabe698ede9e65b84596a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7403334685675244827",
@@ -27324,10 +29815,12 @@ window.CULTURE_DATA = {
         "LY-DY7403334685675244827"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:25:59.000Z",
       "ingestBatch": 2,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "1a9aeb0cd98547d8847aabe698ede9e65b84596a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7402592437446790438",
@@ -27354,10 +29847,12 @@ window.CULTURE_DATA = {
         "LY-DY7402592437446790438"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:25:59.000Z",
       "ingestBatch": 2,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "1a9aeb0cd98547d8847aabe698ede9e65b84596a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7401849917951528233",
@@ -27384,10 +29879,12 @@ window.CULTURE_DATA = {
         "LY-DY7401849917951528233"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:25:59.000Z",
       "ingestBatch": 2,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "1a9aeb0cd98547d8847aabe698ede9e65b84596a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7387409382901910838",
@@ -27414,10 +29911,12 @@ window.CULTURE_DATA = {
         "LY-DY7387409382901910838"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:25:59.000Z",
       "ingestBatch": 2,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "1a9aeb0cd98547d8847aabe698ede9e65b84596a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY7009975535321287967",
@@ -27444,10 +29943,12 @@ window.CULTURE_DATA = {
         "LY-DY7009975535321287967"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:25:59.000Z",
       "ingestBatch": 2,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "1a9aeb0cd98547d8847aabe698ede9e65b84596a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY6963596866026016012",
@@ -27474,10 +29975,12 @@ window.CULTURE_DATA = {
         "LY-DY6963596866026016012"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:25:59.000Z",
       "ingestBatch": 2,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "1a9aeb0cd98547d8847aabe698ede9e65b84596a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY6953931368199965985",
@@ -27504,10 +30007,12 @@ window.CULTURE_DATA = {
         "LY-DY6953931368199965985"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:25:59.000Z",
       "ingestBatch": 2,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "1a9aeb0cd98547d8847aabe698ede9e65b84596a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY6943379033497292036",
@@ -27534,10 +30039,12 @@ window.CULTURE_DATA = {
         "LY-DY6943379033497292036"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:25:59.000Z",
       "ingestBatch": 2,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "1a9aeb0cd98547d8847aabe698ede9e65b84596a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY6923506256997010701",
@@ -27564,10 +30071,12 @@ window.CULTURE_DATA = {
         "LY-DY6923506256997010701"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:25:59.000Z",
       "ingestBatch": 2,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "1a9aeb0cd98547d8847aabe698ede9e65b84596a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY6922760280497753348",
@@ -27594,10 +30103,12 @@ window.CULTURE_DATA = {
         "LY-DY6922760280497753348"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:25:59.000Z",
       "ingestBatch": 2,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "1a9aeb0cd98547d8847aabe698ede9e65b84596a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     },
     {
       "id": "LY-DY6628500263529352451",
@@ -27624,10 +30135,12 @@ window.CULTURE_DATA = {
         "LY-DY6628500263529352451"
       ],
       "dialectStatus": "未听审，不作为训练语料",
-      "ingestedAt": "2026-12-20",
+      "ingestedAt": "2026-12-20T09:25:59.000Z",
       "ingestBatch": 2,
       "dateSource": "douyin_id_timestamp_inferred_UTC+8",
-      "dateStatus": "ID推算日期，未核对原平台发布时间"
+      "dateStatus": "ID推算日期，未核对原平台发布时间",
+      "ingestCommit": "1a9aeb0cd98547d8847aabe698ede9e65b84596a",
+      "ingestDateSource": "earliest_observed_catalog_commit"
     }
   ],
   "phrases": [
