@@ -65,6 +65,13 @@ html:has(header.menuOpen){overflow:hidden}
 .soundCard>details{border-top:1px solid #d9e5dd;margin-top:12px;padding-top:9px}
 .soundCard summary{color:#235849;font-weight:550;cursor:pointer;line-height:2}
 .soundCard .sceneRelatedAudio,.composeRecordings .sceneRelatedAudio{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px;padding:9px 0;border-bottom:1px solid #d9e5dd}
+</style><style>
+.pager:has(.pageJump),#cultureView .paging:has(.pageJump),.scenePagerUnified:has(.pageJump){display:flex;flex-wrap:wrap;gap:6px;align-items:center;justify-content:center}
+form.pageJump{display:inline-flex;align-items:center;justify-content:center;gap:5px;margin:0;white-space:nowrap;font-size:14px}
+form.pageJump input[name=p]{box-sizing:border-box;width:3.4em;min-width:0;height:42px;border:1px solid #829e90;border-radius:9px;padding:2px;text-align:center;font-size:16px;color:#13594c;background:white;appearance:textfield}
+.pageJump input::-webkit-inner-spin-button,.pageJump input::-webkit-outer-spin-button{-webkit-appearance:none;margin:0}
+form.pageJump input:focus{outline:2px solid #176e5f}
+body .pager:has(.pageJump) button,body .scenePagerUnified:has(.pageJump) button,#cultureView .paging:has(.pageJump) button,body form.pageJump button{padding:6px 8px;min-height:42px;font-size:14px;width:auto;white-space:nowrap}
 </style></head>
   <body>
     <header>
@@ -136,11 +143,11 @@ html:has(header.menuOpen){overflow:hidden}
     <script defer src="segments.js?v=109"></script>
     <script defer src="voices.js?v=109"></script>
     <script defer src="stage.js?v=109"></script>
-    <script defer src="lessons.js?v=131"></script>
+    <script defer src="lessons.js?v=132"></script>
 
 
 
-    <script defer src="app.js?v=2026122006"></script>
+    <script defer src="app.js?v=2026122007"></script>
       <script>
       window.addEventListener("DOMContentLoaded", function() {
         const body = document.getElementById("body");

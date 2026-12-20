@@ -58,7 +58,7 @@ function loadCultureScript(src) {
   cultureScripts.set(src,task);return task;
 }
 async function ensureCultureUI(){
-  await Promise.all([...[0,250,500,750].map(n=>loadCultureScript("culture-extra-"+n+".js?v=131").catch(()=>{})),loadCultureScript("culture.js?v=2026122004"),loadCultureScript("culture-covers.js?v=109").catch(()=>{})]);
+  await Promise.all([...[0,250,500,750].map(n=>loadCultureScript("culture-extra-"+n+".js?v=131").catch(()=>{})),loadCultureScript("culture.js?v=2026122007"),loadCultureScript("culture-covers.js?v=109").catch(()=>{})]);
 }
 async function openFreshCulture() {
   const serial = ++cultureRequestSerial;
@@ -362,6 +362,17 @@ function list() {
           ? ""
           : "<section>没有匹配的字词。试试去掉调号，或切换拼音排序。</section>");
 }
+function jumpBox(current,pages,action){
+ if(pages<2)return "";
+ return '<form class="pageJump" onsubmit="event.preventDefault();const targetIndex=Number(this.elements.p.value)-1;'+action+'"><input name="p" type="number" required min="1" max="'+pages+'" step="1" inputmode="numeric" enterkeyhint="go" aria-label="跳转页码，共'+pages+'页" value="'+current+'" onfocus="this.select()"><span> / '+pages+'</span><button type="submit">跳转</button></form>';
+}
+function jumpNode(current,pages,callback){
+ const tmp=document.createElement("div");
+ tmp.innerHTML=jumpBox(current,pages,"");
+ const node=tmp.firstElementChild;
+ node.onsubmit=e=>{e.preventDefault();callback(Number(node.elements.p.value)-1)};
+ return node;
+}
 function pager(total, start, size, fn) {
   if (total <= size) return "";
   return (
@@ -371,11 +382,7 @@ function pager(total, start, size, fn) {
     fn +
     "(" +
     (start - size) +
-    ')">上一页</button><span>' +
-    (1 + start / size) +
-    " / " +
-    Math.ceil(total / size) +
-    "</span><button " +
+    ')">上一页</button>' + jumpBox(1+start/size,Math.ceil(total/size),fn+"(targetIndex*"+size+")") + "<button " +
     (start + size >= total ? "disabled" : "") +
     ' onclick="' +
     fn +
@@ -574,6 +581,7 @@ function openPoem(i) {
     poemCard(i) + verseWorkshop(i) +
     '<div class="pager">' +
     (at ? btn("‹ 上一首", "openPoem(" + poemSelection[at - 1] + ")") : "") +
+    jumpBox(at+1,poemSelection.length,"openPoem(poemSelection[targetIndex])") +
     (at + 1 < poemSelection.length
       ? btn("下一首 ›", "openPoem(" + poemSelection[at + 1] + ")")
       : "") +
@@ -841,6 +849,7 @@ function phraseLab(n=0,offset=0){
   const go=(i)=>"phraseLab("+i+");document.getElementById('phraseLab').scrollIntoView({block:'center'})";
   return '<h3>从原话学组句</h3>'+patterns.map(([t],i)=>btn(t,"document.getElementById('phraseLab').innerHTML="+go(i),i===n)).join("")+
     '<p>'+hint+' · '+rows.length+' 条教学片段</p><div class="cueGrid">'+rows.slice(offset,offset+6).map(cueCard).join("")+'</div>'+
+    jumpBox(offset/6+1,Math.ceil(rows.length/6),"document.getElementById('phraseLab').innerHTML=phraseLab("+n+",targetIndex*6)")+
     [-6,6].map(d=>offset+d>=0&&offset+d<rows.length?btn(d<0?"上一组":"下一组","document.getElementById('phraseLab').innerHTML=phraseLab("+n+","+(offset+d)+")"):"").join("");
 }
 
@@ -852,7 +861,7 @@ function stageList(n=0,offset=0){
  return "<h3>戏台选听</h3><small>雷剧合集第一分集 · 自动分段，含唱腔与伴奏。点时间在 B 站从附近开始播放，原片会继续播放。</small><p>"+
  stageClips.map((g,k)=>btn("合集"+(k+1)+" · "+g[1].length+"段",go(k,0),n===k)).join("")+"</p>"+
  clips.slice(offset,offset+8).map(([a,z])=>'<a rel="noopener" target="_blank" href="https://www.bilibili.com/video/'+bv+'/?p=1&t='+Math.floor(a/1000)+'">'+fmt(a)+" — "+fmt(z)+"</a>").join("")+
- '<div>'+(offset?btn("上一组",go(n,offset-8)):"")+btn("换一组",go(n,(offset+8)%clips.length<8?0:offset+8))+"</div>";
+ '<div>'+(offset?btn("上一组",go(n,offset-8)):"")+jumpBox(offset/8+1,Math.ceil(clips.length/8),"document.getElementById('stage108').innerHTML=stageList("+n+",targetIndex*8)")+btn("换一组",go(n,(offset+8)%clips.length<8?0:offset+8))+"</div>";
 }
 const scenes108=[["问候",/好|见|谢|早安/],["家庭",/爸|妈|姐|兄|妹|弟|家|屋|妻|老公/],["饮食",/食|饭|餐|饼|粉|粥|饮|水|菜/],["买卖",/买|卖|钱|贵|块|斤|老板|便宜/],["出行",/来|去|车|站|路|行|到/],["天气",/热|冷|雨|风|天气/],["时间",/日|明|今|早|晚|时|年|夜/],["求助",/帮|请|借|报警|打电话/],["工作",/工|班|做|事|老板/],["渔农",/鱼|海|田|种|虾|农/],["节庆",/节|中秋|新年|月饼|红包/],["日常交流",/./],["全部",/./]];
 // Preserve source cue IDs; short conversational subtitles are useful too.
@@ -901,7 +910,7 @@ function sceneRows108(n=sceneN,k=0){
  const go=(i,j=0)=>"sceneRows108("+i+","+j+")";
  const tabs=scenes108.map(([t],i)=>btn(t+" · "+practice108.filter(c=>i===scenes108.length-1||curatedScene108[c.code]===t).length,go(i),i===n)).join("");
  $("#scenes108").innerHTML='<div class="sceneTabsUnified">'+tabs+'</div><div id="compose108">'+composePanel108()+'</div><div class="sceneListHead"><h3>'+(n===-1?"收藏复习":scenes108[n][0])+' <small>'+list.length+' 句</small></h3>'+btn("收藏复习",go(-1),n===-1)+'</div>'+
- (list.length?list.slice(offset*size,(offset+1)*size).map(c=>'<article class="sceneSentenceUnified soundCard"><small>'+bottle(curatedScene108[c.code])+' · '+(sceneVocabulary108.has(c.code)?'词汇':'表达')+'</small>'+'<div class="sceneSentenceTop"><strong>'+bottle(c.text)+'</strong>'+sceneAudio108(c)+'</div>'+(c.gloss?'<p>'+bottle(c.gloss)+'</p>':'')+'<details><summary>对照听 · 相关表达与字词</summary><div>'+sceneDictionary108(c)+'</div><small>字典文本匹配，义项与连读待核。</small><div>'+related108(c).map(v=>'<div class="sceneRelatedAudio"><span>'+bottle(v.text)+'</span> '+sceneAudio108(v)+'</div>').join("")+'</div><small>'+bottle(c.topic)+' · '+stamp(c.start)+' · 教学字幕待听审</small></details>'+btn(chosen108.includes(c.code)?"取消收藏":"收藏","toggle108("+c.i+","+offset+")")+'</article>').join("")+'<div class="scenePagerUnified">'+(offset?btn("上一页",go(n,offset-1)):"")+'<small>'+(offset+1)+' / '+Math.ceil(list.length/size)+'</small>'+(offset+1<Math.ceil(list.length/size)?btn("下一页",go(n,offset+1)):"")+'</div>':'<p>暂无匹配的语句。</p>');
+ (list.length?list.slice(offset*size,(offset+1)*size).map(c=>'<article class="sceneSentenceUnified soundCard"><small>'+bottle(curatedScene108[c.code])+' · '+(sceneVocabulary108.has(c.code)?'词汇':'表达')+'</small>'+'<div class="sceneSentenceTop"><strong>'+bottle(c.text)+'</strong>'+sceneAudio108(c)+'</div>'+(c.gloss?'<p>'+bottle(c.gloss)+'</p>':'')+'<details><summary>对照听 · 相关表达与字词</summary><div>'+sceneDictionary108(c)+'</div><small>字典文本匹配，义项与连读待核。</small><div>'+related108(c).map(v=>'<div class="sceneRelatedAudio"><span>'+bottle(v.text)+'</span> '+sceneAudio108(v)+'</div>').join("")+'</div><small>'+bottle(c.topic)+' · '+stamp(c.start)+' · 教学字幕待听审</small></details>'+btn(chosen108.includes(c.code)?"取消收藏":"收藏","toggle108("+c.i+","+offset+")")+'</article>').join("")+'<div class="scenePagerUnified">'+(offset?btn("上一页",go(n,offset-1)):"")+jumpBox(offset+1,Math.ceil(list.length/size),"sceneRows108("+n+",targetIndex)")+(offset+1<Math.ceil(list.length/size)?btn("下一页",go(n,offset+1)):"")+'</div>':'<p>暂无匹配的语句。</p>');
 }
 function toggle108(i,k){
  const id=cueRows[i].code;
