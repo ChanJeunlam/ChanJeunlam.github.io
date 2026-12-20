@@ -2781,7 +2781,7 @@ window.CULTURE_DATA = {
       "title": "天知地知，瓦个心内……（雷州歌片段）",
       "platform": "抖音",
       "creator": "菠萝西瓜皮",
-      "date": "",
+      "date": "2025-02-25",
       "url": "https://www.douyin.com/video/7475335437473615155",
       "summary": "外站短视频导航；标题/标签显示雷州话或雷州歌，尚未逐帧听审，不能直接作为训练录音。",
       "dialect": "雷州相关；具体村镇口音未知",
@@ -2797,7 +2797,9 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "PORTAL-B08-DOUYIN-001"
-      ]
+      ],
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "PORTAL-B08-DOUYIN-002",
@@ -2806,7 +2808,7 @@ window.CULTURE_DATA = {
       "title": "搞笑雷州歌《家翁和媳妇烧斋》",
       "platform": "抖音",
       "creator": "我来自雷州",
-      "date": "",
+      "date": "2025-03-06",
       "url": "https://www.douyin.com/video/7478711443802606859",
       "summary": "外站短视频导航；标题/标签显示雷州话或雷州歌，尚未逐帧听审，不能直接作为训练录音。",
       "dialect": "雷州相关；具体村镇口音未知",
@@ -2822,7 +2824,9 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "PORTAL-B08-DOUYIN-002"
-      ]
+      ],
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "PORTAL-B08-DOUYIN-003",
@@ -2831,7 +2835,7 @@ window.CULTURE_DATA = {
       "title": "雷州歌文化《念佛歌》",
       "platform": "抖音",
       "creator": "乡悦",
-      "date": "",
+      "date": "2023-08-13",
       "url": "https://www.douyin.com/video/7266744577057410358",
       "summary": "外站短视频导航；标题/标签显示雷州话或雷州歌，尚未逐帧听审，不能直接作为训练录音。",
       "dialect": "雷州相关；具体村镇口音未知",
@@ -2847,7 +2851,9 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "PORTAL-B08-DOUYIN-003"
-      ]
+      ],
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "PORTAL-B08-DOUYIN-004",
@@ -2856,7 +2862,7 @@ window.CULTURE_DATA = {
       "title": "雷州歌《念经拜佛》",
       "platform": "抖音",
       "creator": "湛江随波探史",
-      "date": "",
+      "date": "2023-01-19",
       "url": "https://www.douyin.com/video/7190192622030408992",
       "summary": "外站短视频导航；标题/标签显示雷州话或雷州歌，尚未逐帧听审，不能直接作为训练录音。",
       "dialect": "雷州相关；具体村镇口音未知",
@@ -2872,7 +2878,9 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "PORTAL-B08-DOUYIN-004"
-      ]
+      ],
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "PORTAL-B08-DOUYIN-005",
@@ -2881,7 +2889,7 @@ window.CULTURE_DATA = {
       "title": "雷州方言/雷州歌：念佛歌",
       "platform": "抖音",
       "creator": "雷歌雷剧分享",
-      "date": "",
+      "date": "2023-10-19",
       "url": "https://www.douyin.com/video/7291588888135519514",
       "summary": "外站短视频导航；标题/标签显示雷州话或雷州歌，尚未逐帧听审，不能直接作为训练录音。",
       "dialect": "雷州相关；具体村镇口音未知",
@@ -2897,7 +2905,9 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "PORTAL-B08-DOUYIN-005"
-      ]
+      ],
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "PORTAL-B08-DOUYIN-006",
@@ -3132,7 +3142,7 @@ window.CULTURE_DATA = {
       "title": "劲姐村姑·改造农家院子（第10集）",
       "platform": "抖音",
       "creator": "劲姐村姑",
-      "date": "",
+      "date": "2026-11-26",
       "url": "https://www.douyin.com/video/7712143189657898290",
       "summary": "农村生活口播候选；说话人和方言点待核。",
       "dialect": "雷州话候选；具体口音待核",
@@ -3148,7 +3158,9 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "PORTAL-AUD-07"
-      ]
+      ],
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "PORTAL-AUD-08",
@@ -5549,7 +5561,7 @@ window.CULTURE_DATA = {
       "subcategory": "雷歌与歌曲",
       "platform": "抖音",
       "creator": "未确认",
-      "date": "",
+      "date": "2026-12-15",
       "kind": "web_reference",
       "seconds": 0,
       "summary": "",
@@ -5562,7 +5574,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "WEB-DOUYIN-001"
       ],
-      "creatorStatus": "待核原始作品页；不得据标题推定作者"
+      "creatorStatus": "待核原始作品页；不得据标题推定作者",
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "WEB-DOUYIN-002",
@@ -5575,7 +5589,7 @@ window.CULTURE_DATA = {
       "subcategory": "雷歌与歌曲",
       "platform": "抖音",
       "creator": "未确认",
-      "date": "",
+      "date": "2026-09-09",
       "kind": "web_reference",
       "seconds": 0,
       "summary": "",
@@ -5588,7 +5602,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "WEB-DOUYIN-002"
       ],
-      "creatorStatus": "待核原始作品页；不得据标题推定作者"
+      "creatorStatus": "待核原始作品页；不得据标题推定作者",
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "WEB-YUBAO-MOE",
@@ -6684,7 +6700,7 @@ window.CULTURE_DATA = {
       "subcategory": "雷歌与歌曲",
       "platform": "抖音",
       "creator": "未确认",
-      "date": "",
+      "date": "2025-07-31",
       "kind": "short_video",
       "seconds": 0,
       "summary": "",
@@ -6697,7 +6713,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "DOUYIN-LEIZHOU-SONG-01"
       ],
-      "creatorStatus": "待核原始作品页；不得据标题推定作者"
+      "creatorStatus": "待核原始作品页；不得据标题推定作者",
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "DOUYIN-LEIZHOU-SPEECH-01",
@@ -6711,7 +6729,7 @@ window.CULTURE_DATA = {
       "subcategory": "民间故事",
       "platform": "抖音",
       "creator": "乡悦",
-      "date": "",
+      "date": "2024-01-27",
       "kind": "short_video",
       "seconds": 0,
       "summary": "",
@@ -6724,7 +6742,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "DOUYIN-LEIZHOU-SPEECH-01"
       ],
-      "dialectStatus": "来源元数据标注，尚未逐段听审"
+      "dialectStatus": "来源元数据标注，尚未逐段听审",
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "YOUTUBE-LANGUAGE-DEMO",
@@ -7455,7 +7475,7 @@ window.CULTURE_DATA = {
       "subcategory": "",
       "platform": "抖音",
       "creator": "老兵说好车二手车",
-      "date": "",
+      "date": "2026-12-12",
       "kind": "douyin_video",
       "seconds": 0,
       "summary": "",
@@ -7467,7 +7487,9 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "DY-7718228268453162856"
-      ]
+      ],
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "DY-7690583334040598409",
@@ -7532,7 +7554,7 @@ window.CULTURE_DATA = {
       "subcategory": "",
       "platform": "抖音",
       "creator": "未确认",
-      "date": "",
+      "date": "2026-11-24",
       "kind": "douyin_video",
       "seconds": 0,
       "summary": "",
@@ -7546,7 +7568,9 @@ window.CULTURE_DATA = {
         "DY-7711542737782852495"
       ],
       "creatorStatus": "待核原始作品页；不得据标题推定作者",
-      "dialectStatus": "来源元数据标注，尚未逐段听审"
+      "dialectStatus": "来源元数据标注，尚未逐段听审",
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "DY-7689854888302347502",
@@ -7609,7 +7633,7 @@ window.CULTURE_DATA = {
       "subcategory": "方言短剧",
       "platform": "抖音",
       "creator": "海凤（菲子团队）",
-      "date": "",
+      "date": "2026-05-05",
       "kind": "douyin_video",
       "seconds": 71,
       "summary": "",
@@ -7622,7 +7646,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "DY-7636360074935623333"
       ],
-      "dialectStatus": "来源元数据标注，尚未逐段听审"
+      "dialectStatus": "来源元数据标注，尚未逐段听审",
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "DY-7635249513880393573",
@@ -7635,7 +7661,7 @@ window.CULTURE_DATA = {
       "subcategory": "方言短剧",
       "platform": "抖音",
       "creator": "海凤（菲子团队）",
-      "date": "",
+      "date": "2026-05-02",
       "kind": "douyin_video",
       "seconds": 46,
       "summary": "",
@@ -7648,7 +7674,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "DY-7635249513880393573"
       ],
-      "dialectStatus": "来源元数据标注，尚未逐段听审"
+      "dialectStatus": "来源元数据标注，尚未逐段听审",
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "DY-7634884586129117285",
@@ -7661,7 +7689,7 @@ window.CULTURE_DATA = {
       "subcategory": "方言短剧",
       "platform": "抖音",
       "creator": "海凤（菲子团队）",
-      "date": "",
+      "date": "2026-05-01",
       "kind": "douyin_video",
       "seconds": 39,
       "summary": "",
@@ -7674,7 +7702,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "DY-7634884586129117285"
       ],
-      "dialectStatus": "来源元数据标注，尚未逐段听审"
+      "dialectStatus": "来源元数据标注，尚未逐段听审",
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "DY-7579839792263843078",
@@ -7712,7 +7742,7 @@ window.CULTURE_DATA = {
       "subcategory": "方言短剧",
       "platform": "抖音",
       "creator": "小浪",
-      "date": "",
+      "date": "2026-11-22",
       "kind": "douyin_video",
       "seconds": 0,
       "summary": "",
@@ -7725,7 +7755,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "DY-7710810848735069850"
       ],
-      "dialectStatus": "来源元数据标注，尚未逐段听审"
+      "dialectStatus": "来源元数据标注，尚未逐段听审",
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "DY-7711350600685293750",
@@ -7738,7 +7770,7 @@ window.CULTURE_DATA = {
       "subcategory": "雷歌与歌曲",
       "platform": "抖音",
       "creator": "未确认",
-      "date": "",
+      "date": "2026-11-23",
       "kind": "douyin_video",
       "seconds": 0,
       "summary": "",
@@ -7751,7 +7783,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "DY-7711350600685293750"
       ],
-      "creatorStatus": "待核原始作品页；不得据标题推定作者"
+      "creatorStatus": "待核原始作品页；不得据标题推定作者",
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "DY-7583121939624496443",
@@ -7764,7 +7798,7 @@ window.CULTURE_DATA = {
       "subcategory": "雷剧唱段",
       "platform": "抖音",
       "creator": "G-雷州宁仔",
-      "date": "",
+      "date": "2025-12-13",
       "kind": "douyin_video",
       "seconds": 0,
       "summary": "",
@@ -7776,7 +7810,9 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "DY-7583121939624496443"
-      ]
+      ],
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "DY-7711654403430443430",
@@ -7789,7 +7825,7 @@ window.CULTURE_DATA = {
       "subcategory": "雷剧唱段",
       "platform": "抖音",
       "creator": "重生之雷剧戏迷",
-      "date": "",
+      "date": "2026-11-24",
       "kind": "douyin_video",
       "seconds": 0,
       "summary": "",
@@ -7801,7 +7837,9 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "DY-7711654403430443430"
-      ]
+      ],
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "DY-7714524044733170394",
@@ -7814,7 +7852,7 @@ window.CULTURE_DATA = {
       "subcategory": "雷歌与歌曲",
       "platform": "抖音",
       "creator": "未确认",
-      "date": "",
+      "date": "2026-12-02",
       "kind": "douyin_video",
       "seconds": 0,
       "summary": "",
@@ -7827,7 +7865,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "DY-7714524044733170394"
       ],
-      "creatorStatus": "待核原始作品页；不得据标题推定作者"
+      "creatorStatus": "待核原始作品页；不得据标题推定作者",
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "DY-7148263830051654942",
@@ -7890,7 +7930,7 @@ window.CULTURE_DATA = {
       "subcategory": "雷歌与歌曲",
       "platform": "抖音",
       "creator": "未确认",
-      "date": "",
+      "date": "2026-12-10",
       "kind": "douyin_video",
       "seconds": 0,
       "summary": "",
@@ -7903,7 +7943,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "DY-7717349739167212915"
       ],
-      "creatorStatus": "待核原始作品页；不得据标题推定作者"
+      "creatorStatus": "待核原始作品页；不得据标题推定作者",
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "DY-7710239308071121512",
@@ -7916,7 +7958,7 @@ window.CULTURE_DATA = {
       "subcategory": "雷歌与歌曲",
       "platform": "抖音",
       "creator": "未确认",
-      "date": "",
+      "date": "2026-11-20",
       "kind": "douyin_video",
       "seconds": 0,
       "summary": "",
@@ -7929,7 +7971,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "DY-7710239308071121512"
       ],
-      "creatorStatus": "待核原始作品页；不得据标题推定作者"
+      "creatorStatus": "待核原始作品页；不得据标题推定作者",
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "DY-7564005611765255483",
@@ -7942,7 +7986,7 @@ window.CULTURE_DATA = {
       "subcategory": "雷歌与歌曲",
       "platform": "抖音",
       "creator": "湛郎",
-      "date": "",
+      "date": "2025-10-22",
       "kind": "douyin_video",
       "seconds": 0,
       "summary": "",
@@ -7955,7 +7999,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "DY-7564005611765255483"
       ],
-      "creatorStatus": "原始作品页面公开作者名称已核"
+      "creatorStatus": "原始作品页面公开作者名称已核",
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "DY-7327302735458553128",
@@ -8176,7 +8222,7 @@ window.CULTURE_DATA = {
       "subcategory": "雷剧唱段",
       "platform": "抖音",
       "creator": "雷州府传统文化",
-      "date": "",
+      "date": "2026-12-10",
       "kind": "douyin_video",
       "seconds": 86,
       "summary": "",
@@ -8189,7 +8235,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "DY-7717608373919850737"
       ],
-      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料"
+      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料",
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "DY-7717262088984527217",
@@ -8202,7 +8250,7 @@ window.CULTURE_DATA = {
       "subcategory": "雷剧唱段",
       "platform": "抖音",
       "creator": "雷州府传统文化",
-      "date": "",
+      "date": "2026-12-09",
       "kind": "douyin_video",
       "seconds": 176,
       "summary": "",
@@ -8215,7 +8263,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "DY-7717262088984527217"
       ],
-      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料"
+      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料",
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "DY-7717158208352190939",
@@ -8228,7 +8278,7 @@ window.CULTURE_DATA = {
       "subcategory": "雷剧唱段",
       "platform": "抖音",
       "creator": "雷州府传统文化",
-      "date": "",
+      "date": "2026-12-09",
       "kind": "douyin_video",
       "seconds": 268,
       "summary": "",
@@ -8241,7 +8291,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "DY-7717158208352190939"
       ],
-      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料"
+      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料",
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "DY-7716765914855329499",
@@ -8254,7 +8306,7 @@ window.CULTURE_DATA = {
       "subcategory": "雷剧唱段",
       "platform": "抖音",
       "creator": "雷州府传统文化",
-      "date": "",
+      "date": "2026-12-08",
       "kind": "douyin_video",
       "seconds": 317,
       "summary": "",
@@ -8267,7 +8319,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "DY-7716765914855329499"
       ],
-      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料"
+      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料",
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "DY-7709872601543716965",
@@ -8280,7 +8334,7 @@ window.CULTURE_DATA = {
       "subcategory": "雷剧唱段",
       "platform": "抖音",
       "creator": "雷州府传统文化",
-      "date": "",
+      "date": "2026-11-19",
       "kind": "douyin_video",
       "seconds": 0,
       "summary": "",
@@ -8292,7 +8346,9 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "DY-7709872601543716965"
-      ]
+      ],
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "DY-7709839149389441913",
@@ -8305,7 +8361,7 @@ window.CULTURE_DATA = {
       "subcategory": "雷剧唱段",
       "platform": "抖音",
       "creator": "雷州府传统文化",
-      "date": "",
+      "date": "2026-11-19",
       "kind": "douyin_video",
       "seconds": 0,
       "summary": "",
@@ -8317,7 +8373,9 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "DY-7709839149389441913"
-      ]
+      ],
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "DY-7709482294130684069",
@@ -8485,7 +8543,7 @@ window.CULTURE_DATA = {
       "subcategory": "雷剧唱段",
       "platform": "抖音",
       "creator": "未确认",
-      "date": "",
+      "date": "2026-11-29",
       "kind": "douyin_video",
       "seconds": 0,
       "summary": "",
@@ -8498,7 +8556,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "DY-7713554749304369833"
       ],
-      "creatorStatus": "待核原始作品页；不得据标题推定作者"
+      "creatorStatus": "待核原始作品页；不得据标题推定作者",
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "DY-7719385579255347434",
@@ -8511,7 +8571,7 @@ window.CULTURE_DATA = {
       "subcategory": "雷剧唱段",
       "platform": "抖音",
       "creator": "未确认",
-      "date": "",
+      "date": "2026-12-15",
       "kind": "douyin_video",
       "seconds": 0,
       "summary": "",
@@ -8524,7 +8584,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "DY-7719385579255347434"
       ],
-      "creatorStatus": "待核原始作品页；不得据标题推定作者"
+      "creatorStatus": "待核原始作品页；不得据标题推定作者",
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "SLANG-DY-7085107821603343649",
@@ -8824,7 +8886,7 @@ window.CULTURE_DATA = {
       ],
       "subcategory": "",
       "creator": "湛江赤坎大王",
-      "date": "",
+      "date": "2026-11-20",
       "evidence": "雷州话、生活记录标签",
       "summary": "",
       "kind": "video_candidate",
@@ -8837,7 +8899,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "DISC-20261217-02"
       ],
-      "dialectStatus": "来源元数据标注，尚未逐段听审"
+      "dialectStatus": "来源元数据标注，尚未逐段听审",
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "DISC-20261217-03",
@@ -8850,7 +8914,7 @@ window.CULTURE_DATA = {
       ],
       "subcategory": "",
       "creator": "未确认",
-      "date": "",
+      "date": "2026-10-05",
       "evidence": "雷州方言标签",
       "summary": "",
       "kind": "video_candidate",
@@ -8864,7 +8928,9 @@ window.CULTURE_DATA = {
         "DISC-20261217-03"
       ],
       "creatorStatus": "待核原始作品页；不得据标题推定作者",
-      "dialectStatus": "来源元数据标注，尚未逐段听审"
+      "dialectStatus": "来源元数据标注，尚未逐段听审",
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "DISC-20261217-04",
@@ -8877,7 +8943,7 @@ window.CULTURE_DATA = {
       ],
       "subcategory": "",
       "creator": "会飞的蒲公英",
-      "date": "",
+      "date": "2026-11-26",
       "evidence": "湛江徐闻方言标签",
       "summary": "",
       "kind": "video_candidate",
@@ -8890,7 +8956,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "DISC-20261217-04"
       ],
-      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料"
+      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料",
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "DISC-20261217-05",
@@ -8953,7 +9021,7 @@ window.CULTURE_DATA = {
       ],
       "subcategory": "",
       "creator": "未确认",
-      "date": "",
+      "date": "2025-05-06",
       "evidence": "雷州方言和戏曲标签",
       "summary": "",
       "kind": "video_candidate",
@@ -8967,7 +9035,9 @@ window.CULTURE_DATA = {
         "DISC-20261217-07"
       ],
       "creatorStatus": "待核原始作品页；不得据标题推定作者",
-      "dialectStatus": "来源元数据标注，尚未逐段听审"
+      "dialectStatus": "来源元数据标注，尚未逐段听审",
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "DISC-20261217-08",
@@ -9135,7 +9205,7 @@ window.CULTURE_DATA = {
       ],
       "subcategory": "外卖日常",
       "creator": "雷州跑外卖的赤毛",
-      "date": "",
+      "date": "2026-08-12",
       "evidence": "作者公开作品页可见标题与视频链接；雷州地方生活记录，具体音轨待核。未播放听审。",
       "summary": "",
       "kind": "video_candidate",
@@ -9149,7 +9219,9 @@ window.CULTURE_DATA = {
         "DISC-20261217-14"
       ],
       "creatorUrl": "https://www.douyin.com/user/MS4wLjABAAAAlFtoEy62tg7yBSllu6jkn9q0b5E2qxJPU61veX1UpBhgpq-IYKyXuqlkb7UZnnqU",
-      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料"
+      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料",
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "DISC-20261217-15",
@@ -9162,7 +9234,7 @@ window.CULTURE_DATA = {
       ],
       "subcategory": "",
       "creator": "未确认",
-      "date": "",
+      "date": "2026-11-07",
       "evidence": "徐闻场景标签，实际语言待听审",
       "summary": "",
       "kind": "video_candidate",
@@ -9176,7 +9248,9 @@ window.CULTURE_DATA = {
         "DISC-20261217-15"
       ],
       "creatorStatus": "待核原始作品页；不得据标题推定作者",
-      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料"
+      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料",
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "SPEECH-DY-7638185533084077322",
@@ -9189,7 +9263,7 @@ window.CULTURE_DATA = {
       ],
       "subcategory": "情景短剧",
       "creator": "派大双",
-      "date": "",
+      "date": "2026-05-10",
       "seconds": 40,
       "dialect": "雷州话（来源标题或标签标注）",
       "kind": "video_candidate",
@@ -9204,7 +9278,9 @@ window.CULTURE_DATA = {
         "SPEECH-DY-7638185533084077322"
       ],
       "cover": "https://p3-pc-sign.douyinpic.com/image-cut-tos-priv/89b3cd34d37c21d8d6fc9d5d128f155e~tplv-dy-resize-origshort-autoq-75%3A330.jpeg?biz_tag=pcweb_cover&from=327834062&l=20261104214224E05436C68175364A152F&lk3s=138a59ce&s=PackSourceEnum_AWEME_DETAIL&sc=cover&se=false&x-expires=2109157200&x-signature=aVXfAnqs%2FG0PlC71Lwo4bfW9VyY%3D",
-      "dialectStatus": "来源元数据标注，尚未逐段听审"
+      "dialectStatus": "来源元数据标注，尚未逐段听审",
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "SPEECH-DY-7642290099455192905",
@@ -9217,7 +9293,7 @@ window.CULTURE_DATA = {
       ],
       "subcategory": "方言台词",
       "creator": "伊舒儿.er",
-      "date": "",
+      "date": "2026-05-21",
       "seconds": 40,
       "dialect": "雷州话（标题主题，实际语音未听审）",
       "kind": "video_candidate",
@@ -9231,7 +9307,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "SPEECH-DY-7642290099455192905"
       ],
-      "cover": "https://p3-pc-sign.douyinpic.com/image-cut-tos-priv/8660ce196f959d1a63de3c306a5a01d0~tplv-dy-resize-origshort-autoq-75%3A330.jpeg?biz_tag=pcweb_cover&from=327834062&l=20260529095521CBCA627A2C96AE6CD75C&lk3s=138a59ce&s=PackSourceEnum_AWEME_DETAIL&sc=cover&se=false&x-expires=2095376400&x-signature=zCni56Esur1uNKg4bKEOdr1qVdU%3D"
+      "cover": "https://p3-pc-sign.douyinpic.com/image-cut-tos-priv/8660ce196f959d1a63de3c306a5a01d0~tplv-dy-resize-origshort-autoq-75%3A330.jpeg?biz_tag=pcweb_cover&from=327834062&l=20260529095521CBCA627A2C96AE6CD75C&lk3s=138a59ce&s=PackSourceEnum_AWEME_DETAIL&sc=cover&se=false&x-expires=2095376400&x-signature=zCni56Esur1uNKg4bKEOdr1qVdU%3D",
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "SPEECH-DY-7707075048817364130",
@@ -9271,7 +9349,7 @@ window.CULTURE_DATA = {
       ],
       "subcategory": "待听审候选",
       "creator": "未确认",
-      "date": "",
+      "date": "2026-09-25",
       "seconds": 0,
       "dialect": "雷州话（来源标题或标签标注）",
       "kind": "video_candidate",
@@ -9285,7 +9363,9 @@ window.CULTURE_DATA = {
         "DY-PUBLIC-7689311421092437222"
       ],
       "creatorStatus": "待核原始作品页；不得据标题推定作者",
-      "dialectStatus": "来源元数据标注，尚未逐段听审"
+      "dialectStatus": "来源元数据标注，尚未逐段听审",
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "DY-PUBLIC-7684953682101973669",
@@ -9298,7 +9378,7 @@ window.CULTURE_DATA = {
       ],
       "subcategory": "待听审候选",
       "creator": "未确认",
-      "date": "",
+      "date": "2026-09-13",
       "seconds": 0,
       "dialect": "雷州话（来源标题或标签标注）",
       "kind": "video_candidate",
@@ -9312,7 +9392,9 @@ window.CULTURE_DATA = {
         "DY-PUBLIC-7684953682101973669"
       ],
       "creatorStatus": "待核原始作品页；不得据标题推定作者",
-      "dialectStatus": "来源元数据标注，尚未逐段听审"
+      "dialectStatus": "来源元数据标注，尚未逐段听审",
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "DY-PUBLIC-7692012179588143336",
@@ -9351,7 +9433,7 @@ window.CULTURE_DATA = {
       ],
       "subcategory": "待听审候选",
       "creator": "徐闻净水阿飞",
-      "date": "",
+      "date": "2026-09-26",
       "seconds": 0,
       "dialect": "待核：雷州地区相关文化内容，具体方言未确认",
       "kind": "video_candidate",
@@ -9364,7 +9446,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "DY-PUBLIC-7689765105605412978"
       ],
-      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料"
+      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料",
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "DY-PUBLIC-7682607155245933030",
@@ -9377,7 +9461,7 @@ window.CULTURE_DATA = {
       ],
       "subcategory": "待听审候选",
       "creator": "未确认",
-      "date": "",
+      "date": "2026-09-07",
       "seconds": 0,
       "dialect": "雷州话（来源标题或标签标注）",
       "kind": "video_candidate",
@@ -9391,7 +9475,9 @@ window.CULTURE_DATA = {
         "DY-PUBLIC-7682607155245933030"
       ],
       "creatorStatus": "待核原始作品页；不得据标题推定作者",
-      "dialectStatus": "来源元数据标注，尚未逐段听审"
+      "dialectStatus": "来源元数据标注，尚未逐段听审",
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "DY-PUBLIC-7684261685125305811",
@@ -9404,7 +9490,7 @@ window.CULTURE_DATA = {
       ],
       "subcategory": "待听审候选",
       "creator": "记录湛江民俗",
-      "date": "",
+      "date": "2026-09-11",
       "seconds": 0,
       "dialect": "雷州话（来源标题或标签标注）",
       "kind": "video_candidate",
@@ -9418,7 +9504,9 @@ window.CULTURE_DATA = {
         "DY-PUBLIC-7684261685125305811"
       ],
       "creatorStatus": "原始作品页公开作者已核",
-      "dialectStatus": "来源元数据标注，尚未逐段听审"
+      "dialectStatus": "来源元数据标注，尚未逐段听审",
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "DY-ROLL-7703521917089430643",
@@ -9457,7 +9545,7 @@ window.CULTURE_DATA = {
       ],
       "subcategory": "待听审候选",
       "creator": "未确认",
-      "date": "",
+      "date": "2025-07-23",
       "seconds": 0,
       "dialect": "雷州话（来源标题或标签标注）",
       "kind": "video_candidate",
@@ -9471,7 +9559,9 @@ window.CULTURE_DATA = {
         "DY-ROLL-7530169630456827195"
       ],
       "creatorStatus": "待核原始作品页；不得据标题推定作者",
-      "dialectStatus": "来源元数据标注，尚未逐段听审"
+      "dialectStatus": "来源元数据标注，尚未逐段听审",
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "DY-ROLL-7460076442789956876",
@@ -9484,7 +9574,7 @@ window.CULTURE_DATA = {
       ],
       "subcategory": "待听审候选",
       "creator": "未确认",
-      "date": "",
+      "date": "2025-01-15",
       "seconds": 0,
       "dialect": "雷州话（来源标题或标签标注）",
       "kind": "video_candidate",
@@ -9498,7 +9588,9 @@ window.CULTURE_DATA = {
         "DY-ROLL-7460076442789956876"
       ],
       "creatorStatus": "待核原始作品页；不得据标题推定作者",
-      "dialectStatus": "来源元数据标注，尚未逐段听审"
+      "dialectStatus": "来源元数据标注，尚未逐段听审",
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "DY-ROLL-7713774628162558450",
@@ -9511,7 +9603,7 @@ window.CULTURE_DATA = {
       ],
       "subcategory": "待听审候选",
       "creator": "未确认",
-      "date": "",
+      "date": "2026-11-30",
       "seconds": 0,
       "dialect": "雷州话（来源标题或标签标注）",
       "kind": "video_candidate",
@@ -9525,7 +9617,9 @@ window.CULTURE_DATA = {
         "DY-ROLL-7713774628162558450"
       ],
       "creatorStatus": "待核原始作品页；不得据标题推定作者",
-      "dialectStatus": "来源元数据标注，尚未逐段听审"
+      "dialectStatus": "来源元数据标注，尚未逐段听审",
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "DY-ROLL-7706859056934059241",
@@ -9538,7 +9632,7 @@ window.CULTURE_DATA = {
       ],
       "subcategory": "待听审候选",
       "creator": "未确认",
-      "date": "",
+      "date": "2026-11-11",
       "seconds": 0,
       "dialect": "雷州话（来源标题或标签标注）",
       "kind": "video_candidate",
@@ -9552,7 +9646,9 @@ window.CULTURE_DATA = {
         "DY-ROLL-7706859056934059241"
       ],
       "creatorStatus": "待核原始作品页；不得据标题推定作者",
-      "dialectStatus": "来源元数据标注，尚未逐段听审"
+      "dialectStatus": "来源元数据标注，尚未逐段听审",
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "DY-ROLL-7642355344228319601",
@@ -9586,7 +9682,7 @@ window.CULTURE_DATA = {
       "url": "https://www.douyin.com/video/7577941131926598565",
       "platform": "抖音",
       "creator": "心悦推广闽南语&雷州话",
-      "date": "",
+      "date": "2025-11-29",
       "seconds": 16,
       "category": "雷州话教学",
       "categories": [
@@ -9605,7 +9701,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "DY-ROLL-7577941131926598565"
       ],
-      "cover": "https://p3-pc-sign.douyinpic.com/image-cut-tos-priv/3dd55ea1e8be55888f68bfe4875898c1~tplv-dy-resize-origshort-autoq-75%3A330.jpeg?biz_tag=pcweb_cover&from=327834062&l=20261217105700229F1EFC856C5159BDC2&lk3s=138a59ce&s=PackSourceEnum_AWEME_DETAIL&sc=cover&se=false&x-expires=2112832800&x-signature=6PrcPsJzCYOirbsg2g4Ym74ZKsg%3D"
+      "cover": "https://p3-pc-sign.douyinpic.com/image-cut-tos-priv/3dd55ea1e8be55888f68bfe4875898c1~tplv-dy-resize-origshort-autoq-75%3A330.jpeg?biz_tag=pcweb_cover&from=327834062&l=20261217105700229F1EFC856C5159BDC2&lk3s=138a59ce&s=PackSourceEnum_AWEME_DETAIL&sc=cover&se=false&x-expires=2112832800&x-signature=6PrcPsJzCYOirbsg2g4Ym74ZKsg%3D",
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "DY-ROLL-7575957731102772521",
@@ -9613,7 +9711,7 @@ window.CULTURE_DATA = {
       "url": "https://www.douyin.com/video/7575957731102772521",
       "platform": "抖音",
       "creator": "武山教雷州话",
-      "date": "",
+      "date": "2025-11-24",
       "seconds": 21,
       "category": "雷州话教学",
       "categories": [
@@ -9632,7 +9730,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "DY-ROLL-7575957731102772521"
       ],
-      "cover": "https://p3-pc-sign.douyinpic.com/image-cut-tos-priv/a6e9aa2bc0269ca6497f4fd3d31bf0b2~tplv-dy-resize-origshort-autoq-75%3A330.jpeg?biz_tag=pcweb_cover&from=327834062&l=20261217105700229F1EFC856C5159BDC2&lk3s=138a59ce&s=PackSourceEnum_AWEME_DETAIL&sc=cover&se=false&x-expires=2112832800&x-signature=Q1rriUl5HUkh%2BLwaRABvOXdsad0%3D"
+      "cover": "https://p3-pc-sign.douyinpic.com/image-cut-tos-priv/a6e9aa2bc0269ca6497f4fd3d31bf0b2~tplv-dy-resize-origshort-autoq-75%3A330.jpeg?biz_tag=pcweb_cover&from=327834062&l=20261217105700229F1EFC856C5159BDC2&lk3s=138a59ce&s=PackSourceEnum_AWEME_DETAIL&sc=cover&se=false&x-expires=2112832800&x-signature=Q1rriUl5HUkh%2BLwaRABvOXdsad0%3D",
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "DY-ROLL-7635428897396452474",
@@ -9641,7 +9741,7 @@ window.CULTURE_DATA = {
       "seconds": 139,
       "url": "https://www.douyin.com/video/7635428897396452474",
       "platform": "抖音",
-      "date": "",
+      "date": "2026-05-03",
       "category": "日常生活",
       "categories": [
         "日常生活"
@@ -9660,7 +9760,9 @@ window.CULTURE_DATA = {
         "DY-ROLL-7635428897396452474"
       ],
       "cover": "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/osH9oIOQDalkoCEbwEfhAxAAbFR6ApEARuk9ft~tplv-dy-resize-origshort-autoq-75%3A330.jpeg?biz_tag=pcweb_cover&from=327834062&l=2026112908594437362D42EA5A7E1A7BF0&lk3s=138a59ce&s=PackSourceEnum_AWEME_DETAIL&sc=cover&se=false&x-expires=2111270400&x-signature=grXSPZ7MRy2tfu479W4kYkeCq48%3D",
-      "dialectStatus": "来源元数据标注，尚未逐段听审"
+      "dialectStatus": "来源元数据标注，尚未逐段听审",
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "DY-ROLL-7632644279366287603",
@@ -9669,7 +9771,7 @@ window.CULTURE_DATA = {
       "seconds": 376,
       "url": "https://www.douyin.com/video/7632644279366287603",
       "platform": "抖音",
-      "date": "",
+      "date": "2026-04-25",
       "category": "日常生活",
       "categories": [
         "日常生活"
@@ -9689,7 +9791,9 @@ window.CULTURE_DATA = {
       ],
       "cover": "https://p9-pc-sign.douyinpic.com/image-cut-tos-priv/3388b77ff812655f009e146f65eeeac3~tplv-dy-resize-origshort-autoq-75%3A330.jpeg?biz_tag=pcweb_cover&from=327834062&l=2026121711183498A9BEF81F5D366FAC10&lk3s=138a59ce&s=PackSourceEnum_AWEME_DETAIL&sc=cover&se=false&x-expires=2112836400&x-signature=GUN3pVyPNyyTtb8EoEXqPXpbGY8%3D",
       "creatorUrl": "https://www.douyin.com/user/MS4wLjABAAAAWldO1FBKpnORyqvQ1hG_zmUN59fHdc2lRu6TVqQXe3HnlacK2poSw02iTIu99nrR",
-      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料"
+      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料",
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "DY-ROLL-7622308186343170458",
@@ -9698,7 +9802,7 @@ window.CULTURE_DATA = {
       "seconds": 259,
       "url": "https://www.douyin.com/video/7622308186343170458",
       "platform": "抖音",
-      "date": "",
+      "date": "2026-03-28",
       "category": "日常生活",
       "categories": [
         "日常生活"
@@ -9718,7 +9822,9 @@ window.CULTURE_DATA = {
       ],
       "cover": "https://p3-pc-sign.douyinpic.com/image-cut-tos-priv/d571ed1e9c9b8192665427affd33a607~tplv-dy-resize-origshort-autoq-75%3A330.jpeg?biz_tag=pcweb_cover&from=327834062&l=2026112908594437362D42EA5A7E1A7BF0&lk3s=138a59ce&s=PackSourceEnum_AWEME_DETAIL&sc=cover&se=false&x-expires=2111270400&x-signature=CNuokQk2UX%2BCgCUqavViWooS7Ag%3D",
       "creatorUrl": "https://www.douyin.com/user/MS4wLjABAAAAWldO1FBKpnORyqvQ1hG_zmUN59fHdc2lRu6TVqQXe3HnlacK2poSw02iTIu99nrR",
-      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料"
+      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料",
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "DY-ROLL-7626357049896004730",
@@ -9727,7 +9833,7 @@ window.CULTURE_DATA = {
       "seconds": 67,
       "url": "https://www.douyin.com/video/7626357049896004730",
       "platform": "抖音",
-      "date": "",
+      "date": "2026-04-08",
       "category": "日常生活",
       "categories": [
         "日常生活"
@@ -9746,7 +9852,9 @@ window.CULTURE_DATA = {
         "DY-ROLL-7626357049896004730"
       ],
       "cover": "https://p3-pc-sign.douyinpic.com/image-cut-tos-priv/bc672f8671e85bb88970c7fb7e01c862~tplv-dy-resize-origshort-autoq-75%3A330.jpeg?biz_tag=pcweb_cover&from=327834062&l=2026112908594437362D42EA5A7E1A7BF0&lk3s=138a59ce&s=PackSourceEnum_AWEME_DETAIL&sc=cover&se=false&x-expires=2111270400&x-signature=PKav61Gdd8Vx4MTNo3gPqdnLSuo%3D",
-      "dialectStatus": "来源元数据标注，尚未逐段听审"
+      "dialectStatus": "来源元数据标注，尚未逐段听审",
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "DY-ROLL-7644131525068872558",
@@ -9755,7 +9863,7 @@ window.CULTURE_DATA = {
       "seconds": 164,
       "url": "https://www.douyin.com/video/7644131525068872558",
       "platform": "抖音",
-      "date": "",
+      "date": "2026-05-26",
       "category": "日常生活",
       "categories": [
         "日常生活"
@@ -9775,7 +9883,9 @@ window.CULTURE_DATA = {
       ],
       "cover": "https://p3-pc-sign.douyinpic.com/image-cut-tos-priv/4cfe3fff15863b0ff20f063a65d2d255~tplv-dy-resize-origshort-autoq-75%3A330.jpeg?biz_tag=pcweb_cover&from=327834062&l=2026112908594437362D42EA5A7E1A7BF0&lk3s=138a59ce&s=PackSourceEnum_AWEME_DETAIL&sc=cover&se=false&x-expires=2111270400&x-signature=%2Bm6nqNxXMNKNkfmN8a%2BG6obfBs4%3D",
       "creatorUrl": "https://www.douyin.com/user/MS4wLjABAAAAWldO1FBKpnORyqvQ1hG_zmUN59fHdc2lRu6TVqQXe3HnlacK2poSw02iTIu99nrR",
-      "dialectStatus": "来源元数据标注，尚未逐段听审"
+      "dialectStatus": "来源元数据标注，尚未逐段听审",
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "DY-ROLL-7691510888046257865",
@@ -9837,7 +9947,7 @@ window.CULTURE_DATA = {
       "id": "DY-ROLL-7593295980468940873",
       "title": "有一种味道叫家乡的味道",
       "creator": "阿秋在湛江",
-      "date": "",
+      "date": "2026-01-09",
       "seconds": 300,
       "category": "日常生活",
       "categories": [
@@ -9860,13 +9970,15 @@ window.CULTURE_DATA = {
       ],
       "cover": "https://p3-pc-sign.douyinpic.com/image-cut-tos-priv/001a1b5584568702790aed11166ce3b3~tplv-dy-resize-origshort-autoq-75%3A330.jpeg?biz_tag=pcweb_cover&from=327834062&l=2026112908594437362D42EA5A7E1A7BF0&lk3s=138a59ce&s=PackSourceEnum_AWEME_DETAIL&sc=cover&se=false&x-expires=2111270400&x-signature=pA4PIrD7UGSauZcBgfhAyxXGWb4%3D",
       "creatorUrl": "https://www.douyin.com/user/MS4wLjABAAAAWldO1FBKpnORyqvQ1hG_zmUN59fHdc2lRu6TVqQXe3HnlacK2poSw02iTIu99nrR",
-      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料"
+      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料",
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "DY-ROLL-7642594093662941065",
       "title": "雷州地道生晒牛肉干",
       "creator": "阿秋在湛江",
-      "date": "",
+      "date": "2026-05-22",
       "seconds": 59,
       "category": "日常生活",
       "categories": [
@@ -9889,13 +10001,15 @@ window.CULTURE_DATA = {
       ],
       "cover": "https://p3-pc-sign.douyinpic.com/image-cut-tos-priv/0b52d7068fd81fc90207f6bdbd15c220~tplv-dy-resize-origshort-autoq-75%3A330.jpeg?biz_tag=pcweb_cover&from=327834062&l=2026121711183498A9BEF81F5D366FAC10&lk3s=138a59ce&s=PackSourceEnum_AWEME_DETAIL&sc=cover&se=false&x-expires=2112836400&x-signature=pKdvkQLeUc00dtiZQVPpuLrkZXo%3D",
       "creatorUrl": "https://www.douyin.com/user/MS4wLjABAAAAWldO1FBKpnORyqvQ1hG_zmUN59fHdc2lRu6TVqQXe3HnlacK2poSw02iTIu99nrR",
-      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料"
+      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料",
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "DY-ROLL-7529493659616709929",
       "title": "台风天做个虾饼子不容易",
       "creator": "阿星车大炮",
-      "date": "",
+      "date": "2025-07-21",
       "seconds": 229,
       "category": "日常生活",
       "categories": [
@@ -9917,7 +10031,9 @@ window.CULTURE_DATA = {
         "DY-ROLL-7529493659616709929"
       ],
       "cover": "https://p3-pc-sign.douyinpic.com/image-cut-tos-priv/d5a2eab9fccbd62b59e191e9c312c9f3~tplv-dy-resize-origshort-autoq-75%3A330.jpeg?biz_tag=pcweb_cover&from=327834062&l=2026112908594437362D42EA5A7E1A7BF0&lk3s=138a59ce&s=PackSourceEnum_AWEME_DETAIL&sc=cover&se=false&x-expires=2111270400&x-signature=C8znjMMSTZOGacs321%2BUaKX9zuU%3D",
-      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料"
+      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料",
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "DY-ROLL-7675662480513525618",
@@ -9951,7 +10067,7 @@ window.CULTURE_DATA = {
       "id": "DY-ROLL-7644554838722009023",
       "title": "《月下煮茶》雷州话版",
       "creator": "苏东坡雷州半岛足迹",
-      "date": "",
+      "date": "2026-05-27",
       "seconds": 114,
       "category": "雷歌与雷剧",
       "categories": [
@@ -9972,13 +10088,15 @@ window.CULTURE_DATA = {
       "recordIds": [
         "DY-ROLL-7644554838722009023"
       ],
-      "cover": "https://p3-pc-sign.douyinpic.com/image-cut-tos-priv/604ffca27aadfe8425aa55be9ee9818f~tplv-dy-resize-origshort-autoq-75%3A330.jpeg?biz_tag=pcweb_cover&from=327834062&l=202612171107380FD4F3F703826377A887&lk3s=138a59ce&s=PackSourceEnum_AWEME_DETAIL&sc=cover&se=false&x-expires=2112836400&x-signature=SKeI1dOMdxOAaJbJOrRzkgktd9U%3D"
+      "cover": "https://p3-pc-sign.douyinpic.com/image-cut-tos-priv/604ffca27aadfe8425aa55be9ee9818f~tplv-dy-resize-origshort-autoq-75%3A330.jpeg?biz_tag=pcweb_cover&from=327834062&l=202612171107380FD4F3F703826377A887&lk3s=138a59ce&s=PackSourceEnum_AWEME_DETAIL&sc=cover&se=false&x-expires=2112836400&x-signature=SKeI1dOMdxOAaJbJOrRzkgktd9U%3D",
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "DY-ROLL-7650076145060354792",
       "title": "雷州话版《Aankhen Khuli》",
       "creator": "芳芳888",
-      "date": "",
+      "date": "2026-06-11",
       "seconds": 52,
       "category": "雷歌与雷剧",
       "categories": [
@@ -9998,7 +10116,9 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "DY-ROLL-7650076145060354792"
-      ]
+      ],
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "DY-PROFILE-7684943919973029298",
@@ -10007,7 +10127,7 @@ window.CULTURE_DATA = {
       "creatorUrl": "https://www.douyin.com/user/MS4wLjABAAAAlFtoEy62tg7yBSllu6jkn9q0b5E2qxJPU61veX1UpBhgpq-IYKyXuqlkb7UZnnqU",
       "url": "https://www.douyin.com/video/7684943919973029298",
       "platform": "抖音",
-      "date": "",
+      "date": "2026-09-13",
       "seconds": 0,
       "category": "日常生活",
       "categories": [
@@ -10026,7 +10146,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "DY-PROFILE-7684943919973029298"
       ],
-      "dialectStatus": "来源元数据标注，尚未逐段听审"
+      "dialectStatus": "来源元数据标注，尚未逐段听审",
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "DY-PROFILE-7695334398170206537",
@@ -10035,7 +10157,7 @@ window.CULTURE_DATA = {
       "creatorUrl": "https://www.douyin.com/user/MS4wLjABAAAAlFtoEy62tg7yBSllu6jkn9q0b5E2qxJPU61veX1UpBhgpq-IYKyXuqlkb7UZnnqU",
       "url": "https://www.douyin.com/video/7695334398170206537",
       "platform": "抖音",
-      "date": "",
+      "date": "2026-10-11",
       "seconds": 0,
       "category": "日常生活",
       "categories": [
@@ -10054,7 +10176,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "DY-PROFILE-7695334398170206537"
       ],
-      "dialectStatus": "来源元数据标注，尚未逐段听审"
+      "dialectStatus": "来源元数据标注，尚未逐段听审",
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "DY-PROFILE-7666414259136145865",
@@ -10063,7 +10187,7 @@ window.CULTURE_DATA = {
       "creatorUrl": "https://www.douyin.com/user/MS4wLjABAAAAlFtoEy62tg7yBSllu6jkn9q0b5E2qxJPU61veX1UpBhgpq-IYKyXuqlkb7UZnnqU",
       "url": "https://www.douyin.com/video/7666414259136145865",
       "platform": "抖音",
-      "date": "",
+      "date": "2026-07-25",
       "seconds": 0,
       "category": "日常生活",
       "categories": [
@@ -10082,7 +10206,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "DY-PROFILE-7666414259136145865"
       ],
-      "dialectStatus": "来源元数据标注，尚未逐段听审"
+      "dialectStatus": "来源元数据标注，尚未逐段听审",
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "DY-PROFILE-7719088616765048934",
@@ -10091,7 +10217,7 @@ window.CULTURE_DATA = {
       "creatorUrl": "https://www.douyin.com/user/MS4wLjABAAAAlFtoEy62tg7yBSllu6jkn9q0b5E2qxJPU61veX1UpBhgpq-IYKyXuqlkb7UZnnqU",
       "url": "https://www.douyin.com/video/7719088616765048934",
       "platform": "抖音",
-      "date": "",
+      "date": "2026-12-14",
       "seconds": 0,
       "category": "日常生活",
       "categories": [
@@ -10110,7 +10236,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "DY-PROFILE-7719088616765048934"
       ],
-      "dialectStatus": "来源元数据标注，尚未逐段听审"
+      "dialectStatus": "来源元数据标注，尚未逐段听审",
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "DY-PROFILE-7717604364189479386",
@@ -10119,7 +10247,7 @@ window.CULTURE_DATA = {
       "creatorUrl": "https://www.douyin.com/user/MS4wLjABAAAAlFtoEy62tg7yBSllu6jkn9q0b5E2qxJPU61veX1UpBhgpq-IYKyXuqlkb7UZnnqU",
       "url": "https://www.douyin.com/video/7717604364189479386",
       "platform": "抖音",
-      "date": "",
+      "date": "2026-12-10",
       "seconds": 0,
       "category": "日常生活",
       "categories": [
@@ -10138,7 +10266,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "DY-PROFILE-7717604364189479386"
       ],
-      "dialectStatus": "来源元数据标注，尚未逐段听审"
+      "dialectStatus": "来源元数据标注，尚未逐段听审",
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "DY-PROFILE-7716115563587761842",
@@ -10147,7 +10277,7 @@ window.CULTURE_DATA = {
       "creatorUrl": "https://www.douyin.com/user/MS4wLjABAAAAlFtoEy62tg7yBSllu6jkn9q0b5E2qxJPU61veX1UpBhgpq-IYKyXuqlkb7UZnnqU",
       "url": "https://www.douyin.com/video/7716115563587761842",
       "platform": "抖音",
-      "date": "",
+      "date": "2026-12-06",
       "seconds": 0,
       "category": "日常生活",
       "categories": [
@@ -10166,7 +10296,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "DY-PROFILE-7716115563587761842"
       ],
-      "dialectStatus": "来源元数据标注，尚未逐段听审"
+      "dialectStatus": "来源元数据标注，尚未逐段听审",
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "DY-PROFILE-7714652359578975474",
@@ -10175,7 +10307,7 @@ window.CULTURE_DATA = {
       "creatorUrl": "https://www.douyin.com/user/MS4wLjABAAAAlFtoEy62tg7yBSllu6jkn9q0b5E2qxJPU61veX1UpBhgpq-IYKyXuqlkb7UZnnqU",
       "url": "https://www.douyin.com/video/7714652359578975474",
       "platform": "抖音",
-      "date": "",
+      "date": "2026-12-02",
       "seconds": 0,
       "category": "日常生活",
       "categories": [
@@ -10194,7 +10326,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "DY-PROFILE-7714652359578975474"
       ],
-      "dialectStatus": "来源元数据标注，尚未逐段听审"
+      "dialectStatus": "来源元数据标注，尚未逐段听审",
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "DY-PROFILE-7711664104192856922",
@@ -10203,7 +10337,7 @@ window.CULTURE_DATA = {
       "creatorUrl": "https://www.douyin.com/user/MS4wLjABAAAAlFtoEy62tg7yBSllu6jkn9q0b5E2qxJPU61veX1UpBhgpq-IYKyXuqlkb7UZnnqU",
       "url": "https://www.douyin.com/video/7711664104192856922",
       "platform": "抖音",
-      "date": "",
+      "date": "2026-11-24",
       "seconds": 0,
       "category": "日常生活",
       "categories": [
@@ -10222,7 +10356,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "DY-PROFILE-7711664104192856922"
       ],
-      "dialectStatus": "来源元数据标注，尚未逐段听审"
+      "dialectStatus": "来源元数据标注，尚未逐段听审",
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "DY-PROFILE-7710184172049291698",
@@ -10231,7 +10367,7 @@ window.CULTURE_DATA = {
       "creatorUrl": "https://www.douyin.com/user/MS4wLjABAAAAlFtoEy62tg7yBSllu6jkn9q0b5E2qxJPU61veX1UpBhgpq-IYKyXuqlkb7UZnnqU",
       "url": "https://www.douyin.com/video/7710184172049291698",
       "platform": "抖音",
-      "date": "",
+      "date": "2026-11-20",
       "seconds": 0,
       "category": "日常生活",
       "categories": [
@@ -10250,7 +10386,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "DY-PROFILE-7710184172049291698"
       ],
-      "dialectStatus": "来源元数据标注，尚未逐段听审"
+      "dialectStatus": "来源元数据标注，尚未逐段听审",
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "DY-PROFILE-7708688996940169097",
@@ -10259,7 +10397,7 @@ window.CULTURE_DATA = {
       "creatorUrl": "https://www.douyin.com/user/MS4wLjABAAAAlFtoEy62tg7yBSllu6jkn9q0b5E2qxJPU61veX1UpBhgpq-IYKyXuqlkb7UZnnqU",
       "url": "https://www.douyin.com/video/7708688996940169097",
       "platform": "抖音",
-      "date": "",
+      "date": "2026-11-16",
       "seconds": 0,
       "category": "日常生活",
       "categories": [
@@ -10278,7 +10416,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "DY-PROFILE-7708688996940169097"
       ],
-      "dialectStatus": "来源元数据标注，尚未逐段听审"
+      "dialectStatus": "来源元数据标注，尚未逐段听审",
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "DY-PROFILE-7707208318276613193",
@@ -10287,7 +10427,7 @@ window.CULTURE_DATA = {
       "creatorUrl": "https://www.douyin.com/user/MS4wLjABAAAAlFtoEy62tg7yBSllu6jkn9q0b5E2qxJPU61veX1UpBhgpq-IYKyXuqlkb7UZnnqU",
       "url": "https://www.douyin.com/video/7707208318276613193",
       "platform": "抖音",
-      "date": "",
+      "date": "2026-11-12",
       "seconds": 0,
       "category": "日常生活",
       "categories": [
@@ -10306,7 +10446,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "DY-PROFILE-7707208318276613193"
       ],
-      "dialectStatus": "来源元数据标注，尚未逐段听审"
+      "dialectStatus": "来源元数据标注，尚未逐段听审",
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "DY-PROFILE-7705719034180339889",
@@ -10315,7 +10457,7 @@ window.CULTURE_DATA = {
       "creatorUrl": "https://www.douyin.com/user/MS4wLjABAAAAlFtoEy62tg7yBSllu6jkn9q0b5E2qxJPU61veX1UpBhgpq-IYKyXuqlkb7UZnnqU",
       "url": "https://www.douyin.com/video/7705719034180339889",
       "platform": "抖音",
-      "date": "",
+      "date": "2026-11-08",
       "seconds": 0,
       "category": "日常生活",
       "categories": [
@@ -10334,7 +10476,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "DY-PROFILE-7705719034180339889"
       ],
-      "dialectStatus": "来源元数据标注，尚未逐段听审"
+      "dialectStatus": "来源元数据标注，尚未逐段听审",
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "DY-PROFILE-7704236455769669491",
@@ -10343,7 +10487,7 @@ window.CULTURE_DATA = {
       "creatorUrl": "https://www.douyin.com/user/MS4wLjABAAAAlFtoEy62tg7yBSllu6jkn9q0b5E2qxJPU61veX1UpBhgpq-IYKyXuqlkb7UZnnqU",
       "url": "https://www.douyin.com/video/7704236455769669491",
       "platform": "抖音",
-      "date": "",
+      "date": "2026-11-04",
       "seconds": 0,
       "category": "日常生活",
       "categories": [
@@ -10362,7 +10506,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "DY-PROFILE-7704236455769669491"
       ],
-      "dialectStatus": "来源元数据标注，尚未逐段听审"
+      "dialectStatus": "来源元数据标注，尚未逐段听审",
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "DY-PROFILE-7702756732623410278",
@@ -10371,7 +10517,7 @@ window.CULTURE_DATA = {
       "creatorUrl": "https://www.douyin.com/user/MS4wLjABAAAAlFtoEy62tg7yBSllu6jkn9q0b5E2qxJPU61veX1UpBhgpq-IYKyXuqlkb7UZnnqU",
       "url": "https://www.douyin.com/video/7702756732623410278",
       "platform": "抖音",
-      "date": "",
+      "date": "2026-10-31",
       "seconds": 0,
       "category": "日常生活",
       "categories": [
@@ -10390,7 +10536,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "DY-PROFILE-7702756732623410278"
       ],
-      "dialectStatus": "来源元数据标注，尚未逐段听审"
+      "dialectStatus": "来源元数据标注，尚未逐段听审",
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "DY-PROFILE-7701273213075424882",
@@ -10399,7 +10547,7 @@ window.CULTURE_DATA = {
       "creatorUrl": "https://www.douyin.com/user/MS4wLjABAAAAlFtoEy62tg7yBSllu6jkn9q0b5E2qxJPU61veX1UpBhgpq-IYKyXuqlkb7UZnnqU",
       "url": "https://www.douyin.com/video/7701273213075424882",
       "platform": "抖音",
-      "date": "",
+      "date": "2026-10-27",
       "seconds": 0,
       "category": "日常生活",
       "categories": [
@@ -10418,7 +10566,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "DY-PROFILE-7701273213075424882"
       ],
-      "dialectStatus": "来源元数据标注，尚未逐段听审"
+      "dialectStatus": "来源元数据标注，尚未逐段听审",
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "DY-PROFILE-7699781247426188186",
@@ -10427,7 +10577,7 @@ window.CULTURE_DATA = {
       "creatorUrl": "https://www.douyin.com/user/MS4wLjABAAAAlFtoEy62tg7yBSllu6jkn9q0b5E2qxJPU61veX1UpBhgpq-IYKyXuqlkb7UZnnqU",
       "url": "https://www.douyin.com/video/7699781247426188186",
       "platform": "抖音",
-      "date": "",
+      "date": "2026-10-23",
       "seconds": 0,
       "category": "日常生活",
       "categories": [
@@ -10446,7 +10596,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "DY-PROFILE-7699781247426188186"
       ],
-      "dialectStatus": "来源元数据标注，尚未逐段听审"
+      "dialectStatus": "来源元数据标注，尚未逐段听审",
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "DY-PROFILE-7698314562614311091",
@@ -10455,7 +10607,7 @@ window.CULTURE_DATA = {
       "creatorUrl": "https://www.douyin.com/user/MS4wLjABAAAAlFtoEy62tg7yBSllu6jkn9q0b5E2qxJPU61veX1UpBhgpq-IYKyXuqlkb7UZnnqU",
       "url": "https://www.douyin.com/video/7698314562614311091",
       "platform": "抖音",
-      "date": "",
+      "date": "2026-10-19",
       "seconds": 0,
       "category": "日常生活",
       "categories": [
@@ -10474,7 +10626,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "DY-PROFILE-7698314562614311091"
       ],
-      "dialectStatus": "来源元数据标注，尚未逐段听审"
+      "dialectStatus": "来源元数据标注，尚未逐段听审",
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "DY-PROFILE-7686071682578438886",
@@ -10483,7 +10637,7 @@ window.CULTURE_DATA = {
       "creatorUrl": "https://www.douyin.com/user/MS4wLjABAAAAlFtoEy62tg7yBSllu6jkn9q0b5E2qxJPU61veX1UpBhgpq-IYKyXuqlkb7UZnnqU",
       "url": "https://www.douyin.com/video/7686071682578438886",
       "platform": "抖音",
-      "date": "",
+      "date": "2026-09-16",
       "seconds": 0,
       "category": "日常生活",
       "categories": [
@@ -10502,7 +10656,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "DY-PROFILE-7686071682578438886"
       ],
-      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料"
+      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料",
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "DY-PROFILE-7683841539265623131",
@@ -10511,7 +10667,7 @@ window.CULTURE_DATA = {
       "creatorUrl": "https://www.douyin.com/user/MS4wLjABAAAAlFtoEy62tg7yBSllu6jkn9q0b5E2qxJPU61veX1UpBhgpq-IYKyXuqlkb7UZnnqU",
       "url": "https://www.douyin.com/video/7683841539265623131",
       "platform": "抖音",
-      "date": "",
+      "date": "2026-09-10",
       "seconds": 0,
       "category": "日常生活",
       "categories": [
@@ -10530,7 +10686,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "DY-PROFILE-7683841539265623131"
       ],
-      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料"
+      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料",
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "DY-PROFILE-7682734020962782554",
@@ -10539,7 +10697,7 @@ window.CULTURE_DATA = {
       "creatorUrl": "https://www.douyin.com/user/MS4wLjABAAAAlFtoEy62tg7yBSllu6jkn9q0b5E2qxJPU61veX1UpBhgpq-IYKyXuqlkb7UZnnqU",
       "url": "https://www.douyin.com/video/7682734020962782554",
       "platform": "抖音",
-      "date": "",
+      "date": "2026-09-07",
       "seconds": 0,
       "category": "日常生活",
       "categories": [
@@ -10558,7 +10716,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "DY-PROFILE-7682734020962782554"
       ],
-      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料"
+      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料",
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "DY-PROFILE-7681606934551055433",
@@ -10567,7 +10727,7 @@ window.CULTURE_DATA = {
       "creatorUrl": "https://www.douyin.com/user/MS4wLjABAAAAlFtoEy62tg7yBSllu6jkn9q0b5E2qxJPU61veX1UpBhgpq-IYKyXuqlkb7UZnnqU",
       "url": "https://www.douyin.com/video/7681606934551055433",
       "platform": "抖音",
-      "date": "",
+      "date": "2026-09-04",
       "seconds": 0,
       "category": "日常生活",
       "categories": [
@@ -10586,7 +10746,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "DY-PROFILE-7681606934551055433"
       ],
-      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料"
+      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料",
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "DY-PROFILE-7680534407526551386",
@@ -10595,7 +10757,7 @@ window.CULTURE_DATA = {
       "creatorUrl": "https://www.douyin.com/user/MS4wLjABAAAAlFtoEy62tg7yBSllu6jkn9q0b5E2qxJPU61veX1UpBhgpq-IYKyXuqlkb7UZnnqU",
       "url": "https://www.douyin.com/video/7680534407526551386",
       "platform": "抖音",
-      "date": "",
+      "date": "2026-09-01",
       "seconds": 0,
       "category": "日常生活",
       "categories": [
@@ -10614,7 +10776,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "DY-PROFILE-7680534407526551386"
       ],
-      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料"
+      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料",
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "DY-PROFILE-7679298546063807602",
@@ -10623,7 +10787,7 @@ window.CULTURE_DATA = {
       "creatorUrl": "https://www.douyin.com/user/MS4wLjABAAAAlFtoEy62tg7yBSllu6jkn9q0b5E2qxJPU61veX1UpBhgpq-IYKyXuqlkb7UZnnqU",
       "url": "https://www.douyin.com/video/7679298546063807602",
       "platform": "抖音",
-      "date": "",
+      "date": "2026-08-29",
       "seconds": 0,
       "category": "日常生活",
       "categories": [
@@ -10642,7 +10806,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "DY-PROFILE-7679298546063807602"
       ],
-      "dialectStatus": "来源元数据标注，尚未逐段听审"
+      "dialectStatus": "来源元数据标注，尚未逐段听审",
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "DY-PROFILE-7677916085097896283",
@@ -10651,7 +10817,7 @@ window.CULTURE_DATA = {
       "creatorUrl": "https://www.douyin.com/user/MS4wLjABAAAAlFtoEy62tg7yBSllu6jkn9q0b5E2qxJPU61veX1UpBhgpq-IYKyXuqlkb7UZnnqU",
       "url": "https://www.douyin.com/video/7677916085097896283",
       "platform": "抖音",
-      "date": "",
+      "date": "2026-08-25",
       "seconds": 0,
       "category": "日常生活",
       "categories": [
@@ -10670,7 +10836,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "DY-PROFILE-7677916085097896283"
       ],
-      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料"
+      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料",
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "DY-PROFILE-7676816533453353715",
@@ -10679,7 +10847,7 @@ window.CULTURE_DATA = {
       "creatorUrl": "https://www.douyin.com/user/MS4wLjABAAAAlFtoEy62tg7yBSllu6jkn9q0b5E2qxJPU61veX1UpBhgpq-IYKyXuqlkb7UZnnqU",
       "url": "https://www.douyin.com/video/7676816533453353715",
       "platform": "抖音",
-      "date": "",
+      "date": "2026-08-22",
       "seconds": 0,
       "category": "日常生活",
       "categories": [
@@ -10698,7 +10866,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "DY-PROFILE-7676816533453353715"
       ],
-      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料"
+      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料",
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "DY-PROFILE-7675697544014836617",
@@ -10707,7 +10877,7 @@ window.CULTURE_DATA = {
       "creatorUrl": "https://www.douyin.com/user/MS4wLjABAAAAlFtoEy62tg7yBSllu6jkn9q0b5E2qxJPU61veX1UpBhgpq-IYKyXuqlkb7UZnnqU",
       "url": "https://www.douyin.com/video/7675697544014836617",
       "platform": "抖音",
-      "date": "",
+      "date": "2026-08-19",
       "seconds": 0,
       "category": "日常生活",
       "categories": [
@@ -10726,7 +10896,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "DY-PROFILE-7675697544014836617"
       ],
-      "dialectStatus": "来源元数据标注，尚未逐段听审"
+      "dialectStatus": "来源元数据标注，尚未逐段听审",
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "DY-PROFILE-7674197376273685577",
@@ -10735,7 +10907,7 @@ window.CULTURE_DATA = {
       "creatorUrl": "https://www.douyin.com/user/MS4wLjABAAAAlFtoEy62tg7yBSllu6jkn9q0b5E2qxJPU61veX1UpBhgpq-IYKyXuqlkb7UZnnqU",
       "url": "https://www.douyin.com/video/7674197376273685577",
       "platform": "抖音",
-      "date": "",
+      "date": "2026-08-15",
       "seconds": 0,
       "category": "日常生活",
       "categories": [
@@ -10754,7 +10926,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "DY-PROFILE-7674197376273685577"
       ],
-      "dialectStatus": "来源元数据标注，尚未逐段听审"
+      "dialectStatus": "来源元数据标注，尚未逐段听审",
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "DY-PROFILE-7671979294394999946",
@@ -10763,7 +10937,7 @@ window.CULTURE_DATA = {
       "creatorUrl": "https://www.douyin.com/user/MS4wLjABAAAAlFtoEy62tg7yBSllu6jkn9q0b5E2qxJPU61veX1UpBhgpq-IYKyXuqlkb7UZnnqU",
       "url": "https://www.douyin.com/video/7671979294394999946",
       "platform": "抖音",
-      "date": "",
+      "date": "2026-08-09",
       "seconds": 0,
       "category": "日常生活",
       "categories": [
@@ -10782,7 +10956,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "DY-PROFILE-7671979294394999946"
       ],
-      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料"
+      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料",
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "DY-PROFILE-7670875422469772123",
@@ -10791,7 +10967,7 @@ window.CULTURE_DATA = {
       "creatorUrl": "https://www.douyin.com/user/MS4wLjABAAAAlFtoEy62tg7yBSllu6jkn9q0b5E2qxJPU61veX1UpBhgpq-IYKyXuqlkb7UZnnqU",
       "url": "https://www.douyin.com/video/7670875422469772123",
       "platform": "抖音",
-      "date": "",
+      "date": "2026-08-06",
       "seconds": 0,
       "category": "日常生活",
       "categories": [
@@ -10810,7 +10986,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "DY-PROFILE-7670875422469772123"
       ],
-      "dialectStatus": "来源元数据标注，尚未逐段听审"
+      "dialectStatus": "来源元数据标注，尚未逐段听审",
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "DY-PROFILE-7669744392903653550",
@@ -10819,7 +10997,7 @@ window.CULTURE_DATA = {
       "creatorUrl": "https://www.douyin.com/user/MS4wLjABAAAAlFtoEy62tg7yBSllu6jkn9q0b5E2qxJPU61veX1UpBhgpq-IYKyXuqlkb7UZnnqU",
       "url": "https://www.douyin.com/video/7669744392903653550",
       "platform": "抖音",
-      "date": "",
+      "date": "2026-08-03",
       "seconds": 0,
       "category": "日常生活",
       "categories": [
@@ -10838,7 +11016,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "DY-PROFILE-7669744392903653550"
       ],
-      "dialectStatus": "来源元数据标注，尚未逐段听审"
+      "dialectStatus": "来源元数据标注，尚未逐段听审",
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "DY-PROFILE-7668655484552222538",
@@ -10847,7 +11027,7 @@ window.CULTURE_DATA = {
       "creatorUrl": "https://www.douyin.com/user/MS4wLjABAAAAlFtoEy62tg7yBSllu6jkn9q0b5E2qxJPU61veX1UpBhgpq-IYKyXuqlkb7UZnnqU",
       "url": "https://www.douyin.com/video/7668655484552222538",
       "platform": "抖音",
-      "date": "",
+      "date": "2026-07-31",
       "seconds": 0,
       "category": "日常生活",
       "categories": [
@@ -10866,7 +11046,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "DY-PROFILE-7668655484552222538"
       ],
-      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料"
+      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料",
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "DY-PROFILE-7667900130947442286",
@@ -10875,7 +11057,7 @@ window.CULTURE_DATA = {
       "creatorUrl": "https://www.douyin.com/user/MS4wLjABAAAAlFtoEy62tg7yBSllu6jkn9q0b5E2qxJPU61veX1UpBhgpq-IYKyXuqlkb7UZnnqU",
       "url": "https://www.douyin.com/video/7667900130947442286",
       "platform": "抖音",
-      "date": "",
+      "date": "2026-07-29",
       "seconds": 0,
       "category": "日常生活",
       "categories": [
@@ -10894,7 +11076,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "DY-PROFILE-7667900130947442286"
       ],
-      "dialectStatus": "来源元数据标注，尚未逐段听审"
+      "dialectStatus": "来源元数据标注，尚未逐段听审",
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "DY-PROFILE-7667164853903909450",
@@ -10903,7 +11087,7 @@ window.CULTURE_DATA = {
       "creatorUrl": "https://www.douyin.com/user/MS4wLjABAAAAlFtoEy62tg7yBSllu6jkn9q0b5E2qxJPU61veX1UpBhgpq-IYKyXuqlkb7UZnnqU",
       "url": "https://www.douyin.com/video/7667164853903909450",
       "platform": "抖音",
-      "date": "",
+      "date": "2026-07-27",
       "seconds": 0,
       "category": "日常生活",
       "categories": [
@@ -10922,7 +11106,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "DY-PROFILE-7667164853903909450"
       ],
-      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料"
+      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料",
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "DY-PROFILE-7665663930299304010",
@@ -10931,7 +11117,7 @@ window.CULTURE_DATA = {
       "creatorUrl": "https://www.douyin.com/user/MS4wLjABAAAAlFtoEy62tg7yBSllu6jkn9q0b5E2qxJPU61veX1UpBhgpq-IYKyXuqlkb7UZnnqU",
       "url": "https://www.douyin.com/video/7665663930299304010",
       "platform": "抖音",
-      "date": "",
+      "date": "2026-07-23",
       "seconds": 0,
       "category": "日常生活",
       "categories": [
@@ -10950,7 +11136,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "DY-PROFILE-7665663930299304010"
       ],
-      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料"
+      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料",
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "DY-PROFILE-7664909651469594478",
@@ -10959,7 +11147,7 @@ window.CULTURE_DATA = {
       "creatorUrl": "https://www.douyin.com/user/MS4wLjABAAAAlFtoEy62tg7yBSllu6jkn9q0b5E2qxJPU61veX1UpBhgpq-IYKyXuqlkb7UZnnqU",
       "url": "https://www.douyin.com/video/7664909651469594478",
       "platform": "抖音",
-      "date": "",
+      "date": "2026-07-21",
       "seconds": 0,
       "category": "日常生活",
       "categories": [
@@ -10978,7 +11166,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "DY-PROFILE-7664909651469594478"
       ],
-      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料"
+      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料",
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "DY-PROFILE-7664181164433632242",
@@ -10987,7 +11177,7 @@ window.CULTURE_DATA = {
       "creatorUrl": "https://www.douyin.com/user/MS4wLjABAAAAlFtoEy62tg7yBSllu6jkn9q0b5E2qxJPU61veX1UpBhgpq-IYKyXuqlkb7UZnnqU",
       "url": "https://www.douyin.com/video/7664181164433632242",
       "platform": "抖音",
-      "date": "",
+      "date": "2026-07-19",
       "seconds": 0,
       "category": "日常生活",
       "categories": [
@@ -11006,7 +11196,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "DY-PROFILE-7664181164433632242"
       ],
-      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料"
+      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料",
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "DY-PROFILE-7663443575896974310",
@@ -11015,7 +11207,7 @@ window.CULTURE_DATA = {
       "creatorUrl": "https://www.douyin.com/user/MS4wLjABAAAAlFtoEy62tg7yBSllu6jkn9q0b5E2qxJPU61veX1UpBhgpq-IYKyXuqlkb7UZnnqU",
       "url": "https://www.douyin.com/video/7663443575896974310",
       "platform": "抖音",
-      "date": "",
+      "date": "2026-07-17",
       "seconds": 0,
       "category": "日常生活",
       "categories": [
@@ -11034,7 +11226,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "DY-PROFILE-7663443575896974310"
       ],
-      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料"
+      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料",
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "DY-CREATOR-7712805835415958506",
@@ -11124,7 +11318,7 @@ window.CULTURE_DATA = {
       "creatorUrl": "https://www.douyin.com/user/MS4wLjABAAAAUfX2i11Hf5K49qnnaOCWnkENOrMmioC66jIm4R7MO2_6j9PIG4x05zn4Y_kcU4JT",
       "url": "https://www.douyin.com/video/7654118114778549504",
       "platform": "抖音",
-      "date": "",
+      "date": "2026-06-22",
       "seconds": 0,
       "category": "日常生活",
       "categories": [
@@ -11143,7 +11337,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "DY-HUOLANG-7654118114778549504"
       ],
-      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料"
+      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料",
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "DY-HUOLANG-7630757465671339310",
@@ -11152,7 +11348,7 @@ window.CULTURE_DATA = {
       "creatorUrl": "https://www.douyin.com/user/MS4wLjABAAAAUfX2i11Hf5K49qnnaOCWnkENOrMmioC66jIm4R7MO2_6j9PIG4x05zn4Y_kcU4JT",
       "url": "https://www.douyin.com/video/7630757465671339310",
       "platform": "抖音",
-      "date": "",
+      "date": "2026-04-20",
       "seconds": 0,
       "category": "日常生活",
       "categories": [
@@ -11171,7 +11367,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "DY-HUOLANG-7630757465671339310"
       ],
-      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料"
+      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料",
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "DY-HUOLANG-7625951971911994660",
@@ -11180,7 +11378,7 @@ window.CULTURE_DATA = {
       "creatorUrl": "https://www.douyin.com/user/MS4wLjABAAAAUfX2i11Hf5K49qnnaOCWnkENOrMmioC66jIm4R7MO2_6j9PIG4x05zn4Y_kcU4JT",
       "url": "https://www.douyin.com/video/7625951971911994660",
       "platform": "抖音",
-      "date": "",
+      "date": "2026-04-07",
       "seconds": 0,
       "category": "日常生活",
       "categories": [
@@ -11199,7 +11397,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "DY-HUOLANG-7625951971911994660"
       ],
-      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料"
+      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料",
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "DY-HUOLANG-7714182589375941942",
@@ -11208,7 +11408,7 @@ window.CULTURE_DATA = {
       "creatorUrl": "https://www.douyin.com/user/MS4wLjABAAAAUfX2i11Hf5K49qnnaOCWnkENOrMmioC66jIm4R7MO2_6j9PIG4x05zn4Y_kcU4JT",
       "url": "https://www.douyin.com/video/7714182589375941942",
       "platform": "抖音",
-      "date": "",
+      "date": "2026-12-01",
       "seconds": 0,
       "category": "日常生活",
       "categories": [
@@ -11227,7 +11427,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "DY-HUOLANG-7714182589375941942"
       ],
-      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料"
+      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料",
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "DY-HUOLANG-7710501088100666633",
@@ -11236,7 +11438,7 @@ window.CULTURE_DATA = {
       "creatorUrl": "https://www.douyin.com/user/MS4wLjABAAAAUfX2i11Hf5K49qnnaOCWnkENOrMmioC66jIm4R7MO2_6j9PIG4x05zn4Y_kcU4JT",
       "url": "https://www.douyin.com/video/7710501088100666633",
       "platform": "抖音",
-      "date": "",
+      "date": "2026-11-21",
       "seconds": 0,
       "category": "日常生活",
       "categories": [
@@ -11255,7 +11457,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "DY-HUOLANG-7710501088100666633"
       ],
-      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料"
+      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料",
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "DY-HUOLANG-7706695540876086568",
@@ -11264,7 +11468,7 @@ window.CULTURE_DATA = {
       "creatorUrl": "https://www.douyin.com/user/MS4wLjABAAAAUfX2i11Hf5K49qnnaOCWnkENOrMmioC66jIm4R7MO2_6j9PIG4x05zn4Y_kcU4JT",
       "url": "https://www.douyin.com/video/7706695540876086568",
       "platform": "抖音",
-      "date": "",
+      "date": "2026-11-11",
       "seconds": 0,
       "category": "日常生活",
       "categories": [
@@ -11283,7 +11487,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "DY-HUOLANG-7706695540876086568"
       ],
-      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料"
+      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料",
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "DY-HUOLANG-7703188729812356378",
@@ -11292,7 +11498,7 @@ window.CULTURE_DATA = {
       "creatorUrl": "https://www.douyin.com/user/MS4wLjABAAAAUfX2i11Hf5K49qnnaOCWnkENOrMmioC66jIm4R7MO2_6j9PIG4x05zn4Y_kcU4JT",
       "url": "https://www.douyin.com/video/7703188729812356378",
       "platform": "抖音",
-      "date": "",
+      "date": "2026-11-01",
       "seconds": 0,
       "category": "日常生活",
       "categories": [
@@ -11311,7 +11517,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "DY-HUOLANG-7703188729812356378"
       ],
-      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料"
+      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料",
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "DY-HUOLANG-7700400707257519386",
@@ -11320,7 +11528,7 @@ window.CULTURE_DATA = {
       "creatorUrl": "https://www.douyin.com/user/MS4wLjABAAAAUfX2i11Hf5K49qnnaOCWnkENOrMmioC66jIm4R7MO2_6j9PIG4x05zn4Y_kcU4JT",
       "url": "https://www.douyin.com/note/7700400707257519386",
       "platform": "抖音",
-      "date": "",
+      "date": "2026-10-25",
       "seconds": 0,
       "category": "日常生活",
       "categories": [
@@ -11339,7 +11547,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "DY-HUOLANG-7700400707257519386"
       ],
-      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料"
+      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料",
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "DY-HUOLANG-7698327515995049267",
@@ -11348,7 +11558,7 @@ window.CULTURE_DATA = {
       "creatorUrl": "https://www.douyin.com/user/MS4wLjABAAAAUfX2i11Hf5K49qnnaOCWnkENOrMmioC66jIm4R7MO2_6j9PIG4x05zn4Y_kcU4JT",
       "url": "https://www.douyin.com/video/7698327515995049267",
       "platform": "抖音",
-      "date": "",
+      "date": "2026-10-19",
       "seconds": 0,
       "category": "日常生活",
       "categories": [
@@ -11367,7 +11577,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "DY-HUOLANG-7698327515995049267"
       ],
-      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料"
+      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料",
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "DY-HUOLANG-7686087583494982946",
@@ -11376,7 +11588,7 @@ window.CULTURE_DATA = {
       "creatorUrl": "https://www.douyin.com/user/MS4wLjABAAAAUfX2i11Hf5K49qnnaOCWnkENOrMmioC66jIm4R7MO2_6j9PIG4x05zn4Y_kcU4JT",
       "url": "https://www.douyin.com/video/7686087583494982946",
       "platform": "抖音",
-      "date": "",
+      "date": "2026-09-16",
       "seconds": 0,
       "category": "日常生活",
       "categories": [
@@ -11395,7 +11607,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "DY-HUOLANG-7686087583494982946"
       ],
-      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料"
+      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料",
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "DY-HUOLANG-7683006524913896713",
@@ -11404,7 +11618,7 @@ window.CULTURE_DATA = {
       "creatorUrl": "https://www.douyin.com/user/MS4wLjABAAAAUfX2i11Hf5K49qnnaOCWnkENOrMmioC66jIm4R7MO2_6j9PIG4x05zn4Y_kcU4JT",
       "url": "https://www.douyin.com/video/7683006524913896713",
       "platform": "抖音",
-      "date": "",
+      "date": "2026-09-08",
       "seconds": 0,
       "category": "日常生活",
       "categories": [
@@ -11423,7 +11637,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "DY-HUOLANG-7683006524913896713"
       ],
-      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料"
+      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料",
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "DY-HUOLANG-7680060870088461606",
@@ -11432,7 +11648,7 @@ window.CULTURE_DATA = {
       "creatorUrl": "https://www.douyin.com/user/MS4wLjABAAAAUfX2i11Hf5K49qnnaOCWnkENOrMmioC66jIm4R7MO2_6j9PIG4x05zn4Y_kcU4JT",
       "url": "https://www.douyin.com/video/7680060870088461606",
       "platform": "抖音",
-      "date": "",
+      "date": "2026-08-31",
       "seconds": 0,
       "category": "日常生活",
       "categories": [
@@ -11451,7 +11667,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "DY-HUOLANG-7680060870088461606"
       ],
-      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料"
+      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料",
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "DY-HUOLANG-7679352126233005375",
@@ -11460,7 +11678,7 @@ window.CULTURE_DATA = {
       "creatorUrl": "https://www.douyin.com/user/MS4wLjABAAAAUfX2i11Hf5K49qnnaOCWnkENOrMmioC66jIm4R7MO2_6j9PIG4x05zn4Y_kcU4JT",
       "url": "https://www.douyin.com/video/7679352126233005375",
       "platform": "抖音",
-      "date": "",
+      "date": "2026-08-29",
       "seconds": 0,
       "category": "日常生活",
       "categories": [
@@ -11479,7 +11697,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "DY-HUOLANG-7679352126233005375"
       ],
-      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料"
+      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料",
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "DY-HUOLANG-7675701484566138162",
@@ -11488,7 +11708,7 @@ window.CULTURE_DATA = {
       "creatorUrl": "https://www.douyin.com/user/MS4wLjABAAAAUfX2i11Hf5K49qnnaOCWnkENOrMmioC66jIm4R7MO2_6j9PIG4x05zn4Y_kcU4JT",
       "url": "https://www.douyin.com/video/7675701484566138162",
       "platform": "抖音",
-      "date": "",
+      "date": "2026-08-19",
       "seconds": 0,
       "category": "日常生活",
       "categories": [
@@ -11507,7 +11727,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "DY-HUOLANG-7675701484566138162"
       ],
-      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料"
+      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料",
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "DY-HUOLANG-7672737517996690703",
@@ -11516,7 +11738,7 @@ window.CULTURE_DATA = {
       "creatorUrl": "https://www.douyin.com/user/MS4wLjABAAAAUfX2i11Hf5K49qnnaOCWnkENOrMmioC66jIm4R7MO2_6j9PIG4x05zn4Y_kcU4JT",
       "url": "https://www.douyin.com/video/7672737517996690703",
       "platform": "抖音",
-      "date": "",
+      "date": "2026-08-11",
       "seconds": 0,
       "category": "日常生活",
       "categories": [
@@ -11535,7 +11757,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "DY-HUOLANG-7672737517996690703"
       ],
-      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料"
+      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料",
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "DY-HUOLANG-7668553749681442074",
@@ -11544,7 +11768,7 @@ window.CULTURE_DATA = {
       "creatorUrl": "https://www.douyin.com/user/MS4wLjABAAAAUfX2i11Hf5K49qnnaOCWnkENOrMmioC66jIm4R7MO2_6j9PIG4x05zn4Y_kcU4JT",
       "url": "https://www.douyin.com/video/7668553749681442074",
       "platform": "抖音",
-      "date": "",
+      "date": "2026-07-31",
       "seconds": 0,
       "category": "日常生活",
       "categories": [
@@ -11563,7 +11787,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "DY-HUOLANG-7668553749681442074"
       ],
-      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料"
+      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料",
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "DY-HUOLANG-7665329785714806062",
@@ -11572,7 +11798,7 @@ window.CULTURE_DATA = {
       "creatorUrl": "https://www.douyin.com/user/MS4wLjABAAAAUfX2i11Hf5K49qnnaOCWnkENOrMmioC66jIm4R7MO2_6j9PIG4x05zn4Y_kcU4JT",
       "url": "https://www.douyin.com/video/7665329785714806062",
       "platform": "抖音",
-      "date": "",
+      "date": "2026-07-22",
       "seconds": 0,
       "category": "日常生活",
       "categories": [
@@ -11591,7 +11817,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "DY-HUOLANG-7665329785714806062"
       ],
-      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料"
+      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料",
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "DY-HUOLANG-7661975641532681506",
@@ -11600,7 +11828,7 @@ window.CULTURE_DATA = {
       "creatorUrl": "https://www.douyin.com/user/MS4wLjABAAAAUfX2i11Hf5K49qnnaOCWnkENOrMmioC66jIm4R7MO2_6j9PIG4x05zn4Y_kcU4JT",
       "url": "https://www.douyin.com/video/7661975641532681506",
       "platform": "抖音",
-      "date": "",
+      "date": "2026-07-13",
       "seconds": 0,
       "category": "日常生活",
       "categories": [
@@ -11619,7 +11847,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "DY-HUOLANG-7661975641532681506"
       ],
-      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料"
+      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料",
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "DY-HUOLANG-7657830252655234358",
@@ -11628,7 +11858,7 @@ window.CULTURE_DATA = {
       "creatorUrl": "https://www.douyin.com/user/MS4wLjABAAAAUfX2i11Hf5K49qnnaOCWnkENOrMmioC66jIm4R7MO2_6j9PIG4x05zn4Y_kcU4JT",
       "url": "https://www.douyin.com/video/7657830252655234358",
       "platform": "抖音",
-      "date": "",
+      "date": "2026-07-02",
       "seconds": 0,
       "category": "日常生活",
       "categories": [
@@ -11647,7 +11877,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "DY-HUOLANG-7657830252655234358"
       ],
-      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料"
+      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料",
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "DY-HUOLANG-7650435637169999139",
@@ -11656,7 +11888,7 @@ window.CULTURE_DATA = {
       "creatorUrl": "https://www.douyin.com/user/MS4wLjABAAAAUfX2i11Hf5K49qnnaOCWnkENOrMmioC66jIm4R7MO2_6j9PIG4x05zn4Y_kcU4JT",
       "url": "https://www.douyin.com/video/7650435637169999139",
       "platform": "抖音",
-      "date": "",
+      "date": "2026-06-12",
       "seconds": 0,
       "category": "日常生活",
       "categories": [
@@ -11675,7 +11907,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "DY-HUOLANG-7650435637169999139"
       ],
-      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料"
+      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料",
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "DY-HUOLANG-7647193904898460968",
@@ -11684,7 +11918,7 @@ window.CULTURE_DATA = {
       "creatorUrl": "https://www.douyin.com/user/MS4wLjABAAAAUfX2i11Hf5K49qnnaOCWnkENOrMmioC66jIm4R7MO2_6j9PIG4x05zn4Y_kcU4JT",
       "url": "https://www.douyin.com/video/7647193904898460968",
       "platform": "抖音",
-      "date": "",
+      "date": "2026-06-03",
       "seconds": 0,
       "category": "日常生活",
       "categories": [
@@ -11703,7 +11937,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "DY-HUOLANG-7647193904898460968"
       ],
-      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料"
+      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料",
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "DY-HUOLANG-7643387534805912832",
@@ -11712,7 +11948,7 @@ window.CULTURE_DATA = {
       "creatorUrl": "https://www.douyin.com/user/MS4wLjABAAAAUfX2i11Hf5K49qnnaOCWnkENOrMmioC66jIm4R7MO2_6j9PIG4x05zn4Y_kcU4JT",
       "url": "https://www.douyin.com/video/7643387534805912832",
       "platform": "抖音",
-      "date": "",
+      "date": "2026-05-24",
       "seconds": 0,
       "category": "日常生活",
       "categories": [
@@ -11731,7 +11967,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "DY-HUOLANG-7643387534805912832"
       ],
-      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料"
+      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料",
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "DY-HUOLANG-7638260554255142144",
@@ -11740,7 +11978,7 @@ window.CULTURE_DATA = {
       "creatorUrl": "https://www.douyin.com/user/MS4wLjABAAAAUfX2i11Hf5K49qnnaOCWnkENOrMmioC66jIm4R7MO2_6j9PIG4x05zn4Y_kcU4JT",
       "url": "https://www.douyin.com/video/7638260554255142144",
       "platform": "抖音",
-      "date": "",
+      "date": "2026-05-10",
       "seconds": 0,
       "category": "日常生活",
       "categories": [
@@ -11759,7 +11997,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "DY-HUOLANG-7638260554255142144"
       ],
-      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料"
+      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料",
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "DY-HUOLANG-7633796872473300270",
@@ -11768,7 +12008,7 @@ window.CULTURE_DATA = {
       "creatorUrl": "https://www.douyin.com/user/MS4wLjABAAAAUfX2i11Hf5K49qnnaOCWnkENOrMmioC66jIm4R7MO2_6j9PIG4x05zn4Y_kcU4JT",
       "url": "https://www.douyin.com/video/7633796872473300270",
       "platform": "抖音",
-      "date": "",
+      "date": "2026-04-28",
       "seconds": 0,
       "category": "日常生活",
       "categories": [
@@ -11787,7 +12027,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "DY-HUOLANG-7633796872473300270"
       ],
-      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料"
+      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料",
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "DY-HUOLANG-7622610197613251894",
@@ -11796,7 +12038,7 @@ window.CULTURE_DATA = {
       "creatorUrl": "https://www.douyin.com/user/MS4wLjABAAAAUfX2i11Hf5K49qnnaOCWnkENOrMmioC66jIm4R7MO2_6j9PIG4x05zn4Y_kcU4JT",
       "url": "https://www.douyin.com/video/7622610197613251894",
       "platform": "抖音",
-      "date": "",
+      "date": "2026-03-29",
       "seconds": 0,
       "category": "日常生活",
       "categories": [
@@ -11815,7 +12057,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "DY-HUOLANG-7622610197613251894"
       ],
-      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料"
+      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料",
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "DY-HUOLANG-7606305286277664019",
@@ -11824,7 +12068,7 @@ window.CULTURE_DATA = {
       "creatorUrl": "https://www.douyin.com/user/MS4wLjABAAAAUfX2i11Hf5K49qnnaOCWnkENOrMmioC66jIm4R7MO2_6j9PIG4x05zn4Y_kcU4JT",
       "url": "https://www.douyin.com/video/7606305286277664019",
       "platform": "抖音",
-      "date": "",
+      "date": "2026-02-13",
       "seconds": 0,
       "category": "日常生活",
       "categories": [
@@ -11843,7 +12087,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "DY-HUOLANG-7606305286277664019"
       ],
-      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料"
+      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料",
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "DY-HUOLANG-7601852550282874147",
@@ -11852,7 +12098,7 @@ window.CULTURE_DATA = {
       "creatorUrl": "https://www.douyin.com/user/MS4wLjABAAAAUfX2i11Hf5K49qnnaOCWnkENOrMmioC66jIm4R7MO2_6j9PIG4x05zn4Y_kcU4JT",
       "url": "https://www.douyin.com/video/7601852550282874147",
       "platform": "抖音",
-      "date": "",
+      "date": "2026-02-01",
       "seconds": 0,
       "category": "日常生活",
       "categories": [
@@ -11871,7 +12117,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "DY-HUOLANG-7601852550282874147"
       ],
-      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料"
+      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料",
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "DY-HUOLANG-7598366776262397247",
@@ -11880,7 +12128,7 @@ window.CULTURE_DATA = {
       "creatorUrl": "https://www.douyin.com/user/MS4wLjABAAAAUfX2i11Hf5K49qnnaOCWnkENOrMmioC66jIm4R7MO2_6j9PIG4x05zn4Y_kcU4JT",
       "url": "https://www.douyin.com/video/7598366776262397247",
       "platform": "抖音",
-      "date": "",
+      "date": "2026-01-23",
       "seconds": 0,
       "category": "日常生活",
       "categories": [
@@ -11899,7 +12147,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "DY-HUOLANG-7598366776262397247"
       ],
-      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料"
+      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料",
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "DY-HUOLANG-7593573266212670760",
@@ -11908,7 +12158,7 @@ window.CULTURE_DATA = {
       "creatorUrl": "https://www.douyin.com/user/MS4wLjABAAAAUfX2i11Hf5K49qnnaOCWnkENOrMmioC66jIm4R7MO2_6j9PIG4x05zn4Y_kcU4JT",
       "url": "https://www.douyin.com/video/7593573266212670760",
       "platform": "抖音",
-      "date": "",
+      "date": "2026-01-10",
       "seconds": 0,
       "category": "日常生活",
       "categories": [
@@ -11927,7 +12177,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "DY-HUOLANG-7593573266212670760"
       ],
-      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料"
+      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料",
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "DY-HUOLANG-7590391519723474191",
@@ -11936,7 +12188,7 @@ window.CULTURE_DATA = {
       "creatorUrl": "https://www.douyin.com/user/MS4wLjABAAAAUfX2i11Hf5K49qnnaOCWnkENOrMmioC66jIm4R7MO2_6j9PIG4x05zn4Y_kcU4JT",
       "url": "https://www.douyin.com/video/7590391519723474191",
       "platform": "抖音",
-      "date": "",
+      "date": "2026-01-01",
       "seconds": 0,
       "category": "日常生活",
       "categories": [
@@ -11955,7 +12207,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "DY-HUOLANG-7590391519723474191"
       ],
-      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料"
+      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料",
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LEI-BV13f4y137mq",
@@ -14214,7 +14468,7 @@ window.CULTURE_DATA = {
       "title": "北和墟青年传承雷州八音",
       "platform": "抖音",
       "creator": "记录雷州民俗",
-      "date": "",
+      "date": "2026-12-13",
       "url": "https://www.douyin.com/video/7718645702683224562",
       "summary": "按原片标题收录，语言与内容待听审。",
       "dialect": "待核：雷州地区相关文化内容，具体方言未确认",
@@ -14231,7 +14485,9 @@ window.CULTURE_DATA = {
       "recordIds": [
         "LY-7718645702683224562"
       ],
-      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料"
+      "dialectStatus": "未听审原始音视频，不作为雷州话训练语料",
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-7718097614419589238",
@@ -14240,7 +14496,7 @@ window.CULTURE_DATA = {
       "title": "血脉相连剪不断，雷歌句句唤归人",
       "platform": "抖音",
       "creator": "🔥Y&L🔥",
-      "date": "",
+      "date": "2026-12-12",
       "url": "https://www.douyin.com/video/7718097614419589238",
       "summary": "按原片标题收录，语言与内容待听审。",
       "dialect": "雷州戏曲或雷歌（标题主题，实际语音未听审）",
@@ -14256,7 +14512,9 @@ window.CULTURE_DATA = {
       "related": [],
       "recordIds": [
         "LY-7718097614419589238"
-      ]
+      ],
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-BV1mSrsBnEgK",
@@ -14836,7 +15094,7 @@ window.CULTURE_DATA = {
       "title": "#湛江 打卡湛江荣盛中央广场新开的一家露天烧烤店\"一号烤场\"，是湛江最好吃的一元一串的湿辣牛肉，牛肉很新鲜味道超好吃，值得推荐。#湿辣牛肉 #湛江美食 #烧烤",
       "platform": "抖音",
       "creator": "记录湛江民俗",
-      "date": "",
+      "date": "2026-08-20",
       "url": "https://www.douyin.com/video/7675789920309894244",
       "category": "日常生活",
       "subcategory": "用户采集原片",
@@ -14857,14 +15115,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7573355753621395657",
       "title": "#湛江 雷剧（民营剧团）的天花板级别演出，大场面大排面仪式感拉满的谢幕，让观众感受到满满的高级感。来自雷州市半岛青年雷剧团的\"谢幕\"演出。#雷剧雷歌 #演出现场 #戏曲",
       "platform": "抖音",
       "creator": "记录湛江民俗",
-      "date": "",
+      "date": "2025-11-17",
       "url": "https://www.douyin.com/video/7573355753621395657",
       "category": "雷歌与雷剧",
       "subcategory": "用户采集原片",
@@ -14885,14 +15145,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7577071891984070858",
       "title": "#湛江 莫春香和戴善怀的精彩演出，受到现场戏迷们热情追捧，好看姐现场大搞气氛。 #雷剧雷歌 #戏曲",
       "platform": "抖音",
       "creator": "记录湛江民俗",
-      "date": "",
+      "date": "2025-11-27",
       "url": "https://www.douyin.com/video/7577071891984070858",
       "category": "雷歌与雷剧",
       "subcategory": "用户采集原片",
@@ -14913,14 +15175,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7720994553294236905",
       "title": "#湛江 广东省赤坎雷剧团27年新演员演出 #雷剧雷歌 #戏曲 雷剧《三请樊梨花》选段#非遗文化",
       "platform": "抖音",
       "creator": "记录湛江民俗",
-      "date": "",
+      "date": "2026-12-19",
       "url": "https://www.douyin.com/video/7720994553294236905",
       "category": "雷歌与雷剧",
       "subcategory": "用户采集原片",
@@ -14941,14 +15205,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7720983168996101459",
       "title": "#湛江 广东省赤坎雷剧团27年团花：林珊珊 #戏曲 #雷剧雷歌",
       "platform": "抖音",
       "creator": "记录湛江民俗",
-      "date": "",
+      "date": "2026-12-19",
       "url": "https://www.douyin.com/video/7720983168996101459",
       "category": "雷歌与雷剧",
       "subcategory": "用户采集原片",
@@ -14969,14 +15235,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7720972870629332726",
       "title": "#湛江 广东省赤坎雷剧团《三请樊梨花》选段，团花：林珊珊 #雷剧雷歌 #戏曲",
       "platform": "抖音",
       "creator": "记录湛江民俗",
-      "date": "",
+      "date": "2026-12-19",
       "url": "https://www.douyin.com/video/7720972870629332726",
       "category": "雷歌与雷剧",
       "subcategory": "用户采集原片",
@@ -14997,14 +15265,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7720888627844480996",
       "title": "#湛江 团花：林珊珊，广东省赤坎雷剧团《三请樊梨花》 #雷剧雷歌 #戏曲",
       "platform": "抖音",
       "creator": "记录湛江民俗",
-      "date": "",
+      "date": "2026-12-19",
       "url": "https://www.douyin.com/video/7720888627844480996",
       "category": "雷歌与雷剧",
       "subcategory": "用户采集原片",
@@ -15025,14 +15295,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7720859765816208362",
       "title": "#湛江 霞山北月村雷剧演出，广东省赤坎雷剧团新演员谢幕 #雷剧雷歌 #戏曲",
       "platform": "抖音",
       "creator": "记录湛江民俗",
-      "date": "",
+      "date": "2026-12-19",
       "url": "https://www.douyin.com/video/7720859765816208362",
       "category": "雷歌与雷剧",
       "subcategory": "用户采集原片",
@@ -15053,14 +15325,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7720824655561253011",
       "title": "#湛江 广东省赤坎雷剧团在北月村演出《三请樊梨花》第一夜 #雷剧雷歌 #戏曲",
       "platform": "抖音",
       "creator": "记录湛江民俗",
-      "date": "",
+      "date": "2026-12-19",
       "url": "https://www.douyin.com/video/7720824655561253011",
       "category": "雷歌与雷剧",
       "subcategory": "用户采集原片",
@@ -15081,14 +15355,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7720739827876546815",
       "title": "#湛江 平乐村雷剧演出，雷州市春光艺术团正旦：丁丽娇 #戏曲 #雷剧雷歌",
       "platform": "抖音",
       "creator": "记录湛江民俗",
-      "date": "",
+      "date": "2026-12-19",
       "url": "https://www.douyin.com/video/7720739827876546815",
       "category": "雷歌与雷剧",
       "subcategory": "用户采集原片",
@@ -15109,14 +15385,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7720694172219712511",
       "title": "#湛江 广东省赤坎雷剧团27年新团花：林珊珊 #戏曲 #雷剧雷歌 #小姐姐",
       "platform": "抖音",
       "creator": "记录湛江民俗",
-      "date": "",
+      "date": "2026-12-19",
       "url": "https://www.douyin.com/video/7720694172219712511",
       "category": "雷歌与雷剧",
       "subcategory": "用户采集原片",
@@ -15137,14 +15415,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7720690897990472100",
       "title": "#湛江 雷州市春光雷剧团27年团花：赵洪琦（西施） #戏曲 #雷剧雷歌 #小姐姐",
       "platform": "抖音",
       "creator": "记录湛江民俗",
-      "date": "",
+      "date": "2026-12-19",
       "url": "https://www.douyin.com/video/7720690897990472100",
       "category": "雷歌与雷剧",
       "subcategory": "用户采集原片",
@@ -15165,14 +15445,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7720686176043432042",
       "title": "#湛江 广东省赤坎雷剧团27年新团花：林珊珊 #戏曲 #雷剧雷歌 #小姐姐",
       "platform": "抖音",
       "creator": "记录湛江民俗",
-      "date": "",
+      "date": "2026-12-19",
       "url": "https://www.douyin.com/video/7720686176043432042",
       "category": "雷歌与雷剧",
       "subcategory": "用户采集原片",
@@ -15193,14 +15475,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7720585540676727722",
       "title": "#湛江 团花：西施，雷州市春光艺术团今晚在平乐村演出 #戏曲 #雷剧雷歌",
       "platform": "抖音",
       "creator": "记录湛江民俗",
-      "date": "",
+      "date": "2026-12-18",
       "url": "https://www.douyin.com/video/7720585540676727722",
       "category": "雷歌与雷剧",
       "subcategory": "用户采集原片",
@@ -15221,14 +15505,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7720490313144151507",
       "title": "#湛江 今晚赤坎团在北月村演出 #雷剧雷歌 #戏曲",
       "platform": "抖音",
       "creator": "记录湛江民俗",
-      "date": "",
+      "date": "2026-12-18",
       "url": "https://www.douyin.com/video/7720490313144151507",
       "category": "雷歌与雷剧",
       "subcategory": "用户采集原片",
@@ -15249,14 +15535,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7720436408817890154",
       "title": "#湛江 湛江市铺君艺术团《风雨泣萍姬》选段，文生：曾祥代#雷剧雷歌 #戏曲",
       "platform": "抖音",
       "creator": "记录湛江民俗",
-      "date": "",
+      "date": "2026-12-18",
       "url": "https://www.douyin.com/video/7720436408817890154",
       "category": "雷歌与雷剧",
       "subcategory": "用户采集原片",
@@ -15277,14 +15565,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7720313576615744420",
       "title": "#湛江 湛江市铺君艺术团《风雨泣萍姬》选段 #戏曲 #雷剧雷歌",
       "platform": "抖音",
       "creator": "记录湛江民俗",
-      "date": "",
+      "date": "2026-12-18",
       "url": "https://www.douyin.com/video/7720313576615744420",
       "category": "雷歌与雷剧",
       "subcategory": "用户采集原片",
@@ -15305,14 +15595,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7720306927470046099",
       "title": "#湛江 湛江市铺君艺术团二旦：吴小迷 #雷剧雷歌 #戏曲 #铺君艺术团",
       "platform": "抖音",
       "creator": "记录湛江民俗",
-      "date": "",
+      "date": "2026-12-18",
       "url": "https://www.douyin.com/video/7720306927470046099",
       "category": "雷歌与雷剧",
       "subcategory": "用户采集原片",
@@ -15333,14 +15625,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7720300662398932863",
       "title": "#湛江 好看姐现场大夸铺君团超好看 #雷剧雷歌 #戏曲 #铺君艺术团",
       "platform": "抖音",
       "creator": "记录湛江民俗",
-      "date": "",
+      "date": "2026-12-17",
       "url": "https://www.douyin.com/video/7720300662398932863",
       "category": "雷歌与雷剧",
       "subcategory": "用户采集原片",
@@ -15361,14 +15655,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7720298297047116991",
       "title": "#湛江 湛江市铺君艺术团27年主力演员：温康霜，湛江艺校学校毕业，曾任广东中雷艺术团高层管理领导兼二生楼倌 #雷剧雷歌 #戏曲",
       "platform": "抖音",
       "creator": "记录湛江民俗",
-      "date": "",
+      "date": "2026-12-17",
       "url": "https://www.douyin.com/video/7720298297047116991",
       "category": "雷歌与雷剧",
       "subcategory": "用户采集原片",
@@ -15389,14 +15685,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7720197991118467830",
       "title": "#湛江 湛江市铺君艺术团《南洋老板》搞笑选段 #雷剧雷歌 #戏曲",
       "platform": "抖音",
       "creator": "记录湛江民俗",
-      "date": "",
+      "date": "2026-12-17",
       "url": "https://www.douyin.com/video/7720197991118467830",
       "category": "雷歌与雷剧",
       "subcategory": "用户采集原片",
@@ -15417,14 +15715,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7720092178978933887",
       "title": "#湛江 湛江市铺君艺术团搞笑戏本《南洋老板》选段 #雷剧雷歌 #戏曲",
       "platform": "抖音",
       "creator": "记录湛江民俗",
-      "date": "",
+      "date": "2026-12-17",
       "url": "https://www.douyin.com/video/7720092178978933887",
       "category": "雷歌与雷剧",
       "subcategory": "用户采集原片",
@@ -15445,14 +15745,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7719942299887508691",
       "title": "#湛江 湛江市铺君艺术团 《纸鸢乘风》经典选段 #雷剧雷歌 #湛江市铺君艺术团",
       "platform": "抖音",
       "creator": "记录湛江民俗",
-      "date": "",
+      "date": "2026-12-17",
       "url": "https://www.douyin.com/video/7719942299887508691",
       "category": "雷歌与雷剧",
       "subcategory": "用户采集原片",
@@ -15473,14 +15775,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7719934826933422052",
       "title": "#湛江 湛江市铺君艺术团《二气周瑜》选段，正旦：袁柳亚 #雷剧雷歌 #戏曲",
       "platform": "抖音",
       "creator": "记录湛江民俗",
-      "date": "",
+      "date": "2026-12-17",
       "url": "https://www.douyin.com/video/7719934826933422052",
       "category": "雷歌与雷剧",
       "subcategory": "用户采集原片",
@@ -15501,14 +15805,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7719932792469919593",
       "title": "#湛江 湛江市铺君艺术团传统谢幕仪式 #戏曲 #雷剧雷歌 #铺君艺术团",
       "platform": "抖音",
       "creator": "记录湛江民俗",
-      "date": "",
+      "date": "2026-12-17",
       "url": "https://www.douyin.com/video/7719932792469919593",
       "category": "雷歌与雷剧",
       "subcategory": "用户采集原片",
@@ -15529,14 +15835,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7719927197185102820",
       "title": "#湛江 湛江市铺君艺术团《二气周瑜》选段，曾祥代&袁柳亚 #雷剧雷歌 #湛江市铺君艺术团",
       "platform": "抖音",
       "creator": "记录湛江民俗",
-      "date": "",
+      "date": "2026-12-16",
       "url": "https://www.douyin.com/video/7719927197185102820",
       "category": "雷歌与雷剧",
       "subcategory": "用户采集原片",
@@ -15557,14 +15865,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7719922725624463595",
       "title": "#湛江 湛江市铺君艺术团《二气周瑜》选段，正旦：袁柳亚 #雷剧雷歌 #戏曲",
       "platform": "抖音",
       "creator": "记录湛江民俗",
-      "date": "",
+      "date": "2026-12-16",
       "url": "https://www.douyin.com/video/7719922725624463595",
       "category": "雷歌与雷剧",
       "subcategory": "用户采集原片",
@@ -15585,14 +15895,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7719883162697177491",
       "title": "#湛江 湛江市铺君艺术团文生：曾祥代 正旦：袁柳亚 #戏曲 #雷剧雷歌",
       "platform": "抖音",
       "creator": "记录湛江民俗",
-      "date": "",
+      "date": "2026-12-16",
       "url": "https://www.douyin.com/video/7719883162697177491",
       "category": "雷歌与雷剧",
       "subcategory": "用户采集原片",
@@ -15613,14 +15925,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7719859890931886931",
       "title": "#湛江 湛江市铺君艺术团《南洋老板》选段，主演：鸭皇&曾祥代 #戏曲 #雷剧雷歌",
       "platform": "抖音",
       "creator": "记录湛江民俗",
-      "date": "",
+      "date": "2026-12-16",
       "url": "https://www.douyin.com/video/7719859890931886931",
       "category": "雷歌与雷剧",
       "subcategory": "用户采集原片",
@@ -15641,14 +15955,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7719843862608380790",
       "title": "#湛江 湛江市铺君艺术团《南洋老板》选段，主演：鸭皇&曾祥代 #雷剧雷歌 #湛江市铺君艺术团",
       "platform": "抖音",
       "creator": "记录湛江民俗",
-      "date": "",
+      "date": "2026-12-16",
       "url": "https://www.douyin.com/video/7719843862608380790",
       "category": "雷歌与雷剧",
       "subcategory": "用户采集原片",
@@ -15669,14 +15985,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7719798539291579903",
       "title": "#湛江 湛江市铺君艺术团搞笑小品节目\"家和万事兴\" #戏曲 #雷剧雷歌",
       "platform": "抖音",
       "creator": "记录湛江民俗",
-      "date": "",
+      "date": "2026-12-16",
       "url": "https://www.douyin.com/video/7719798539291579903",
       "category": "雷歌与雷剧",
       "subcategory": "用户采集原片",
@@ -15697,14 +16015,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7719796111300692650",
       "title": "#湛江 湛江市铺君艺术团歌舞节目 #雷剧雷歌 #戏曲",
       "platform": "抖音",
       "creator": "记录湛江民俗",
-      "date": "",
+      "date": "2026-12-16",
       "url": "https://www.douyin.com/video/7719796111300692650",
       "category": "雷歌与雷剧",
       "subcategory": "用户采集原片",
@@ -15725,14 +16045,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7719761898048317523",
       "title": "#湛江 湛江市铺君艺术团《南洋老板》选段，主演：曾祥代 鸭皇 #雷剧雷歌  #戏曲",
       "platform": "抖音",
       "creator": "记录湛江民俗",
-      "date": "",
+      "date": "2026-12-16",
       "url": "https://www.douyin.com/video/7719761898048317523",
       "category": "雷歌与雷剧",
       "subcategory": "用户采集原片",
@@ -15753,14 +16075,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7719757244446935787",
       "title": "#湛江 湛江市铺君艺术团搞笑小品节目来了 #雷剧雷歌 #戏曲 #搞笑小品",
       "platform": "抖音",
       "creator": "记录湛江民俗",
-      "date": "",
+      "date": "2026-12-16",
       "url": "https://www.douyin.com/video/7719757244446935787",
       "category": "雷歌与雷剧",
       "subcategory": "用户采集原片",
@@ -15781,14 +16105,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7719713511543477439",
       "title": "#湛江 湛江市铺君艺术团歌舞节目 #雷剧雷歌 #戏曲",
       "platform": "抖音",
       "creator": "记录湛江民俗",
-      "date": "",
+      "date": "2026-12-16",
       "url": "https://www.douyin.com/video/7719713511543477439",
       "category": "雷歌与雷剧",
       "subcategory": "用户采集原片",
@@ -15809,14 +16135,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7719565958687747563",
       "title": "#湛江 湛江市铺君艺术团歌舞演出 #戏曲 #雷剧雷歌",
       "platform": "抖音",
       "creator": "记录湛江民俗",
-      "date": "",
+      "date": "2026-12-16",
       "url": "https://www.douyin.com/video/7719565958687747563",
       "category": "雷歌与雷剧",
       "subcategory": "用户采集原片",
@@ -15837,14 +16165,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7719563586225913259",
       "title": "#湛江 湛江市铺君艺术团女歌手#戏曲 #雷剧雷歌 #歌舞",
       "platform": "抖音",
       "creator": "记录湛江民俗",
-      "date": "",
+      "date": "2026-12-16",
       "url": "https://www.douyin.com/video/7719563586225913259",
       "category": "雷歌与雷剧",
       "subcategory": "用户采集原片",
@@ -15865,14 +16195,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7719562073977922282",
       "title": "#湛江 湛江市铺君艺术团搞笑小品节目演出 #戏曲 #雷剧雷歌#小品搞笑",
       "platform": "抖音",
       "creator": "记录湛江民俗",
-      "date": "",
+      "date": "2026-12-16",
       "url": "https://www.douyin.com/video/7719562073977922282",
       "category": "雷歌与雷剧",
       "subcategory": "用户采集原片",
@@ -15893,14 +16225,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7719557688934192467",
       "title": "#湛江 湛江市铺君艺术团搞笑歌舞演出 #戏曲 #雷剧雷歌",
       "platform": "抖音",
       "creator": "记录湛江民俗",
-      "date": "",
+      "date": "2026-12-15",
       "url": "https://www.douyin.com/video/7719557688934192467",
       "category": "雷歌与雷剧",
       "subcategory": "用户采集原片",
@@ -15921,14 +16255,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7719502669346467307",
       "title": "#湛江 湛江市铺君艺术团团花 #雷剧雷歌 #戏曲 #喜爱度激励计划",
       "platform": "抖音",
       "creator": "记录湛江民俗",
-      "date": "",
+      "date": "2026-12-15",
       "url": "https://www.douyin.com/video/7719502669346467307",
       "category": "雷歌与雷剧",
       "subcategory": "用户采集原片",
@@ -15949,14 +16285,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7719491231629414783",
       "title": "#湛江 湛江市铺君艺术团文生：曾祥代 #雷剧雷歌 #戏曲",
       "platform": "抖音",
       "creator": "记录湛江民俗",
-      "date": "",
+      "date": "2026-12-15",
       "url": "https://www.douyin.com/video/7719491231629414783",
       "category": "雷歌与雷剧",
       "subcategory": "用户采集原片",
@@ -15977,14 +16315,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7719485688010161590",
       "title": "#湛江 湛江市铺君艺术团《恶家婆》选段 #雷剧雷歌 #戏曲",
       "platform": "抖音",
       "creator": "记录湛江民俗",
-      "date": "",
+      "date": "2026-12-15",
       "url": "https://www.douyin.com/video/7719485688010161590",
       "category": "雷歌与雷剧",
       "subcategory": "用户采集原片",
@@ -16005,14 +16345,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7719397490726786409",
       "title": "#湛江 湛江市铺君艺术团二旦：吴小迷 #戏曲 #雷剧雷歌",
       "platform": "抖音",
       "creator": "记录湛江民俗",
-      "date": "",
+      "date": "2026-12-15",
       "url": "https://www.douyin.com/video/7719397490726786409",
       "category": "雷歌与雷剧",
       "subcategory": "用户采集原片",
@@ -16033,14 +16375,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7719391804760501395",
       "title": "#湛江 湛江市铺君艺术团代正旦：袁柳亚 #雷剧雷歌 #戏曲",
       "platform": "抖音",
       "creator": "记录湛江民俗",
-      "date": "",
+      "date": "2026-12-15",
       "url": "https://www.douyin.com/video/7719391804760501395",
       "category": "雷歌与雷剧",
       "subcategory": "用户采集原片",
@@ -16061,14 +16405,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7719388174267979475",
       "title": "#湛江 湛江市铺君艺术团《恶家婆》搞笑选段，主演：鸭皇、吴小迷 #雷剧雷歌 #戏曲",
       "platform": "抖音",
       "creator": "记录湛江民俗",
-      "date": "",
+      "date": "2026-12-15",
       "url": "https://www.douyin.com/video/7719388174267979475",
       "category": "雷歌与雷剧",
       "subcategory": "用户采集原片",
@@ -16089,14 +16435,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7719354494031504233",
       "title": "#湛江 湛江市铺君艺术团《恶家婆》搞笑选段，主演：鸭皇#雷剧雷歌",
       "platform": "抖音",
       "creator": "记录湛江民俗",
-      "date": "",
+      "date": "2026-12-15",
       "url": "https://www.douyin.com/video/7719354494031504233",
       "category": "雷歌与雷剧",
       "subcategory": "用户采集原片",
@@ -16117,14 +16465,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7719342760884828265",
       "title": "#湛江 湛江市铺君艺术团《恶家婆》搞笑选段，主演：鸭皇、吴小迷 #雷剧雷歌 #戏曲",
       "platform": "抖音",
       "creator": "记录湛江民俗",
-      "date": "",
+      "date": "2026-12-15",
       "url": "https://www.douyin.com/video/7719342760884828265",
       "category": "雷歌与雷剧",
       "subcategory": "用户采集原片",
@@ -16145,14 +16495,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7719338302676389311",
       "title": "湛江市铺君艺术团《恶家婆》选段，杂子：鸭皇 #雷剧雷歌 #戏曲",
       "platform": "抖音",
       "creator": "记录湛江民俗",
-      "date": "",
+      "date": "2026-12-15",
       "url": "https://www.douyin.com/video/7719338302676389311",
       "category": "雷歌与雷剧",
       "subcategory": "用户采集原片",
@@ -16173,14 +16525,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7719313141813991507",
       "title": "#湛江 湛江市铺君艺术团《恶家婆》选段，主演：鸭皇 吴小迷 #雷剧雷歌 #戏曲",
       "platform": "抖音",
       "creator": "记录湛江民俗",
-      "date": "",
+      "date": "2026-12-15",
       "url": "https://www.douyin.com/video/7719313141813991507",
       "category": "雷歌与雷剧",
       "subcategory": "用户采集原片",
@@ -16201,14 +16555,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7719174098861656162",
       "title": "雷剧《贵生情》选段站上湛BA徐闻赛区舞台。#湛江BA #雷剧 #雷州文化 #徐闻 #雷州半岛",
       "platform": "抖音",
       "creator": "记录湛江民俗",
-      "date": "",
+      "date": "2026-12-14",
       "url": "https://www.douyin.com/video/7719174098861656162",
       "category": "雷歌与雷剧",
       "subcategory": "用户采集原片",
@@ -16229,14 +16585,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7719115914058946667",
       "title": "#湛江 广东省中雷一团《凤侣喜团圆》选段，莫春香 黄锐 #雷剧雷歌 #戏曲",
       "platform": "抖音",
       "creator": "记录湛江民俗",
-      "date": "",
+      "date": "2026-12-14",
       "url": "https://www.douyin.com/video/7719115914058946667",
       "category": "雷歌与雷剧",
       "subcategory": "用户采集原片",
@@ -16257,14 +16615,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7719111188034262377",
       "title": "#湛江 广东省赤坎雷剧团歌舞演出 #雷剧雷歌 #歌舞",
       "platform": "抖音",
       "creator": "记录湛江民俗",
-      "date": "",
+      "date": "2026-12-14",
       "url": "https://www.douyin.com/video/7719111188034262377",
       "category": "雷歌与雷剧",
       "subcategory": "用户采集原片",
@@ -16285,14 +16645,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7719109444902264255",
       "title": "#湛江 广东省中雷一团《凤侣喜团圆》选段，主演：莫春香 黄锐 #戏曲 #雷剧雷歌",
       "platform": "抖音",
       "creator": "记录湛江民俗",
-      "date": "",
+      "date": "2026-12-14",
       "url": "https://www.douyin.com/video/7719109444902264255",
       "category": "雷歌与雷剧",
       "subcategory": "用户采集原片",
@@ -16313,14 +16675,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7719104241076385385",
       "title": "#湛江 雷剧《三请樊梨花》排练，名旦：何冬娟 #雷剧雷歌 #戏曲",
       "platform": "抖音",
       "creator": "记录湛江民俗",
-      "date": "",
+      "date": "2026-12-14",
       "url": "https://www.douyin.com/video/7719104241076385385",
       "category": "雷歌与雷剧",
       "subcategory": "用户采集原片",
@@ -16341,14 +16705,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7719094686367716991",
       "title": "#湛江 广东省万乐雷剧团《观音情渡韦陀天》选段 #雷剧雷歌 #戏曲",
       "platform": "抖音",
       "creator": "记录湛江民俗",
-      "date": "",
+      "date": "2026-12-14",
       "url": "https://www.douyin.com/video/7719094686367716991",
       "category": "雷歌与雷剧",
       "subcategory": "用户采集原片",
@@ -16369,14 +16735,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7718960555172192182",
       "title": "#湛江 网传吴小迷和王回章是28年网红沈小慧团的文生正旦，不知道是真是假？ #雷剧雷歌 #戏曲",
       "platform": "抖音",
       "creator": "记录湛江民俗",
-      "date": "",
+      "date": "2026-12-14",
       "url": "https://www.douyin.com/video/7718960555172192182",
       "category": "雷歌与雷剧",
       "subcategory": "用户采集原片",
@@ -16397,14 +16765,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7718810226015673590",
       "title": "#湛江 湛江市铺君艺术团《晋宫恩怨》选段，二旦：吴小迷 #雷剧雷歌 #戏曲",
       "platform": "抖音",
       "creator": "记录湛江民俗",
-      "date": "",
+      "date": "2026-12-13",
       "url": "https://www.douyin.com/video/7718810226015673590",
       "category": "雷歌与雷剧",
       "subcategory": "用户采集原片",
@@ -16425,14 +16795,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7718728232783432939",
       "title": "#湛江 广东省中雷一团主角：黄锐&莫春香 ，雷剧《凤侣喜团圆》选段 #雷剧雷歌 #戏曲",
       "platform": "抖音",
       "creator": "记录湛江民俗",
-      "date": "",
+      "date": "2026-12-13",
       "url": "https://www.douyin.com/video/7718728232783432939",
       "category": "雷歌与雷剧",
       "subcategory": "用户采集原片",
@@ -16453,14 +16825,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7718669349514387108",
       "title": "#湛江 广东省万乐雷剧团二旦：郭秋玉 #雷剧雷歌 #戏曲",
       "platform": "抖音",
       "creator": "记录湛江民俗",
-      "date": "",
+      "date": "2026-12-13",
       "url": "https://www.douyin.com/video/7718669349514387108",
       "category": "雷歌与雷剧",
       "subcategory": "用户采集原片",
@@ -16481,14 +16855,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7718664172775386176",
       "title": "#湛BA 开打，看篮球、赏非遗、拼好物，开幕式汇聚雷州半岛丰富多彩的风土人情。#湛江人龙舞 #遂溪醒狮 #湛江傩舞 #湛江非遗 视频：刘全 供稿",
       "platform": "抖音",
       "creator": "记录湛江民俗",
-      "date": "",
+      "date": "2026-12-13",
       "url": "https://www.douyin.com/video/7718664172775386176",
       "category": "日常生活",
       "subcategory": "用户采集原片",
@@ -16509,14 +16885,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7718654468526775466",
       "title": "#湛江 广东省万乐雷剧团《观音情渡韦陀天》选段 #雷剧雷歌 #戏曲",
       "platform": "抖音",
       "creator": "记录湛江民俗",
-      "date": "",
+      "date": "2026-12-13",
       "url": "https://www.douyin.com/video/7718654468526775466",
       "category": "雷歌与雷剧",
       "subcategory": "用户采集原片",
@@ -16537,14 +16915,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7717698465732720612",
       "title": "#湛江 广东省万乐雷剧团正旦：林丽晨逗马全过程 #雷剧雷歌 #戏曲",
       "platform": "抖音",
       "creator": "记录湛江民俗",
-      "date": "",
+      "date": "2026-12-10",
       "url": "https://www.douyin.com/video/7717698465732720612",
       "category": "雷歌与雷剧",
       "subcategory": "用户采集原片",
@@ -16565,14 +16945,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7717695460609687734",
       "title": "#湛江 广东省万乐雷剧团二旦：郭秋玉 #雷剧雷歌 #戏曲",
       "platform": "抖音",
       "creator": "记录湛江民俗",
-      "date": "",
+      "date": "2026-12-10",
       "url": "https://www.douyin.com/video/7717695460609687734",
       "category": "雷歌与雷剧",
       "subcategory": "用户采集原片",
@@ -16593,14 +16975,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7717690825123208356",
       "title": "#湛江 广东省万乐雷剧团文生：何佰特 正旦：林丽晨 #雷剧雷歌 #戏曲",
       "platform": "抖音",
       "creator": "记录湛江民俗",
-      "date": "",
+      "date": "2026-12-10",
       "url": "https://www.douyin.com/video/7717690825123208356",
       "category": "雷歌与雷剧",
       "subcategory": "用户采集原片",
@@ -16621,14 +17005,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7717685854622101430",
       "title": "#湛江 广东省万乐雷剧团团花：小不点 #雷剧雷歌 #戏曲 #小姐姐",
       "platform": "抖音",
       "creator": "记录湛江民俗",
-      "date": "",
+      "date": "2026-12-10",
       "url": "https://www.douyin.com/video/7717685854622101430",
       "category": "雷歌与雷剧",
       "subcategory": "用户采集原片",
@@ -16649,14 +17035,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7717536035757306751",
       "title": "#湛江 雷州市青云艺术团《百劫同心》选段，正旦：徐小芬 #雷剧雷歌 #戏曲",
       "platform": "抖音",
       "creator": "记录湛江民俗",
-      "date": "",
+      "date": "2026-12-10",
       "url": "https://www.douyin.com/video/7717536035757306751",
       "category": "雷歌与雷剧",
       "subcategory": "用户采集原片",
@@ -16677,14 +17065,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7717464079137175158",
       "title": "#湛江 雷州市青云艺术团老板娘花蝴蝶二姐妹 #雷剧雷歌 #戏曲",
       "platform": "抖音",
       "creator": "记录湛江民俗",
-      "date": "",
+      "date": "2026-12-10",
       "url": "https://www.douyin.com/video/7717464079137175158",
       "category": "雷歌与雷剧",
       "subcategory": "用户采集原片",
@@ -16705,14 +17095,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7717338779954398547",
       "title": "雷州市青云艺术团《百劫同心》选段，主演：徐小芬 袁堪裕 #雷剧雷歌 #戏曲",
       "platform": "抖音",
       "creator": "记录湛江民俗",
-      "date": "",
+      "date": "2026-12-10",
       "url": "https://www.douyin.com/video/7717338779954398547",
       "category": "雷歌与雷剧",
       "subcategory": "用户采集原片",
@@ -16733,14 +17125,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7716980103449060587",
       "title": "#湛江 广东省赤坎雷剧团团花：婷婷妹 #雷剧雷歌 #戏曲 #小姐姐",
       "platform": "抖音",
       "creator": "记录湛江民俗",
-      "date": "",
+      "date": "2026-12-09",
       "url": "https://www.douyin.com/video/7716980103449060587",
       "category": "雷歌与雷剧",
       "subcategory": "用户采集原片",
@@ -16761,14 +17155,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7716842244015282795",
       "title": "#湛江 名旦：何冬娟，雷剧《凤侣喜团圆》选段#雷剧雷歌 #戏曲",
       "platform": "抖音",
       "creator": "记录湛江民俗",
-      "date": "",
+      "date": "2026-12-08",
       "url": "https://www.douyin.com/video/7716842244015282795",
       "category": "雷歌与雷剧",
       "subcategory": "用户采集原片",
@@ -16789,14 +17185,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7716816097933038315",
       "title": "#短视频变现 雷剧《凤侣喜团圆》选段，主演：莫春香 黄锐 #雷剧雷歌 #戏曲",
       "platform": "抖音",
       "creator": "记录湛江民俗",
-      "date": "",
+      "date": "2026-12-08",
       "url": "https://www.douyin.com/video/7716816097933038315",
       "category": "雷歌与雷剧",
       "subcategory": "用户采集原片",
@@ -16817,14 +17215,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7716762265216006121",
       "title": "雷州市青云艺术团雷剧《恩果恨》选段，正旦：徐小芬 #雷剧雷歌 #戏曲",
       "platform": "抖音",
       "creator": "记录湛江民俗",
-      "date": "",
+      "date": "2026-12-08",
       "url": "https://www.douyin.com/video/7716762265216006121",
       "category": "雷歌与雷剧",
       "subcategory": "用户采集原片",
@@ -16845,14 +17245,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7716607545800882025",
       "title": "雷州市青云艺术团《因果恨》选段，正旦：徐小芬 #雷剧雷歌 #戏曲",
       "platform": "抖音",
       "creator": "记录湛江民俗",
-      "date": "",
+      "date": "2026-12-08",
       "url": "https://www.douyin.com/video/7716607545800882025",
       "category": "雷歌与雷剧",
       "subcategory": "用户采集原片",
@@ -16873,14 +17275,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7716601948791890687",
       "title": "#湛江 雷州市青云艺术团团花：小冰#我的戏曲妆 #戏曲 #雷剧雷歌",
       "platform": "抖音",
       "creator": "记录湛江民俗",
-      "date": "",
+      "date": "2026-12-08",
       "url": "https://www.douyin.com/video/7716601948791890687",
       "category": "雷歌与雷剧",
       "subcategory": "用户采集原片",
@@ -16901,14 +17305,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7716593351345247594",
       "title": "青云团老板娘说投资100多万升级全新装备和大型灯光设备 #雷剧雷歌 #演出现场 #戏曲",
       "platform": "抖音",
       "creator": "记录湛江民俗",
-      "date": "",
+      "date": "2026-12-08",
       "url": "https://www.douyin.com/video/7716593351345247594",
       "category": "雷歌与雷剧",
       "subcategory": "用户采集原片",
@@ -16929,14 +17335,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7716586987503753060",
       "title": "雷州市青云艺术团老板娘：花蝴蝶 #雷剧雷歌 #戏曲",
       "platform": "抖音",
       "creator": "记录湛江民俗",
-      "date": "",
+      "date": "2026-12-07",
       "url": "https://www.douyin.com/video/7716586987503753060",
       "category": "雷歌与雷剧",
       "subcategory": "用户采集原片",
@@ -16957,14 +17365,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7716033626920201835",
       "title": "#湛江 雷剧《三请樊梨花》选段，正旦：何冬娟 #戏曲 #雷剧雷歌",
       "platform": "抖音",
       "creator": "记录湛江民俗",
-      "date": "",
+      "date": "2026-12-06",
       "url": "https://www.douyin.com/video/7716033626920201835",
       "category": "雷歌与雷剧",
       "subcategory": "用户采集原片",
@@ -16985,14 +17395,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7715854515485150377",
       "title": "#短视频变现 #湛江 雷剧《凤侣喜团圆》选段，中雷一团正旦：莫春香 #雷剧雷歌 #戏曲",
       "platform": "抖音",
       "creator": "记录湛江民俗",
-      "date": "",
+      "date": "2026-12-06",
       "url": "https://www.douyin.com/video/7715854515485150377",
       "category": "雷歌与雷剧",
       "subcategory": "用户采集原片",
@@ -17013,14 +17425,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7715835763363266665",
       "title": "#湛江 雷州市青云艺术团老板娘花蝴蝶 #雷剧雷歌 #戏曲",
       "platform": "抖音",
       "creator": "记录湛江民俗",
-      "date": "",
+      "date": "2026-12-05",
       "url": "https://www.douyin.com/video/7715835763363266665",
       "category": "雷歌与雷剧",
       "subcategory": "用户采集原片",
@@ -17041,14 +17455,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7715779981309898678",
       "title": "#湛江 广东省赤坎雷剧团团花们 #雷剧雷歌 #戏曲 #歌舞",
       "platform": "抖音",
       "creator": "记录湛江民俗",
-      "date": "",
+      "date": "2026-12-05",
       "url": "https://www.douyin.com/video/7715779981309898678",
       "category": "雷歌与雷剧",
       "subcategory": "用户采集原片",
@@ -17069,14 +17485,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7715759163162614378",
       "title": "#湛江 广东中雷一团《凤侣喜团圆》选段，主演：黄锐&莫春香 #雷剧雷歌 #戏曲",
       "platform": "抖音",
       "creator": "记录湛江民俗",
-      "date": "",
+      "date": "2026-12-05",
       "url": "https://www.douyin.com/video/7715759163162614378",
       "category": "雷歌与雷剧",
       "subcategory": "用户采集原片",
@@ -17097,14 +17515,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7715716165301573995",
       "title": "#湛江 霞山宝满村《东岳宫》重建工程即将竣工，定于12月24日举行庆典活动 #民俗文化 #庙宇 #宝满村",
       "platform": "抖音",
       "creator": "记录湛江民俗",
-      "date": "",
+      "date": "2026-12-05",
       "url": "https://www.douyin.com/video/7715716165301573995",
       "category": "日常生活",
       "subcategory": "用户采集原片",
@@ -17125,14 +17545,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7715486498024773284",
       "title": "中雷一团《凤侣喜团圆》大结局选段 #雷剧雷歌 #戏曲",
       "platform": "抖音",
       "creator": "记录湛江民俗",
-      "date": "",
+      "date": "2026-12-05",
       "url": "https://www.douyin.com/video/7715486498024773284",
       "category": "雷歌与雷剧",
       "subcategory": "用户采集原片",
@@ -17153,14 +17575,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7715475393934897535",
       "title": "#湛江 中雷一团在东山村演出八夜圆满成功 #雷剧雷歌 #戏曲",
       "platform": "抖音",
       "creator": "记录湛江民俗",
-      "date": "",
+      "date": "2026-12-04",
       "url": "https://www.douyin.com/video/7715475393934897535",
       "category": "雷歌与雷剧",
       "subcategory": "用户采集原片",
@@ -17181,14 +17605,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7715328733864220927",
       "title": "#湛江 雷剧《杨贵妃醉酒》选段 #雷剧雷歌 #戏曲",
       "platform": "抖音",
       "creator": "记录湛江民俗",
-      "date": "",
+      "date": "2026-12-04",
       "url": "https://www.douyin.com/video/7715328733864220927",
       "category": "雷歌与雷剧",
       "subcategory": "用户采集原片",
@@ -17209,14 +17635,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7715313605768426731",
       "title": "#湛江 赤坎雷剧团：黄一二 唐如琴 合唱粤曲：《分飞燕》选段 #戏曲 #雷剧雷歌",
       "platform": "抖音",
       "creator": "记录湛江民俗",
-      "date": "",
+      "date": "2026-12-04",
       "url": "https://www.douyin.com/video/7715313605768426731",
       "category": "雷歌与雷剧",
       "subcategory": "用户采集原片",
@@ -17237,14 +17665,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7714732341528178358",
       "title": "#湛江 中雷一团在东山村歌舞晚会，文生：黄锐 #雷剧雷歌 #戏曲",
       "platform": "抖音",
       "creator": "记录湛江民俗",
-      "date": "",
+      "date": "2026-12-02",
       "url": "https://www.douyin.com/video/7714732341528178358",
       "category": "雷歌与雷剧",
       "subcategory": "用户采集原片",
@@ -17265,14 +17695,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7714665269642403958",
       "title": "#湛江 中雷一团歌舞演出 #雷剧雷歌 #戏曲",
       "platform": "抖音",
       "creator": "记录湛江民俗",
-      "date": "",
+      "date": "2026-12-02",
       "url": "https://www.douyin.com/video/7714665269642403958",
       "category": "雷歌与雷剧",
       "subcategory": "用户采集原片",
@@ -17293,14 +17725,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7714662756536457961",
       "title": "#湛江 中雷一团在东山村演出，正旦：莫春香 #雷剧雷歌 #戏曲",
       "platform": "抖音",
       "creator": "记录湛江民俗",
-      "date": "",
+      "date": "2026-12-02",
       "url": "https://www.douyin.com/video/7714662756536457961",
       "category": "雷歌与雷剧",
       "subcategory": "用户采集原片",
@@ -17321,14 +17755,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7714546810183045481",
       "title": "中雷一团歌舞晚会，文生：黄锐#雷剧雷歌 #戏曲",
       "platform": "抖音",
       "creator": "记录湛江民俗",
-      "date": "",
+      "date": "2026-12-02",
       "url": "https://www.douyin.com/video/7714546810183045481",
       "category": "雷歌与雷剧",
       "subcategory": "用户采集原片",
@@ -17349,14 +17785,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7714490441097378978",
       "title": "广东雷剧的独特之处在于创造了专属主奏乐器\"雷胡\"，辅以扬琴、笛子、锣鼓，甚至萨克斯等中西乐器。雷剧唱的是忠孝节义、清官为民、惩恶扬善。#雷剧 #雷州文化 #雷州音乐 #雷胡 #雷州半岛",
       "platform": "抖音",
       "creator": "记录湛江民俗",
-      "date": "",
+      "date": "2026-12-02",
       "url": "https://www.douyin.com/video/7714490441097378978",
       "category": "雷歌与雷剧",
       "subcategory": "用户采集原片",
@@ -17377,14 +17815,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7714381331790294655",
       "title": "#湛江 中雷一团歌舞晚会，霞山东山村演出人山人海 #雷剧雷歌",
       "platform": "抖音",
       "creator": "记录湛江民俗",
-      "date": "",
+      "date": "2026-12-02",
       "url": "https://www.douyin.com/video/7714381331790294655",
       "category": "雷歌与雷剧",
       "subcategory": "用户采集原片",
@@ -17405,14 +17845,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7714375473841025508",
       "title": "#湛江 中雷一团签下27年八月十五中秋戏合同 #雷剧雷歌 #戏曲",
       "platform": "抖音",
       "creator": "记录湛江民俗",
-      "date": "",
+      "date": "2026-12-02",
       "url": "https://www.douyin.com/video/7714375473841025508",
       "category": "雷歌与雷剧",
       "subcategory": "用户采集原片",
@@ -17433,14 +17875,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7714365967576909737",
       "title": "#湛江 中雷一团歌舞晚会，邀请太平网红歌手华仔来霞山东山村演出 #雷剧雷歌 #戏曲 #歌舞",
       "platform": "抖音",
       "creator": "记录湛江民俗",
-      "date": "",
+      "date": "2026-12-01",
       "url": "https://www.douyin.com/video/7714365967576909737",
       "category": "雷歌与雷剧",
       "subcategory": "用户采集原片",
@@ -17461,14 +17905,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7714362071353557097",
       "title": "#湛江 中雷一团歌舞晚会，邀请太平网红歌手来霞山东山村演出 #雷剧雷歌 #戏曲 #歌舞",
       "platform": "抖音",
       "creator": "记录湛江民俗",
-      "date": "",
+      "date": "2026-12-01",
       "url": "https://www.douyin.com/video/7714362071353557097",
       "category": "雷歌与雷剧",
       "subcategory": "用户采集原片",
@@ -17489,14 +17935,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7714247856807455059",
       "title": "#短视频变现 #湛江 广东中雷一团正旦：莫春香 #雷剧雷歌 #戏曲",
       "platform": "抖音",
       "creator": "记录湛江民俗",
-      "date": "",
+      "date": "2026-12-01",
       "url": "https://www.douyin.com/video/7714247856807455059",
       "category": "雷歌与雷剧",
       "subcategory": "用户采集原片",
@@ -17517,14 +17965,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7714222083337961919",
       "title": "#短视频变现 27年广东中雷一团三旦：陈怡华 #戏曲 #雷剧雷歌",
       "platform": "抖音",
       "creator": "记录湛江民俗",
-      "date": "",
+      "date": "2026-12-01",
       "url": "https://www.douyin.com/video/7714222083337961919",
       "category": "雷歌与雷剧",
       "subcategory": "用户采集原片",
@@ -17545,14 +17995,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7713903693355768553",
       "title": "中雷一团在东山村排练，正旦：莫春的 团花：文慧 #雷剧雷歌 #戏曲",
       "platform": "抖音",
       "creator": "记录湛江民俗",
-      "date": "",
+      "date": "2026-11-30",
       "url": "https://www.douyin.com/video/7713903693355768553",
       "category": "雷歌与雷剧",
       "subcategory": "用户采集原片",
@@ -17573,14 +18025,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7713813781725331071",
       "title": "中雷一团《杨贵妃醉酒》选段，正旦：莫春香 #雷剧雷歌 #戏曲",
       "platform": "抖音",
       "creator": "记录湛江民俗",
-      "date": "",
+      "date": "2026-11-30",
       "url": "https://www.douyin.com/video/7713813781725331071",
       "category": "雷歌与雷剧",
       "subcategory": "用户采集原片",
@@ -17601,14 +18055,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7709465664788416122",
       "title": "慌啥子嘛雷州话版#雷州 #雷州热门 #雷州话 #雷州温柔鑫 #温柔鑫",
       "platform": "抖音",
       "creator": "雷州温柔鑫",
-      "date": "",
+      "date": "2026-11-18",
       "url": "https://www.douyin.com/video/7709465664788416122",
       "category": "雷歌与雷剧",
       "subcategory": "用户采集原片",
@@ -17629,14 +18085,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7703916835686704101",
       "title": "回海康吃罐仔饭 黑饭 汤饭 鸽佬饭#雷州话#雷州#湛江#雷州温柔鑫#雷州话喊麦",
       "platform": "抖音",
       "creator": "雷州温柔鑫",
-      "date": "",
+      "date": "2026-11-03",
       "url": "https://www.douyin.com/video/7703916835686704101",
       "category": "雷歌与雷剧",
       "subcategory": "用户采集原片",
@@ -17657,14 +18115,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7702820521825913722",
       "title": "回去湛江吃烧猪 猪舌猪耳猪嘴鲁#雷州话#雷州#湛江#雷州温柔鑫#雷州话喊麦",
       "platform": "抖音",
       "creator": "雷州温柔鑫",
-      "date": "",
+      "date": "2026-10-31",
       "url": "https://www.douyin.com/video/7702820521825913722",
       "category": "雷歌与雷剧",
       "subcategory": "用户采集原片",
@@ -17685,14 +18145,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7701681187245080441",
       "title": "一人一句雷州话歌曲#我为家乡写首歌 #雷州#雷州话歌曲 #湛江#雷州温柔鑫",
       "platform": "抖音",
       "creator": "雷州温柔鑫",
-      "date": "",
+      "date": "2026-10-28",
       "url": "https://www.douyin.com/video/7701681187245080441",
       "category": "雷歌与雷剧",
       "subcategory": "用户采集原片",
@@ -17713,14 +18175,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7699475653033729913",
       "title": "这首歌没教过她，居然悄咪咪学会了@铃铃 #雷州#雷州话#湛江#雷州温柔鑫#咋否",
       "platform": "抖音",
       "creator": "雷州温柔鑫",
-      "date": "",
+      "date": "2026-10-22",
       "url": "https://www.douyin.com/video/7699475653033729913",
       "category": "日常生活",
       "subcategory": "用户采集原片",
@@ -17741,14 +18205,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7694622055149488305",
       "title": "#看图猜雷州话 #雷州#雷州温柔鑫#雷州话#湛江",
       "platform": "抖音",
       "creator": "雷州温柔鑫",
-      "date": "",
+      "date": "2026-10-09",
       "url": "https://www.douyin.com/video/7694622055149488305",
       "category": "雷州话教学",
       "subcategory": "用户采集原片",
@@ -17769,14 +18235,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7694259912037715451",
       "title": "#看图猜雷州话#雷州#雷州温柔鑫#雷州话#湛江",
       "platform": "抖音",
       "creator": "雷州温柔鑫",
-      "date": "",
+      "date": "2026-10-08",
       "url": "https://www.douyin.com/video/7694259912037715451",
       "category": "雷州话教学",
       "subcategory": "用户采集原片",
@@ -17797,14 +18265,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7693882619566485733",
       "title": "#看图猜雷州话#雷州#雷州话#雷州温柔鑫#湛江",
       "platform": "抖音",
       "creator": "雷州温柔鑫",
-      "date": "",
+      "date": "2026-10-07",
       "url": "https://www.douyin.com/video/7693882619566485733",
       "category": "雷州话教学",
       "subcategory": "用户采集原片",
@@ -17825,14 +18295,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7693519614235908857",
       "title": "你们猜到了吗#方言答题 #看图猜雷州话#雷州话#雷州#雷州温柔鑫",
       "platform": "抖音",
       "creator": "雷州温柔鑫",
-      "date": "",
+      "date": "2026-10-06",
       "url": "https://www.douyin.com/video/7693519614235908857",
       "category": "雷州话教学",
       "subcategory": "用户采集原片",
@@ -17853,14 +18325,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7693152370474030245",
       "title": "#看图猜雷州话 #雷州#雷州温柔鑫#雷州话#湛江",
       "platform": "抖音",
       "creator": "雷州温柔鑫",
-      "date": "",
+      "date": "2026-10-05",
       "url": "https://www.douyin.com/video/7693152370474030245",
       "category": "雷州话教学",
       "subcategory": "用户采集原片",
@@ -17881,14 +18355,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7689067873352551867",
       "title": "可不可以跟我回海康#雷州#雷州话#雷州温柔鑫#阿钩 #雷州话方言歌曲",
       "platform": "抖音",
       "creator": "雷州温柔鑫",
-      "date": "",
+      "date": "2026-09-24",
       "url": "https://www.douyin.com/video/7689067873352551867",
       "category": "雷歌与雷剧",
       "subcategory": "用户采集原片",
@@ -17909,14 +18385,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7686457200173275505",
       "title": "你给我的感觉肯定会打尼官#雷州#雷州话#湛江#雷州话#咋否雷州话版",
       "platform": "抖音",
       "creator": "雷州温柔鑫",
-      "date": "",
+      "date": "2026-09-17",
       "url": "https://www.douyin.com/video/7686457200173275505",
       "category": "雷歌与雷剧",
       "subcategory": "用户采集原片",
@@ -17937,14 +18415,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7683495846584225509",
       "title": "咋否鲁无使嫁别人 人欺负你没人帮#雷州话 #咋否 #咋否雷州话版 #雷州#76托管小杨老师",
       "platform": "抖音",
       "creator": "雷州温柔鑫",
-      "date": "",
+      "date": "2026-09-09",
       "url": "https://www.douyin.com/video/7683495846584225509",
       "category": "雷歌与雷剧",
       "subcategory": "用户采集原片",
@@ -17965,14 +18445,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7680878029782949817",
       "title": "咋否你不要嫁别人#雷州话 #雷州话歌曲#湛江#雷州温柔鑫#我i湛江这座城",
       "platform": "抖音",
       "creator": "雷州温柔鑫",
-      "date": "",
+      "date": "2026-09-02",
       "url": "https://www.douyin.com/video/7680878029782949817",
       "category": "雷歌与雷剧",
       "subcategory": "用户采集原片",
@@ -17993,14 +18475,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7680158820223536384",
       "title": "只是雷州的州 不是将就的就#雷州话 #雷州 #雷州温柔鑫 #湛江 #雷州方言歌曲",
       "platform": "抖音",
       "creator": "雷州温柔鑫",
-      "date": "",
+      "date": "2026-08-31",
       "url": "https://www.douyin.com/video/7680158820223536384",
       "category": "雷歌与雷剧",
       "subcategory": "用户采集原片",
@@ -18021,14 +18505,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7679771213229300474",
       "title": "咋否你不用嫁别人#雷州话 #雷州话歌曲#湛江#雷州#雷州温柔鑫",
       "platform": "抖音",
       "creator": "雷州温柔鑫",
-      "date": "",
+      "date": "2026-08-30",
       "url": "https://www.douyin.com/video/7679771213229300474",
       "category": "雷歌与雷剧",
       "subcategory": "用户采集原片",
@@ -18049,14 +18535,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7669378568170278373",
       "title": "新版雷州话方言歌曲吃饭没#雷州#雷州温柔鑫#雷州话#湛江#雷州方言",
       "platform": "抖音",
       "creator": "雷州温柔鑫",
-      "date": "",
+      "date": "2026-08-02",
       "url": "https://www.douyin.com/video/7669378568170278373",
       "category": "雷歌与雷剧",
       "subcategory": "用户采集原片",
@@ -18077,14 +18565,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7660485174438617573",
       "title": "小小候咱牵嬷手去戏楼硬硬缠她买嘴头#抖音精选计划 #雷州话#雷州#湛江#雷州温柔鑫",
       "platform": "抖音",
       "creator": "雷州温柔鑫",
-      "date": "",
+      "date": "2026-07-09",
       "url": "https://www.douyin.com/video/7660485174438617573",
       "category": "日常生活",
       "subcategory": "用户采集原片",
@@ -18105,14 +18595,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7660146876385379557",
       "title": "树上石榴心酸酸 无人知 汝咪候那回#抖音精选计划 #雷州话#雷州#湛江#雷州温柔鑫",
       "platform": "抖音",
       "creator": "雷州温柔鑫",
-      "date": "",
+      "date": "2026-07-08",
       "url": "https://www.douyin.com/video/7660146876385379557",
       "category": "日常生活",
       "subcategory": "用户采集原片",
@@ -18133,14 +18625,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7658637717445621605",
       "title": "我想带你回到湛江 回到我的家乡#雷州#雷州话视频#抖音精选计划 #湛江#雷州温柔鑫",
       "platform": "抖音",
       "creator": "雷州温柔鑫",
-      "date": "",
+      "date": "2026-07-04",
       "url": "https://www.douyin.com/video/7658637717445621605",
       "category": "日常生活",
       "subcategory": "用户采集原片",
@@ -18161,14 +18655,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7657887038490781056",
       "title": "飞去南山食竹籽 飞去海南食槟榔#抖音精选计划 #雷州童谣#雷州#湛江#雷州话",
       "platform": "抖音",
       "creator": "雷州温柔鑫",
-      "date": "",
+      "date": "2026-07-02",
       "url": "https://www.douyin.com/video/7657887038490781056",
       "category": "童谣与故事",
       "subcategory": "用户采集原片",
@@ -18189,14 +18685,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7657531408797683579",
       "title": "你就是我这世人最好的姐妹仔#抖音精选计划 #雷州#雷州话#雷州温柔鑫#雷州话歌曲",
       "platform": "抖音",
       "creator": "雷州温柔鑫",
-      "date": "",
+      "date": "2026-07-01",
       "url": "https://www.douyin.com/video/7657531408797683579",
       "category": "雷歌与雷剧",
       "subcategory": "用户采集原片",
@@ -18217,14 +18715,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7656771122960138361",
       "title": "可惜你不是雷州人，听不懂这首童谣的含金量#雷州#雷州话#湛江#雷州温柔鑫#温柔鑫",
       "platform": "抖音",
       "creator": "雷州温柔鑫",
-      "date": "",
+      "date": "2026-06-29",
       "url": "https://www.douyin.com/video/7656771122960138361",
       "category": "童谣与故事",
       "subcategory": "用户采集原片",
@@ -18245,14 +18745,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7654575617396545637",
       "title": "你们觉得在农村开一家咖啡厅靠谱吗？#土味小院 #雷州#湛江#农村开咖啡厅#乡村小院美食",
       "platform": "抖音",
       "creator": "雷州温柔鑫",
-      "date": "",
+      "date": "2026-06-23",
       "url": "https://www.douyin.com/video/7654575617396545637",
       "category": "日常生活",
       "subcategory": "用户采集原片",
@@ -18273,14 +18775,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7623404659147209445",
       "title": "回海康操饭配烧猪肉啦#雷州#雷州话#湛江#雷州温柔鑫#雷州歌曲",
       "platform": "抖音",
       "creator": "雷州温柔鑫",
-      "date": "",
+      "date": "2026-03-31",
       "url": "https://www.douyin.com/video/7623404659147209445",
       "category": "日常生活",
       "subcategory": "用户采集原片",
@@ -18301,14 +18805,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7621903275721800421",
       "title": "二十八岁没有老婆 在家给人谁都笑#雷州话#雷州#湛江#雷州温柔鑫#雷州话歌曲",
       "platform": "抖音",
       "creator": "雷州温柔鑫",
-      "date": "",
+      "date": "2026-03-27",
       "url": "https://www.douyin.com/video/7621903275721800421",
       "category": "雷歌与雷剧",
       "subcategory": "用户采集原片",
@@ -18329,14 +18835,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7621514855586105841",
       "title": "太一言难尽了#雷州#雷州话#湛江#雷州温柔鑫#雷州话歌曲",
       "platform": "抖音",
       "creator": "雷州温柔鑫",
-      "date": "",
+      "date": "2026-03-26",
       "url": "https://www.douyin.com/video/7621514855586105841",
       "category": "雷歌与雷剧",
       "subcategory": "用户采集原片",
@@ -18357,14 +18865,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7618177080689851001",
       "title": "咋否你不要嫁捞仔#雷州#雷州话#湛江#雷州温柔鑫#雷州话歌曲",
       "platform": "抖音",
       "creator": "雷州温柔鑫",
-      "date": "",
+      "date": "2026-03-17",
       "url": "https://www.douyin.com/video/7618177080689851001",
       "category": "雷歌与雷剧",
       "subcategory": "用户采集原片",
@@ -18385,14 +18895,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7615983486340540581",
       "title": "咪列兄弟 #雷州#雷州话#湛江#雷州温柔鑫 #雷州话歌曲",
       "platform": "抖音",
       "creator": "雷州温柔鑫",
-      "date": "",
+      "date": "2026-03-11",
       "url": "https://www.douyin.com/video/7615983486340540581",
       "category": "雷歌与雷剧",
       "subcategory": "用户采集原片",
@@ -18413,14 +18925,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7615615119816712101",
       "title": "我是外外声#雷州话#雷州#湛江#雷州温柔鑫#雷州话歌曲",
       "platform": "抖音",
       "creator": "雷州温柔鑫",
-      "date": "",
+      "date": "2026-03-10",
       "url": "https://www.douyin.com/video/7615615119816712101",
       "category": "雷歌与雷剧",
       "subcategory": "用户采集原片",
@@ -18441,14 +18955,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7614864757045122277",
       "title": "即刻戒奖了#雷州#雷州话#湛江#雷州温柔鑫#雷州话歌曲",
       "platform": "抖音",
       "creator": "雷州温柔鑫",
-      "date": "",
+      "date": "2026-03-08",
       "url": "https://www.douyin.com/video/7614864757045122277",
       "category": "雷歌与雷剧",
       "subcategory": "用户采集原片",
@@ -18469,14 +18985,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7614471988359324901",
       "title": "做梦了#雷州#雷州话#湛江#雷州温柔鑫 #雷州话歌曲",
       "platform": "抖音",
       "creator": "雷州温柔鑫",
-      "date": "",
+      "date": "2026-03-07",
       "url": "https://www.douyin.com/video/7614471988359324901",
       "category": "雷歌与雷剧",
       "subcategory": "用户采集原片",
@@ -18497,14 +19015,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7604120655105622437",
       "title": "在受人欺负的时候总是听见水手说#雷州话#雷州#水手说#拼好歌",
       "platform": "抖音",
       "creator": "雷州温柔鑫",
-      "date": "",
+      "date": "2026-02-07",
       "url": "https://www.douyin.com/video/7604120655105622437",
       "category": "雷州话教学",
       "subcategory": "用户采集原片",
@@ -18525,14 +19045,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7603272276289303269",
       "title": "#民间实拍 #骑行 #雷州#湛江",
       "platform": "抖音",
       "creator": "雷州温柔鑫",
-      "date": "",
+      "date": "2026-02-05",
       "url": "https://www.douyin.com/video/7603272276289303269",
       "category": "日常生活",
       "subcategory": "用户采集原片",
@@ -18553,14 +19075,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7602614439040261105",
       "title": "春风起 又一年#雷州#雷州话#雷州温柔鑫#湛江#雷州话歌曲",
       "platform": "抖音",
       "creator": "雷州温柔鑫",
-      "date": "",
+      "date": "2026-02-03",
       "url": "https://www.douyin.com/video/7602614439040261105",
       "category": "雷歌与雷剧",
       "subcategory": "用户采集原片",
@@ -18581,14 +19105,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7592580766761406693",
       "title": "在雷州我们不说我没有对象 我们说#雷州#雷州话#湛江#雷州温柔鑫",
       "platform": "抖音",
       "creator": "雷州温柔鑫",
-      "date": "",
+      "date": "2026-01-07",
       "url": "https://www.douyin.com/video/7592580766761406693",
       "category": "日常生活",
       "subcategory": "用户采集原片",
@@ -18609,14 +19135,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7590693346030961253",
       "title": "祝大家新的一年 福到运到财神到 #雷州话#雷州#湛江#雷州温柔鑫#童声版",
       "platform": "抖音",
       "creator": "雷州温柔鑫",
-      "date": "",
+      "date": "2026-01-02",
       "url": "https://www.douyin.com/video/7590693346030961253",
       "category": "日常生活",
       "subcategory": "用户采集原片",
@@ -18637,14 +19165,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7589261072148256357",
       "title": "回去湛江吃烧猪啦#雷州#湛江#雷州话#雷州温柔鑫#回去湛江过年",
       "platform": "抖音",
       "creator": "雷州温柔鑫",
-      "date": "",
+      "date": "2025-12-29",
       "url": "https://www.douyin.com/video/7589261072148256357",
       "category": "日常生活",
       "subcategory": "用户采集原片",
@@ -18665,14 +19195,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7587775465620852025",
       "title": "你们还好吗#雷州#雷州话#雷州温柔鑫",
       "platform": "抖音",
       "creator": "雷州温柔鑫",
-      "date": "",
+      "date": "2025-12-25",
       "url": "https://www.douyin.com/video/7587775465620852025",
       "category": "日常生活",
       "subcategory": "用户采集原片",
@@ -18693,14 +19225,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7585541180717927717",
       "title": "好痛#雷州话#雷州#湛江#温柔鑫",
       "platform": "抖音",
       "creator": "雷州温柔鑫",
-      "date": "",
+      "date": "2025-12-19",
       "url": "https://www.douyin.com/video/7585541180717927717",
       "category": "日常生活",
       "subcategory": "用户采集原片",
@@ -18721,14 +19255,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7585188525316148538",
       "title": "我的小半生#正能量 #雷州话#雷州#湛江#温柔鑫",
       "platform": "抖音",
       "creator": "雷州温柔鑫",
-      "date": "",
+      "date": "2025-12-18",
       "url": "https://www.douyin.com/video/7585188525316148538",
       "category": "日常生活",
       "subcategory": "用户采集原片",
@@ -18749,14 +19285,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7584024556492279097",
       "title": "发癫发癫#雷州话#雷州#湛江#生活记录#温柔鑫",
       "platform": "抖音",
       "creator": "雷州温柔鑫",
-      "date": "",
+      "date": "2025-12-15",
       "url": "https://www.douyin.com/video/7584024556492279097",
       "category": "日常生活",
       "subcategory": "用户采集原片",
@@ -18777,14 +19315,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7583626031966653711",
       "title": "不敢带你回雷州#雷州话#湛江#雷州#温柔鑫",
       "platform": "抖音",
       "creator": "雷州温柔鑫",
-      "date": "",
+      "date": "2025-12-14",
       "url": "https://www.douyin.com/video/7583626031966653711",
       "category": "日常生活",
       "subcategory": "用户采集原片",
@@ -18805,14 +19345,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7576622899114236529",
       "title": "谁说人生路平坦#新农人计划 #农村生活日常 #雷州话#雷州#温柔鑫 @广汽丰田 #铂智3X厂家三担责电车",
       "platform": "抖音",
       "creator": "雷州温柔鑫",
-      "date": "",
+      "date": "2025-11-25",
       "url": "https://www.douyin.com/video/7576622899114236529",
       "category": "日常生活",
       "subcategory": "用户采集原片",
@@ -18833,14 +19375,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7576246212674197946",
       "title": "偷一辈子立不了案#我的乡村生活 #新农人计划 #乡村生活 #雷州 #雷州话",
       "platform": "抖音",
       "creator": "雷州温柔鑫",
-      "date": "",
+      "date": "2025-11-24",
       "url": "https://www.douyin.com/video/7576246212674197946",
       "category": "日常生活",
       "subcategory": "用户采集原片",
@@ -18861,14 +19405,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7575534419710630629",
       "title": "原谅我口袋空空#内容太过真实 #雷州话#雷州#温柔鑫#雷州话改编歌曲",
       "platform": "抖音",
       "creator": "雷州温柔鑫",
-      "date": "",
+      "date": "2025-11-22",
       "url": "https://www.douyin.com/video/7575534419710630629",
       "category": "日常生活",
       "subcategory": "用户采集原片",
@@ -18889,14 +19435,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7575137209864005797",
       "title": "#我的农村生活 #雷州#雷州话#搞笑",
       "platform": "抖音",
       "creator": "雷州温柔鑫",
-      "date": "",
+      "date": "2025-11-21",
       "url": "https://www.douyin.com/video/7575137209864005797",
       "category": "搞笑短剧",
       "subcategory": "用户采集原片",
@@ -18917,14 +19465,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7572922899893068517",
       "title": "要不是你那么假鬼#我乡村生活 #原创视频 #雷州话#雷州#温柔鑫",
       "platform": "抖音",
       "creator": "雷州温柔鑫",
-      "date": "",
+      "date": "2025-11-15",
       "url": "https://www.douyin.com/video/7572922899893068517",
       "category": "日常生活",
       "subcategory": "用户采集原片",
@@ -18945,14 +19495,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7572196123201288443",
       "title": "其他那天婚车的气是我放的#雷州话#雷州#我的乡村生活 #雷州话搞笑#温柔鑫",
       "platform": "抖音",
       "creator": "雷州温柔鑫",
-      "date": "",
+      "date": "2025-11-13",
       "url": "https://www.douyin.com/video/7572196123201288443",
       "category": "搞笑短剧",
       "subcategory": "用户采集原片",
@@ -18973,14 +19525,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7568456896857677413",
       "title": "悄悄放个屁给你 #改编版#雷州话#悄悄做个梦给你方言版#湛江#我的乡村生活",
       "platform": "抖音",
       "creator": "雷州温柔鑫",
-      "date": "",
+      "date": "2025-11-03",
       "url": "https://www.douyin.com/video/7568456896857677413",
       "category": "日常生活",
       "subcategory": "用户采集原片",
@@ -19001,14 +19555,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7567370228809534769",
       "title": "真的是一言难尽#我的乡村生活 #农村生活日常 #新农人计划 #雷州#湛江",
       "platform": "抖音",
       "creator": "雷州温柔鑫",
-      "date": "",
+      "date": "2025-10-31",
       "url": "https://www.douyin.com/video/7567370228809534769",
       "category": "日常生活",
       "subcategory": "用户采集原片",
@@ -19029,14 +19585,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7566603671967321402",
       "title": "愿刷到这条视频的兄弟姐妹越来越好~#新农人计划 #我的农村生活 #雷州话#三农#湛江",
       "platform": "抖音",
       "creator": "雷州温柔鑫",
-      "date": "",
+      "date": "2025-10-29",
       "url": "https://www.douyin.com/video/7566603671967321402",
       "category": "日常生活",
       "subcategory": "用户采集原片",
@@ -19057,14 +19615,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7565856096234556709",
       "title": "红日雷州话搞笑版#雷州#农村生活日常 #农村生活记录 #雷州话 #三农",
       "platform": "抖音",
       "creator": "雷州温柔鑫",
-      "date": "",
+      "date": "2025-10-27",
       "url": "https://www.douyin.com/video/7565856096234556709",
       "category": "搞笑短剧",
       "subcategory": "用户采集原片",
@@ -19085,14 +19645,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7565514841861180709",
       "title": "无语给痔疮哥了#雷州话#三农#我的乡村生活 #雷州#经典回顾",
       "platform": "抖音",
       "creator": "雷州温柔鑫",
-      "date": "",
+      "date": "2025-10-26",
       "url": "https://www.douyin.com/video/7565514841861180709",
       "category": "日常生活",
       "subcategory": "用户采集原片",
@@ -19113,14 +19675,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7565115503535377723",
       "title": "你们还知道雷州还有什么美食吗#雷州话#抖音新农人 #我的乡村生活 #三农 #乡村振兴dou行动",
       "platform": "抖音",
       "creator": "雷州温柔鑫",
-      "date": "",
+      "date": "2025-10-25",
       "url": "https://www.douyin.com/video/7565115503535377723",
       "category": "日常生活",
       "subcategory": "用户采集原片",
@@ -19141,14 +19705,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7564772599605316913",
       "title": "大家还知道雷州有什么雷州美食吗#我的乡村生活 #雷州 #新农人计划 #三农#雷州美食",
       "platform": "抖音",
       "creator": "雷州温柔鑫",
-      "date": "",
+      "date": "2025-10-24",
       "url": "https://www.douyin.com/video/7564772599605316913",
       "category": "日常生活",
       "subcategory": "用户采集原片",
@@ -19169,14 +19735,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7564373761929448753",
       "title": "天气冷了都变懒了#雷州话#我的乡村生活 #农村生活日常 #三农#湛江",
       "platform": "抖音",
       "creator": "雷州温柔鑫",
-      "date": "",
+      "date": "2025-10-23",
       "url": "https://www.douyin.com/video/7564373761929448753",
       "category": "日常生活",
       "subcategory": "用户采集原片",
@@ -19197,14 +19765,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7561032324167716153",
       "title": "今朝有酒今朝醉#我的乡村生活 #新农人计划 #乡村生活 #雷州话#雷州",
       "platform": "抖音",
       "creator": "雷州温柔鑫",
-      "date": "",
+      "date": "2025-10-14",
       "url": "https://www.douyin.com/video/7561032324167716153",
       "category": "日常生活",
       "subcategory": "用户采集原片",
@@ -19225,14 +19795,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7558834962255400251",
       "title": "现钓现煮是一种什么体验#渔民生活 #新农人计划 #钓鱼 #雷州 #湛江",
       "platform": "抖音",
       "creator": "雷州温柔鑫",
-      "date": "",
+      "date": "2025-10-08",
       "url": "https://www.douyin.com/video/7558834962255400251",
       "category": "日常生活",
       "subcategory": "用户采集原片",
@@ -19253,14 +19825,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7555093183361797436",
       "title": "鲁去广州做咪鬼啊#我的乡村生活 #抖音新农人 #雷州#雷州话##上热门抖音热点",
       "platform": "抖音",
       "creator": "雷州温柔鑫",
-      "date": "",
+      "date": "2025-09-28",
       "url": "https://www.douyin.com/video/7555093183361797436",
       "category": "日常生活",
       "subcategory": "用户采集原片",
@@ -19281,14 +19855,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7553624299706961212",
       "title": "台风天+蛤喽饭是一种什么体验？#新农人计划 #三农 #雷州#温柔鑫#台风",
       "platform": "抖音",
       "creator": "雷州温柔鑫",
-      "date": "",
+      "date": "2025-09-24",
       "url": "https://www.douyin.com/video/7553624299706961212",
       "category": "日常生活",
       "subcategory": "用户采集原片",
@@ -19309,14 +19885,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7551016800977980731",
       "title": "少壮不努力 长大干苦力#雷州#湛江#雷州话#温柔鑫#雷州话歌曲",
       "platform": "抖音",
       "creator": "雷州温柔鑫",
-      "date": "",
+      "date": "2025-09-17",
       "url": "https://www.douyin.com/video/7551016800977980731",
       "category": "雷歌与雷剧",
       "subcategory": "用户采集原片",
@@ -19337,14 +19915,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7550275383338716475",
       "title": "尼舅尼舅噜田沟#雷州话#湛江#温柔鑫#雷州#雷州童谣",
       "platform": "抖音",
       "creator": "雷州温柔鑫",
-      "date": "",
+      "date": "2025-09-15",
       "url": "https://www.douyin.com/video/7550275383338716475",
       "category": "童谣与故事",
       "subcategory": "用户采集原片",
@@ -19365,14 +19945,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7549910426369805625",
       "title": "里面的小昆虫00后认识多少#雷州#雷州话#湛江#温柔鑫#雷州话歌曲",
       "platform": "抖音",
       "creator": "雷州温柔鑫",
-      "date": "",
+      "date": "2025-09-14",
       "url": "https://www.douyin.com/video/7549910426369805625",
       "category": "雷歌与雷剧",
       "subcategory": "用户采集原片",
@@ -19393,14 +19975,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7549188177132670267",
       "title": "脚踏实地勤动手 你做什么事都成#雷州#雷州话#湛江#温柔鑫#雷州话歌曲",
       "platform": "抖音",
       "creator": "雷州温柔鑫",
-      "date": "",
+      "date": "2025-09-12",
       "url": "https://www.douyin.com/video/7549188177132670267",
       "category": "雷歌与雷剧",
       "subcategory": "用户采集原片",
@@ -19421,14 +20005,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7548422856499121465",
       "title": "你可能不认识我 但你可能拿过我的原声配视频#雷州话#雷州#湛江#温柔鑫#雷州话歌曲",
       "platform": "抖音",
       "creator": "雷州温柔鑫",
-      "date": "",
+      "date": "2025-09-10",
       "url": "https://www.douyin.com/video/7548422856499121465",
       "category": "雷歌与雷剧",
       "subcategory": "用户采集原片",
@@ -19449,14 +20035,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7547680138230730044",
       "title": "流氓头 摘石榴#雷州童谣#雷州#雷州话#温柔鑫#湛江",
       "platform": "抖音",
       "creator": "雷州温柔鑫",
-      "date": "",
+      "date": "2025-09-08",
       "url": "https://www.douyin.com/video/7547680138230730044",
       "category": "童谣与故事",
       "subcategory": "用户采集原片",
@@ -19477,14 +20065,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7547307417688608057",
       "title": "妹仔屎 搭点板 飞上天 落下海#雷州话#湛江#雷州#温柔鑫#雷州童谣",
       "platform": "抖音",
       "creator": "雷州温柔鑫",
-      "date": "",
+      "date": "2025-09-07",
       "url": "https://www.douyin.com/video/7547307417688608057",
       "category": "童谣与故事",
       "subcategory": "用户采集原片",
@@ -19505,14 +20095,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7545822839015034169",
       "title": "小小候 咱牵麻手去戏楼 硬硬缠她买嘴头#雷州话#湛江#温柔鑫#雷州#雷州话",
       "platform": "抖音",
       "creator": "雷州温柔鑫",
-      "date": "",
+      "date": "2025-09-03",
       "url": "https://www.douyin.com/video/7545822839015034169",
       "category": "日常生活",
       "subcategory": "用户采集原片",
@@ -19533,14 +20125,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7545447242603646267",
       "title": "虫儿飞 虫儿飞 童年去哪找#雷州#雷州话#湛江#温柔鑫#雷州话歌曲",
       "platform": "抖音",
       "creator": "雷州温柔鑫",
-      "date": "",
+      "date": "2025-09-02",
       "url": "https://www.douyin.com/video/7545447242603646267",
       "category": "雷歌与雷剧",
       "subcategory": "用户采集原片",
@@ -19561,14 +20155,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7545077204352814395",
       "title": "总有一首雷州童谣能够唤醒你被尘封的回忆#雷州话#雷州童谣#湛江#温柔鑫#雷州方言",
       "platform": "抖音",
       "creator": "雷州温柔鑫",
-      "date": "",
+      "date": "2025-09-01",
       "url": "https://www.douyin.com/video/7545077204352814395",
       "category": "童谣与故事",
       "subcategory": "用户采集原片",
@@ -19589,14 +20185,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7544335132481211708",
       "title": "你就是我这世人最好的姐妹呀#雷州#雷州话#湛江#温柔鑫#雷州话歌曲",
       "platform": "抖音",
       "creator": "雷州温柔鑫",
-      "date": "",
+      "date": "2025-08-30",
       "url": "https://www.douyin.com/video/7544335132481211708",
       "category": "雷歌与雷剧",
       "subcategory": "用户采集原片",
@@ -19617,14 +20215,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7539513794516634940",
       "title": "树下玩个侬仔啊 已经不是当初#雷州#雷州话#温柔鑫#雷州话歌曲#湛江",
       "platform": "抖音",
       "creator": "雷州温柔鑫",
-      "date": "",
+      "date": "2025-08-17",
       "url": "https://www.douyin.com/video/7539513794516634940",
       "category": "雷歌与雷剧",
       "subcategory": "用户采集原片",
@@ -19645,14 +20245,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7538038849617431867",
       "title": "祝你听到我唱祝福歌 发财之手点赞跟掌声#雷州#雷州话#温柔鑫#湛江#雷州话歌曲",
       "platform": "抖音",
       "creator": "雷州温柔鑫",
-      "date": "",
+      "date": "2025-08-13",
       "url": "https://www.douyin.com/video/7538038849617431867",
       "category": "雷歌与雷剧",
       "subcategory": "用户采集原片",
@@ -19673,14 +20275,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7537667768457514297",
       "title": "欢喜就好雷州话版来咯#雷州#雷州话#温柔鑫#湛江#雷州话歌曲",
       "platform": "抖音",
       "creator": "雷州温柔鑫",
-      "date": "",
+      "date": "2025-08-12",
       "url": "https://www.douyin.com/video/7537667768457514297",
       "category": "雷歌与雷剧",
       "subcategory": "用户采集原片",
@@ -19701,14 +20305,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7537289596088388922",
       "title": "如果有多一张船票 你会跟我回湛江吗#湛江#雷州#雷州话#温柔鑫#雷州话歌曲",
       "platform": "抖音",
       "creator": "雷州温柔鑫",
-      "date": "",
+      "date": "2025-08-11",
       "url": "https://www.douyin.com/video/7537289596088388922",
       "category": "雷歌与雷剧",
       "subcategory": "用户采集原片",
@@ -19729,14 +20335,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7536912434231495995",
       "title": "明天会更好雷州话完整版来咯~#雷州话#温柔鑫#湛江#雷州#雷州话歌曲",
       "platform": "抖音",
       "creator": "雷州温柔鑫",
-      "date": "",
+      "date": "2025-08-10",
       "url": "https://www.douyin.com/video/7536912434231495995",
       "category": "雷歌与雷剧",
       "subcategory": "用户采集原片",
@@ -19757,14 +20365,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7536171803480935737",
       "title": "童年趣事之捡牛屎 大家还有什么好玩的童年趣事呢#雷州#雷州话#温柔鑫#湛江#雷州话歌曲",
       "platform": "抖音",
       "creator": "雷州温柔鑫",
-      "date": "",
+      "date": "2025-08-08",
       "url": "https://www.douyin.com/video/7536171803480935737",
       "category": "雷歌与雷剧",
       "subcategory": "用户采集原片",
@@ -19785,14 +20395,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7535807294082665785",
       "title": "大家上期想听的抓泥鳅来咯 还想听哪首歌可以打在评论区#温柔鑫#雷州#雷州话#湛江#雷州话歌曲",
       "platform": "抖音",
       "creator": "雷州温柔鑫",
-      "date": "",
+      "date": "2025-08-07",
       "url": "https://www.douyin.com/video/7535807294082665785",
       "category": "雷歌与雷剧",
       "subcategory": "用户采集原片",
@@ -19813,14 +20425,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7535080106479734075",
       "title": "吃饭出来咯 出来行街咯~#雷州#雷州话#湛江#温柔鑫#雷州话歌曲",
       "platform": "抖音",
       "creator": "雷州温柔鑫",
-      "date": "",
+      "date": "2025-08-05",
       "url": "https://www.douyin.com/video/7535080106479734075",
       "category": "雷歌与雷剧",
       "subcategory": "用户采集原片",
@@ -19841,14 +20455,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7534319769014848828",
       "title": "这世间都是停留在那时童年#雷州#雷州话#湛江#温柔鑫#雷州歌曲",
       "platform": "抖音",
       "creator": "雷州温柔鑫",
-      "date": "",
+      "date": "2025-08-03",
       "url": "https://www.douyin.com/video/7534319769014848828",
       "category": "日常生活",
       "subcategory": "用户采集原片",
@@ -19869,14 +20485,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7533950166417313082",
       "title": "老歌加上雷州童谣是什么体验#雷州话#湛江#温柔鑫#雷州#雷州童谣",
       "platform": "抖音",
       "creator": "雷州温柔鑫",
-      "date": "",
+      "date": "2025-08-02",
       "url": "https://www.douyin.com/video/7533950166417313082",
       "category": "童谣与故事",
       "subcategory": "用户采集原片",
@@ -19897,14 +20515,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7533579747197701434",
       "title": "你还听过哪些雷州话童谣呢 评论区交流一下#雷州话#雷州#温柔鑫#雷州童谣#湛江",
       "platform": "抖音",
       "creator": "雷州温柔鑫",
-      "date": "",
+      "date": "2025-08-01",
       "url": "https://www.douyin.com/video/7533579747197701434",
       "category": "童谣与故事",
       "subcategory": "用户采集原片",
@@ -19925,14 +20545,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7533207545033280826",
       "title": "坐沙滩 数海浪 想跟你吹海风#湛江#温柔鑫#雷州话#雷州话歌曲",
       "platform": "抖音",
       "creator": "雷州温柔鑫",
-      "date": "",
+      "date": "2025-07-31",
       "url": "https://www.douyin.com/video/7533207545033280826",
       "category": "雷歌与雷剧",
       "subcategory": "用户采集原片",
@@ -19953,14 +20575,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7531716899792047417",
       "title": "可惜你不是雷州人，听不懂雷州话的含金量#雷州#湛江#温柔鑫#雷州话#雷州话歌曲",
       "platform": "抖音",
       "creator": "雷州温柔鑫",
-      "date": "",
+      "date": "2025-07-27",
       "url": "https://www.douyin.com/video/7531716899792047417",
       "category": "雷歌与雷剧",
       "subcategory": "用户采集原片",
@@ -19981,14 +20605,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7526904441624235322",
       "title": "光阴的故事雷州话版#雷州#雷州话#温柔鑫#湛江#我i湛江这座城",
       "platform": "抖音",
       "creator": "雷州温柔鑫",
-      "date": "",
+      "date": "2025-07-14",
       "url": "https://www.douyin.com/video/7526904441624235322",
       "category": "雷歌与雷剧",
       "subcategory": "用户采集原片",
@@ -20009,14 +20635,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7526171173459610939",
       "title": "兄弟 好久不见 在哪个城市#雷州#雷州话#温柔鑫#湛江#雷州话歌曲",
       "platform": "抖音",
       "creator": "雷州温柔鑫",
-      "date": "",
+      "date": "2025-07-12",
       "url": "https://www.douyin.com/video/7526171173459610939",
       "category": "雷歌与雷剧",
       "subcategory": "用户采集原片",
@@ -20037,14 +20665,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7525790441276394809",
       "title": "风和日丽天蓝蓝 那就是大湛江#上热门上热门 #温柔鑫#雷州#雷州话#湛江",
       "platform": "抖音",
       "creator": "雷州温柔鑫",
-      "date": "",
+      "date": "2025-07-11",
       "url": "https://www.douyin.com/video/7525790441276394809",
       "category": "日常生活",
       "subcategory": "用户采集原片",
@@ -20065,14 +20695,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7525431813645520186",
       "title": "吃饭没~#雷州话#温柔鑫#雷州#湛江#雷州话歌曲",
       "platform": "抖音",
       "creator": "雷州温柔鑫",
-      "date": "",
+      "date": "2025-07-10",
       "url": "https://www.douyin.com/video/7525431813645520186",
       "category": "雷歌与雷剧",
       "subcategory": "用户采集原片",
@@ -20093,14 +20725,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7525036408419994940",
       "title": "明天会更好雷州话完整版#温柔鑫#湛江#雷州#雷州话#雷州歌曲",
       "platform": "抖音",
       "creator": "雷州温柔鑫",
-      "date": "",
+      "date": "2025-07-09",
       "url": "https://www.douyin.com/video/7525036408419994940",
       "category": "日常生活",
       "subcategory": "用户采集原片",
@@ -20121,14 +20755,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7524697847960702265",
       "title": "拉小外甥女营业#雷州话#雷州#湛江#温柔鑫#雷州话歌曲",
       "platform": "抖音",
       "creator": "雷州温柔鑫",
-      "date": "",
+      "date": "2025-07-08",
       "url": "https://www.douyin.com/video/7524697847960702265",
       "category": "雷歌与雷剧",
       "subcategory": "用户采集原片",
@@ -20149,14 +20785,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7524321320604667196",
       "title": "早知道爱情让人受罪 感情不太完美 付出的爱收不回#雷州话#雷州#湛江#温柔鑫#我i湛江这座车城",
       "platform": "抖音",
       "creator": "雷州温柔鑫",
-      "date": "",
+      "date": "2025-07-07",
       "url": "https://www.douyin.com/video/7524321320604667196",
       "category": "日常生活",
       "subcategory": "用户采集原片",
@@ -20177,14 +20815,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7509469884364524857",
       "title": "长大后世界 多是为金钱 快乐该去哪里寻#雷州#雷州话#温柔鑫#湛江#我i湛江这座城",
       "platform": "抖音",
       "creator": "雷州温柔鑫",
-      "date": "",
+      "date": "2025-05-28",
       "url": "https://www.douyin.com/video/7509469884364524857",
       "category": "日常生活",
       "subcategory": "用户采集原片",
@@ -20205,14 +20845,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7508352793075109179",
       "title": "实在无招就玩七仔 角钱无中就玩列仔#雷州话#湛江#温柔鑫#雷州#雷州话搞笑",
       "platform": "抖音",
       "creator": "雷州温柔鑫",
-      "date": "",
+      "date": "2025-05-25",
       "url": "https://www.douyin.com/video/7508352793075109179",
       "category": "搞笑短剧",
       "subcategory": "用户采集原片",
@@ -20233,14 +20875,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7507990849977732410",
       "title": "如果我成为富婆#雷州#雷州话#湛江#温柔鑫#雷州话搞笑",
       "platform": "抖音",
       "creator": "雷州温柔鑫",
-      "date": "",
+      "date": "2025-05-24",
       "url": "https://www.douyin.com/video/7507990849977732410",
       "category": "搞笑短剧",
       "subcategory": "用户采集原片",
@@ -20261,14 +20905,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7502784440675503419",
       "title": "你这个爱情骗子#雷州 #雷州话#温柔鑫#湛江#雷州话搞笑",
       "platform": "抖音",
       "creator": "雷州温柔鑫",
-      "date": "",
+      "date": "2025-05-10",
       "url": "https://www.douyin.com/video/7502784440675503419",
       "category": "搞笑短剧",
       "subcategory": "用户采集原片",
@@ -20289,14 +20935,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7502428366080249146",
       "title": "琳琳 琴琴 明明 婷婷 平平 盈盈 如如 莹莹 欣欣 茜茜 芊芊 珍珍 怡怡 琪琪 圆圆 琦琦 漫漫 灿灿以及我的185位前任 你们还好吗#雷州 #雷州话 #湛江 #温柔鑫#雷州歌",
       "platform": "抖音",
       "creator": "雷州温柔鑫",
-      "date": "",
+      "date": "2025-05-09",
       "url": "https://www.douyin.com/video/7502428366080249146",
       "category": "日常生活",
       "subcategory": "用户采集原片",
@@ -20317,14 +20965,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7502050807539256636",
       "title": "少年寒中困#雷州 #雷州话 #湛江 #温柔鑫#雷州话搞笑",
       "platform": "抖音",
       "creator": "雷州温柔鑫",
-      "date": "",
+      "date": "2025-05-08",
       "url": "https://www.douyin.com/video/7502050807539256636",
       "category": "搞笑短剧",
       "subcategory": "用户采集原片",
@@ -20345,14 +20995,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7500954462576987449",
       "title": "铺仔里面划奖鱼塘里面噶辣鱼#雷州 #雷州话 #湛江 #大展宏图 #温柔鑫",
       "platform": "抖音",
       "creator": "雷州温柔鑫",
-      "date": "",
+      "date": "2025-05-05",
       "url": "https://www.douyin.com/video/7500954462576987449",
       "category": "日常生活",
       "subcategory": "用户采集原片",
@@ -20373,14 +21025,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7500553939062918457",
       "title": "我信过不该信的人 也爱过不该爱的人#雷州 #雷州话 #湛江 #雷州方言 #温柔鑫",
       "platform": "抖音",
       "creator": "雷州温柔鑫",
-      "date": "",
+      "date": "2025-05-04",
       "url": "https://www.douyin.com/video/7500553939062918457",
       "category": "日常生活",
       "subcategory": "用户采集原片",
@@ -20401,14 +21055,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7499467156053265723",
       "title": "雷州话经典歌曲 听过的都多大了#雷州 #雷州话 #湛江 #雷州方言 #温柔鑫",
       "platform": "抖音",
       "creator": "雷州温柔鑫",
-      "date": "",
+      "date": "2025-05-01",
       "url": "https://www.douyin.com/video/7499467156053265723",
       "category": "日常生活",
       "subcategory": "用户采集原片",
@@ -20429,14 +21085,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7499073193778695481",
       "title": "我飞牛是去按给蚊 #雷州 #雷州话 #湛江 #雷州方言 #温柔鑫",
       "platform": "抖音",
       "creator": "雷州温柔鑫",
-      "date": "",
+      "date": "2025-04-30",
       "url": "https://www.douyin.com/video/7499073193778695481",
       "category": "日常生活",
       "subcategory": "用户采集原片",
@@ -20457,14 +21115,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7498703737948179769",
       "title": "我帮人铺列上过坎 从天归铺到了天暗#雷州#雷州话#湛江#温柔鑫#雷州话搞笑",
       "platform": "抖音",
       "creator": "雷州温柔鑫",
-      "date": "",
+      "date": "2025-04-29",
       "url": "https://www.douyin.com/video/7498703737948179769",
       "category": "搞笑短剧",
       "subcategory": "用户采集原片",
@@ -20485,14 +21145,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7498334086261263674",
       "title": "偷一辈子立不了案#雷州话#雷州#湛江#温柔鑫#雷州话搞笑",
       "platform": "抖音",
       "creator": "雷州温柔鑫",
-      "date": "",
+      "date": "2025-04-28",
       "url": "https://www.douyin.com/video/7498334086261263674",
       "category": "搞笑短剧",
       "subcategory": "用户采集原片",
@@ -20513,14 +21175,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7496491472058322233",
       "title": "鬼抓你 你这个校校胶吹#雷州方言 #湛江 #雷州话#温柔鑫 #雷州",
       "platform": "抖音",
       "creator": "雷州温柔鑫",
-      "date": "",
+      "date": "2025-04-23",
       "url": "https://www.douyin.com/video/7496491472058322233",
       "category": "日常生活",
       "subcategory": "用户采集原片",
@@ -20541,14 +21205,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7495362746070879545",
       "title": "想起最美的童年 跟你打波几#我的乡村生活 #湛江 #雷州方言 #雷州话#温柔鑫",
       "platform": "抖音",
       "creator": "雷州温柔鑫",
-      "date": "",
+      "date": "2025-04-20",
       "url": "https://www.douyin.com/video/7495362746070879545",
       "category": "日常生活",
       "subcategory": "用户采集原片",
@@ -20569,14 +21235,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7492784848453635387",
       "title": "做做夏咯嘞#雷州话#雷州#温柔鑫#湛江#雷州话改编歌曲",
       "platform": "抖音",
       "creator": "雷州温柔鑫",
-      "date": "",
+      "date": "2025-04-13",
       "url": "https://www.douyin.com/video/7492784848453635387",
       "category": "日常生活",
       "subcategory": "用户采集原片",
@@ -20597,14 +21265,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7491640842612968763",
       "title": "用雷州话唱来去打工是什么体验#雷州#雷州话#湛江#温柔鑫#来去打工",
       "platform": "抖音",
       "creator": "雷州温柔鑫",
-      "date": "",
+      "date": "2025-04-10",
       "url": "https://www.douyin.com/video/7491640842612968763",
       "category": "日常生活",
       "subcategory": "用户采集原片",
@@ -20625,14 +21295,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7491284348830764347",
       "title": "各位姐妹们 你们家老公也是这样子吗 说出来让我心理平衡一下#雷州#雷州话#温柔鑫#湛江#小米su7",
       "platform": "抖音",
       "creator": "雷州温柔鑫",
-      "date": "",
+      "date": "2025-04-09",
       "url": "https://www.douyin.com/video/7491284348830764347",
       "category": "日常生活",
       "subcategory": "用户采集原片",
@@ -20653,14 +21325,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7490903222320631100",
       "title": "雷州话版搞笑改编歌曲#雷州#雷州话#温柔鑫#湛江#雷州话搞笑",
       "platform": "抖音",
       "creator": "雷州温柔鑫",
-      "date": "",
+      "date": "2025-04-08",
       "url": "https://www.douyin.com/video/7490903222320631100",
       "category": "雷歌与雷剧",
       "subcategory": "用户采集原片",
@@ -20681,14 +21355,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7484991085744327994",
       "title": "还没到九点半都不知道谁家的楼矮#雷州话#雷州#湛江#温柔鑫#雷州话搞笑",
       "platform": "抖音",
       "creator": "雷州温柔鑫",
-      "date": "",
+      "date": "2025-03-23",
       "url": "https://www.douyin.com/video/7484991085744327994",
       "category": "搞笑短剧",
       "subcategory": "用户采集原片",
@@ -20709,14 +21385,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7484595461228367161",
       "title": "艾特出你兄弟介绍给她#雷州#雷州话#雷州话搞笑#温柔鑫#湛江",
       "platform": "抖音",
       "creator": "雷州温柔鑫",
-      "date": "",
+      "date": "2025-03-22",
       "url": "https://www.douyin.com/video/7484595461228367161",
       "category": "搞笑短剧",
       "subcategory": "用户采集原片",
@@ -20737,14 +21415,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7483858731172711740",
       "title": "有何不可雷州话搞笑版#雷州#雷州话#温柔鑫#湛江#雷州话搞笑",
       "platform": "抖音",
       "creator": "雷州温柔鑫",
-      "date": "",
+      "date": "2025-03-20",
       "url": "https://www.douyin.com/video/7483858731172711740",
       "category": "搞笑短剧",
       "subcategory": "用户采集原片",
@@ -20765,14 +21445,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7483470587122273593",
       "title": "大家还知道雷州还有什么仔呢#雷州#雷州话#温柔鑫#湛江#我讲普通话你说口音有点重雷州话版",
       "platform": "抖音",
       "creator": "雷州温柔鑫",
-      "date": "",
+      "date": "2025-03-19",
       "url": "https://www.douyin.com/video/7483470587122273593",
       "category": "雷歌与雷剧",
       "subcategory": "用户采集原片",
@@ -20793,14 +21475,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7482750090147351868",
       "title": "大家觉得我算的对不对呢#雷州话#雷州#温柔鑫#湛江#雷州话搞笑",
       "platform": "抖音",
       "creator": "雷州温柔鑫",
-      "date": "",
+      "date": "2025-03-17",
       "url": "https://www.douyin.com/video/7482750090147351868",
       "category": "搞笑短剧",
       "subcategory": "用户采集原片",
@@ -20821,14 +21505,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7482005352834223420",
       "title": "当口袋凑不出五块钱的客官来到肠粉店#雷州#雷州话#温柔鑫#湛江#我i湛江这座城",
       "platform": "抖音",
       "creator": "雷州温柔鑫",
-      "date": "",
+      "date": "2025-03-15",
       "url": "https://www.douyin.com/video/7482005352834223420",
       "category": "日常生活",
       "subcategory": "用户采集原片",
@@ -20849,14 +21535,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7480545463293316410",
       "title": "用雷州话唱等一分钟雷州话版会有人点赞嘛#雷州话#雷州#雷州同城#湛江#温柔鑫",
       "platform": "抖音",
       "creator": "雷州温柔鑫",
-      "date": "",
+      "date": "2025-03-11",
       "url": "https://www.douyin.com/video/7480545463293316410",
       "category": "雷歌与雷剧",
       "subcategory": "用户采集原片",
@@ -20877,14 +21565,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7472752129258671420",
       "title": "可不可以跟我回湛江#雷州话#雷州#湛江#我i湛江#温柔鑫",
       "platform": "抖音",
       "creator": "雷州温柔鑫",
-      "date": "",
+      "date": "2025-02-18",
       "url": "https://www.douyin.com/video/7472752129258671420",
       "category": "日常生活",
       "subcategory": "用户采集原片",
@@ -20905,14 +21595,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7472375955583978809",
       "title": "祝大家出外求财财到手在家创业业兴旺#雷州#雷州话#湛江#我i湛江这座城 #温柔鑫",
       "platform": "抖音",
       "creator": "雷州温柔鑫",
-      "date": "",
+      "date": "2025-02-17",
       "url": "https://www.douyin.com/video/7472375955583978809",
       "category": "日常生活",
       "subcategory": "用户采集原片",
@@ -20933,14 +21625,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7470097490868489529",
       "title": "世人只知道粵西人封建迷信；却不知粵西人拜神祈福第一句便是风调雨顺、国泰民安，如此有格局的祈福 你们觉得封建迷信吗#我i湛江这座城 #雷州同城 #湛江年例 #非遗文化 #温柔鑫",
       "platform": "抖音",
       "creator": "雷州温柔鑫",
-      "date": "",
+      "date": "2025-02-11",
       "url": "https://www.douyin.com/video/7470097490868489529",
       "category": "日常生活",
       "subcategory": "用户采集原片",
@@ -20961,14 +21655,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7469745390498106682",
       "title": "元宵到 满街鞭炮 好运跟着来到#祝福你雷州话版#雷州话#年例 #雷州同城#湛江年例",
       "platform": "抖音",
       "creator": "雷州温柔鑫",
-      "date": "",
+      "date": "2025-02-10",
       "url": "https://www.douyin.com/video/7469745390498106682",
       "category": "雷歌与雷剧",
       "subcategory": "用户采集原片",
@@ -20989,14 +21685,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7467926123498835259",
       "title": "年轻不懂爱雷州话版#雷州话#雷州同城#湛江#温柔鑫#年轻不懂爱",
       "platform": "抖音",
       "creator": "雷州温柔鑫",
-      "date": "",
+      "date": "2025-02-05",
       "url": "https://www.douyin.com/video/7467926123498835259",
       "category": "雷歌与雷剧",
       "subcategory": "用户采集原片",
@@ -21017,14 +21715,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7465333733269327163",
       "title": "祝你顺风顺水顺财神 祝你金银财宝跟着转#雷州话#雷州#温柔鑫#湛江#我i湛江这座城",
       "platform": "抖音",
       "creator": "雷州温柔鑫",
-      "date": "",
+      "date": "2025-01-29",
       "url": "https://www.douyin.com/video/7465333733269327163",
       "category": "日常生活",
       "subcategory": "用户采集原片",
@@ -21045,14 +21745,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7463107248558968122",
       "title": "你们来自湛江哪里，今年回家过年吗？#雷州#雷州话#温柔鑫#湛江#我i湛江这座城",
       "platform": "抖音",
       "creator": "雷州温柔鑫",
-      "date": "",
+      "date": "2025-01-23",
       "url": "https://www.douyin.com/video/7463107248558968122",
       "category": "日常生活",
       "subcategory": "用户采集原片",
@@ -21073,14 +21775,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7462334692688268604",
       "title": "拜年雷州话版完整版来咯#雷州话#雷州同城#温柔鑫 #湛江#拜年雷州话版",
       "platform": "抖音",
       "creator": "雷州温柔鑫",
-      "date": "",
+      "date": "2025-01-21",
       "url": "https://www.douyin.com/video/7462334692688268604",
       "category": "雷歌与雷剧",
       "subcategory": "用户采集原片",
@@ -21101,14 +21805,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7460484882267917627",
       "title": "你讲今生永不离你会对我情绵绵#雷州同城#雷州#温柔鑫#湛江#我i湛江这座城",
       "platform": "抖音",
       "creator": "雷州温柔鑫",
-      "date": "",
+      "date": "2025-01-16",
       "url": "https://www.douyin.com/video/7460484882267917627",
       "category": "日常生活",
       "subcategory": "用户采集原片",
@@ -21129,14 +21835,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7455291373839748409",
       "title": "当这首我讨去行街重新响起 你又会想起哪个阶段的自己呢？#雷州同城#雷州话#温柔鑫#我i湛江这座城 #湛江",
       "platform": "抖音",
       "creator": "雷州温柔鑫",
-      "date": "",
+      "date": "2025-01-02",
       "url": "https://www.douyin.com/video/7455291373839748409",
       "category": "日常生活",
       "subcategory": "用户采集原片",
@@ -21157,14 +21865,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7454925945015749948",
       "title": "我想带你回到湛江 回到我的家乡#改编歌曲 #雷州话#雷州同城#我i湛江这座城 #温柔鑫",
       "platform": "抖音",
       "creator": "雷州温柔鑫",
-      "date": "",
+      "date": "2025-01-01",
       "url": "https://www.douyin.com/video/7454925945015749948",
       "category": "日常生活",
       "subcategory": "用户采集原片",
@@ -21185,14 +21895,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7454530035257593147",
       "title": "一个月后你回到雷州哪个镇 我先来 客路镇#我i湛江这座城 #湛江 #雷州同城 #温柔鑫#雷州话",
       "platform": "抖音",
       "creator": "雷州温柔鑫",
-      "date": "",
+      "date": "2024-12-31",
       "url": "https://www.douyin.com/video/7454530035257593147",
       "category": "日常生活",
       "subcategory": "用户采集原片",
@@ -21213,14 +21925,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7454171247383940410",
       "title": "昨天晚上我给财神打了个电话，告诉他到蛇年谁财都发大大#雷州同城#雷州话#湛江#我i湛江这座城 #温柔鑫",
       "platform": "抖音",
       "creator": "雷州温柔鑫",
-      "date": "",
+      "date": "2024-12-30",
       "url": "https://www.douyin.com/video/7454171247383940410",
       "category": "日常生活",
       "subcategory": "用户采集原片",
@@ -21241,14 +21955,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7453796187854867772",
       "title": "当熟悉的旋律响起 你会想起谁呢#雷州同城#雷州话#湛江#温柔鑫#改编歌曲",
       "platform": "抖音",
       "creator": "雷州温柔鑫",
-      "date": "",
+      "date": "2024-12-29",
       "url": "https://www.douyin.com/video/7453796187854867772",
       "category": "日常生活",
       "subcategory": "用户采集原片",
@@ -21269,14 +21985,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7453401472017943867",
       "title": "如果用雷州话唱潮汕话歌曲是什么体验？#雷州同城#湛江#温柔鑫#潮汕话跟雷州话有多相似 #雷州话",
       "platform": "抖音",
       "creator": "雷州温柔鑫",
-      "date": "",
+      "date": "2024-12-28",
       "url": "https://www.douyin.com/video/7453401472017943867",
       "category": "日常生活",
       "subcategory": "用户采集原片",
@@ -21297,14 +22015,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7453054774213217593",
       "title": "很快就要过新年 新的一年更如意 #雷州话#雷州同城#湛江#我i湛江这座城 #温柔鑫",
       "platform": "抖音",
       "creator": "雷州温柔鑫",
-      "date": "",
+      "date": "2024-12-27",
       "url": "https://www.douyin.com/video/7453054774213217593",
       "category": "日常生活",
       "subcategory": "用户采集原片",
@@ -21325,14 +22045,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7452669742214696250",
       "title": "金蛇欢唱迎新年 祝福大家赚大钱#雷州话#湛江#雷州同城#拜年雷州话版 #温柔鑫",
       "platform": "抖音",
       "creator": "雷州温柔鑫",
-      "date": "",
+      "date": "2024-12-26",
       "url": "https://www.douyin.com/video/7452669742214696250",
       "category": "雷歌与雷剧",
       "subcategory": "用户采集原片",
@@ -21353,14 +22075,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7452309704769899834",
       "title": "在雷州，新年见面第一句话会说什么#雷州#雷州话#湛江#温柔鑫#我i湛江这座城",
       "platform": "抖音",
       "creator": "雷州温柔鑫",
-      "date": "",
+      "date": "2024-12-25",
       "url": "https://www.douyin.com/video/7452309704769899834",
       "category": "日常生活",
       "subcategory": "用户采集原片",
@@ -21381,14 +22105,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7446003756124130620",
       "title": "担去湛江哈上上又回到陈家桥#雷州#雷州话#湛江#雷州话搞笑 #温柔鑫",
       "platform": "抖音",
       "creator": "雷州温柔鑫",
-      "date": "",
+      "date": "2024-12-08",
       "url": "https://www.douyin.com/video/7446003756124130620",
       "category": "搞笑短剧",
       "subcategory": "用户采集原片",
@@ -21409,14 +22135,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7445632707431796028",
       "title": "都是有做就呐有吃#雷州#雷州话教学 #湛江#我i湛江这座城 #温柔鑫",
       "platform": "抖音",
       "creator": "雷州温柔鑫",
-      "date": "",
+      "date": "2024-12-07",
       "url": "https://www.douyin.com/video/7445632707431796028",
       "category": "雷州话教学",
       "subcategory": "用户采集原片",
@@ -21437,14 +22165,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7444536287563894074",
       "title": "用雷州话唱玉堂春跟潮汕话有多相似#雷州#湛江#温柔鑫#我i湛江这座城 #雷州话",
       "platform": "抖音",
       "creator": "雷州温柔鑫",
-      "date": "",
+      "date": "2024-12-04",
       "url": "https://www.douyin.com/video/7444536287563894074",
       "category": "日常生活",
       "subcategory": "用户采集原片",
@@ -21465,14 +22195,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7441935250483072316",
       "title": "我名叫妃八总是自己睡#雷州#雷州话#湛江#温柔鑫#我i湛江这座城",
       "platform": "抖音",
       "creator": "雷州温柔鑫",
-      "date": "",
+      "date": "2024-11-27",
       "url": "https://www.douyin.com/video/7441935250483072316",
       "category": "日常生活",
       "subcategory": "用户采集原片",
@@ -21493,14 +22225,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7440098320770485561",
       "title": "普通话不懂 白话不会讲#一本正经飚方言 #我i湛江这座城 #雷剧雷歌 #雷州话#雷州方言",
       "platform": "抖音",
       "creator": "雷州温柔鑫",
-      "date": "",
+      "date": "2024-11-22",
       "url": "https://www.douyin.com/video/7440098320770485561",
       "category": "雷歌与雷剧",
       "subcategory": "用户采集原片",
@@ -21521,14 +22255,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7439345026812972346",
       "title": "叫你去做海 你又去做北代#dou上热门 #湛江雷州 #雷州话#我i湛江这座城 #雷州同城",
       "platform": "抖音",
       "creator": "雷州温柔鑫",
-      "date": "",
+      "date": "2024-11-20",
       "url": "https://www.douyin.com/video/7439345026812972346",
       "category": "日常生活",
       "subcategory": "用户采集原片",
@@ -21549,14 +22285,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7435626880528567612",
       "title": "你爱他 你爱咯 你爱他跟他走咯#我i湛江这座城 #湛江 #雷州#雷州话#温柔鑫",
       "platform": "抖音",
       "creator": "雷州温柔鑫",
-      "date": "",
+      "date": "2024-11-10",
       "url": "https://www.douyin.com/video/7435626880528567612",
       "category": "日常生活",
       "subcategory": "用户采集原片",
@@ -21577,14 +22315,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7432625504957549883",
       "title": "雷州特色美食\"耳东拿鲁\" #雷州话#温柔鑫#湛江#雷州#我i湛江这座城",
       "platform": "抖音",
       "creator": "雷州温柔鑫",
-      "date": "",
+      "date": "2024-11-02",
       "url": "https://www.douyin.com/video/7432625504957549883",
       "category": "日常生活",
       "subcategory": "用户采集原片",
@@ -21605,14 +22345,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7431147370848472379",
       "title": "好多朋友让我试试苦恋这首歌 今天他来咯#温柔鑫#雷州#湛江#雷州话#我i湛江这座城",
       "platform": "抖音",
       "creator": "雷州温柔鑫",
-      "date": "",
+      "date": "2024-10-29",
       "url": "https://www.douyin.com/video/7431147370848472379",
       "category": "日常生活",
       "subcategory": "用户采集原片",
@@ -21633,14 +22375,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7430437733618781499",
       "title": "用雷州话唱彩云飞是什么体验#温柔鑫#湛江#雷州#雷州话#我i湛江这座城",
       "platform": "抖音",
       "creator": "雷州温柔鑫",
-      "date": "",
+      "date": "2024-10-27",
       "url": "https://www.douyin.com/video/7430437733618781499",
       "category": "日常生活",
       "subcategory": "用户采集原片",
@@ -21661,14 +22405,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7430052240381005114",
       "title": "用雷州话唱\"隔夜茶\"是什么体验？#温柔鑫#我i湛江这座城 #雷州#湛江#雷州话",
       "platform": "抖音",
       "creator": "雷州温柔鑫",
-      "date": "",
+      "date": "2024-10-26",
       "url": "https://www.douyin.com/video/7430052240381005114",
       "category": "日常生活",
       "subcategory": "用户采集原片",
@@ -21689,14 +22435,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7429692776851311932",
       "title": "小时无读书 读书 通日上网打电子#温柔鑫#雷州#湛江#我i湛江这座城 #雷州话",
       "platform": "抖音",
       "creator": "雷州温柔鑫",
-      "date": "",
+      "date": "2024-10-25",
       "url": "https://www.douyin.com/video/7429692776851311932",
       "category": "日常生活",
       "subcategory": "用户采集原片",
@@ -21717,14 +22465,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7428940955190857018",
       "title": "前夜辉行去客路 碰着个娘#温柔鑫#我i湛江这座城 #雷州#湛江#雷州话",
       "platform": "抖音",
       "creator": "雷州温柔鑫",
-      "date": "",
+      "date": "2024-10-23",
       "url": "https://www.douyin.com/video/7428940955190857018",
       "category": "日常生活",
       "subcategory": "用户采集原片",
@@ -21745,14 +22495,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7428553792435572027",
       "title": "我打工了一生 做到下班不敢开灯#温柔鑫 #我i湛江这座城 #湛江#雷州#雷州话",
       "platform": "抖音",
       "creator": "雷州温柔鑫",
-      "date": "",
+      "date": "2024-10-22",
       "url": "https://www.douyin.com/video/7428553792435572027",
       "category": "日常生活",
       "subcategory": "用户采集原片",
@@ -21773,14 +22525,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7427812566103067961",
       "title": "原创方言歌曲 全网征集歌名#我i湛江这座城 #雷州 #湛江 #雷州话#温柔鑫",
       "platform": "抖音",
       "creator": "雷州温柔鑫",
-      "date": "",
+      "date": "2024-10-20",
       "url": "https://www.douyin.com/video/7427812566103067961",
       "category": "雷歌与雷剧",
       "subcategory": "用户采集原片",
@@ -21801,14 +22555,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7427441612734631228",
       "title": "想鲁想到瓦心疼#温柔鑫#我i湛江这座城 #雷州#湛江#雷州话",
       "platform": "抖音",
       "creator": "雷州温柔鑫",
-      "date": "",
+      "date": "2024-10-19",
       "url": "https://www.douyin.com/video/7427441612734631228",
       "category": "日常生活",
       "subcategory": "用户采集原片",
@@ -21829,14 +22585,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7425577154215234873",
       "title": "听过这首歌的现在多少岁了#温柔鑫#我i湛江这座城 #雷州话 #湛江#雷州",
       "platform": "抖音",
       "creator": "雷州温柔鑫",
-      "date": "",
+      "date": "2024-10-14",
       "url": "https://www.douyin.com/video/7425577154215234873",
       "category": "日常生活",
       "subcategory": "用户采集原片",
@@ -21857,14 +22615,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7424850979004124443",
       "title": "天若有情天也老 没有什么永不变#雷州方言 #我i湛江这座城 #湛江 #雷州 #温柔鑫",
       "platform": "抖音",
       "creator": "雷州温柔鑫",
-      "date": "",
+      "date": "2024-10-12",
       "url": "https://www.douyin.com/video/7424850979004124443",
       "category": "日常生活",
       "subcategory": "用户采集原片",
@@ -21885,14 +22645,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7424507016929889546",
       "title": "用雷州话唱潮汕话《追梦人》是什么体验？#我i湛江这座城 #湛江 #雷州方言 #温柔鑫#雷州话",
       "platform": "抖音",
       "creator": "雷州温柔鑫",
-      "date": "",
+      "date": "2024-10-11",
       "url": "https://www.douyin.com/video/7424507016929889546",
       "category": "日常生活",
       "subcategory": "用户采集原片",
@@ -21913,14 +22675,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7424101107380669754",
       "title": "姑娘再莫犟#我i湛江这座城 #雷州话#湛江#雷州#温柔鑫",
       "platform": "抖音",
       "creator": "雷州温柔鑫",
-      "date": "",
+      "date": "2024-10-10",
       "url": "https://www.douyin.com/video/7424101107380669754",
       "category": "日常生活",
       "subcategory": "用户采集原片",
@@ -21941,14 +22705,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7423726460449459493",
       "title": "对面的尼婆看过来 #我i湛江这座城 #雷州话 #温柔鑫#湛江 #雷州",
       "platform": "抖音",
       "creator": "雷州温柔鑫",
-      "date": "",
+      "date": "2024-10-09",
       "url": "https://www.douyin.com/video/7423726460449459493",
       "category": "日常生活",
       "subcategory": "用户采集原片",
@@ -21969,14 +22735,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7421160373232962853",
       "title": "用雷州话唱玉堂春是什么体验？#雷州方言 #我i湛江这座城 #湛江 #广东雷州 #温柔鑫",
       "platform": "抖音",
       "creator": "雷州温柔鑫",
-      "date": "",
+      "date": "2024-10-02",
       "url": "https://www.douyin.com/video/7421160373232962853",
       "category": "日常生活",
       "subcategory": "用户采集原片",
@@ -21997,14 +22765,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7418536928599084325",
       "title": "用雷州话唱年轻不懂爱跟潮汕话有多相似#雷州话#我i湛江这座城 #湛江#雷州方言#闽南语",
       "platform": "抖音",
       "creator": "雷州温柔鑫",
-      "date": "",
+      "date": "2024-09-25",
       "url": "https://www.douyin.com/video/7418536928599084325",
       "category": "日常生活",
       "subcategory": "用户采集原片",
@@ -22025,14 +22795,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7415563982573997350",
       "title": "祝你听到我唱祝福歌 发财之手点赞和掌声#我i湛江这座城 #湛江方言教学 #雷州#雷州#雷州话歌曲",
       "platform": "抖音",
       "creator": "雷州温柔鑫",
-      "date": "",
+      "date": "2024-09-17",
       "url": "https://www.douyin.com/video/7415563982573997350",
       "category": "雷歌与雷剧",
       "subcategory": "用户采集原片",
@@ -22053,14 +22825,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7415200179013324069",
       "title": "十七岁时候不懂事 头脑也糊涂#雷州方言 #湛江 #我i湛江这座城 #广东雷州 #湛江方言教学",
       "platform": "抖音",
       "creator": "雷州温柔鑫",
-      "date": "",
+      "date": "2024-09-16",
       "url": "https://www.douyin.com/video/7415200179013324069",
       "category": "日常生活",
       "subcategory": "用户采集原片",
@@ -22081,14 +22855,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7414090984977468682",
       "title": "西楼儿女之打工儿女雷州话版#雷州方言 #湛江 #雷州 #雷州同城 #我i湛江这座城",
       "platform": "抖音",
       "creator": "雷州温柔鑫",
-      "date": "",
+      "date": "2024-09-13",
       "url": "https://www.douyin.com/video/7414090984977468682",
       "category": "雷歌与雷剧",
       "subcategory": "用户采集原片",
@@ -22109,14 +22885,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7413361870733692211",
       "title": "因咪与我分离 为什么无说是游戏#雷州 #湛江 #雷州方言 #我i湛江这座城",
       "platform": "抖音",
       "creator": "雷州温柔鑫",
-      "date": "",
+      "date": "2024-09-11",
       "url": "https://www.douyin.com/video/7413361870733692211",
       "category": "日常生活",
       "subcategory": "用户采集原片",
@@ -22137,14 +22915,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7412990216601898266",
       "title": "是我傻是我疯是我天刮穿裤中#雷州#湛江#雷州方言#我i湛江这座城",
       "platform": "抖音",
       "creator": "雷州温柔鑫",
-      "date": "",
+      "date": "2024-09-10",
       "url": "https://www.douyin.com/video/7412990216601898266",
       "category": "日常生活",
       "subcategory": "用户采集原片",
@@ -22165,14 +22945,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7412617421250497843",
       "title": "朋友啊 做夏咯嘞#雷州方言 #雷州 #湛江 #我i湛江这座城 #广东雷州",
       "platform": "抖音",
       "creator": "雷州温柔鑫",
-      "date": "",
+      "date": "2024-09-09",
       "url": "https://www.douyin.com/video/7412617421250497843",
       "category": "日常生活",
       "subcategory": "用户采集原片",
@@ -22193,14 +22975,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7411867242897460517",
       "title": "以后的以后雷州话版#湛江 #雷州 #雷州方言 #我i湛江这座城",
       "platform": "抖音",
       "creator": "雷州温柔鑫",
-      "date": "",
+      "date": "2024-09-07",
       "url": "https://www.douyin.com/video/7411867242897460517",
       "category": "雷歌与雷剧",
       "subcategory": "用户采集原片",
@@ -22221,14 +23005,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7410744781493652786",
       "title": "瓦跟鲁断了联系并无是我个本意只怪当初无选瓦鲁选了他#湛江#雷州话",
       "platform": "抖音",
       "creator": "雷州温柔鑫",
-      "date": "",
+      "date": "2024-09-04",
       "url": "https://www.douyin.com/video/7410744781493652786",
       "category": "日常生活",
       "subcategory": "用户采集原片",
@@ -22249,14 +23035,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7408907755198663946",
       "title": "风和日丽天蓝篮那就是大湛江#雷州话",
       "platform": "抖音",
       "creator": "雷州温柔鑫",
-      "date": "",
+      "date": "2024-08-30",
       "url": "https://www.douyin.com/video/7408907755198663946",
       "category": "日常生活",
       "subcategory": "用户采集原片",
@@ -22277,14 +23065,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7408179799501311266",
       "title": "我吃过不该吃的苦也捡过破衫拿去补我敲过不该敲的鼓 也有过喝粥配菜卜#雷州",
       "platform": "抖音",
       "creator": "雷州温柔鑫",
-      "date": "",
+      "date": "2024-08-28",
       "url": "https://www.douyin.com/video/7408179799501311266",
       "category": "日常生活",
       "subcategory": "用户采集原片",
@@ -22305,14 +23095,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7406665973408763136",
       "title": "那是我日夜思念深深爱着的人呐#雷州话",
       "platform": "抖音",
       "creator": "雷州温柔鑫",
-      "date": "",
+      "date": "2024-08-24",
       "url": "https://www.douyin.com/video/7406665973408763136",
       "category": "日常生活",
       "subcategory": "用户采集原片",
@@ -22333,14 +23125,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7405558175618878754",
       "title": "暗里着迷 雷州话版#雷州 #翻唱歌曲",
       "platform": "抖音",
       "creator": "雷州温柔鑫",
-      "date": "",
+      "date": "2024-08-21",
       "url": "https://www.douyin.com/video/7405558175618878754",
       "category": "雷歌与雷剧",
       "subcategory": "用户采集原片",
@@ -22361,14 +23155,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7405222844335967503",
       "title": "爱情不能太勉强 同床异梦心会冷#雷州话",
       "platform": "抖音",
       "creator": "雷州温柔鑫",
-      "date": "",
+      "date": "2024-08-20",
       "url": "https://www.douyin.com/video/7405222844335967503",
       "category": "日常生活",
       "subcategory": "用户采集原片",
@@ -22389,14 +23185,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7571854232573183411",
       "title": "雷州话大百科AI智能点读书 有声的雷州话书和点读笔，真人录音，高清音质，有趣互动4000+音效等着你来探索。",
       "platform": "抖音",
       "creator": "武山教雷州话",
-      "date": "",
+      "date": "2025-11-12",
       "url": "https://www.douyin.com/video/7571854232573183411",
       "category": "雷州话教学",
       "subcategory": "用户采集原片",
@@ -22417,14 +23215,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7415486678212660480",
       "title": "雷州话教学学习软件，识某文《雷州话教程》点读体验。",
       "platform": "抖音",
       "creator": "武山教雷州话",
-      "date": "",
+      "date": "2024-09-17",
       "url": "https://www.douyin.com/video/7415486678212660480",
       "category": "雷州话教学",
       "subcategory": "用户采集原片",
@@ -22445,14 +23245,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7418537837752159538",
       "title": "学雷州话教学软件小程序APP它来了，带您深度体验打卡。",
       "platform": "抖音",
       "creator": "武山教雷州话",
-      "date": "",
+      "date": "2024-09-25",
       "url": "https://www.douyin.com/video/7418537837752159538",
       "category": "雷州话教学",
       "subcategory": "用户采集原片",
@@ -22473,14 +23275,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7714730368011717888",
       "title": "用司马光砸缸的故事来辅证缸字雷州话读书音的存在。",
       "platform": "抖音",
       "creator": "武山教雷州话",
-      "date": "",
+      "date": "2026-12-02",
       "url": "https://www.douyin.com/video/7714730368011717888",
       "category": "雷州话教学",
       "subcategory": "用户采集原片",
@@ -22501,14 +23305,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7663157522215259438",
       "title": "唯有海康！“祖”字才有个三个读音。",
       "platform": "抖音",
       "creator": "武山教雷州话",
-      "date": "",
+      "date": "2026-07-17",
       "url": "https://www.douyin.com/video/7663157522215259438",
       "category": "雷州话教学",
       "subcategory": "用户采集原片",
@@ -22529,14 +23335,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7663151442945019146",
       "title": "颠覆认知，讲雷州话多年，现在才知道“后”居然有四个读音。",
       "platform": "抖音",
       "creator": "武山教雷州话",
-      "date": "",
+      "date": "2026-07-16",
       "url": "https://www.douyin.com/video/7663151442945019146",
       "category": "雷州话教学",
       "subcategory": "用户采集原片",
@@ -22557,14 +23365,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7663130278574984457",
       "title": "湛江雷州话八戒和戒烟读音竟然不一样。",
       "platform": "抖音",
       "creator": "武山教雷州话",
-      "date": "",
+      "date": "2026-07-16",
       "url": "https://www.douyin.com/video/7663130278574984457",
       "category": "雷州话教学",
       "subcategory": "用户采集原片",
@@ -22585,14 +23395,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7640484389847141659",
       "title": "雷州话讲“漠”字：带水却缺水，两种读音你识得？",
       "platform": "抖音",
       "creator": "武山教雷州话",
-      "date": "",
+      "date": "2026-05-16",
       "url": "https://www.douyin.com/video/7640484389847141659",
       "category": "雷州话教学",
       "subcategory": "用户采集原片",
@@ -22613,14 +23425,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7640148453733027107",
       "title": "电影《给阿嬷的情书》湛江雷州话版，纸短情长，牵挂里藏着浪漫。",
       "platform": "抖音",
       "creator": "武山教雷州话",
-      "date": "",
+      "date": "2026-05-15",
       "url": "https://www.douyin.com/video/7640148453733027107",
       "category": "雷歌与雷剧",
       "subcategory": "用户采集原片",
@@ -22641,14 +23455,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7629035108002975002",
       "title": "名字带“昱”的看过来，读音同煜，湛江雷州话原来这么读。",
       "platform": "抖音",
       "creator": "武山教雷州话",
-      "date": "",
+      "date": "2026-04-16",
       "url": "https://www.douyin.com/video/7629035108002975002",
       "category": "雷州话教学",
       "subcategory": "用户采集原片",
@@ -22669,14 +23485,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7629028724825984266",
       "title": "湛江雷州话“蝇”字居然分书面语与口语两种读法！",
       "platform": "抖音",
       "creator": "武山教雷州话",
-      "date": "",
+      "date": "2026-04-16",
       "url": "https://www.douyin.com/video/7629028724825984266",
       "category": "雷州话教学",
       "subcategory": "用户采集原片",
@@ -22697,14 +23515,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7629023905453280563",
       "title": "从古驿站到新驿站，古今用途用湛江雷州话来讲清楚。",
       "platform": "抖音",
       "creator": "武山教雷州话",
-      "date": "",
+      "date": "2026-04-16",
       "url": "https://www.douyin.com/video/7629023905453280563",
       "category": "雷州话教学",
       "subcategory": "用户采集原片",
@@ -22725,14 +23545,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7628281055635672370",
       "title": "湛江人从小听到大的“海䖳”，是一种十分古老的叫法。",
       "platform": "抖音",
       "creator": "武山教雷州话",
-      "date": "",
+      "date": "2026-04-14",
       "url": "https://www.douyin.com/video/7628281055635672370",
       "category": "雷州话教学",
       "subcategory": "用户采集原片",
@@ -22753,14 +23575,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7627885699475279144",
       "title": "湛江雷州话识字：泅，古雅又实用的一个字。",
       "platform": "抖音",
       "creator": "武山教雷州话",
-      "date": "",
+      "date": "2026-04-12",
       "url": "https://www.douyin.com/video/7627885699475279144",
       "category": "雷州话教学",
       "subcategory": "用户采集原片",
@@ -22781,14 +23605,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7626782412046863679",
       "title": "我敢说湛江讲雷州话99%的本地人都忘记这“阳”字读音了",
       "platform": "抖音",
       "creator": "武山教雷州话",
-      "date": "",
+      "date": "2026-04-09",
       "url": "https://www.douyin.com/video/7626782412046863679",
       "category": "雷州话教学",
       "subcategory": "用户采集原片",
@@ -22809,14 +23635,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7626769037514657043",
       "title": "一个“脯”字，湛江雷州话读出三种味道",
       "platform": "抖音",
       "creator": "武山教雷州话",
-      "date": "",
+      "date": "2026-04-09",
       "url": "https://www.douyin.com/video/7626769037514657043",
       "category": "雷州话教学",
       "subcategory": "用户采集原片",
@@ -22837,14 +23665,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7626046533892410674",
       "title": "从雷州挖的竹头到广州种下",
       "platform": "抖音",
       "creator": "武山教雷州话",
-      "date": "",
+      "date": "2026-04-07",
       "url": "https://www.douyin.com/video/7626046533892410674",
       "category": "日常生活",
       "subcategory": "用户采集原片",
@@ -22865,14 +23695,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7624821382883511433",
       "title": "清明节雷州话有几种叫法？",
       "platform": "抖音",
       "creator": "武山教雷州话",
-      "date": "",
+      "date": "2026-04-04",
       "url": "https://www.douyin.com/video/7624821382883511433",
       "category": "雷州话教学",
       "subcategory": "用户采集原片",
@@ -22893,14 +23725,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7623795279203929353",
       "title": "文房四宝之砚台，砚字之文白异读现象",
       "platform": "抖音",
       "creator": "武山教雷州话",
-      "date": "",
+      "date": "2026-04-01",
       "url": "https://www.douyin.com/video/7623795279203929353",
       "category": "雷州话教学",
       "subcategory": "用户采集原片",
@@ -22921,14 +23755,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7622683400389856558",
       "title": "湛江雷州话是乡愁，也是人情通行证",
       "platform": "抖音",
       "creator": "武山教雷州话",
-      "date": "",
+      "date": "2026-03-29",
       "url": "https://www.douyin.com/video/7622683400389856558",
       "category": "文献与民俗",
       "subcategory": "用户采集原片",
@@ -22949,14 +23785,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7621202573223120170",
       "title": "光明之字“烨”，湛江雷州话这样读",
       "platform": "抖音",
       "creator": "武山教雷州话",
-      "date": "",
+      "date": "2026-03-25",
       "url": "https://www.douyin.com/video/7621202573223120170",
       "category": "雷州话教学",
       "subcategory": "用户采集原片",
@@ -22977,14 +23815,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7618275194439814406",
       "title": "雷州话「隙」和「罅」的真正区别",
       "platform": "抖音",
       "creator": "武山教雷州话",
-      "date": "",
+      "date": "2026-03-18",
       "url": "https://www.douyin.com/video/7618275194439814406",
       "category": "雷州话教学",
       "subcategory": "用户采集原片",
@@ -23005,14 +23845,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7618198323945655595",
       "title": "私塾的「塾」用湛江雷州话怎么说？",
       "platform": "抖音",
       "creator": "武山教雷州话",
-      "date": "",
+      "date": "2026-03-17",
       "url": "https://www.douyin.com/video/7618198323945655595",
       "category": "雷州话教学",
       "subcategory": "用户采集原片",
@@ -23033,14 +23875,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7617493935119748390",
       "title": "古汉语活化石：雷州话「卤」字",
       "platform": "抖音",
       "creator": "武山教雷州话",
-      "date": "",
+      "date": "2026-03-15",
       "url": "https://www.douyin.com/video/7617493935119748390",
       "category": "雷州话教学",
       "subcategory": "用户采集原片",
@@ -23061,14 +23905,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7612672468687277327",
       "title": "裂一条缝雷州方言就叫“裂一条罅”！",
       "platform": "抖音",
       "creator": "武山教雷州话",
-      "date": "",
+      "date": "2026-03-02",
       "url": "https://www.douyin.com/video/7612672468687277327",
       "category": "雷州话教学",
       "subcategory": "用户采集原片",
@@ -23089,14 +23935,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7611568780992433442",
       "title": "怂恿是鼓动，但是湛江雷州话地道方言怎么讲？",
       "platform": "抖音",
       "creator": "武山教雷州话",
-      "date": "",
+      "date": "2026-02-27",
       "url": "https://www.douyin.com/video/7611568780992433442",
       "category": "雷州话教学",
       "subcategory": "用户采集原片",
@@ -23117,14 +23965,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7611560376089546019",
       "title": "雷州话文白异读真讲究，「唐」字居然有两种读法？",
       "platform": "抖音",
       "creator": "武山教雷州话",
-      "date": "",
+      "date": "2026-02-27",
       "url": "https://www.douyin.com/video/7611560376089546019",
       "category": "雷州话教学",
       "subcategory": "用户采集原片",
@@ -23145,14 +23995,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7611197871118978342",
       "title": "教你这个「拼」字雷州话文白异读",
       "platform": "抖音",
       "creator": "武山教雷州话",
-      "date": "",
+      "date": "2026-02-26",
       "url": "https://www.douyin.com/video/7611197871118978342",
       "category": "雷州话教学",
       "subcategory": "用户采集原片",
@@ -23173,14 +24025,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7610092444042022170",
       "title": "雪橇的「橇」字，雷州话怎样读",
       "platform": "抖音",
       "creator": "武山教雷州话",
-      "date": "",
+      "date": "2026-02-24",
       "url": "https://www.douyin.com/video/7610092444042022170",
       "category": "雷州话教学",
       "subcategory": "用户采集原片",
@@ -23201,14 +24055,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7610088055709371689",
       "title": "取名常用「涛」，雷州话这样读",
       "platform": "抖音",
       "creator": "武山教雷州话",
-      "date": "",
+      "date": "2026-02-23",
       "url": "https://www.douyin.com/video/7610088055709371689",
       "category": "雷州话教学",
       "subcategory": "用户采集原片",
@@ -23229,14 +24085,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7610083265038372159",
       "title": "湛江雷州话教学「楼」字",
       "platform": "抖音",
       "creator": "武山教雷州话",
-      "date": "",
+      "date": "2026-02-23",
       "url": "https://www.douyin.com/video/7610083265038372159",
       "category": "雷州话教学",
       "subcategory": "用户采集原片",
@@ -23257,14 +24115,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7610071819692952832",
       "title": "「区」做地名和做姓氏，雷州话完全不同",
       "platform": "抖音",
       "creator": "武山教雷州话",
-      "date": "",
+      "date": "2026-02-23",
       "url": "https://www.douyin.com/video/7610071819692952832",
       "category": "雷州话教学",
       "subcategory": "用户采集原片",
@@ -23285,14 +24145,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7610067396119891243",
       "title": "一字之差！雷州话讲“筱” vs “莜”的区别",
       "platform": "抖音",
       "creator": "武山教雷州话",
-      "date": "",
+      "date": "2026-02-23",
       "url": "https://www.douyin.com/video/7610067396119891243",
       "category": "雷州话教学",
       "subcategory": "用户采集原片",
@@ -23313,14 +24175,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7610060298967452954",
       "title": "雷州话里的人生智慧，守拙才是最高级的处世智慧",
       "platform": "抖音",
       "creator": "武山教雷州话",
-      "date": "",
+      "date": "2026-02-23",
       "url": "https://www.douyin.com/video/7610060298967452954",
       "category": "俗语与俚语",
       "subcategory": "用户采集原片",
@@ -23341,14 +24205,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7609355460327574794",
       "title": "湛江生蚝够出名，但蚝仔汤比龙肉更好吃",
       "platform": "抖音",
       "creator": "武山教雷州话",
-      "date": "",
+      "date": "2026-02-22",
       "url": "https://www.douyin.com/video/7609355460327574794",
       "category": "日常生活",
       "subcategory": "用户采集原片",
@@ -23369,14 +24235,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7608976859790970155",
       "title": "“锡”字雷州话的文白异读",
       "platform": "抖音",
       "creator": "武山教雷州话",
-      "date": "",
+      "date": "2026-02-20",
       "url": "https://www.douyin.com/video/7608976859790970155",
       "category": "雷州话教学",
       "subcategory": "用户采集原片",
@@ -23397,14 +24265,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7603763095617457427",
       "title": "“石”字雷州话的文白异读现象",
       "platform": "抖音",
       "creator": "武山教雷州话",
-      "date": "",
+      "date": "2026-02-06",
       "url": "https://www.douyin.com/video/7603763095617457427",
       "category": "雷州话教学",
       "subcategory": "用户采集原片",
@@ -23425,14 +24295,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7606347165446720810",
       "title": "颁发典礼的“颁”字雷州话读音",
       "platform": "抖音",
       "creator": "武山教雷州话",
-      "date": "",
+      "date": "2026-02-13",
       "url": "https://www.douyin.com/video/7606347165446720810",
       "category": "雷州话教学",
       "subcategory": "用户采集原片",
@@ -23453,14 +24325,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7603753712456142143",
       "title": "坚如磐石的“磐”字雷州话读音教学",
       "platform": "抖音",
       "creator": "武山教雷州话",
-      "date": "",
+      "date": "2026-02-06",
       "url": "https://www.douyin.com/video/7603753712456142143",
       "category": "雷州话教学",
       "subcategory": "用户采集原片",
@@ -23481,14 +24355,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7603415736173776178",
       "title": "论语十则用雷州话怎么读？",
       "platform": "抖音",
       "creator": "武山教雷州话",
-      "date": "",
+      "date": "2026-02-06",
       "url": "https://www.douyin.com/video/7603415736173776178",
       "category": "雷州话教学",
       "subcategory": "用户采集原片",
@@ -23509,14 +24385,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7601924098603666730",
       "title": "传承雷州话，晋级的“晋”字雷州话怎样读？",
       "platform": "抖音",
       "creator": "武山教雷州话",
-      "date": "",
+      "date": "2026-02-01",
       "url": "https://www.douyin.com/video/7601924098603666730",
       "category": "雷州话教学",
       "subcategory": "用户采集原片",
@@ -23537,14 +24415,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7601918832873196863",
       "title": "闽南语系雷州话的文白异读印象讲解",
       "platform": "抖音",
       "creator": "武山教雷州话",
-      "date": "",
+      "date": "2026-02-01",
       "url": "https://www.douyin.com/video/7601918832873196863",
       "category": "雷州话教学",
       "subcategory": "用户采集原片",
@@ -23565,14 +24445,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7601909136472673590",
       "title": "“国”字在雷州半岛为什么有两个读音？",
       "platform": "抖音",
       "creator": "武山教雷州话",
-      "date": "",
+      "date": "2026-02-01",
       "url": "https://www.douyin.com/video/7601909136472673590",
       "category": "雷州话教学",
       "subcategory": "用户采集原片",
@@ -23593,14 +24475,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7601906184811023622",
       "title": "成语“中流砥柱”雷州话怎么读？",
       "platform": "抖音",
       "creator": "武山教雷州话",
-      "date": "",
+      "date": "2026-02-01",
       "url": "https://www.douyin.com/video/7601906184811023622",
       "category": "雷州话教学",
       "subcategory": "用户采集原片",
@@ -23621,14 +24505,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7603432381889940762",
       "title": "闽南语系雷州话“打尘”实则是“拍尘”",
       "platform": "抖音",
       "creator": "武山教雷州话",
-      "date": "",
+      "date": "2026-02-06",
       "url": "https://www.douyin.com/video/7603432381889940762",
       "category": "雷州话教学",
       "subcategory": "用户采集原片",
@@ -23649,14 +24535,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7601403589453466914",
       "title": "闽南语系雷州话“廊”字的文白异读解读",
       "platform": "抖音",
       "creator": "武山教雷州话",
-      "date": "",
+      "date": "2026-01-31",
       "url": "https://www.douyin.com/video/7601403589453466914",
       "category": "雷州话教学",
       "subcategory": "用户采集原片",
@@ -23677,14 +24565,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7600038704454880562",
       "title": "“边”字湛江雷州话三种读音",
       "platform": "抖音",
       "creator": "武山教雷州话",
-      "date": "",
+      "date": "2026-01-27",
       "url": "https://www.douyin.com/video/7600038704454880562",
       "category": "雷州话教学",
       "subcategory": "用户采集原片",
@@ -23705,14 +24595,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7599956077999918386",
       "title": "雷州话教学，利用和锋利的“利”雷州话文白异读",
       "platform": "抖音",
       "creator": "武山教雷州话",
-      "date": "",
+      "date": "2026-01-27",
       "url": "https://www.douyin.com/video/7599956077999918386",
       "category": "雷州话教学",
       "subcategory": "用户采集原片",
@@ -23733,14 +24625,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7599951547920846106",
       "title": "又来上干货了，表示认可同意的“点头”雷州话怎么说？",
       "platform": "抖音",
       "creator": "武山教雷州话",
-      "date": "",
+      "date": "2026-01-27",
       "url": "https://www.douyin.com/video/7599951547920846106",
       "category": "雷州话教学",
       "subcategory": "用户采集原片",
@@ -23761,14 +24655,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7599946774316420387",
       "title": "宝子们，谁懂啊？春心荡“漾”的漾字雷州话读怎么读？",
       "platform": "抖音",
       "creator": "武山教雷州话",
-      "date": "",
+      "date": "2026-01-27",
       "url": "https://www.douyin.com/video/7599946774316420387",
       "category": "雷州话教学",
       "subcategory": "用户采集原片",
@@ -23789,14 +24685,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7599951695975583026",
       "title": "可以用雷州话读一下这个“墟”字吗?",
       "platform": "抖音",
       "creator": "武山教雷州话",
-      "date": "",
+      "date": "2026-01-27",
       "url": "https://www.douyin.com/video/7599951695975583026",
       "category": "雷州话教学",
       "subcategory": "用户采集原片",
@@ -23817,14 +24715,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7599708528667790601",
       "title": "沈海高速江门段大槐服务区，“槐”字雷州话怎么读？",
       "platform": "抖音",
       "creator": "武山教雷州话",
-      "date": "",
+      "date": "2026-01-27",
       "url": "https://www.douyin.com/video/7599708528667790601",
       "category": "雷州话教学",
       "subcategory": "用户采集原片",
@@ -23845,14 +24745,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7601212201885519140",
       "title": "三观震碎，湛江某小网红团伙虚设低价剧情",
       "platform": "抖音",
       "creator": "武山教雷州话",
-      "date": "",
+      "date": "2026-01-31",
       "url": "https://www.douyin.com/video/7601212201885519140",
       "category": "日常生活",
       "subcategory": "用户采集原片",
@@ -23873,14 +24775,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7599698757382458675",
       "title": "湛江官渡地名由来",
       "platform": "抖音",
       "creator": "武山教雷州话",
-      "date": "",
+      "date": "2026-01-26",
       "url": "https://www.douyin.com/video/7599698757382458675",
       "category": "文献与民俗",
       "subcategory": "用户采集原片",
@@ -23901,14 +24805,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7600816652862622995",
       "title": "雷州文化正能量俱乐部2026年敬老尊贤",
       "platform": "抖音",
       "creator": "武山教雷州话",
-      "date": "",
+      "date": "2026-01-30",
       "url": "https://www.douyin.com/video/7600816652862622995",
       "category": "文献与民俗",
       "subcategory": "用户采集原片",
@@ -23929,14 +24835,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7598192889708989734",
       "title": "雷州话“邨”字怎么读？",
       "platform": "抖音",
       "creator": "武山教雷州话",
-      "date": "",
+      "date": "2026-01-22",
       "url": "https://www.douyin.com/video/7598192889708989734",
       "category": "雷州话教学",
       "subcategory": "用户采集原片",
@@ -23957,14 +24865,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7594869940297927988",
       "title": "在湛江讲雷州话有没有姓卓的朋友",
       "platform": "抖音",
       "creator": "武山教雷州话",
-      "date": "",
+      "date": "2026-01-13",
       "url": "https://www.douyin.com/video/7594869940297927988",
       "category": "雷州话教学",
       "subcategory": "用户采集原片",
@@ -23985,14 +24895,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7594864116695682304",
       "title": "你经常见到的“栓”字湛江雷州话怎么读？",
       "platform": "抖音",
       "creator": "武山教雷州话",
-      "date": "",
+      "date": "2026-01-13",
       "url": "https://www.douyin.com/video/7594864116695682304",
       "category": "雷州话教学",
       "subcategory": "用户采集原片",
@@ -24013,14 +24925,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7598912372509592873",
       "title": "雷州话“竹”的文白异读",
       "platform": "抖音",
       "creator": "武山教雷州话",
-      "date": "",
+      "date": "2026-01-24",
       "url": "https://www.douyin.com/video/7598912372509592873",
       "category": "雷州话教学",
       "subcategory": "用户采集原片",
@@ -24041,14 +24955,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7598904704080317739",
       "title": "湛江雷州雷高镇，与众不同，“高”字三个读音",
       "platform": "抖音",
       "creator": "武山教雷州话",
-      "date": "",
+      "date": "2026-01-24",
       "url": "https://www.douyin.com/video/7598904704080317739",
       "category": "雷州话教学",
       "subcategory": "用户采集原片",
@@ -24069,14 +24985,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7594856490557590818",
       "title": "你的“杨”字雷州话怎么读？能读全3种算你牛！",
       "platform": "抖音",
       "creator": "武山教雷州话",
-      "date": "",
+      "date": "2026-01-13",
       "url": "https://www.douyin.com/video/7594856490557590818",
       "category": "雷州话教学",
       "subcategory": "用户采集原片",
@@ -24097,14 +25015,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7594853790575103284",
       "title": "“香”字雷州话居然有3种读音？",
       "platform": "抖音",
       "creator": "武山教雷州话",
-      "date": "",
+      "date": "2026-01-13",
       "url": "https://www.douyin.com/video/7594853790575103284",
       "category": "雷州话教学",
       "subcategory": "用户采集原片",
@@ -24125,14 +25045,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7594482045410200841",
       "title": "雷州话读“学”字？90%年轻人都不会读了",
       "platform": "抖音",
       "creator": "武山教雷州话",
-      "date": "",
+      "date": "2026-01-12",
       "url": "https://www.douyin.com/video/7594482045410200841",
       "category": "雷州话教学",
       "subcategory": "用户采集原片",
@@ -24153,14 +25075,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7594479390583541030",
       "title": "比普通话更讲究！多音字“中”的雷州话发音",
       "platform": "抖音",
       "creator": "武山教雷州话",
-      "date": "",
+      "date": "2026-01-12",
       "url": "https://www.douyin.com/video/7594479390583541030",
       "category": "雷州话教学",
       "subcategory": "用户采集原片",
@@ -24181,14 +25105,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7594475538631216411",
       "title": "粤语和雷州话中都经常使用方言用字-“冚”字读音",
       "platform": "抖音",
       "creator": "武山教雷州话",
-      "date": "",
+      "date": "2026-01-12",
       "url": "https://www.douyin.com/video/7594475538631216411",
       "category": "雷州话教学",
       "subcategory": "用户采集原片",
@@ -24209,14 +25135,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7594113921489931566",
       "title": "长江支流沅水的“沅”字湛江雷州话怎样读？",
       "platform": "抖音",
       "creator": "武山教雷州话",
-      "date": "",
+      "date": "2026-01-11",
       "url": "https://www.douyin.com/video/7594113921489931566",
       "category": "雷州话教学",
       "subcategory": "用户采集原片",
@@ -24237,14 +25165,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7591468888806804745",
       "title": "中国百家姓“尹”姓的湛江雷州话读音",
       "platform": "抖音",
       "creator": "武山教雷州话",
-      "date": "",
+      "date": "2026-01-04",
       "url": "https://www.douyin.com/video/7591468888806804745",
       "category": "雷州话教学",
       "subcategory": "用户采集原片",
@@ -24265,14 +25195,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7591462759410175258",
       "title": "黎话的“黎”字雷州话两种读音",
       "platform": "抖音",
       "creator": "武山教雷州话",
-      "date": "",
+      "date": "2026-01-04",
       "url": "https://www.douyin.com/video/7591462759410175258",
       "category": "雷州话教学",
       "subcategory": "用户采集原片",
@@ -24293,14 +25225,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7591421801314487579",
       "title": "中国百家姓的“苏”姓湛江雷州话读音教学",
       "platform": "抖音",
       "creator": "武山教雷州话",
-      "date": "",
+      "date": "2026-01-04",
       "url": "https://www.douyin.com/video/7591421801314487579",
       "category": "雷州话教学",
       "subcategory": "用户采集原片",
@@ -24321,14 +25255,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7591399822511443210",
       "title": "薛仁贵的“薛”字湛江雷州话隐藏着文白两种读音",
       "platform": "抖音",
       "creator": "武山教雷州话",
-      "date": "",
+      "date": "2026-01-04",
       "url": "https://www.douyin.com/video/7591399822511443210",
       "category": "雷州话教学",
       "subcategory": "用户采集原片",
@@ -24349,14 +25285,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7591151614220619018",
       "title": "中国姓氏詹姓雷州话读音",
       "platform": "抖音",
       "creator": "武山教雷州话",
-      "date": "",
+      "date": "2026-01-03",
       "url": "https://www.douyin.com/video/7591151614220619018",
       "category": "雷州话教学",
       "subcategory": "用户采集原片",
@@ -24377,14 +25315,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7591145343899667763",
       "title": "霍元甲“霍”姓的湛江雷州话的二种读音",
       "platform": "抖音",
       "creator": "武山教雷州话",
-      "date": "",
+      "date": "2026-01-03",
       "url": "https://www.douyin.com/video/7591145343899667763",
       "category": "雷州话教学",
       "subcategory": "用户采集原片",
@@ -24405,14 +25345,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7591139361790496009",
       "title": "雷州话中“陈”姓为什么有两种读音？",
       "platform": "抖音",
       "creator": "武山教雷州话",
-      "date": "",
+      "date": "2026-01-03",
       "url": "https://www.douyin.com/video/7591139361790496009",
       "category": "雷州话教学",
       "subcategory": "用户采集原片",
@@ -24433,14 +25375,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7591048251252411694",
       "title": "名字中“苧”字的雷州话叫法教学",
       "platform": "抖音",
       "creator": "武山教雷州话",
-      "date": "",
+      "date": "2026-01-03",
       "url": "https://www.douyin.com/video/7591048251252411694",
       "category": "雷州话教学",
       "subcategory": "用户采集原片",
@@ -24461,14 +25405,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7591043616257183002",
       "title": "赡养的“赡”字湛江雷州话怎样读？",
       "platform": "抖音",
       "creator": "武山教雷州话",
-      "date": "",
+      "date": "2026-01-03",
       "url": "https://www.douyin.com/video/7591043616257183002",
       "category": "雷州话教学",
       "subcategory": "用户采集原片",
@@ -24489,14 +25435,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7591034521034689843",
       "title": "元亨利贞的“亨”湛江雷州话怎样读？",
       "platform": "抖音",
       "creator": "武山教雷州话",
-      "date": "",
+      "date": "2026-01-03",
       "url": "https://www.douyin.com/video/7591034521034689843",
       "category": "雷州话教学",
       "subcategory": "用户采集原片",
@@ -24517,14 +25465,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7591020687897152819",
       "title": "佛山西樵山的“樵”字湛江雷州话怎样读？",
       "platform": "抖音",
       "creator": "武山教雷州话",
-      "date": "",
+      "date": "2026-01-03",
       "url": "https://www.douyin.com/video/7591020687897152819",
       "category": "雷州话教学",
       "subcategory": "用户采集原片",
@@ -24545,14 +25495,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7590805726008839487",
       "title": "你讲你识讲雷州话，那“奢侈”雷州话怎样读？",
       "platform": "抖音",
       "creator": "武山教雷州话",
-      "date": "",
+      "date": "2026-01-03",
       "url": "https://www.douyin.com/video/7590805726008839487",
       "category": "雷州话教学",
       "subcategory": "用户采集原片",
@@ -24573,14 +25525,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7590803359796301099",
       "title": "多音字“焯”字二种雷州话读音详细解析教学",
       "platform": "抖音",
       "creator": "武山教雷州话",
-      "date": "",
+      "date": "2026-01-03",
       "url": "https://www.douyin.com/video/7590803359796301099",
       "category": "雷州话教学",
       "subcategory": "用户采集原片",
@@ -24601,14 +25555,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7589305142365719808",
       "title": "江门五邑大学雷州话怎么讲？99%的湛江人都不会",
       "platform": "抖音",
       "creator": "武山教雷州话",
-      "date": "",
+      "date": "2025-12-29",
       "url": "https://www.douyin.com/video/7589305142365719808",
       "category": "雷州话教学",
       "subcategory": "用户采集原片",
@@ -24629,14 +25585,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7589296131708865792",
       "title": "高速公路上经常见到匝道的“匝”字雷州话怎样读？",
       "platform": "抖音",
       "creator": "武山教雷州话",
-      "date": "",
+      "date": "2025-12-29",
       "url": "https://www.douyin.com/video/7589296131708865792",
       "category": "雷州话教学",
       "subcategory": "用户采集原片",
@@ -24657,14 +25615,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7589287056283634978",
       "title": "和佛教有关的汉字，“梵”字湛江雷州话读音",
       "platform": "抖音",
       "creator": "武山教雷州话",
-      "date": "",
+      "date": "2025-12-29",
       "url": "https://www.douyin.com/video/7589287056283634978",
       "category": "雷州话教学",
       "subcategory": "用户采集原片",
@@ -24685,14 +25645,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7589261352611417378",
       "title": "三个金组成的“鑫”字湛江雷州话怎样读？",
       "platform": "抖音",
       "creator": "武山教雷州话",
-      "date": "",
+      "date": "2025-12-29",
       "url": "https://www.douyin.com/video/7589261352611417378",
       "category": "雷州话教学",
       "subcategory": "用户采集原片",
@@ -24713,14 +25675,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7588915414847999247",
       "title": "时光荏苒的“苒”字湛江雷州话怎样读？",
       "platform": "抖音",
       "creator": "武山教雷州话",
-      "date": "",
+      "date": "2025-12-28",
       "url": "https://www.douyin.com/video/7588915414847999247",
       "category": "雷州话教学",
       "subcategory": "用户采集原片",
@@ -24741,14 +25705,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7586666849857719562",
       "title": "时光荏苒的“苒”字雷州话怎样读？",
       "platform": "抖音",
       "creator": "武山教雷州话",
-      "date": "",
+      "date": "2025-12-22",
       "url": "https://www.douyin.com/video/7586666849857719562",
       "category": "雷州话教学",
       "subcategory": "用户采集原片",
@@ -24769,14 +25735,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7586327966322347305",
       "title": "“昂”字湛江雷州话的唯一读音",
       "platform": "抖音",
       "creator": "武山教雷州话",
-      "date": "",
+      "date": "2025-12-21",
       "url": "https://www.douyin.com/video/7586327966322347305",
       "category": "雷州话教学",
       "subcategory": "用户采集原片",
@@ -24797,14 +25765,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7584839141632773427",
       "title": "雷州话问字，引出的人生思考",
       "platform": "抖音",
       "creator": "武山教雷州话",
-      "date": "",
+      "date": "2025-12-17",
       "url": "https://www.douyin.com/video/7584839141632773427",
       "category": "俗语与俚语",
       "subcategory": "用户采集原片",
@@ -24825,14 +25795,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7584829763387280649",
       "title": "“靖”字雷州话正音",
       "platform": "抖音",
       "creator": "武山教雷州话",
-      "date": "",
+      "date": "2025-12-17",
       "url": "https://www.douyin.com/video/7584829763387280649",
       "category": "雷州话教学",
       "subcategory": "用户采集原片",
@@ -24853,14 +25825,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7584828112152644874",
       "title": "“淦”字湛江雷州话怎读",
       "platform": "抖音",
       "creator": "武山教雷州话",
-      "date": "",
+      "date": "2025-12-17",
       "url": "https://www.douyin.com/video/7584828112152644874",
       "category": "雷州话教学",
       "subcategory": "用户采集原片",
@@ -24881,14 +25855,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7584487178600844584",
       "title": "湛江雷州话“晟”字2种读音，90%人搞混",
       "platform": "抖音",
       "creator": "武山教雷州话",
-      "date": "",
+      "date": "2025-12-17",
       "url": "https://www.douyin.com/video/7584487178600844584",
       "category": "雷州话教学",
       "subcategory": "用户采集原片",
@@ -24909,14 +25885,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7584825774742555914",
       "title": "“妍”字雷州话正音与俗读音",
       "platform": "抖音",
       "creator": "武山教雷州话",
-      "date": "",
+      "date": "2025-12-17",
       "url": "https://www.douyin.com/video/7584825774742555914",
       "category": "雷州话教学",
       "subcategory": "用户采集原片",
@@ -24937,14 +25915,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7584817051844300083",
       "title": "“琛”字湛江雷州话读音",
       "platform": "抖音",
       "creator": "武山教雷州话",
-      "date": "",
+      "date": "2025-12-17",
       "url": "https://www.douyin.com/video/7584817051844300083",
       "category": "雷州话教学",
       "subcategory": "用户采集原片",
@@ -24965,14 +25945,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7584807578555796762",
       "title": "二级汉字“烜”字湛江雷州话读音",
       "platform": "抖音",
       "creator": "武山教雷州话",
-      "date": "",
+      "date": "2025-12-17",
       "url": "https://www.douyin.com/video/7584807578555796762",
       "category": "雷州话教学",
       "subcategory": "用户采集原片",
@@ -24993,14 +25975,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7584501302932163874",
       "title": "“甄”字湛江雷州话读音",
       "platform": "抖音",
       "creator": "武山教雷州话",
-      "date": "",
+      "date": "2025-12-17",
       "url": "https://www.douyin.com/video/7584501302932163874",
       "category": "雷州话教学",
       "subcategory": "用户采集原片",
@@ -25021,14 +26005,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7584489411178499343",
       "title": "一个“晏”字证明雷州话是古汉语的活化石",
       "platform": "抖音",
       "creator": "武山教雷州话",
-      "date": "",
+      "date": "2025-12-17",
       "url": "https://www.douyin.com/video/7584489411178499343",
       "category": "雷州话教学",
       "subcategory": "用户采集原片",
@@ -25049,14 +26035,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7584440699572014376",
       "title": "“墅”字雷州话读音",
       "platform": "抖音",
       "creator": "武山教雷州话",
-      "date": "",
+      "date": "2025-12-16",
       "url": "https://www.douyin.com/video/7584440699572014376",
       "category": "雷州话教学",
       "subcategory": "用户采集原片",
@@ -25077,14 +26065,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7582229198647938310",
       "title": "雷州话冷知识：聶与聂读音",
       "platform": "抖音",
       "creator": "武山教雷州话",
-      "date": "",
+      "date": "2025-12-10",
       "url": "https://www.douyin.com/video/7582229198647938310",
       "category": "雷州话教学",
       "subcategory": "用户采集原片",
@@ -25105,14 +26095,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7582227582301506852",
       "title": "考考你“郡”字雷州话怎么读？",
       "platform": "抖音",
       "creator": "武山教雷州话",
-      "date": "",
+      "date": "2025-12-10",
       "url": "https://www.douyin.com/video/7582227582301506852",
       "category": "雷州话教学",
       "subcategory": "用户采集原片",
@@ -25133,14 +26125,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7582224524335271187",
       "title": "生僻字“垚”雷州话怎样读？",
       "platform": "抖音",
       "creator": "武山教雷州话",
-      "date": "",
+      "date": "2025-12-10",
       "url": "https://www.douyin.com/video/7582224524335271187",
       "category": "雷州话教学",
       "subcategory": "用户采集原片",
@@ -25161,14 +26155,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7582222416860957971",
       "title": "起名必看！雷州话“桓”字正确读音教学",
       "platform": "抖音",
       "creator": "武山教雷州话",
-      "date": "",
+      "date": "2025-12-10",
       "url": "https://www.douyin.com/video/7582222416860957971",
       "category": "雷州话教学",
       "subcategory": "用户采集原片",
@@ -25189,14 +26185,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 1
+      "ingestBatch": 1,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7352539688722337078",
       "title": "搞笑，我们是认真的😂 大家可以去尝一下味道👉@启东团队423",
       "platform": "抖音",
       "creator": "喜剧华哥",
-      "date": "",
+      "date": "2024-03-31",
       "url": "https://www.douyin.com/video/7352539688722337078",
       "category": "搞笑短剧",
       "subcategory": "方言喜剧候选",
@@ -25217,14 +26215,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 2
+      "ingestBatch": 2,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7214463287604399363",
       "title": "搞笑我们是认真的😂",
       "platform": "抖音",
       "creator": "喜剧华哥",
-      "date": "",
+      "date": "2023-03-25",
       "url": "https://www.douyin.com/video/7214463287604399363",
       "category": "搞笑短剧",
       "subcategory": "方言喜剧候选",
@@ -25245,14 +26245,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 2
+      "ingestBatch": 2,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7211123630158122272",
       "title": "自从有这个驱蚊神器，蚊子再多都不怕😂#湛江 #雷州方言 #驱蚊神器 #防蚊神器推荐 @小颠颠",
       "platform": "抖音",
       "creator": "喜剧华哥",
-      "date": "",
+      "date": "2023-03-16",
       "url": "https://www.douyin.com/video/7211123630158122272",
       "category": "搞笑短剧",
       "subcategory": "方言喜剧候选",
@@ -25273,14 +26275,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 2
+      "ingestBatch": 2,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7207392534270659873",
       "title": "搞笑，我们是认真的😂@小颠颠 @扇子哥⚜️ #湛江 #农村搞笑段子 #专治不开心 #看一遍笑一遍 #雷州",
       "platform": "抖音",
       "creator": "喜剧华哥",
-      "date": "",
+      "date": "2023-03-06",
       "url": "https://www.douyin.com/video/7207392534270659873",
       "category": "搞笑短剧",
       "subcategory": "方言喜剧候选",
@@ -25301,14 +26305,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 2
+      "ingestBatch": 2,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7204080594127457575",
       "title": "搞笑，我们是认真的😂 @小颠颠 #湛江 #雷州 #雷州话 #看一遍笑一遍 #搞笑",
       "platform": "抖音",
       "creator": "喜剧华哥",
-      "date": "",
+      "date": "2023-02-25",
       "url": "https://www.douyin.com/video/7204080594127457575",
       "category": "搞笑短剧",
       "subcategory": "方言喜剧候选",
@@ -25329,14 +26335,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 2
+      "ingestBatch": 2,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7199598912435490081",
       "title": "搞笑，我们是认真的😂@扇子哥⚜️ #湛江 #农村搞笑段子 #村里最靓的仔 #广东靓仔",
       "platform": "抖音",
       "creator": "喜剧华哥",
-      "date": "",
+      "date": "2023-02-13",
       "url": "https://www.douyin.com/video/7199598912435490081",
       "category": "搞笑短剧",
       "subcategory": "方言喜剧候选",
@@ -25357,14 +26365,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 2
+      "ingestBatch": 2,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7165839230604692775",
       "title": "搞笑，我们是认真的😂 #搞笑 #搞笑视频 #湛江 @扇子哥⚜️ @启东团队",
       "platform": "抖音",
       "creator": "喜剧华哥",
-      "date": "",
+      "date": "2022-11-14",
       "url": "https://www.douyin.com/video/7165839230604692775",
       "category": "搞笑短剧",
       "subcategory": "方言喜剧候选",
@@ -25385,14 +26395,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 2
+      "ingestBatch": 2,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7150276594186079492",
       "title": "你们现实中遇到过这样的人吗😃@扇子哥⚜️ #湛江",
       "platform": "抖音",
       "creator": "喜剧华哥",
-      "date": "",
+      "date": "2022-10-03",
       "url": "https://www.douyin.com/video/7150276594186079492",
       "category": "搞笑短剧",
       "subcategory": "方言喜剧候选",
@@ -25413,14 +26425,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 2
+      "ingestBatch": 2,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7136890507921198373",
       "title": "搞笑，我们是认真的😂 现在拍搞笑视频的人，越来越少了 喜欢看搞笑视频记得双击评论哦❤️@农村☄️扇子哥",
       "platform": "抖音",
       "creator": "喜剧华哥",
-      "date": "",
+      "date": "2022-08-28",
       "url": "https://www.douyin.com/video/7136890507921198373",
       "category": "搞笑短剧",
       "subcategory": "方言喜剧候选",
@@ -25441,14 +26455,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 2
+      "ingestBatch": 2,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7134702737425485069",
       "title": "搞笑，我们是认真😂@启东团队",
       "platform": "抖音",
       "creator": "喜剧华哥",
-      "date": "",
+      "date": "2022-08-22",
       "url": "https://www.douyin.com/video/7134702737425485069",
       "category": "搞笑短剧",
       "subcategory": "方言喜剧候选",
@@ -25469,14 +26485,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 2
+      "ingestBatch": 2,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7012563770430082340",
       "title": "哈哈😄",
       "platform": "抖音",
       "creator": "喜剧华哥",
-      "date": "",
+      "date": "2021-09-27",
       "url": "https://www.douyin.com/video/7012563770430082340",
       "category": "搞笑短剧",
       "subcategory": "方言喜剧候选",
@@ -25497,14 +26515,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 2
+      "ingestBatch": 2,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7007403079243009287",
       "title": "哈哈😂",
       "platform": "抖音",
       "creator": "喜剧华哥",
-      "date": "",
+      "date": "2021-09-13",
       "url": "https://www.douyin.com/video/7007403079243009287",
       "category": "搞笑短剧",
       "subcategory": "方言喜剧候选",
@@ -25525,14 +26545,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 2
+      "ingestBatch": 2,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7005554130269883661",
       "title": "我都好家乡， 美丽的湛江 #湛江#街头采访",
       "platform": "抖音",
       "creator": "喜剧华哥",
-      "date": "",
+      "date": "2021-09-08",
       "url": "https://www.douyin.com/video/7005554130269883661",
       "category": "日常生活",
       "subcategory": "家乡生活",
@@ -25553,14 +26575,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 2
+      "ingestBatch": 2,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY6962138941273263393",
       "title": "有跟我一样的人吗😂#湛江 #搞笑视频 #搞笑 #原创搞笑 #搞笑段子 #一定要看到最后",
       "platform": "抖音",
       "creator": "喜剧华哥",
-      "date": "",
+      "date": "2021-05-14",
       "url": "https://www.douyin.com/video/6962138941273263393",
       "category": "搞笑短剧",
       "subcategory": "方言喜剧候选",
@@ -25581,14 +26605,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 2
+      "ingestBatch": 2,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY6901636615735708941",
       "title": "到底是市场 还是市跳啊😂#湛江",
       "platform": "抖音",
       "creator": "喜剧华哥",
-      "date": "",
+      "date": "2020-12-02",
       "url": "https://www.douyin.com/video/6901636615735708941",
       "category": "搞笑短剧",
       "subcategory": "方言喜剧候选",
@@ -25609,14 +26635,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 2
+      "ingestBatch": 2,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY6897930539093757197",
       "title": "#湛江 熟悉的路，回不去的童年",
       "platform": "抖音",
       "creator": "喜剧华哥",
-      "date": "",
+      "date": "2020-11-22",
       "url": "https://www.douyin.com/video/6897930539093757197",
       "category": "日常生活",
       "subcategory": "家乡生活",
@@ -25637,14 +26665,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 2
+      "ingestBatch": 2,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY6894552297062337806",
       "title": "😄😂#湛江 #搞笑",
       "platform": "抖音",
       "creator": "喜剧华哥",
-      "date": "",
+      "date": "2020-11-13",
       "url": "https://www.douyin.com/video/6894552297062337806",
       "category": "搞笑短剧",
       "subcategory": "方言喜剧候选",
@@ -25665,14 +26695,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 2
+      "ingestBatch": 2,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY6842267575951330567",
       "title": "我连穷都不怕了，我还怕什么啊😂😂",
       "platform": "抖音",
       "creator": "喜剧华哥",
-      "date": "",
+      "date": "2020-06-25",
       "url": "https://www.douyin.com/video/6842267575951330567",
       "category": "搞笑短剧",
       "subcategory": "方言喜剧候选",
@@ -25693,14 +26725,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 2
+      "ingestBatch": 2,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY6835970279882181896",
       "title": "辛苦也是你亲人啊😂😂",
       "platform": "抖音",
       "creator": "喜剧华哥",
-      "date": "",
+      "date": "2020-06-08",
       "url": "https://www.douyin.com/video/6835970279882181896",
       "category": "搞笑短剧",
       "subcategory": "方言喜剧候选",
@@ -25721,14 +26755,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 2
+      "ingestBatch": 2,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY6829689956470934788",
       "title": "湛江农村就是好",
       "platform": "抖音",
       "creator": "喜剧华哥",
-      "date": "",
+      "date": "2020-05-22",
       "url": "https://www.douyin.com/video/6829689956470934788",
       "category": "日常生活",
       "subcategory": "家乡生活",
@@ -25749,14 +26785,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 2
+      "ingestBatch": 2,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY6804969667321515271",
       "title": "😂😂😂😂😂",
       "platform": "抖音",
       "creator": "喜剧华哥",
-      "date": "",
+      "date": "2020-03-17",
       "url": "https://www.douyin.com/video/6804969667321515271",
       "category": "搞笑短剧",
       "subcategory": "方言喜剧候选",
@@ -25777,14 +26815,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 2
+      "ingestBatch": 2,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7111301601528204557",
       "title": "在发搞笑视频之前，还是让我们再回忆一下吧！这段又是谁的记忆？#童年回忆 #雷州",
       "platform": "抖音",
       "creator": "导演柯淼赋（番薯大队）",
-      "date": "",
+      "date": "2022-06-20",
       "url": "https://www.douyin.com/video/7111301601528204557",
       "category": "童谣与故事",
       "subcategory": "雷州方言微电影与生活故事",
@@ -25805,14 +26845,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 2
+      "ingestBatch": 2,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY6979198532406267150",
       "title": "在那个年代，一个孩子能喊出的理想就是上大学，在迫切的农家生活与上学之间，谁又作出了选择。 #雷州话 #湛江",
       "platform": "抖音",
       "creator": "导演柯淼赋（番薯大队）",
-      "date": "",
+      "date": "2021-06-29",
       "url": "https://www.douyin.com/video/6979198532406267150",
       "category": "童谣与故事",
       "subcategory": "雷州方言微电影与生活故事",
@@ -25833,14 +26875,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 2
+      "ingestBatch": 2,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY6985484476604239140",
       "title": "远嫁，不是路程远了，而是，思念长了。#湛江 #远嫁 #雷州话 @抖音小助手",
       "platform": "抖音",
       "creator": "导演柯淼赋（番薯大队）",
-      "date": "",
+      "date": "2021-07-16",
       "url": "https://www.douyin.com/video/6985484476604239140",
       "category": "童谣与故事",
       "subcategory": "雷州方言微电影与生活故事",
@@ -25861,14 +26905,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 2
+      "ingestBatch": 2,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7689437239009542601",
       "title": "管他天大地大，我们都有资格回家！#雷州 #湛江 #中秋节",
       "platform": "抖音",
       "creator": "导演柯淼赋（番薯大队）",
-      "date": "",
+      "date": "2026-09-25",
       "url": "https://www.douyin.com/video/7689437239009542601",
       "category": "童谣与故事",
       "subcategory": "雷州方言微电影与生活故事",
@@ -25889,14 +26935,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 2
+      "ingestBatch": 2,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7650097730858094257",
       "title": "雷州方言微电影《2头6》 最近大家都喜欢看雷州方言的微电影，那就再放一部吧。十年前那时候四仔读二年级。曾获得央视举办的微电影展最佳公益微电影#雷州 #湛江 #雷州方言#未来导演扶持计划",
       "platform": "抖音",
       "creator": "导演柯淼赋（番薯大队）",
-      "date": "",
+      "date": "2026-06-11",
       "url": "https://www.douyin.com/video/7650097730858094257",
       "category": "童谣与故事",
       "subcategory": "雷州方言微电影与生活故事",
@@ -25917,14 +26965,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 2
+      "ingestBatch": 2,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7649776323058453669",
       "title": "我没有写给阿嬷的情书，只有十年前拍的唱给阿嬷的雷戏，依旧全素人出演，曾入围海峡两岸青年影展#雷州 #湛江 #雷州方言",
       "platform": "抖音",
       "creator": "导演柯淼赋（番薯大队）",
-      "date": "",
+      "date": "2026-06-10",
       "url": "https://www.douyin.com/video/7649776323058453669",
       "category": "童谣与故事",
       "subcategory": "雷州方言微电影与生活故事",
@@ -25945,14 +26995,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 2
+      "ingestBatch": 2,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7641832054899903780",
       "title": "雷州方言微电影《1999》 发这个片子只是想看看还有没有可能拉到，看过的朋友希望不要嫌弃我晒老片，谢谢！ #湛江 #雷州话#未来导演扶持计划",
       "platform": "抖音",
       "creator": "导演柯淼赋（番薯大队）",
-      "date": "",
+      "date": "2026-05-20",
       "url": "https://www.douyin.com/video/7641832054899903780",
       "category": "童谣与故事",
       "subcategory": "雷州方言微电影与生活故事",
@@ -25973,14 +27025,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 2
+      "ingestBatch": 2,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7623696377944514034",
       "title": "这是一部老片，但是还是想发一下，这里面有我太多想说的话#清明 #亲人 #相见 #思念",
       "platform": "抖音",
       "creator": "导演柯淼赋（番薯大队）",
-      "date": "",
+      "date": "2026-04-01",
       "url": "https://www.douyin.com/video/7623696377944514034",
       "category": "童谣与故事",
       "subcategory": "雷州方言微电影与生活故事",
@@ -26001,14 +27055,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 2
+      "ingestBatch": 2,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7488706465851608346",
       "title": "她，只是想妈妈了。#又是一年清明节 #雷州 #湛江",
       "platform": "抖音",
       "creator": "导演柯淼赋（番薯大队）",
-      "date": "",
+      "date": "2025-04-02",
       "url": "https://www.douyin.com/video/7488706465851608346",
       "category": "童谣与故事",
       "subcategory": "雷州方言微电影与生活故事",
@@ -26029,14 +27085,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 2
+      "ingestBatch": 2,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7481658741855685929",
       "title": "【中集】那些陪着长大的小朋友——小黑。#番薯大队 #湛江 #雷州 @雷州柯淼赋（一个十八线导演）",
       "platform": "抖音",
       "creator": "导演柯淼赋（番薯大队）",
-      "date": "",
+      "date": "2025-03-14",
       "url": "https://www.douyin.com/video/7481658741855685929",
       "category": "文献与民俗",
       "subcategory": "电影创作与演员回访",
@@ -26057,14 +27115,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 2
+      "ingestBatch": 2,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7480157548465638710",
       "title": "大家最近不是好奇《1999》《番薯大队》的小朋友演员怎么样了吗，那就带大家看一下吧！#湛江##雷州",
       "platform": "抖音",
       "creator": "导演柯淼赋（番薯大队）",
-      "date": "",
+      "date": "2025-03-10",
       "url": "https://www.douyin.com/video/7480157548465638710",
       "category": "文献与民俗",
       "subcategory": "电影创作与演员回访",
@@ -26085,14 +27145,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 2
+      "ingestBatch": 2,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7464592268989631785",
       "title": "愿天下的父母亲吉祥安康！新年快乐！#湛江 雷州话#春节",
       "platform": "抖音",
       "creator": "导演柯淼赋（番薯大队）",
-      "date": "",
+      "date": "2025-01-27",
       "url": "https://www.douyin.com/video/7464592268989631785",
       "category": "日常生活",
       "subcategory": "节庆祝福",
@@ -26113,14 +27175,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 2
+      "ingestBatch": 2,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7451927567323368755",
       "title": "这是真事呀！我就是这样被反驳的！#乡村生活 #湛江 #雷州方言",
       "platform": "抖音",
       "creator": "导演柯淼赋（番薯大队）",
-      "date": "",
+      "date": "2024-12-24",
       "url": "https://www.douyin.com/video/7451927567323368755",
       "category": "搞笑短剧",
       "subcategory": "乡村剧情短片",
@@ -26141,14 +27205,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 2
+      "ingestBatch": 2,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7451555465751694602",
       "title": "你家有没有这样？很烦恼呀！#雷州方言 #乡村生活 #湛江",
       "platform": "抖音",
       "creator": "导演柯淼赋（番薯大队）",
-      "date": "",
+      "date": "2024-12-23",
       "url": "https://www.douyin.com/video/7451555465751694602",
       "category": "搞笑短剧",
       "subcategory": "乡村剧情短片",
@@ -26169,14 +27235,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 2
+      "ingestBatch": 2,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7439694166344437003",
       "title": "谨以此片献给我的姆，我愿活成你的愿。#雷州话 #湛江",
       "platform": "抖音",
       "creator": "导演柯淼赋（番薯大队）",
-      "date": "",
+      "date": "2024-11-21",
       "url": "https://www.douyin.com/video/7439694166344437003",
       "category": "童谣与故事",
       "subcategory": "雷州方言微电影与生活故事",
@@ -26197,14 +27265,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 2
+      "ingestBatch": 2,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7429662436707306779",
       "title": "雷州方言连续短剧《大嫂》预告片#雷州方言 #湛江",
       "platform": "抖音",
       "creator": "导演柯淼赋（番薯大队）",
-      "date": "",
+      "date": "2024-10-25",
       "url": "https://www.douyin.com/video/7429662436707306779",
       "category": "童谣与故事",
       "subcategory": "雷州方言微电影与生活故事",
@@ -26225,14 +27295,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 2
+      "ingestBatch": 2,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7403334685675244827",
       "title": "我只想知道那砖头去哪了。#雷州 #湛江 #雷州话",
       "platform": "抖音",
       "creator": "导演柯淼赋（番薯大队）",
-      "date": "",
+      "date": "2024-08-15",
       "url": "https://www.douyin.com/video/7403334685675244827",
       "category": "搞笑短剧",
       "subcategory": "乡村剧情短片",
@@ -26253,14 +27325,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 2
+      "ingestBatch": 2,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7402592437446790438",
       "title": "我怎么感觉我和恒伯谈了一场恋爱呢？有点怪怪的#湛江 #雷州话 #雷州话搞笑",
       "platform": "抖音",
       "creator": "导演柯淼赋（番薯大队）",
-      "date": "",
+      "date": "2024-08-13",
       "url": "https://www.douyin.com/video/7402592437446790438",
       "category": "搞笑短剧",
       "subcategory": "乡村剧情短片",
@@ -26281,14 +27355,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 2
+      "ingestBatch": 2,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7401849917951528233",
       "title": "那天，父亲告诉我，自从姐姐远嫁后，他从未去过她的新家，那一刻，我愣住了。#雷州 #湛江#雷州话 #看着看着就哭了",
       "platform": "抖音",
       "creator": "导演柯淼赋（番薯大队）",
-      "date": "",
+      "date": "2024-08-11",
       "url": "https://www.douyin.com/video/7401849917951528233",
       "category": "童谣与故事",
       "subcategory": "雷州方言微电影与生活故事",
@@ -26309,14 +27385,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 2
+      "ingestBatch": 2,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7387409382901910838",
       "title": "消失了3年，再次面对他们，面对这个话题，会是怎么样呢#湛江 #雷州",
       "platform": "抖音",
       "creator": "导演柯淼赋（番薯大队）",
-      "date": "",
+      "date": "2024-07-03",
       "url": "https://www.douyin.com/video/7387409382901910838",
       "category": "文献与民俗",
       "subcategory": "电影创作与演员回访",
@@ -26337,14 +27415,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 2
+      "ingestBatch": 2,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY7009975535321287967",
       "title": "总有一个人，他，虽然口袋没几个仔，也不认识几个字，但他总是倾尽所有给你。雷州五部曲，番外篇《一位\"傻\"父亲》#中秋 #湛江",
       "platform": "抖音",
       "creator": "导演柯淼赋（番薯大队）",
-      "date": "",
+      "date": "2021-09-20",
       "url": "https://www.douyin.com/video/7009975535321287967",
       "category": "童谣与故事",
       "subcategory": "雷州方言微电影与生活故事",
@@ -26365,14 +27445,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 2
+      "ingestBatch": 2,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY6963596866026016012",
       "title": "对啊，打一个比打两个好啊。#童心陪伴趣造世界 #雷州话 #湛江 @抖音小助手",
       "platform": "抖音",
       "creator": "导演柯淼赋（番薯大队）",
-      "date": "",
+      "date": "2021-05-18",
       "url": "https://www.douyin.com/video/6963596866026016012",
       "category": "搞笑短剧",
       "subcategory": "乡村剧情短片",
@@ -26393,14 +27475,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 2
+      "ingestBatch": 2,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY6953931368199965985",
       "title": "期末考试100分满分，期中考试肯定是50分满分啊，课本才学了一半。#湛江 #雷州话 @抖音小助手",
       "platform": "抖音",
       "creator": "导演柯淼赋（番薯大队）",
-      "date": "",
+      "date": "2021-04-22",
       "url": "https://www.douyin.com/video/6953931368199965985",
       "category": "搞笑短剧",
       "subcategory": "乡村剧情短片",
@@ -26421,14 +27505,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 2
+      "ingestBatch": 2,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY6943379033497292036",
       "title": "老大爷还是老大爷，你不要瞧不起任何人。#湛江 #雷州话 #剧情 @抖音小助手",
       "platform": "抖音",
       "creator": "导演柯淼赋（番薯大队）",
-      "date": "",
+      "date": "2021-03-25",
       "url": "https://www.douyin.com/video/6943379033497292036",
       "category": "搞笑短剧",
       "subcategory": "乡村剧情短片",
@@ -26449,14 +27535,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 2
+      "ingestBatch": 2,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY6923506256997010701",
       "title": "春节去亲戚家，真的要补充一下知识点，要不#湛江 #雷州话 @抖音小助手",
       "platform": "抖音",
       "creator": "导演柯淼赋（番薯大队）",
-      "date": "",
+      "date": "2021-01-30",
       "url": "https://www.douyin.com/video/6923506256997010701",
       "category": "搞笑短剧",
       "subcategory": "乡村剧情短片",
@@ -26477,14 +27565,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 2
+      "ingestBatch": 2,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY6922760280497753348",
       "title": "四仔说，今年春节所有亲戚都不要来了，尤其是带孩子的。#村里最靓的仔 #雷州话 #湛江 @抖音小助手",
       "platform": "抖音",
       "creator": "导演柯淼赋（番薯大队）",
-      "date": "",
+      "date": "2021-01-28",
       "url": "https://www.douyin.com/video/6922760280497753348",
       "category": "搞笑短剧",
       "subcategory": "乡村剧情短片",
@@ -26505,14 +27595,16 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 2
+      "ingestBatch": 2,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     },
     {
       "id": "LY-DY6628500263529352451",
       "title": "这期2头6。雷州几百万点击微电影你看过吗",
       "platform": "抖音",
       "creator": "导演柯淼赋（番薯大队）",
-      "date": "",
+      "date": "2018-11-27",
       "url": "https://www.douyin.com/video/6628500263529352451",
       "category": "童谣与故事",
       "subcategory": "雷州方言微电影与生活故事",
@@ -26533,7 +27625,9 @@ window.CULTURE_DATA = {
       ],
       "dialectStatus": "未听审，不作为训练语料",
       "ingestedAt": "2026-12-20",
-      "ingestBatch": 2
+      "ingestBatch": 2,
+      "dateSource": "douyin_id_timestamp_inferred_UTC+8",
+      "dateStatus": "ID推算日期，未核对原平台发布时间"
     }
   ],
   "phrases": [
