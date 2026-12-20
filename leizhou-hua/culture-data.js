@@ -199,6 +199,19 @@ window.CULTURE_DATA = {
       "duplicates": 0,
       "ingestedAt": "2026-12-20T14:11:31.439Z",
       "total": 2588
+    },
+    "xiaolin20261220": {
+      "before": 1602,
+      "after": 1620,
+      "added": 18,
+      "duplicates": 0,
+      "categories": {
+        "搞笑短剧": 12,
+        "日常生活": 2,
+        "雷歌与雷剧": 4
+      },
+      "ingestedAt": "2026-12-20T14:14:38.043Z",
+      "total": 2606
     }
   },
   "items": [
@@ -50918,6 +50931,582 @@ window.CULTURE_DATA = {
       "ingestDateSource": "actual_import_event",
       "ingestBatch": 2026122015,
       "evidence": "用户上传 黎话传媒.json"
+    },
+    {
+      "id": "LY-DY7694547303142699190",
+      "title": "雷州首部真人短剧来啦！期待后续吧！#雷州方言 #雷州短剧 #雷州热门",
+      "platform": "抖音",
+      "creator": "小林（雷州三亩地）",
+      "creatorUrl": "https://www.douyin.com/user/MS4wLjABAAAAQySlLDvx1mVYIqoRcPWhdNE1SjB9XGNpGrZn5SPw-Nw",
+      "url": "https://www.douyin.com/video/7694547303142699190",
+      "cover": "https://p3-pc-sign.douyinpic.com/tos-cn-p-0015/oIa4AFoiPyuBIsKEV5PwIh6gmiFABiCBr5QI0~tplv-dy-cropcenter:323:430.jpeg?biz_tag=pcweb_cover&from=327834062&lk3s=138a59ce&s=PackSourceEnum_PUBLISH&sc=cover&se=true&sh=323_430&x-expires=2113135200&x-signature=MbtceItMmnzV%2FenfJ9xBvr%2FxxS4%3D",
+      "coverSource": "user_creator_export",
+      "coverStatus": "url_format_checked_not_fetched",
+      "category": "搞笑短剧",
+      "categories": [
+        "搞笑短剧"
+      ],
+      "subcategory": "方言短剧制作与花絮",
+      "date": "",
+      "summary": "用户提供作品目录，按标题初步分类，尚未听审；短剧宣传及花絮不等同正片。",
+      "dialect": "待核：未听审",
+      "kind": "video",
+      "review": "metadata_only; not_listened",
+      "rights": "creator_permission_required; no_rehost",
+      "mode": "Douyin_official_player_or_external_link",
+      "seconds": 0,
+      "related": [],
+      "recordIds": [
+        "LY-DY7694547303142699190"
+      ],
+      "ingestedAt": "2026-12-20T14:14:38.043Z",
+      "ingestDateSource": "actual_import_event",
+      "ingestBatch": 2026122016,
+      "evidence": "用户上传 小林（雷州三亩地）.json"
+    },
+    {
+      "id": "LY-DY7481699953392225595",
+      "title": "愿视频大概有3个多小时，这个10分钟我是筛减了好多遍才剪出来的精华版，这个10分钟视频只是讲述陈老师的边角料的故事，陈老师的精神值得我们所有人去学习，人一定做到学无止境，拥有不屈的精神力量，如果残疾意味着不完美，困难和阻碍的话，我们每个人都是残疾人，身处逆境，如何破局，最有效的方法，就是付出超乎常人的努力#雷州方言 #雷州话 #小林人间观察日记 #残疾人正能量",
+      "platform": "抖音",
+      "creator": "小林（雷州三亩地）",
+      "creatorUrl": "https://www.douyin.com/user/MS4wLjABAAAAQySlLDvx1mVYIqoRcPWhdNE1SjB9XGNpGrZn5SPw-Nw",
+      "url": "https://www.douyin.com/video/7481699953392225595",
+      "cover": "https://p3-pc-sign.douyinpic.com/tos-cn-p-0015c000-ce/osfOWBeDnCVh9yDFEosF8AE7AEtUf1bw99Iorj~tplv-dy-cropcenter:323:430.jpeg?biz_tag=pcweb_cover&from=327834062&lk3s=138a59ce&s=PackSourceEnum_PUBLISH&sc=cover&se=true&sh=323_430&x-expires=2113135200&x-signature=hQtGc15uzeH5hNRQU3DAwB%2B79RA%3D",
+      "coverSource": "user_creator_export",
+      "coverStatus": "url_format_checked_not_fetched",
+      "category": "日常生活",
+      "categories": [
+        "日常生活"
+      ],
+      "subcategory": "人物与生活",
+      "date": "",
+      "summary": "用户提供作品目录，按标题初步分类，尚未听审；短剧宣传及花絮不等同正片。",
+      "dialect": "待核：未听审",
+      "kind": "video",
+      "review": "metadata_only; not_listened",
+      "rights": "creator_permission_required; no_rehost",
+      "mode": "Douyin_official_player_or_external_link",
+      "seconds": 0,
+      "related": [],
+      "recordIds": [
+        "LY-DY7481699953392225595"
+      ],
+      "ingestedAt": "2026-12-20T14:14:38.043Z",
+      "ingestDateSource": "actual_import_event",
+      "ingestBatch": 2026122016,
+      "evidence": "用户上传 小林（雷州三亩地）.json"
+    },
+    {
+      "id": "LY-DY7559911130606308665",
+      "title": "带着雷州十八个乡镇的老朋友去市里旅游后，我收获可大了，以后去到雷州哪个乡镇都有白切鸡吃了#雷州方言 #雷州歌非遗文化艺术 #老朋友",
+      "platform": "抖音",
+      "creator": "小林（雷州三亩地）",
+      "creatorUrl": "https://www.douyin.com/user/MS4wLjABAAAAQySlLDvx1mVYIqoRcPWhdNE1SjB9XGNpGrZn5SPw-Nw",
+      "url": "https://www.douyin.com/video/7559911130606308665",
+      "cover": "https://p3-pc-sign.douyinpic.com/tos-cn-p-0015c000-ce/okTE4soQUTNDAB2Zw7nkifEeFAA9nF6wW440cI~tplv-dy-cropcenter:323:430.jpeg?biz_tag=pcweb_cover&from=327834062&lk3s=138a59ce&s=PackSourceEnum_PUBLISH&sc=cover&se=true&sh=323_430&x-expires=2113135200&x-signature=rIKCm5kvx1aI%2BLxM0qvdTlRjrbU%3D",
+      "coverSource": "user_creator_export",
+      "coverStatus": "url_format_checked_not_fetched",
+      "category": "日常生活",
+      "categories": [
+        "日常生活"
+      ],
+      "subcategory": "人物与生活",
+      "date": "",
+      "summary": "用户提供作品目录，按标题初步分类，尚未听审；短剧宣传及花絮不等同正片。",
+      "dialect": "待核：未听审",
+      "kind": "video",
+      "review": "metadata_only; not_listened",
+      "rights": "creator_permission_required; no_rehost",
+      "mode": "Douyin_official_player_or_external_link",
+      "seconds": 0,
+      "related": [],
+      "recordIds": [
+        "LY-DY7559911130606308665"
+      ],
+      "ingestedAt": "2026-12-20T14:14:38.043Z",
+      "ingestDateSource": "actual_import_event",
+      "ingestBatch": 2026122016,
+      "evidence": "用户上传 小林（雷州三亩地）.json"
+    },
+    {
+      "id": "LY-DY7721354303437368164",
+      "title": "雷州首部真人短剧主题曲（爸妈讲）#雷州方言 #雷州短剧 #雷州歌曲",
+      "platform": "抖音",
+      "creator": "小林（雷州三亩地）",
+      "creatorUrl": "https://www.douyin.com/user/MS4wLjABAAAAQySlLDvx1mVYIqoRcPWhdNE1SjB9XGNpGrZn5SPw-Nw",
+      "url": "https://www.douyin.com/video/7721354303437368164",
+      "cover": "https://p3-pc-sign.douyinpic.com/tos-cn-p-0015/oUExae9AIAAftQInErAgt2CIDBFDXwJD81GP42~tplv-dy-cropcenter:323:430.jpeg?biz_tag=pcweb_cover&from=327834062&lk3s=138a59ce&s=PackSourceEnum_PUBLISH&sc=cover&se=true&sh=323_430&x-expires=2113135200&x-signature=EdUbGuFx8pz71ya%2BswKKF%2BgO5EQ%3D",
+      "coverSource": "user_creator_export",
+      "coverStatus": "url_format_checked_not_fetched",
+      "category": "雷歌与雷剧",
+      "categories": [
+        "雷歌与雷剧"
+      ],
+      "subcategory": "方言短剧制作与花絮",
+      "date": "",
+      "summary": "用户提供作品目录，按标题初步分类，尚未听审；短剧宣传及花絮不等同正片。",
+      "dialect": "待核：未听审",
+      "kind": "video",
+      "review": "metadata_only; not_listened",
+      "rights": "creator_permission_required; no_rehost",
+      "mode": "Douyin_official_player_or_external_link",
+      "seconds": 0,
+      "related": [],
+      "recordIds": [
+        "LY-DY7721354303437368164"
+      ],
+      "ingestedAt": "2026-12-20T14:14:38.043Z",
+      "ingestDateSource": "actual_import_event",
+      "ingestBatch": 2026122016,
+      "evidence": "用户上传 小林（雷州三亩地）.json"
+    },
+    {
+      "id": "LY-DY7717258855138619766",
+      "title": "关于长姐当家短剧上映时间，我想说……#雷州方言 #雷州短剧 #长姐当家",
+      "platform": "抖音",
+      "creator": "小林（雷州三亩地）",
+      "creatorUrl": "https://www.douyin.com/user/MS4wLjABAAAAQySlLDvx1mVYIqoRcPWhdNE1SjB9XGNpGrZn5SPw-Nw",
+      "url": "https://www.douyin.com/video/7717258855138619766",
+      "cover": "https://p3-pc-sign.douyinpic.com/tos-cn-p-0015/o4PA4II1prB1kTmQNXBmAEaGNJZphwGig0ixv~tplv-dy-cropcenter:323:430.jpeg?biz_tag=pcweb_cover&from=327834062&lk3s=138a59ce&s=PackSourceEnum_PUBLISH&sc=cover&se=true&sh=323_430&x-expires=2113135200&x-signature=tk8m1ksBEGCTuiJedeEdGHTtRgw%3D",
+      "coverSource": "user_creator_export",
+      "coverStatus": "url_format_checked_not_fetched",
+      "category": "搞笑短剧",
+      "categories": [
+        "搞笑短剧"
+      ],
+      "subcategory": "方言短剧制作与花絮",
+      "date": "",
+      "summary": "用户提供作品目录，按标题初步分类，尚未听审；短剧宣传及花絮不等同正片。",
+      "dialect": "待核：未听审",
+      "kind": "video",
+      "review": "metadata_only; not_listened",
+      "rights": "creator_permission_required; no_rehost",
+      "mode": "Douyin_official_player_or_external_link",
+      "seconds": 0,
+      "related": [],
+      "recordIds": [
+        "LY-DY7717258855138619766"
+      ],
+      "ingestedAt": "2026-12-20T14:14:38.043Z",
+      "ingestDateSource": "actual_import_event",
+      "ingestBatch": 2026122016,
+      "evidence": "用户上传 小林（雷州三亩地）.json"
+    },
+    {
+      "id": "LY-DY7714653740016769471",
+      "title": "长姐当家的主题曲已经确定下来了，明天出发录音棚！不是专业的，水平有限，希望能为雷州增添一份色彩！#雷州方言 #雷州短剧 #长姐当家",
+      "platform": "抖音",
+      "creator": "小林（雷州三亩地）",
+      "creatorUrl": "https://www.douyin.com/user/MS4wLjABAAAAQySlLDvx1mVYIqoRcPWhdNE1SjB9XGNpGrZn5SPw-Nw",
+      "url": "https://www.douyin.com/video/7714653740016769471",
+      "cover": "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813/okCjeAB9hAfv0AhnPS1JDLsiAy4iEA19AIgALa~tplv-dy-cropcenter:323:430.jpeg?biz_tag=pcweb_cover&from=327834062&lk3s=138a59ce&s=PackSourceEnum_PUBLISH&sc=cover&se=true&sh=323_430&x-expires=2113135200&x-signature=Pl8qzAjI4m%2BTUerLZ2KQEjKpUIA%3D",
+      "coverSource": "user_creator_export",
+      "coverStatus": "url_format_checked_not_fetched",
+      "category": "雷歌与雷剧",
+      "categories": [
+        "雷歌与雷剧"
+      ],
+      "subcategory": "方言短剧制作与花絮",
+      "date": "",
+      "summary": "用户提供作品目录，按标题初步分类，尚未听审；短剧宣传及花絮不等同正片。",
+      "dialect": "待核：未听审",
+      "kind": "video",
+      "review": "metadata_only; not_listened",
+      "rights": "creator_permission_required; no_rehost",
+      "mode": "Douyin_official_player_or_external_link",
+      "seconds": 0,
+      "related": [],
+      "recordIds": [
+        "LY-DY7714653740016769471"
+      ],
+      "ingestedAt": "2026-12-20T14:14:38.043Z",
+      "ingestDateSource": "actual_import_event",
+      "ingestBatch": 2026122016,
+      "evidence": "用户上传 小林（雷州三亩地）.json"
+    },
+    {
+      "id": "LY-DY7713934560492630227",
+      "title": "雷州第一部雷州话短剧上线倒计时，主题曲已经成型！#雷州方言 #雷州短剧 #长姐当家",
+      "platform": "抖音",
+      "creator": "小林（雷州三亩地）",
+      "creatorUrl": "https://www.douyin.com/user/MS4wLjABAAAAQySlLDvx1mVYIqoRcPWhdNE1SjB9XGNpGrZn5SPw-Nw",
+      "url": "https://www.douyin.com/video/7713934560492630227",
+      "cover": "https://p9-pc-sign.douyinpic.com/tos-cn-p-0015/oE9gyAZ0A4IIEBprRWDFEZwDEBLflyyNmgDZAf~tplv-dy-cropcenter:323:430.jpeg?biz_tag=pcweb_cover&from=327834062&lk3s=138a59ce&s=PackSourceEnum_PUBLISH&sc=cover&se=true&sh=323_430&x-expires=2113135200&x-signature=xeM%2Fmsn4S8Tj2sAQZFHedAqZLNc%3D",
+      "coverSource": "user_creator_export",
+      "coverStatus": "url_format_checked_not_fetched",
+      "category": "雷歌与雷剧",
+      "categories": [
+        "雷歌与雷剧"
+      ],
+      "subcategory": "方言短剧制作与花絮",
+      "date": "",
+      "summary": "用户提供作品目录，按标题初步分类，尚未听审；短剧宣传及花絮不等同正片。",
+      "dialect": "待核：未听审",
+      "kind": "video",
+      "review": "metadata_only; not_listened",
+      "rights": "creator_permission_required; no_rehost",
+      "mode": "Douyin_official_player_or_external_link",
+      "seconds": 0,
+      "related": [],
+      "recordIds": [
+        "LY-DY7713934560492630227"
+      ],
+      "ingestedAt": "2026-12-20T14:14:38.043Z",
+      "ingestDateSource": "actual_import_event",
+      "ingestBatch": 2026122016,
+      "evidence": "用户上传 小林（雷州三亩地）.json"
+    },
+    {
+      "id": "LY-DY7710179836077738859",
+      "title": "在线征集雷州歌曲，歌词！#雷州方言 #雷州短剧 #长姐当家 #雷州歌曲",
+      "platform": "抖音",
+      "creator": "小林（雷州三亩地）",
+      "creatorUrl": "https://www.douyin.com/user/MS4wLjABAAAAQySlLDvx1mVYIqoRcPWhdNE1SjB9XGNpGrZn5SPw-Nw",
+      "url": "https://www.douyin.com/video/7710179836077738859",
+      "cover": "https://p9-pc-sign.douyinpic.com/tos-cn-p-0015/oA5IIAeiASEjAa7rATBI9DOimfsVMUADABjBgn~tplv-dy-cropcenter:323:430.jpeg?biz_tag=pcweb_cover&from=327834062&lk3s=138a59ce&s=PackSourceEnum_PUBLISH&sc=cover&se=true&sh=323_430&x-expires=2113135200&x-signature=b%2BGR3kgF6z1ckCi486guxwCxrNU%3D",
+      "coverSource": "user_creator_export",
+      "coverStatus": "url_format_checked_not_fetched",
+      "category": "雷歌与雷剧",
+      "categories": [
+        "雷歌与雷剧"
+      ],
+      "subcategory": "方言短剧制作与花絮",
+      "date": "",
+      "summary": "用户提供作品目录，按标题初步分类，尚未听审；短剧宣传及花絮不等同正片。",
+      "dialect": "待核：未听审",
+      "kind": "video",
+      "review": "metadata_only; not_listened",
+      "rights": "creator_permission_required; no_rehost",
+      "mode": "Douyin_official_player_or_external_link",
+      "seconds": 0,
+      "related": [],
+      "recordIds": [
+        "LY-DY7710179836077738859"
+      ],
+      "ingestedAt": "2026-12-20T14:14:38.043Z",
+      "ingestDateSource": "actual_import_event",
+      "ingestBatch": 2026122016,
+      "evidence": "用户上传 小林（雷州三亩地）.json"
+    },
+    {
+      "id": "LY-DY7706086533548478891",
+      "title": "在短剧看不到的场面，我给记录下来了#雷州方言 #雷州短剧 #花絮 #长姐当家",
+      "platform": "抖音",
+      "creator": "小林（雷州三亩地）",
+      "creatorUrl": "https://www.douyin.com/user/MS4wLjABAAAAQySlLDvx1mVYIqoRcPWhdNE1SjB9XGNpGrZn5SPw-Nw",
+      "url": "https://www.douyin.com/video/7706086533548478891",
+      "cover": "https://p3-pc-sign.douyinpic.com/tos-cn-p-0015/ocPNxAjbMDB9IiIqzeifABgIoh5wGiE99nB8At~tplv-dy-cropcenter:323:430.jpeg?biz_tag=pcweb_cover&from=327834062&lk3s=138a59ce&s=PackSourceEnum_PUBLISH&sc=cover&se=true&sh=323_430&x-expires=2113135200&x-signature=tMzZBH%2FCcNR5hJCGCzV186%2F%2Br9M%3D",
+      "coverSource": "user_creator_export",
+      "coverStatus": "url_format_checked_not_fetched",
+      "category": "搞笑短剧",
+      "categories": [
+        "搞笑短剧"
+      ],
+      "subcategory": "方言短剧制作与花絮",
+      "date": "",
+      "summary": "用户提供作品目录，按标题初步分类，尚未听审；短剧宣传及花絮不等同正片。",
+      "dialect": "待核：未听审",
+      "kind": "video",
+      "review": "metadata_only; not_listened",
+      "rights": "creator_permission_required; no_rehost",
+      "mode": "Douyin_official_player_or_external_link",
+      "seconds": 0,
+      "related": [],
+      "recordIds": [
+        "LY-DY7706086533548478891"
+      ],
+      "ingestedAt": "2026-12-20T14:14:38.043Z",
+      "ingestDateSource": "actual_import_event",
+      "ingestBatch": 2026122016,
+      "evidence": "用户上传 小林（雷州三亩地）.json"
+    },
+    {
+      "id": "LY-DY7702822855268233043",
+      "title": "真正为雷州做事的人，不怕质疑，只看结果！静待（长姐当家）上线，让作品说话，让雷州被更多人看见#雷州方言 #雷州短剧 #雷州三亩地",
+      "platform": "抖音",
+      "creator": "小林（雷州三亩地）",
+      "creatorUrl": "https://www.douyin.com/user/MS4wLjABAAAAQySlLDvx1mVYIqoRcPWhdNE1SjB9XGNpGrZn5SPw-Nw",
+      "url": "https://www.douyin.com/video/7702822855268233043",
+      "cover": "https://p3-pc-sign.douyinpic.com/tos-cn-p-0015/oAyA2CEeSOD37eAbvGDUFRLBfvGCvVQB2gIzvg~tplv-dy-cropcenter:323:430.jpeg?biz_tag=pcweb_cover&from=327834062&lk3s=138a59ce&s=PackSourceEnum_PUBLISH&sc=cover&se=true&sh=323_430&x-expires=2113135200&x-signature=fr%2Fg%2B4o54%2BpDJGd4H%2Fb9Byks%2BO8%3D",
+      "coverSource": "user_creator_export",
+      "coverStatus": "url_format_checked_not_fetched",
+      "category": "搞笑短剧",
+      "categories": [
+        "搞笑短剧"
+      ],
+      "subcategory": "方言短剧制作与花絮",
+      "date": "",
+      "summary": "用户提供作品目录，按标题初步分类，尚未听审；短剧宣传及花絮不等同正片。",
+      "dialect": "待核：未听审",
+      "kind": "video",
+      "review": "metadata_only; not_listened",
+      "rights": "creator_permission_required; no_rehost",
+      "mode": "Douyin_official_player_or_external_link",
+      "seconds": 0,
+      "related": [],
+      "recordIds": [
+        "LY-DY7702822855268233043"
+      ],
+      "ingestedAt": "2026-12-20T14:14:38.043Z",
+      "ingestDateSource": "actual_import_event",
+      "ingestBatch": 2026122016,
+      "evidence": "用户上传 小林（雷州三亩地）.json"
+    },
+    {
+      "id": "LY-DY7702404621100557459",
+      "title": "拍摄雷州首部雷州话短剧后制片人➕男主角的感慨发言！#雷州方言 #雷州短剧 #雷州三亩地",
+      "platform": "抖音",
+      "creator": "小林（雷州三亩地）",
+      "creatorUrl": "https://www.douyin.com/user/MS4wLjABAAAAQySlLDvx1mVYIqoRcPWhdNE1SjB9XGNpGrZn5SPw-Nw",
+      "url": "https://www.douyin.com/video/7702404621100557459",
+      "cover": "https://p3-pc-sign.douyinpic.com/tos-cn-p-0015/o0A3VOczwiIDHEJkIaBrIQvw7P7uBRCvAi9EF~tplv-dy-cropcenter:323:430.jpeg?biz_tag=pcweb_cover&from=327834062&lk3s=138a59ce&s=PackSourceEnum_PUBLISH&sc=cover&se=true&sh=323_430&x-expires=2113135200&x-signature=fQcu0nTJDhUpcgG2qV4S44FMNHg%3D",
+      "coverSource": "user_creator_export",
+      "coverStatus": "url_format_checked_not_fetched",
+      "category": "搞笑短剧",
+      "categories": [
+        "搞笑短剧"
+      ],
+      "subcategory": "方言短剧制作与花絮",
+      "date": "",
+      "summary": "用户提供作品目录，按标题初步分类，尚未听审；短剧宣传及花絮不等同正片。",
+      "dialect": "待核：未听审",
+      "kind": "video",
+      "review": "metadata_only; not_listened",
+      "rights": "creator_permission_required; no_rehost",
+      "mode": "Douyin_official_player_or_external_link",
+      "seconds": 0,
+      "related": [],
+      "recordIds": [
+        "LY-DY7702404621100557459"
+      ],
+      "ingestedAt": "2026-12-20T14:14:38.043Z",
+      "ingestDateSource": "actual_import_event",
+      "ingestBatch": 2026122016,
+      "evidence": "用户上传 小林（雷州三亩地）.json"
+    },
+    {
+      "id": "LY-DY7701695448370000491",
+      "title": "短剧总共拍摄时间为7天，但是感觉有好多说不完的话#雷州方言 #雷州短剧 #雷州三亩地",
+      "platform": "抖音",
+      "creator": "小林（雷州三亩地）",
+      "creatorUrl": "https://www.douyin.com/user/MS4wLjABAAAAQySlLDvx1mVYIqoRcPWhdNE1SjB9XGNpGrZn5SPw-Nw",
+      "url": "https://www.douyin.com/video/7701695448370000491",
+      "cover": "https://p3-pc-sign.douyinpic.com/tos-cn-i-0629/oIDC4DRADg7DpimXAAAVb0fmnfAFiCEqgEgIpR~tplv-dy-cropcenter:323:430.jpeg?biz_tag=pcweb_cover&from=327834062&lk3s=138a59ce&s=PackSourceEnum_PUBLISH&sc=cover&se=true&sh=323_430&x-expires=2113135200&x-signature=9cMxj0e4nf3IkmnNNdVdY2NwcTg%3D",
+      "coverSource": "user_creator_export",
+      "coverStatus": "url_format_checked_not_fetched",
+      "category": "搞笑短剧",
+      "categories": [
+        "搞笑短剧"
+      ],
+      "subcategory": "方言短剧制作与花絮",
+      "date": "",
+      "summary": "用户提供作品目录，按标题初步分类，尚未听审；短剧宣传及花絮不等同正片。",
+      "dialect": "待核：未听审",
+      "kind": "video",
+      "review": "metadata_only; not_listened",
+      "rights": "creator_permission_required; no_rehost",
+      "mode": "Douyin_official_player_or_external_link",
+      "seconds": 0,
+      "related": [],
+      "recordIds": [
+        "LY-DY7701695448370000491"
+      ],
+      "ingestedAt": "2026-12-20T14:14:38.043Z",
+      "ingestDateSource": "actual_import_event",
+      "ingestBatch": 2026122016,
+      "evidence": "用户上传 小林（雷州三亩地）.json"
+    },
+    {
+      "id": "LY-DY7700534143566787839",
+      "title": "为了实现小时候的的演员梦，投了一部雷州话真人短剧#雷州方言 #雷州短剧 #雷州三亩地",
+      "platform": "抖音",
+      "creator": "小林（雷州三亩地）",
+      "creatorUrl": "https://www.douyin.com/user/MS4wLjABAAAAQySlLDvx1mVYIqoRcPWhdNE1SjB9XGNpGrZn5SPw-Nw",
+      "url": "https://www.douyin.com/video/7700534143566787839",
+      "cover": "https://p3-pc-sign.douyinpic.com/tos-cn-p-0015/okAE7Ftro3lgDlTp9f6BcDA5gDEeAG4QkqWDIU~tplv-dy-cropcenter:323:430.jpeg?biz_tag=pcweb_cover&from=327834062&lk3s=138a59ce&s=PackSourceEnum_PUBLISH&sc=cover&se=true&sh=323_430&x-expires=2113135200&x-signature=oEnIhwy%2F%2FIX11tVRZLrXUWQFWxw%3D",
+      "coverSource": "user_creator_export",
+      "coverStatus": "url_format_checked_not_fetched",
+      "category": "搞笑短剧",
+      "categories": [
+        "搞笑短剧"
+      ],
+      "subcategory": "方言短剧制作与花絮",
+      "date": "",
+      "summary": "用户提供作品目录，按标题初步分类，尚未听审；短剧宣传及花絮不等同正片。",
+      "dialect": "待核：未听审",
+      "kind": "video",
+      "review": "metadata_only; not_listened",
+      "rights": "creator_permission_required; no_rehost",
+      "mode": "Douyin_official_player_or_external_link",
+      "seconds": 0,
+      "related": [],
+      "recordIds": [
+        "LY-DY7700534143566787839"
+      ],
+      "ingestedAt": "2026-12-20T14:14:38.043Z",
+      "ingestDateSource": "actual_import_event",
+      "ingestBatch": 2026122016,
+      "evidence": "用户上传 小林（雷州三亩地）.json"
+    },
+    {
+      "id": "LY-DY7699717763522737643",
+      "title": "雷州首部雷州话真人短剧开拍，我是制片人也是男主角，敬请期待#雷州方言 #雷州短剧 #雷州三亩地",
+      "platform": "抖音",
+      "creator": "小林（雷州三亩地）",
+      "creatorUrl": "https://www.douyin.com/user/MS4wLjABAAAAQySlLDvx1mVYIqoRcPWhdNE1SjB9XGNpGrZn5SPw-Nw",
+      "url": "https://www.douyin.com/video/7699717763522737643",
+      "cover": "https://p3-pc-sign.douyinpic.com/tos-cn-p-0015/oAGGuHFeIr4FQILAVL4Af5ce2hx7CZBtaIBsrX~tplv-dy-cropcenter:323:430.jpeg?biz_tag=pcweb_cover&from=327834062&lk3s=138a59ce&s=PackSourceEnum_PUBLISH&sc=cover&se=true&sh=323_430&x-expires=2113135200&x-signature=36It7YDvAwYIWLAOkaPof8ufMZ4%3D",
+      "coverSource": "user_creator_export",
+      "coverStatus": "url_format_checked_not_fetched",
+      "category": "搞笑短剧",
+      "categories": [
+        "搞笑短剧"
+      ],
+      "subcategory": "方言短剧制作与花絮",
+      "date": "",
+      "summary": "用户提供作品目录，按标题初步分类，尚未听审；短剧宣传及花絮不等同正片。",
+      "dialect": "待核：未听审",
+      "kind": "video",
+      "review": "metadata_only; not_listened",
+      "rights": "creator_permission_required; no_rehost",
+      "mode": "Douyin_official_player_or_external_link",
+      "seconds": 0,
+      "related": [],
+      "recordIds": [
+        "LY-DY7699717763522737643"
+      ],
+      "ingestedAt": "2026-12-20T14:14:38.043Z",
+      "ingestDateSource": "actual_import_event",
+      "ingestBatch": 2026122016,
+      "evidence": "用户上传 小林（雷州三亩地）.json"
+    },
+    {
+      "id": "LY-DY7699075658907288041",
+      "title": "雷州首部雷州话真人短剧正式开拍#雷州方言 #雷州短剧 #雷州三亩地",
+      "platform": "抖音",
+      "creator": "小林（雷州三亩地）",
+      "creatorUrl": "https://www.douyin.com/user/MS4wLjABAAAAQySlLDvx1mVYIqoRcPWhdNE1SjB9XGNpGrZn5SPw-Nw",
+      "url": "https://www.douyin.com/video/7699075658907288041",
+      "cover": "https://p3-pc-sign.douyinpic.com/tos-cn-p-0015/oY2QiYIqKiXwcIIcBs2nYiQtE3iA7C9yCaAPP~tplv-dy-cropcenter:323:430.jpeg?biz_tag=pcweb_cover&from=327834062&lk3s=138a59ce&s=PackSourceEnum_PUBLISH&sc=cover&se=true&sh=323_430&x-expires=2113135200&x-signature=awRZNnf6v3vLgKoJ5mcarHY8dQU%3D",
+      "coverSource": "user_creator_export",
+      "coverStatus": "url_format_checked_not_fetched",
+      "category": "搞笑短剧",
+      "categories": [
+        "搞笑短剧"
+      ],
+      "subcategory": "方言短剧制作与花絮",
+      "date": "",
+      "summary": "用户提供作品目录，按标题初步分类，尚未听审；短剧宣传及花絮不等同正片。",
+      "dialect": "待核：未听审",
+      "kind": "video",
+      "review": "metadata_only; not_listened",
+      "rights": "creator_permission_required; no_rehost",
+      "mode": "Douyin_official_player_or_external_link",
+      "seconds": 0,
+      "related": [],
+      "recordIds": [
+        "LY-DY7699075658907288041"
+      ],
+      "ingestedAt": "2026-12-20T14:14:38.043Z",
+      "ingestDateSource": "actual_import_event",
+      "ingestBatch": 2026122016,
+      "evidence": "用户上传 小林（雷州三亩地）.json"
+    },
+    {
+      "id": "LY-DY7698718278708939434",
+      "title": "雷州首部雷州话真人短剧女主角已经选定，大家觉得如何，感受一下她的试镜小片段#雷州方言 #雷州短剧 #雷州三亩地",
+      "platform": "抖音",
+      "creator": "小林（雷州三亩地）",
+      "creatorUrl": "https://www.douyin.com/user/MS4wLjABAAAAQySlLDvx1mVYIqoRcPWhdNE1SjB9XGNpGrZn5SPw-Nw",
+      "url": "https://www.douyin.com/video/7698718278708939434",
+      "cover": "https://p3-pc-sign.douyinpic.com/tos-cn-p-0015/oEf1dCeDArBa1X1iwViuLEk3A9P4IgBx6oCDOA~tplv-dy-cropcenter:323:430.jpeg?biz_tag=pcweb_cover&from=327834062&lk3s=138a59ce&s=PackSourceEnum_PUBLISH&sc=cover&se=true&sh=323_430&x-expires=2113135200&x-signature=1yq6TMsOmwA8IDaHp6Ij1pA4DBE%3D",
+      "coverSource": "user_creator_export",
+      "coverStatus": "url_format_checked_not_fetched",
+      "category": "搞笑短剧",
+      "categories": [
+        "搞笑短剧"
+      ],
+      "subcategory": "方言短剧制作与花絮",
+      "date": "",
+      "summary": "用户提供作品目录，按标题初步分类，尚未听审；短剧宣传及花絮不等同正片。",
+      "dialect": "待核：未听审",
+      "kind": "video",
+      "review": "metadata_only; not_listened",
+      "rights": "creator_permission_required; no_rehost",
+      "mode": "Douyin_official_player_or_external_link",
+      "seconds": 0,
+      "related": [],
+      "recordIds": [
+        "LY-DY7698718278708939434"
+      ],
+      "ingestedAt": "2026-12-20T14:14:38.043Z",
+      "ingestDateSource": "actual_import_event",
+      "ingestBatch": 2026122016,
+      "evidence": "用户上传 小林（雷州三亩地）.json"
+    },
+    {
+      "id": "LY-DY7698296443724140790",
+      "title": "雷州短剧剧组下乡大收获，雷州的网友太给力了！#雷州方言 #雷州短剧 #雷州三亩地",
+      "platform": "抖音",
+      "creator": "小林（雷州三亩地）",
+      "creatorUrl": "https://www.douyin.com/user/MS4wLjABAAAAQySlLDvx1mVYIqoRcPWhdNE1SjB9XGNpGrZn5SPw-Nw",
+      "url": "https://www.douyin.com/video/7698296443724140790",
+      "cover": "https://p3-pc-sign.douyinpic.com/tos-cn-p-0015/ooX69PA5QElWJCrVAmDUQ1IVfeBfVCBG9D27qF~tplv-dy-cropcenter:323:430.jpeg?biz_tag=pcweb_cover&from=327834062&lk3s=138a59ce&s=PackSourceEnum_PUBLISH&sc=cover&se=true&sh=323_430&x-expires=2113135200&x-signature=ZRoOOKgdK4oNIewbAbhT7jGGQJc%3D",
+      "coverSource": "user_creator_export",
+      "coverStatus": "url_format_checked_not_fetched",
+      "category": "搞笑短剧",
+      "categories": [
+        "搞笑短剧"
+      ],
+      "subcategory": "方言短剧制作与花絮",
+      "date": "",
+      "summary": "用户提供作品目录，按标题初步分类，尚未听审；短剧宣传及花絮不等同正片。",
+      "dialect": "待核：未听审",
+      "kind": "video",
+      "review": "metadata_only; not_listened",
+      "rights": "creator_permission_required; no_rehost",
+      "mode": "Douyin_official_player_or_external_link",
+      "seconds": 0,
+      "related": [],
+      "recordIds": [
+        "LY-DY7698296443724140790"
+      ],
+      "ingestedAt": "2026-12-20T14:14:38.043Z",
+      "ingestDateSource": "actual_import_event",
+      "ingestBatch": 2026122016,
+      "evidence": "用户上传 小林（雷州三亩地）.json"
+    },
+    {
+      "id": "LY-DY7697977927807382763",
+      "title": "雷州首部雷州话真人短剧选角完成，大家看看有没有你或者你的朋友，大家一起为雷州助力！#雷州方言 #雷州短剧 #雷州三亩地",
+      "platform": "抖音",
+      "creator": "小林（雷州三亩地）",
+      "creatorUrl": "https://www.douyin.com/user/MS4wLjABAAAAQySlLDvx1mVYIqoRcPWhdNE1SjB9XGNpGrZn5SPw-Nw",
+      "url": "https://www.douyin.com/video/7697977927807382763",
+      "cover": "https://p3-pc-sign.douyinpic.com/tos-cn-p-0015/oQB4Di0CrItaGiyA1DOfHpEiMBZIBegIU1ElAA~tplv-dy-cropcenter:323:430.jpeg?biz_tag=pcweb_cover&from=327834062&lk3s=138a59ce&s=PackSourceEnum_PUBLISH&sc=cover&se=true&sh=323_430&x-expires=2113135200&x-signature=DrCSAAzSKsiH0udCJ%2B5o3Z4NcEc%3D",
+      "coverSource": "user_creator_export",
+      "coverStatus": "url_format_checked_not_fetched",
+      "category": "搞笑短剧",
+      "categories": [
+        "搞笑短剧"
+      ],
+      "subcategory": "方言短剧制作与花絮",
+      "date": "",
+      "summary": "用户提供作品目录，按标题初步分类，尚未听审；短剧宣传及花絮不等同正片。",
+      "dialect": "待核：未听审",
+      "kind": "video",
+      "review": "metadata_only; not_listened",
+      "rights": "creator_permission_required; no_rehost",
+      "mode": "Douyin_official_player_or_external_link",
+      "seconds": 0,
+      "related": [],
+      "recordIds": [
+        "LY-DY7697977927807382763"
+      ],
+      "ingestedAt": "2026-12-20T14:14:38.043Z",
+      "ingestDateSource": "actual_import_event",
+      "ingestBatch": 2026122016,
+      "evidence": "用户上传 小林（雷州三亩地）.json"
     }
   ],
   "phrases": [
