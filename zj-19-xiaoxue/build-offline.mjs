@@ -14,11 +14,13 @@ const resolveAsset = (url) => resolve(here, decodeURIComponent(new URL(url, "htt
 let js = readFileSync(resolveAsset(scriptTag[1]), "utf8");
 const css = readFileSync(resolveAsset(styleTag[1]), "utf8");
 
-const glb = readFileSync(resolve(here, "guide.glb")).toString("base64");
-const glbUri = "data:model/gltf-binary;base64," + glb;
-const glbMatches = js.match(/["']\.\/guide\.glb(?:\?v=[a-f0-9]+)?["']/g) || [];
-if (glbMatches.length !== 1) throw new Error("Expected exactly one guide.glb runtime reference; found " + glbMatches.length);
-js = js.replace(glbMatches[0], JSON.stringify(glbUri));
+const models = ["campus","leaves"].map(name=>{
+  const uri="data:application/gzip;base64,"+readFileSync(resolve(here,name+".bin")).toString("base64");
+  const matches=js.match(/["']\.\/(?:campus|leaves)\.bin\?v=[a-f0-9]+["']/g)?.filter(m=>m.includes(name+".bin"));
+  if(matches?.length!==1)throw Error("Missing model "+name)
+  js=js.replace(matches[0],JSON.stringify(uri))
+  return uri;
+});
 
 // The recovery script belongs only to the network entry. Never redirect the
 // standalone file to itself on a GPU failure.
@@ -42,7 +44,7 @@ output = output.replace('<a href="https://www.openstreetmap.org/copyright">© Op
 
 const relativeRefs = [...new Set([...output.matchAll(/\.\/[A-Za-z0-9_./-]+/g)].map((m) => m[0]))];
 if (relativeRefs.length) throw new Error("Offline HTML still contains relative runtime references: " + relativeRefs.join(", "));
-if (!output.includes(glbUri)) throw new Error("GLB was not embedded.");
+if (!models.every(uri=>output.includes(uri))) throw new Error("GLB was not embedded.");
 
 const outPath = resolve(here, "offline.html");
 writeFileSync(outPath, output, "utf8");

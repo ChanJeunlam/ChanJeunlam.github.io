@@ -2,7 +2,13 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="icon" href="data:,"><title>光复路上的十九小 · 三维校园</title>  <script id="online-recovery">
 (() => {
-  const revision = () => document.querySelector('script[type="module"][src]')?.getAttribute("src")?.split("/").pop()?.replace(/^index-|\.js$/g, "") || "BksH3-dC";
+  const model = document.createElement("link");
+  model.rel="preload";
+  model.as="fetch";
+  model.crossOrigin="anonymous";
+  model.href="./campus.bin?v=8ef98dd1af06";
+  document.head.append(model);
+  const revision = () => document.querySelector('script[type="module"][src]')?.getAttribute("src")?.split("/").pop()?.replace(/^index-|\.js$/g, "") || "Cz2gsGlc";
   document.addEventListener("DOMContentLoaded", () => {
     const link = document.querySelector('a[href="./offline.html"]');
     if (link) link.href += "?v=" + encodeURIComponent(revision());
@@ -42,7 +48,7 @@
   }, true);
 })();
 </script>
-<script type="module" crossorigin src="./assets/index-BksH3-dC.js"></script>
+<script type="module" crossorigin src="./assets/index-Cz2gsGlc.js"></script>
   <link rel="stylesheet" crossorigin href="./assets/index-BRIPJkjT.css">
 </head>
 <body>

@@ -8,7 +8,7 @@ on:
     paths:
       - "zj-19-xiaoxue/index.html"
       - "zj-19-xiaoxue/assets/**"
-      - "zj-19-xiaoxue/guide.glb"
+      - "zj-19-xiaoxue/*.bin"
       - "zj-19-xiaoxue/*.webp"
       - "zj-19-xiaoxue/build-offline.mjs"
       - ".github/workflows/zj19-offline.yml"
