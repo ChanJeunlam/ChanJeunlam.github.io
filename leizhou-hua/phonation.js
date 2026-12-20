@@ -18,6 +18,7 @@ const vowels = {
 };
 const rate = 16000;
 const clamp = (x) => Math.min(1, Math.max(0, x));
+const raisedCosine = x => 0.5 - 0.5 * Math.cos(Math.PI * clamp(x));
 function phone(code) {
   const ipa = reader.ipa[code];
   if (!ipa) throw Error("没有这条读音");
@@ -78,6 +79,7 @@ function makePhrase(seq, pace = 1) {
     const u = units[j];
     if (!u) {
       offset += Math.round((rate * 0.17) / pace);
+      state.fill(0); delayed.fill(0); priorHz=0; last=0; phase=0;
       continue;
     }
     const { onset: o, body: v, coda: c, pitch, air, release } = u;
@@ -240,14 +242,15 @@ function makePhrase(seq, pace = 1) {
               : breath;
       previousNoise = breath;
       const fade =
-        (bridgeIn ? 1 - (smoothLinks ? 0.1 : 0.36) * (1 - clamp(time / 0.012)) : clamp(time / 0.006)) *
+        (bridgeIn ? 1 - (smoothLinks ? 0.1 : 0.36) * (1 - clamp(time / 0.012)) : raisedCosine(time / 0.009)) *
         (bridgeOut
           ? 1 - (smoothLinks ? 0.1 : 0.36) * (1 - clamp(tail / 0.012))
-          : clamp(tail / (stop ? 0.009 : end ? 0.048 : 0.016)));
+          : raisedCosine(tail / (stop ? 0.009 : end ? 0.048 : 0.020)));
       wave[offset++] =
         Math.tanh((sample * level + frication * turbulence) * 1.55) * fade;
     }
     if (stop) {
+      state.fill(0); delayed.fill(0);
       offset += Math.round((rate * 0.035) / pace);
       if (release) {
         const size = Math.round((rate * 0.038) / pace);
