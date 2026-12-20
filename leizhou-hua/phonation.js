@@ -129,6 +129,8 @@ function makePhrase(seq, pace = 1) {
     const bridgeIn = sonorant(u) && prev && !prev.coda;
     const bridgeOut = !c && sonorant(following);
     const trajectory = prev?.pitch;
+    const boundary = offset;
+    const linked = !!bridgeIn;
     let previousNoise = 0, shapedNoise = 0;
     const lastHz = (bridgeIn && priorHz) || trajectory?.[trajectory.length - 1] || pitch[0];
     for (let i = 0; i < count; i++) {
@@ -257,6 +259,16 @@ function makePhrase(seq, pace = 1) {
           : raisedCosine(tail / (stop ? 0.009 : end ? 0.048 : 0.024)));
       wave[offset++] =
         Math.tanh((sample * level + frication * shapedNoise) * 1.55) * fade;
+    }
+    // Remove residual value/slope discontinuity only at voiced linked boundaries.
+    if(linked && boundary>=2 && offset>boundary+2){
+      const delta=wave[boundary-1]-wave[boundary];
+      const slope=(wave[boundary-1]-wave[boundary-2])-(wave[boundary+1]-wave[boundary]);
+      const n=Math.min(offset-boundary,Math.round(rate*0.004));
+      for(let k=0;k<n;k++){
+        const t=k/n;
+        wave[boundary+k]+= (delta*(1+2*t)+Math.max(-0.001,Math.min(0.001,slope))*k)*(1-t)*(1-t);
+      }
     }
     if (stop) {
       state.fill(0); delayed.fill(0);
