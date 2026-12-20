@@ -24,6 +24,8 @@ jobs:
     timeout-minutes: 45
     steps:
       - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          sparse-checkout: zj-19-xiaoxue
       - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38 # v6
         with:
           node-version: 24
@@ -86,6 +88,8 @@ jobs:
     timeout-minutes: 45
     steps:
       - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          sparse-checkout: zj-19-xiaoxue
       - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38 # v6
         with:
           node-version: 24
@@ -153,5 +157,5 @@ jobs:
             release/ZJ19-desktop-win-x64.zip \
             --repo "$GITHUB_REPOSITORY" \
             --title "湛江市第十九小校园导航 · $tag" \
-            --notes "两个安装包均先启动原版多文件三维校园页面，优先从应用包内加载原版 JS、CSS、GLB 和 12 张校园图片；如果原版脚本、样式或模型加载失败，或 45 秒仍未完成，则自动切换到同样内置的 offline.html 单文件备用版。两套资源均随应用打包，安装后运行不需要 GitHub、CDN 或其他网络资源。Android 为可安装测试 APK；Windows 为解压即用 ZIP，未进行代码签名。" \
+            --notes "两个安装包均先启动原版多文件三维校园页面，优先从应用包内加载原版 JS、CSS、GLB 和 12 张校园图片；如果原版脚本、样式或模型加载失败，或 10 秒仍未完成，则自动切换到同样内置的 offline.html 单文件备用版。两套资源均随应用打包，安装后运行不需要 GitHub、CDN 或其他网络资源。Android 为可安装测试 APK；Windows 为解压即用 ZIP，未进行代码签名。" \
             --prerelease
