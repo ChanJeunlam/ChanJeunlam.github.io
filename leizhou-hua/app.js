@@ -493,6 +493,17 @@ function sentence(i=0) {
  '<section class="scene108 unifiedScene"><input type="search" placeholder="搜索雷州话、普通话或拼音" aria-label="搜索场景" oninput="sceneQuery=norm(this.value);sceneRows108(sceneN,0)"><div id="scenes108"></div></section>';
  sceneQuery="";sceneRows108(sceneN,0);
 }
+const composeSubjects108=["我","汝","伊"];
+const composeActions108=[["食",["饭","鱼","粥","肉","菜"]],["买",["饭","鱼","菜","水果","月饼"]],["饮",["水","茶"]],["煮",["饭","粥","鱼"]],["看",["书","电视"]],["洗",["碗","衫"]]];
+let composeSubject108=0,composeAction108=0,composeObject108=0;
+function composePanel108(){
+ const [verb,objects]=composeActions108[composeAction108],line=composeSubjects108[composeSubject108]+verb+objects[composeObject108];
+ const py=reading(line),valid=py.length>0&&py.every(x=>x&&x!=="?");
+ return '<details class="sceneSentenceUnified" open><summary>自由组句 · 人称 / 动作 / 对象</summary><p>人称</p><div>'+composeSubjects108.map((v,i)=>btn(v,"composeChange108(0,"+i+")",i===composeSubject108)).join("")+'</div><p>动作</p><div>'+composeActions108.map(([v],i)=>btn(v,"composeChange108(1,"+i+")",i===composeAction108)).join("")+'</div><p>对象</p><div>'+objects.map((v,i)=>btn(v,"composeChange108(2,"+i+")",i===composeObject108)).join("")+'</div><h3>'+bottle(line)+'</h3><div>'+sceneDictionary108({text:line})+'</div><div>'+ (valid?btn("合成朗读","composeSpeak108(this)"):"<small>部分字音缺失</small>")+realExample(line)+'</div><small>自由组合为教学拟句；合成音不是真人原声，读音和连读待核。</small></details>';
+}
+function composeChange108(slot,i){if(slot===0)composeSubject108=i;if(slot===1){composeAction108=i;composeObject108=0;}if(slot===2)composeObject108=i;$("#compose108").innerHTML=composePanel108();}
+function composeSpeak108(button){const [v,o]=composeActions108[composeAction108];const py=reading(composeSubjects108[composeSubject108]+v+o[composeObject108]);if(py.length&&py.every(x=>x&&x!=="?"))playLines([py],button);}
+function sceneSpeak108(i,button){const py=reading(cueRows[i].text);if(py.length&&py.every(x=>x&&x!=="?"))playLines([py],button);}
 let poemSelection = [],
   authorFilter = "";
 function openPoem(i) {
@@ -823,8 +834,8 @@ function sceneRows108(n=sceneN,k=0){
  const size=12,offset=Math.max(0,Math.min(k,Math.max(0,Math.ceil(list.length/size)-1)));
  const go=(i,j=0)=>"sceneRows108("+i+","+j+")";
  const tabs=scenes108.map(([t],i)=>btn(t+" · "+practice108.filter(c=>i===scenes108.length-1||curatedScene108[c.code]===t).length,go(i),i===n)).join("");
- $("#scenes108").innerHTML='<div class="sceneTabsUnified">'+tabs+'</div><div class="sceneListHead"><h3>'+(n===-1?"收藏复习":scenes108[n][0])+' <small>'+list.length+' 句</small></h3>'+btn("收藏复习",go(-1),n===-1)+'</div>'+
- (list.length?list.slice(offset*size,(offset+1)*size).map(c=>'<article class="sceneSentenceUnified">'+(sceneVocabulary108.has(c.code)?'<small>场景词汇</small>':'')+'<div class="sceneSentenceTop"><strong>'+bottle(c.text)+'</strong>'+cueButton(c,"听原声")+'</div>'+(c.gloss?'<p>'+bottle(c.gloss)+'</p>':'')+'<details><summary>字词与相关表达</summary><div>'+sceneDictionary108(c)+'</div><small>字典文本匹配，义项与连读待核。</small><div>'+practice108.filter(v=>v.code!==c.code&&curatedScene108[v.code]===curatedScene108[c.code]).slice(0,3).map(v=>cueButton(v,bottle(v.text))).join("")+'</div><small>'+bottle(c.topic)+' · '+stamp(c.start)+' · 教学字幕待听审</small></details>'+btn(chosen108.includes(c.code)?"取消收藏":"收藏","toggle108("+c.i+","+offset+")")+'</article>').join("")+'<div class="scenePagerUnified">'+(offset?btn("上一页",go(n,offset-1)):"")+'<small>'+(offset+1)+' / '+Math.ceil(list.length/size)+'</small>'+(offset+1<Math.ceil(list.length/size)?btn("下一页",go(n,offset+1)):"")+'</div>':'<p>暂无匹配的语句。</p>');
+ $("#scenes108").innerHTML='<div class="sceneTabsUnified">'+tabs+'</div><div id="compose108">'+composePanel108()+'</div><div class="sceneListHead"><h3>'+(n===-1?"收藏复习":scenes108[n][0])+' <small>'+list.length+' 句</small></h3>'+btn("收藏复习",go(-1),n===-1)+'</div>'+
+ (list.length?list.slice(offset*size,(offset+1)*size).map(c=>'<article class="sceneSentenceUnified">'+(sceneVocabulary108.has(c.code)?'<small>场景词汇</small>':'')+'<div class="sceneSentenceTop"><strong>'+bottle(c.text)+'</strong>'+cueButton(c,"听原声")+(reading(c.text).every(x=>x&&x!=="?")?btn("合成朗读","sceneSpeak108("+c.i+",this)"):"")+'</div>'+(c.gloss?'<p>'+bottle(c.gloss)+'</p>':'')+'<details><summary>字词与相关表达</summary><div>'+sceneDictionary108(c)+'</div><small>字典文本匹配，义项与连读待核。</small><div>'+practice108.filter(v=>v.code!==c.code&&curatedScene108[v.code]===curatedScene108[c.code]).slice(0,3).map(v=>cueButton(v,bottle(v.text))).join("")+'</div><small>'+bottle(c.topic)+' · '+stamp(c.start)+' · 教学字幕待听审</small></details>'+btn(chosen108.includes(c.code)?"取消收藏":"收藏","toggle108("+c.i+","+offset+")")+'</article>').join("")+'<div class="scenePagerUnified">'+(offset?btn("上一页",go(n,offset-1)):"")+'<small>'+(offset+1)+' / '+Math.ceil(list.length/size)+'</small>'+(offset+1<Math.ceil(list.length/size)?btn("下一页",go(n,offset+1)):"")+'</div>':'<p>暂无匹配的语句。</p>');
 }
 function toggle108(i,k){
  const id=cueRows[i].code;
