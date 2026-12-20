@@ -1,13 +1,13 @@
 {
-  "version": "2026122012",
-  "main": "culture-data.js?v=2026122012",
-  "first": "culture-first.js?v=2026122012",
+  "version": "2026122013",
+  "main": "culture-data.js?v=2026122013",
+  "first": "culture-first.js?v=2026122013",
   "extras": [
     "culture-extra-0.js?v=131",
     "culture-extra-250.js?v=131",
     "culture-extra-500.js?v=131",
     "culture-extra-750.js?v=131"
   ],
-  "covers": "culture-covers.js?v=2026122012",
-  "mainCount": 1532
+  "covers": "culture-covers.js?v=2026122013",
+  "mainCount": 1562
 }
