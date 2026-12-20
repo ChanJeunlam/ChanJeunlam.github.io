@@ -4,8 +4,8 @@
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>风电机组 · 三维拆解图谱</title>
 <link rel="icon" href="./assets/mark-C9qmf3sp.svg">
-  <script type="module" crossorigin src="./assets/index-DOljvZWW.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-BirLtkTf.css">
+  <script type="module" crossorigin src="./assets/index-BbI02bew.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-CMfaYQqM.css">
 </head>
 <body>
 <div id="scene"></div>
@@ -13,7 +13,8 @@
 <div id="callouts"></div>
 <header>
   <img src="data:image/svg+xml,%3csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2050%2050'%3e%3cdefs%3e%3clinearGradient%20id='a'%20x1='0'%20y1='0'%20x2='1'%20y2='0.83'%3e%3cstop%20stop-color='%23b1f8ff'/%3e%3cstop%20offset='.5'%20stop-color='%2344c3ff'/%3e%3cstop%20offset='1'%20stop-color='%230075ff'/%3e%3c/linearGradient%3e%3cpath%20id='b'%20d='M23%2021%20C18%2015%2026%208%2039%202%20C36%206%2033%2014%2028%2020%20Q26%2018%2023%2021'%20fill='url(%23a)'/%3e%3c/defs%3e%3cuse%20href='%23b'/%3e%3cuse%20href='%23b'%20transform='rotate(120%2025%2025)'/%3e%3cuse%20href='%23b'%20transform='rotate(240%2025%2025)'/%3e%3ccircle%20cx='25'%20cy='25'%20r='3.6'%20fill='%23eaffff'/%3e%3cpath%20d='M5%2021A21%2021%200%200%201%2025%204M44%2019A21%2021%200%200%201%2041%2039M24%2046A21%2021%200%200%201%207%2035'%20stroke='%2331adff'%20stroke-width='2'%20fill='none'/%3e%3c/svg%3e" alt=""><h1>风电机组三维图谱</h1>
-  <span class="divider"></span><span class="machine">WT-01 <b>/</b> 5.0 MW</span>
+  <div id="machines" role="group" aria-label="切换机型"><button id="five">5 MW</button><button id="fifteen">15 MW</button></div>
+  <span class="machine">WT-01 <b>/</b> 5.0 MW</span>
   <div class="spacer"></div>
   <button class="evidenceBtn" data-sheet>二维图纸</button>
   <button data-grc class="evidenceBtn">试验测点</button><span class="demo"><i></i>演示数据</span><span class="divider"></span>
@@ -24,7 +25,7 @@
  <div class="heading"><i data-lucide="Layers"></i>部件目录<span class="spacer"></span><button id="fold" title="收起目录"><i data-lucide="PanelLeftClose"></i></button></div>
  <div class="search"><i data-lucide="Search"></i><input type="search" placeholder="搜索部件或测点" aria-label="搜索部件或测点"></div>
  <div id="filters"><button class="on">全部</button><button>机械</button><button>电气</button><button>传感器</button></div>
- <div id="tree"></div><div class="refs"><button id="direct">15 MW 直驱 CAD</button><button id="grcGear">GRC 传动链</button></div>
+ <div id="tree"></div><div id="ieaTree"></div><div class="refs"><button id="direct">15 MW 直驱 CAD</button><button id="grcGear">GRC 传动链</button></div>
  <div class="tour"><button id="tour"><i data-lucide="CirclePlay"></i>开启导览<i data-lucide="ChevronRight"></i></button></div>
 </aside>
 <aside id="right" class="panel">
@@ -34,6 +35,7 @@
 <button id="openLeft" class="panel" title="展开目录"><i data-lucide="PanelLeftOpen"></i></button>
 <button id="openRight" class="panel" title="展开详情"><i data-lucide="PanelRightOpen"></i></button>
 <main>
+ <div class="bar" id="rwtNav" hidden><button data-overview>整机</button><button data-drive>直驱拆解</button><button data-foil>叶片截面</button></div>
  <div class="bar" id="compareBar" hidden><button id="reAlign"></button><button data-sheet>查看图纸 ↗</button></div>
  <div id="modes" class="bar">
   <button><i data-lucide="Box"></i>整机视图</button>
