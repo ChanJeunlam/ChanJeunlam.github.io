@@ -66,7 +66,7 @@ function makePhrase(seq, pace = 1) {
     phase = 0,
     last = 0,
     rand = 81,
-    level = 1;
+    level = 1, targetLevel = 1, smoothHz = 0;
   const noise = () => {
     rand = (Math.imul(rand, 1664525) + 1013904223) >>> 0;
     return rand / 2147483648 - 1;
@@ -79,7 +79,7 @@ function makePhrase(seq, pace = 1) {
     const u = units[j];
     if (!u) {
       offset += Math.round((rate * 0.17) / pace);
-      state.fill(0); delayed.fill(0); priorHz=0; last=0; phase=0;
+      state.fill(0); delayed.fill(0); priorHz=0; last=0; phase=0; smoothHz=0;
       continue;
     }
     const { onset: o, body: v, coda: c, pitch, air, release } = u;
@@ -175,14 +175,14 @@ function makePhrase(seq, pace = 1) {
             if (stop) f += (closure[k] - f) * block * block * (3 - 2 * block);
           }
           // 低共振峰会使共振器的增益变大，避免 i、u 等窄元音过响。
-          if (k === 0) level = Math.min(1.15, Math.max(0.16, (f / 700) ** 1.5));
+          if (k === 0) targetLevel = Math.min(1.15, Math.max(0.16, (f / 700) ** 1.5));
           targets[k] = 2 * radii[k] * Math.cos((2 * Math.PI * f) / rate); if(poles[k]===undefined) poles[k]=targets[k];
         }
       }
       const baseHz=toneAt(pitch,clamp((t-.08)*1.3));
       const measured=contour ? toneAt(contour,t) : null;
       const h=measured==null?baseHz:baseHz*.68+.32*155*Math.pow(2,measured/12);
-      const hz =
+      const desiredHz =
         (h + (lastHz - h) * 0.35 * (1 - clamp(t * 6))) *
         (1 -
           (0.055 * j) / seq.length +
@@ -191,13 +191,17 @@ function makePhrase(seq, pace = 1) {
             ? 0.022 * closing
             : 0) +
           noise() * 0.003);
+      smoothHz = smoothHz || desiredHz;
+      smoothHz += (desiredHz-smoothHz)*0.018;
+      const hz = smoothHz;
+      level += (targetLevel-level)*0.025;
       priorHz=hz;phase = (phase + hz / rate) % 1;
       // Rosenberg 型声门脉冲，取一阶差分作为口唇辐射激励。
       const pulse =
         phase < 0.42
           ? 0.5 - 0.5 * Math.cos((Math.PI * phase) / 0.42)
           : phase < 0.65
-            ? Math.cos((Math.PI * (phase - 0.42)) / 0.46)
+            ? 0.5 + 0.5 * Math.cos((Math.PI * (phase - 0.42)) / 0.23)
             : 0;
       const excitation = ((pulse - last) * 155) / hz;
       last = pulse;
@@ -229,7 +233,7 @@ function makePhrase(seq, pace = 1) {
         if (hiss)
           frication = 0.075 * (o === "z" ? 0.45 : 1) * Math.sin(Math.PI * a);
         if (plosive) frication += 0.085 * Math.exp(-time * 170);
-        if (o === "h" || air) frication += 0.027;
+        if (o === "h" || air) frication += 0.027 * raisedCosine((1-a)/0.25);
       }
       // 送气与擦音分开塑形。舌尖的高频噪声比双唇爆破更强，避免不同声母只差时长。
       const turbulence =
@@ -242,9 +246,9 @@ function makePhrase(seq, pace = 1) {
               : breath;
       previousNoise = breath;
       const fade =
-        (bridgeIn ? 1 - (smoothLinks ? 0.1 : 0.36) * (1 - clamp(time / 0.012)) : raisedCosine(time / 0.009)) *
+        (bridgeIn ? 1 - (smoothLinks ? 0.1 : 0.36) * (1 - raisedCosine(time / 0.012)) : raisedCosine(time / 0.009)) *
         (bridgeOut
-          ? 1 - (smoothLinks ? 0.1 : 0.36) * (1 - clamp(tail / 0.012))
+          ? 1 - (smoothLinks ? 0.1 : 0.36) * (1 - raisedCosine(tail / 0.012))
           : raisedCosine(tail / (stop ? 0.009 : end ? 0.048 : 0.020)));
       wave[offset++] =
         Math.tanh((sample * level + frication * turbulence) * 1.55) * fade;
