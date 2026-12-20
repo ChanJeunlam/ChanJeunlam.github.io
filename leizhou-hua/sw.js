@@ -1,4 +1,4 @@
-const version = "leiyu-0.10.9-culture-2026122004";
+const version = "leiyu-0.10.9-lazy-2026122005";
 const assets = [
   "./",
   "./index.html",
@@ -19,10 +19,10 @@ const assets = [
   "./dialogue.js?v=109",
   "./segments.js?v=109",
   "./lessons.js?v=109",
-  "./app.js?v=2026122004",
+  "./app.js?v=2026122005",
   "./culture.html",
   "./culture.css?v=109",
-  "./culture-data.js?v=2026122004",
+  "./culture-data.js?v=2026122005",
   "./culture.js?v=2026122004",
   "./culture-covers.js?v=109",
 ];
@@ -31,7 +31,7 @@ self.oninstall = (e) =>
     caches
       .open(version)
       .then((c) =>
-        c.addAll(assets.map((url) => new Request(url, { cache: "reload" }))),
+        c.addAll(["./","./index.html","./style.css?v=120"].map((url) => new Request(url, { cache: "reload" }))),
       )
       .then(() => self.skipWaiting()),
   );
@@ -57,7 +57,7 @@ self.onfetch = (e) => {
   const local = url.origin === scope.origin && url.pathname.startsWith(scope.pathname);
   const relative = url.pathname.slice(scope.pathname.length);
   // Fresh catalog requests bypass the service-worker cache entirely.
-  if (local && relative === "culture-data.js" && url.searchParams.has("fresh")) return;
+  if (local && relative === "culture-data.js" && url.searchParams.has("fresh")) { e.respondWith((async()=>{const c=await caches.open(version);const response=await fetch(e.request,{cache:"no-store"});if(response.ok)await c.put("./culture-data.js?v=2026122005",response.clone());return response;})());return;}
   // Mutable culture catalog and entry page must refresh online; retain the last good response offline.
   if (e.request.method === "GET" && local && (["culture-data.js", "culture-covers.js", "culture.js"].includes(relative) || (e.request.mode === "navigate" && ["", "index.html", "culture.html"].includes(relative)))) {
     e.respondWith((async () => {
@@ -85,6 +85,6 @@ self.onfetch = (e) => {
       caches
         .open(version)
         .then((c) => c.match(e.request))
-        .then((r) => r || fetch(e.request)),
+        .then(async (r) => {if(r)return r;const response=await fetch(e.request);if(response.ok){const c=await caches.open(version);await c.put(e.request,response.clone());}return response;}),
     );
 };
