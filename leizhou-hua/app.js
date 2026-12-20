@@ -57,44 +57,46 @@ function loadCultureScript(src) {
   }).catch(error=>{cultureScripts.delete(src);throw error;});
   cultureScripts.set(src,task);return task;
 }
-async function ensureCultureUI(){
-  await loadCultureScript("culture.js?v=2026122007");
+async function ensureCultureUI(){await loadCultureScript("culture.js?v=2026122007");}
+let cultureFullTask=null;
+function cultureCache(mode,key,value){
+ return new Promise(resolve=>{
+  if(!window.indexedDB)return resolve(null);
+  const req=indexedDB.open("lei-culture-cache",1);
+  req.onupgradeneeded=()=>req.result.createObjectStore("files");
+  req.onerror=()=>resolve(null);
+  req.onsuccess=()=>{const db=req.result;try{const tx=db.transaction("files",mode==="get"?"readonly":"readwrite");const store=tx.objectStore("files");const op=mode==="get"?store.get(key):store.put(value,key);tx.oncomplete=()=>{db.close();resolve(op.result??null)};tx.onerror=tx.onabort=()=>{db.close();resolve(null)};}catch{db.close();resolve(null)}};
+ });
 }
-async function openFreshCulture() {
-  const serial=++cultureRequestSerial;
-  const active=()=>serial===cultureRequestSerial&&page===8;
-  if(typeof window.closeCulture==="function")window.closeCulture();
-  body.textContent="正在读取文化目录…";
-  const ui=ensureCultureUI();
-  const main=window.CULTURE_DATA?.items?.length?Promise.resolve():loadCultureScript("culture-data.js?v=2026122009");
-  let rendered=false;
-  function paint(){
-    if(!active()||!window.CULTURE_DATA?.items?.length||typeof window.showCulture!=="function")return;
-    const state=rendered?window.captureCultureState?.():null;
-    if(rendered)window.closeCulture?.();
-    window.showCulture(body);
-    if(state)window.restoreCultureState?.(state);
-    rendered=true;
-  }
-  function merge(){
-    const catalog=window.CULTURE_DATA.items,known=new Set(catalog.map(x=>x.url.replace(/\/$/,"")));
-    for(const x of Object.values(window.leiExtras||{}).flat()){
-      const key=x.url.replace(/\/$/,"");if(!known.has(key)){known.add(key);catalog.push(x);}
-    }
-  }
-  try{
-    await Promise.all([ui,main]);
-    if(!active())return;
-    merge();paint();
-    const jobs=[... [0,250,500,750].map(n=>loadCultureScript("culture-extra-"+n+".js?v=131")),loadCultureScript("culture-covers.js?v=109")];
-    let pending=false;
-    const refresh=()=>{if(!active()||pending)return;pending=true;setTimeout(()=>{pending=false;if(active()){merge();paint();}},250);};
-    await Promise.allSettled(jobs.map(job=>job.then(refresh)));
-    if(active()){merge();paint();}
-  }catch(error){
-    if(active()&&!rendered){body.textContent="文化目录加载失败，请重新进入雷州文化重试。";}
-    console.warn("Culture catalog unavailable",error);
-  }
+async function cultureAsset(url,parse){
+ const cached=await Promise.race([cultureCache("get",url),new Promise(r=>setTimeout(()=>r(null),300))]);
+ if(cached)return cached;
+ const res=await fetch(url);if(!res.ok)throw Error("HTTP "+res.status);
+ const data=parse(await res.text());cultureCache("put",url,data);return data;
+}
+async function fullCulture(){
+ const fallback={main:"culture-data.js?v=2026122009",extras:[0,250,500,750].map(n=>"culture-extra-"+n+".js?v=131"),covers:"culture-covers.js?v=109"};
+ let m=fallback;try{const r=await fetch("culture-manifest.json",{cache:"no-cache",signal:AbortSignal.timeout(2500)});if(r.ok)m=await r.json()}catch{}
+ const main=await cultureAsset(m.main,s=>JSON.parse(s.replace(/^window\.CULTURE_DATA\s*=\s*/,"").trim().replace(/;$/,"")));
+ const jobs=await Promise.allSettled([...m.extras.map(url=>cultureAsset(url,s=>JSON.parse(s.slice(s.indexOf("=[")+1).trim().replace(/;$/,"")))),cultureAsset(m.covers,s=>JSON.parse(s.replace(/^window\.CULTURE_COVERS\s*=\s*/,"").trim().replace(/;$/,"")))]);
+ const known=new Set(main.items.map(x=>x.url.replace(/\/$/,"")));
+ for(const j of jobs.slice(0,-1))if(j.status==="fulfilled")for(const x of j.value){const k=x.url.replace(/\/$/,"");if(!known.has(k)){known.add(k);main.items.push(x)}}
+ const cover=jobs[jobs.length-1];if(cover.status==="fulfilled")window.CULTURE_COVERS=cover.value;
+ return {data:main,complete:jobs.every(j=>j.status==="fulfilled")};
+}
+async function openFreshCulture(){
+ const serial=++cultureRequestSerial,active=()=>serial===cultureRequestSerial&&page===8;
+ window.closeCulture?.();body.textContent="正在读取文化目录…";
+ const ui=ensureCultureUI();let rendered=false;
+ function paint(data,complete){if(!active())return;const state=rendered?window.captureCultureState?.():null;window.closeCulture?.();window.CULTURE_DATA=data;window.showCulture(body);if(state)window.restoreCultureState?.(state);rendered=true;const status=body.querySelector(".culture-heading p");if(status&&!complete)status.textContent="已显示 "+data.items.length+" 条 · 完整目录后台加载中（筛选结果暂不完整）";}
+ if(!cultureFullTask)cultureFullTask=fullCulture().then(r=>{if(!r.complete)cultureFullTask=null;return r},e=>{cultureFullTask=null;throw e});
+ const full=cultureFullTask;
+ try{
+  await ui;if(!active())return;
+  const first=loadCultureScript("culture-first.js?v=2026122011").then(()=>window.CULTURE_FIRST);
+  const winner=await Promise.race([first.then(data=>({data,complete:false})),full]);paint(winner.data,winner.complete);
+  if(!winner.complete){const result=await full;paint(result.data,result.complete);if(!result.complete&&active()){const status=body.querySelector(".culture-heading p");if(status)status.textContent="部分扩展目录未加载 · 重新进入可重试";}}
+ }catch(e){try{const result=await full;await ui;paint(result.data,result.complete)}catch{if(active()){if(!rendered)body.textContent="文化目录加载失败，请重新进入重试。";else{const status=body.querySelector(".culture-heading p");if(status)status.textContent="完整目录暂不可用，当前显示首屏资源。";}}}}
 }
 function render(n) {
   leavePractice();
