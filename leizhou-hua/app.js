@@ -75,7 +75,7 @@ async function cultureAsset(url,parse){
  const data=parse(await res.text());cultureCache("put",url,data);return data;
 }
 async function fullCulture(){
- const fallback={main:"culture-data.js?v=2026122012",extras:[0,250,500,750].map(n=>"culture-extra-"+n+".js?v=131"),covers:"culture-covers.js?v=2026122012"};
+ const fallback={main:"culture-data.js?v=2026122013",extras:[0,250,500,750].map(n=>"culture-extra-"+n+".js?v=131"),covers:"culture-covers.js?v=2026122013"};
  let m=fallback;try{const r=await fetch("culture-manifest.json",{cache:"no-cache",signal:AbortSignal.timeout(2500)});if(r.ok)m=await r.json()}catch{}
  const main=await cultureAsset(m.main,s=>JSON.parse(s.replace(/^window\.CULTURE_DATA\s*=\s*/,"").trim().replace(/;$/,"")));
  const jobs=await Promise.allSettled([...m.extras.map(url=>cultureAsset(url,s=>JSON.parse(s.slice(s.indexOf("=[")+1).trim().replace(/;$/,"")))),cultureAsset(m.covers,s=>JSON.parse(s.replace(/^window\.CULTURE_COVERS\s*=\s*/,"").trim().replace(/;$/,"")))]);
@@ -93,7 +93,7 @@ async function openFreshCulture(){
  const full=cultureFullTask;
  try{
   await ui;if(!active())return;
-  const first=loadCultureScript("culture-first.js?v=2026122012").then(()=>window.CULTURE_FIRST);
+  const first=loadCultureScript("culture-first.js?v=2026122013").then(()=>window.CULTURE_FIRST);
   const winner=await Promise.race([first.then(data=>({data,complete:false})),full]);paint(winner.data,winner.complete);
   if(!winner.complete){const result=await full;paint(result.data,result.complete);if(!result.complete&&active()){const status=body.querySelector(".culture-heading p");if(status)status.textContent="部分扩展目录未加载 · 重新进入可重试";}}
  }catch(e){try{const result=await full;await ui;paint(result.data,result.complete)}catch{if(active()){if(!rendered)body.textContent="文化目录加载失败，请重新进入重试。";else{const status=body.querySelector(".culture-heading p");if(status)status.textContent="完整目录暂不可用，当前显示首屏资源。";}}}}
