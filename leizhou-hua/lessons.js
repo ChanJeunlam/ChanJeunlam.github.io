@@ -43,10 +43,12 @@ fieldEntries.forEach(([id,topic,a,b,text,layer],j)=>{
 });
 const xyVideos=new Set(["BV18D8ez3E96", "BV1pyuxzDEgE", "BV1Sz8jzRE6U", "BV1eZ8kzBEFD", "BV1BZbQziE4K", "BV17ugEzxEna", "BV1cihcziEsr", "BV1Nq34zAEgP", "BV1ox8DzaERG", "BV1qdgpzzE9i", "BV1v9uyz4Eck", "BV1mj3EzCExs", "BV1hq8tzdEwd", "BV1gogxziEB6", "BV1QDgczYETP", "BV1yY8MzoEYw", "BV1uFgBzPEiP", "BV1gg8wzJE6Y", "BV13Wgnz9ERX", "BV1CHgyzGEZC", "BV1UwgKzrEbF", "BV1CHgyzGED1", "BV1auuQz6Exh", "BV1EwK2zFEmh", "BV1E68LzKEey", "BV1qtuezeE6F", "BV11q34zwEMA", "BV15ZGgzqEBR", "BV1HZ32zJEfF", "BV1HdMZzzEh8", "BV1QJ3izvEaC", "BV1emG4zEE8L", "BV1i6uKzQENV", "BV1mMgQzNERc", "BV1nV39zYEYL", "BV1piGJzCEpj"]);
 const frameEntries=[["BV18D8ez3E96", "回家路上", 0, "我现在就回"], ["BV18D8ez3E96", "回家路上", 12, "我好快就回到"], ["BV18D8ez3E96", "回家路上", 24, "你回到哪了？"], ["BV18D8ez3E96", "回家路上", 30, "我回到村口了"], ["BV1hq8tzdEwd", "接送家人", 6, "我回去了"], ["BV1hq8tzdEwd", "接送家人", 12, "我开车送你回去"], ["BV1hq8tzdEwd", "接送家人", 18, "你回到家没有"], ["BV1hq8tzdEwd", "接送家人", 24, "我回到家里了"], ["BV1hq8tzdEwd", "接送家人", 30, "你快回来"], ["BV1piGJzCEpj", "买菜", 5, "老板，这菜多少钱一斤啊？"], ["BV1piGJzCEpj", "买菜", 15, "三元一斤"], ["BV1piGJzCEpj", "买菜", 20, "这个呢？"], ["BV1piGJzCEpj", "买菜", 25, "这个价格一样"], ["BV1piGJzCEpj", "买菜", 30, "两种都给我称一斤"], ["BV1piGJzCEpj", "买菜", 35, "老板，总共6元"], ["BV1piGJzCEpj", "买菜", 40, "好，我扫码你了"], ["BV1CHgyzGEZC", "问候与求助", 10, "非常感谢"], ["BV1CHgyzGEZC", "问候与求助", 15, "请等一下"], ["BV1CHgyzGEZC", "问候与求助", 20, "你吃饭没？"], ["BV1CHgyzGEZC", "问候与求助", 25, "需要帮忙吗？"], ["BV1EwK2zFEmh", "见面问好", 5, "你好"], ["BV1EwK2zFEmh", "见面问好", 10, "大家好"], ["BV1EwK2zFEmh", "见面问好", 15, "老师好"], ["BV1EwK2zFEmh", "见面问好", 20, "新年好"], ["BV1Nq34zAEgP", "礼貌用语", 12, "麻烦你了"], ["BV1Nq34zAEgP", "礼貌用语", 18, "对不起"], ["BV1Nq34zAEgP", "礼貌用语", 24, "有心了"], ["BV1mMgQzNERc", "招待客人", 6, "请坐"], ["BV1mMgQzNERc", "招待客人", 12, "随便坐"], ["BV1mMgQzNERc", "招待客人", 18, "来吃饭"], ["BV1UwgKzrEbF", "说说自己", 0, "我"], ["BV1UwgKzrEbF", "说说自己", 6, "我还没吃"], ["BV1UwgKzrEbF", "说说自己", 12, "我吃过了"], ["BV1UwgKzrEbF", "说说自己", 18, "我有"], ["BV1UwgKzrEbF", "说说自己", 24, "我知道了"], ["BV1UwgKzrEbF", "说说自己", 30, "我不知道"], ["BV1UwgKzrEbF", "说说自己", 36, "我做完了"], ["BV1UwgKzrEbF", "说说自己", 42, "我去上班了"], ["BV1pyuxzDEgE", "招呼朋友", 0, "你"], ["BV1pyuxzDEgE", "招呼朋友", 6, "你好棒"], ["BV1pyuxzDEgE", "招呼朋友", 12, "你过来"], ["BV1pyuxzDEgE", "招呼朋友", 18, "你来试试"], ["BV1pyuxzDEgE", "招呼朋友", 24, "你去哪？"], ["BV1pyuxzDEgE", "招呼朋友", 30, "你在哪？"], ["BV1uFgBzPEiP", "人称用法", 0, "她"], ["BV1uFgBzPEiP", "人称用法", 6, "她好漂亮"], ["BV1uFgBzPEiP", "人称用法", 12, "它飞来了"], ["BV1uFgBzPEiP", "人称用法", 18, "它跟着我"], ["BV1uFgBzPEiP", "人称用法", 24, "咱回去"], ["BV1eZ8kzBEFD", "介绍朋友", 0, "介绍"], ["BV1eZ8kzBEFD", "介绍朋友", 6, "这个是我朋友"], ["BV1eZ8kzBEFD", "介绍朋友", 12, "这个是我女朋友"], ["BV1eZ8kzBEFD", "介绍朋友", 18, "这个是我男朋友"], ["BV1eZ8kzBEFD", "介绍朋友", 36, "我介绍一下"], ["BV1qdgpzzE9i", "菠萝蜜", 0, "这个是菠萝蜜"], ["BV1qdgpzzE9i", "菠萝蜜", 15, "还有好多在树上"], ["BV1qdgpzzE9i", "菠萝蜜", 20, "想吃的同学来找我"]];
+const newLocations=[["BV11q34zwEMA","招待客人",15,"请喝茶","心悦翔帆"],["BV11q34zwEMA","招待客人",20,"来吃糜","心悦翔帆"],["BV15ZGgzqEBR","数字练习",12,"七十一至八十","心悦翔帆"],["BV15ZGgzqEBR","数字练习",42,"八十一至九十","心悦翔帆"],["BV15ZGgzqEBR","数字练习",66,"九十一至一百","心悦翔帆"],["BV17ugEzxEna","数青蛙",6,"一只青蛙一张嘴","心悦翔帆"],["BV17ugEzxEna","数青蛙",12,"两只眼睛四条腿","心悦翔帆"],["BV17ugEzxEna","数青蛙",18,"扑通一声跳下水","心悦翔帆"],["BV17ugEzxEna","数青蛙",24,"两只青蛙两张嘴","心悦翔帆"],["BV17ugEzxEna","数青蛙",30,"扑通扑通跳下水","心悦翔帆"],["BV17ugEzxEna","数青蛙",36,"三只青蛙三张嘴","心悦翔帆"],["BV17ugEzxEna","数青蛙",42,"六只眼睛十二条腿","心悦翔帆"],["BV17ugEzxEna","数青蛙",48,"扑通扑通扑通跳下水","心悦翔帆"],["BV1E68LzKEey","出门与接送",0,"去","心悦翔帆"],["BV1E68LzKEey","出门与接送",6,"我开车去接他","心悦翔帆"],["BV1E68LzKEey","出门与接送",12,"我去学校了","心悦翔帆"],["BV1E68LzKEey","出门与接送",18,"她放学了，我去接她。","心悦翔帆"],["BV1E68LzKEey","出门与接送",30,"我去打篮球，你去吗？","心悦翔帆"],["BV1E68LzKEey","出门与接送",36,"我跟你去。","心悦翔帆"],["BV1E68LzKEey","出门与接送",42,"你去，我也去。","心悦翔帆"],["BV1E68LzKEey","出门与接送",54,"你坐我车去。","心悦翔帆"],["BV1E68LzKEey","出门与接送",60,"他可能也想去。","心悦翔帆"],["BV1HZ32zJEfF","数字练习",6,"五十一至六十","心悦翔帆"],["BV1HZ32zJEfF","数字练习",30,"六十一至七十","心悦翔帆"],["BV1QJ3izvEaC","数字练习",0,"三十一至四十","心悦翔帆"],["BV1QJ3izvEaC","数字练习",30,"四十一至五十","心悦翔帆"],["BV1auuQz6Exh","日常起居",0,"我下班了","心悦翔帆"],["BV1auuQz6Exh","日常起居",12,"我出去了","心悦翔帆"],["BV1auuQz6Exh","日常起居",18,"我回来了","心悦翔帆"],["BV1auuQz6Exh","日常起居",36,"我喜欢你","心悦翔帆"],["BV1mj3EzCExs","数字练习",24,"一至十（口语）","心悦翔帆"],["BV1mj3EzCExs","数字练习",48,"零至十（正式语）","心悦翔帆"],["BV1nV39zYEYL","数字练习",0,"十一至二十","心悦翔帆"],["BV1nV39zYEYL","数字练习",30,"二十一至三十","心悦翔帆"],["BV1ox8DzaERG","见面与交通",0,"来","心悦翔帆"],["BV1ox8DzaERG","见面与交通",6,"你先来","心悦翔帆"],["BV1ox8DzaERG","见面与交通",12,"你先过来","心悦翔帆"],["BV1ox8DzaERG","见面与交通",18,"你先回来","心悦翔帆"],["BV1ox8DzaERG","见面与交通",24,"你来不来？","心悦翔帆"],["BV1ox8DzaERG","见面与交通",30,"你怎样来的？","心悦翔帆"],["BV1ox8DzaERG","见面与交通",36,"我是开车来的。","心悦翔帆"],["BV1ox8DzaERG","见面与交通",42,"我是坐车来的。","心悦翔帆"],["BV1ox8DzaERG","见面与交通",48,"我是走路来的。","心悦翔帆"],["BV1ox8DzaERG","见面与交通",54,"我来到学校了。","心悦翔帆"],["BV13Wgnz9ERX","百货店买东西",0,"嗨，你好！","心悦翔帆"],["BV13Wgnz9ERX","百货店买东西",12,"我要买猪肉","心悦翔帆"],["BV13Wgnz9ERX","百货店买东西",18,"那我买红萝卜","心悦翔帆"],["BV13Wgnz9ERX","百货店买东西",24,"也没红萝卜","心悦翔帆"],["BV1QDgczYETP","古诗诵读",12,"故人西辞黄鹤楼","心悦翔帆"],["BV1QDgczYETP","古诗诵读",24,"烟花三月下扬州","心悦翔帆"],["BV1QDgczYETP","古诗诵读",30,"孤帆远影碧空尽","心悦翔帆"],["BV1QDgczYETP","古诗诵读",36,"唯见长江天际流","心悦翔帆"],["BV1gogxziEB6","意愿与人称",0,"我要","心悦翔帆"],["BV1gogxziEB6","意愿与人称",6,"我不要","心悦翔帆"],["BV1gogxziEB6","意愿与人称",18,"我要回家了","心悦翔帆"],["BV1gogxziEB6","意愿与人称",24,"我要睡觉了","心悦翔帆"],["BV1gogxziEB6","意愿与人称",30,"他","心悦翔帆"],["BV1gogxziEB6","意愿与人称",36,"他还没到","心悦翔帆"],["BV1gogxziEB6","意愿与人称",42,"他是我朋友","心悦翔帆"],["BV1i6uKzQENV","数字练习",6,"一百至一千（整百）","心悦翔帆"],["BV1HdMZzzEh8","数字练习",0,"一万至十万（整万）","心悦翔帆"],["BV1v9uyz4Eck","数字练习",0,"常见号码（110、119、120、122等）","心悦翔帆"],["BV1emG4zEE8L","买肉问价",5,"五花肉多少钱一斤啊？","心悦翔帆"],["BV1QY411p7HY","日常交际·回应",32,"我同意","阿七教学"],["BV1QY411p7HY","日常交际·回应",88,"我也一样","阿七教学"],["BV1QY411p7HY","日常交际·回应",176,"坚持下去","阿七教学"],["BV1QY411p7HY","日常交际·回应",184,"不要紧","阿七教学"],["BV1QY411p7HY","日常交际·回应",192,"就这样","阿七教学"],["BV1QY411p7HY","日常交际·回应",200,"有什么新鲜事吗？","阿七教学"],["BV1QY411p7HY","日常交际·回应",264,"还有别的吗？","阿七教学"],["BV1QY411p7HY","日常交际·回应",272,"帮个忙好吗？","阿七教学"],["BV1QY411p7HY","日常交际·回应",280,"我在节食","阿七教学"],["BV1QY411p7HY","日常交际·回应",288,"时间就是金钱","阿七教学"],["BV1QY411p7HY","日常交际·回应",296,"你做得对","阿七教学"],["BV1QY411p7HY","日常交际·回应",304,"我能帮你吗？","阿七教学"],["BV1QY411p7HY","日常交际·回应",312,"祝你玩得开心","阿七教学"],["BV1QY411p7HY","日常交际·表达",440,"一切还好吧","阿七教学"],["BV1QY411p7HY","日常交际·表达",464,"我尽力而为","阿七教学"],["BV1QY411p7HY","日常交际·表达",904,"你怎么了","阿七教学"],["BV1QY411p7HY","日常交际·表达",920,"我要出去","阿七教学"],["BV1QY411p7HY","日常交际·表达",1008,"我为你感到骄傲","阿七教学"],["BV1SY411p7Hw","生活短句",616,"各种各样的","阿七教学"],["BV1SY411p7Hw","生活短句",832,"他有不少的朋友","阿七教学"],["BV1tg411P79p","口语练习",208,"第二次","阿七教学"],["BV1tg411P79p","口语练习",584,"花了不少时间","阿七教学"],["BV1KZ4y197p1","时间与生活",61,"六十分钟","阿七教学"],["BV1KZ4y197p1","时间与生活",866,"西红柿","阿七教学"],["BV1KZ4y197p1","时间与生活",944,"洗发液","阿七教学"],["BV1KZ4y197p1","时间与生活",974,"门锁","阿七教学"],["BV1KZ4y197p1","各地省名",1012,"湖北省","阿七教学"],["BV1KZ4y197p1","各地省名",1028,"黑龙江省","阿七教学"],["BV1KZ4y197p1","各地省名",1036,"浙江省","阿七教学"],["BV1KZ4y197p1","各地省名",1091,"辽宁省","阿七教学"],["BV1KZ4y197p1","各地省名",1099,"江苏省","阿七教学"],["BV1KZ4y197p1","各地省名",1107,"福建省","阿七教学"],["BV1KZ4y197p1","各地省名",1115,"海南省","阿七教学"],["BV1KZ4y197p1","各地省名",1131,"四川省","阿七教学"],["BV1KZ4y197p1","各地省名",1147,"台湾省","阿七教学"],["BV1SP4y1375N","看病就医",415,"医生","阿七教学"],["BV1SP4y1375N","看病就医",455,"打针","阿七教学"],["BV1SP4y1375N","游戏休闲",549,"王者荣耀","阿七教学"],["BV1SP4y1375N","游戏休闲",628,"我在玩王者荣耀","阿七教学"],["BV1SP4y1375N","运动与饮食",858,"锻炼","阿七教学"],["BV1SP4y1375N","运动与饮食",890,"瑜伽","阿七教学"],["BV1SP4y1375N","运动与饮食",914,"健康","阿七教学"],["BV1SP4y1375N","运动与饮食",1000,"多吃蔬菜","阿七教学"],["BV19W4y1B7JV","18岁的选择",25,"有一年暑假","武山讲雷州话"],["BV19W4y1B7JV","18岁的选择",40,"她们摇摇头说","武山讲雷州话"],["BV19W4y1B7JV","18岁的选择",55,"大多孩子总对学习产生了反抗心理","武山讲雷州话"],["BV19W4y1B7JV","18岁的选择",80,"我感到好心酸和遗憾","武山讲雷州话"],["BV19W4y1B7JV","18岁的选择",105,"奋斗的力量","武山讲雷州话"],["BV19W4y1B7JV","18岁的选择",115,"我还是发现和我想象中天差地别","武山讲雷州话"],["BV19W4y1B7JV","18岁的选择",130,"当时我学得好吃力啊好难啊","武山讲雷州话"],["BV19W4y1B7JV","18岁的选择",155,"现在就搭车回去载些桌子椅子过来","武山讲雷州话"],["BV19W4y1B7JV","18岁的选择",160,"我老弟他也想跟我一起来上课","武山讲雷州话"],["BV19W4y1B7JV","18岁的选择",185,"还将村边的田野变成我们劳作的课堂","武山讲雷州话"],["BV19W4y1B7JV","18岁的选择",235,"任务完成后他们见到我总讲","武山讲雷州话"],["BV19W4y1B7JV","18岁的选择",265,"还是抱着大米把温暖传递给孤寡老人","武山讲雷州话"],["BV19W4y1B7JV","18岁的选择",270,"来回在街道里把爱心传给家家户户","武山讲雷州话"],["BV1DW4y1r7CG","最美乡音",5,"最美乡音雷州话","武山讲雷州话"],["BV1DW4y1r7CG","最美乡音",25,"我是雷州人","武山讲雷州话"],["BV1DW4y1r7CG","最美乡音",60,"雷州人喜欢称年纪大的男性为“公”","武山讲雷州话"],["BV1DW4y1r7CG","最美乡音",70,"比如尊称雷祖陈文玉为“文玉公”","武山讲雷州话"],["BV1DW4y1r7CG","最美乡音",120,"用最简单的文字表达最深奥的哲理","武山讲雷州话"],["BV1DW4y1r7CG","最美乡音",150,"也非常有意思","武山讲雷州话"],["BV1DW4y1r7CG","最美乡音",155,"大大条条","武山讲雷州话"],["BV1DW4y1r7CG","最美乡音",170,"没人敢排第一啊","武山讲雷州话"],["BV1DW4y1r7CG","最美乡音",180,"而且有文读和白读之分","武山讲雷州话"],["BV1DW4y1r7CG","最美乡音",220,"不知你们是否看到","武山讲雷州话"],["BV1DW4y1r7CG","最美乡音",230,"这是为什么？","武山讲雷州话"],["BV1DW4y1r7CG","最美乡音",250,"我们能重新去认识雷州方言的美","武山讲雷州话"],["BV1DW4y1r7CG","最美乡音",300,"雷州话是几百万雷州人的精神依托","武山讲雷州话"],["BV1DW4y1r7CG","最美乡音",325,"就像流沙珍珠一样熠熠闪光","武山讲雷州话"],["BV1Mcxse6EBu","东井模式",15,"今天我的演讲主题是","武山讲雷州话"],["BV1Mcxse6EBu","东井模式",80,"回想当初","武山讲雷州话"],["BV1Mcxse6EBu","东井模式",115,"当时生活写照就是","武山讲雷州话"],["BV1Mcxse6EBu","东井模式",125,"更让咱不敢想象的是","武山讲雷州话"],["BV1Mcxse6EBu","东井模式",160,"这位周前辈是谁呐","武山讲雷州话"],["BV1Mcxse6EBu","东井模式",185,"就是东井村现代教育事业的起点","武山讲雷州话"],["BV1Mcxse6EBu","东井模式",195,"“东井模式”就是一种无私奉献的爱心","武山讲雷州话"],["BV1Mcxse6EBu","东井模式",250,"“东井模式”是一种反哺的孝心","武山讲雷州话"],["BV1Mcxse6EBu","东井模式",260,"书不读得","武山讲雷州话"],["BV1Mcxse6EBu","东井模式",340,"我是东井人我自豪","武山讲雷州话"],["BV1YY411K7j1","方言演讲比赛宣传片",87,"让我们一起把雷州文化发扬光大","武山讲雷州话"],["BV1YY411K7j1","方言演讲比赛宣传片",214,"大家好","武山讲雷州话"],["BV1YY411K7j1","方言演讲比赛宣传片",229,"地道的雷州方言","武山讲雷州话"],["BV1YY411K7j1","方言演讲比赛宣传片",255,"期待选手们的精彩表现","武山讲雷州话"],["BV1fRxCeLEtK","雷剧情",20,"安徽的黄梅戏","武山讲雷州话"],["BV1fRxCeLEtK","雷剧情",25,"静静地想一想","武山讲雷州话"],["BV1fRxCeLEtK","雷剧情",35,"看戏","武山讲雷州话"],["BV1fRxCeLEtK","雷剧情",45,"村里都会请歌班来做戏","武山讲雷州话"],["BV1fRxCeLEtK","雷剧情",55,"台下人山人海","武山讲雷州话"],["BV1fRxCeLEtK","雷剧情",90,"好快","武山讲雷州话"],["BV1fRxCeLEtK","雷剧情",110,"大幕拉开锣鼓响起","武山讲雷州话"],["BV1fRxCeLEtK","雷剧情",125,"不知不觉","武山讲雷州话"],["BV1fRxCeLEtK","雷剧情",155,"教给我们做人的道理","武山讲雷州话"],["BV1fRxCeLEtK","雷剧情",170,"谁家女孩有勇有谋有本事","武山讲雷州话"],["BV1fRxCeLEtK","雷剧情",195,"价值观与审美观","武山讲雷州话"],["BV1fRxCeLEtK","雷剧情",235,"云开见月名登榜","武山讲雷州话"],["BV1fRxCeLEtK","雷剧情",245,"不负十载寒窗苦","武山讲雷州话"],["BV1fRxCeLEtK","雷剧情",275,"十年寒窗","武山讲雷州话"],["BV1fRxCeLEtK","雷剧情",315,"学传统","武山讲雷州话"],["BV1fRxCeLEtK","雷剧情",335,"谢谢大家","武山讲雷州话"],["BV1hB4y1S7oa","远去是为了更好的归来",10,"来自广东金融学院","武山讲雷州话"],["BV1hB4y1S7oa","远去是为了更好的归来",20,"雷州半岛是中国三大半岛之一","武山讲雷州话"],["BV1hB4y1S7oa","远去是为了更好的归来",35,"时代在变化","武山讲雷州话"],["BV1hB4y1S7oa","远去是为了更好的归来",60,"这里我分享一位陈老师的故事","武山讲雷州话"],["BV1hB4y1S7oa","远去是为了更好的归来",125,"对于学生的关爱以及负责","武山讲雷州话"],["BV1hB4y1S7oa","远去是为了更好的归来",155,"但是老师可能比他人还穷","武山讲雷州话"],["BV1hB4y1S7oa","远去是为了更好的归来",165,"这种情况","武山讲雷州话"],["BV1hB4y1S7oa","远去是为了更好的归来",175,"我这位老师已经回在岗位上","武山讲雷州话"],["BV1hB4y1S7oa","远去是为了更好的归来",225,"她却把她的青春放在雷州","武山讲雷州话"],["BV1hB4y1S7oa","远去是为了更好的归来",240,"还需要哪些人呢","武山讲雷州话"],["BV1hB4y1S7oa","远去是为了更好的归来",260,"我想讲","武山讲雷州话"],["BV1inxCezE33","那一刻我的世界春暖花开",30,"她工作那么忙","武山讲雷州话"],["BV1inxCezE33","那一刻我的世界春暖花开",125,"我的眼汁不由地流下来","武山讲雷州话"],["BV1inxCezE33","那一刻我的世界春暖花开",140,"去年寒假回来","武山讲雷州话"],["BV1inxCezE33","那一刻我的世界春暖花开",160,"脸上出现了皱纹","武山讲雷州话"],["BV1inxCezE33","那一刻我的世界春暖花开",165,"我的眼汁又不由地又流下来","武山讲雷州话"],["BV1inxCezE33","那一刻我的世界春暖花开",225,"为了这个目标","武山讲雷州话"],["BV1inxCezE33","那一刻我的世界春暖花开",230,"正在积极参加各种社团","武山讲雷州话"],["BV1inxCezE33","那一刻我的世界春暖花开",260,"到那个时候呢","武山讲雷州话"],["BV1mAxseMEcp","重塑元宵节",55,"有热情似火的仪仗队","武山讲雷州话"],["BV1mAxseMEcp","重塑元宵节",115,"深深的归属感和自豪感","武山讲雷州话"],["BV1mAxseMEcp","重塑元宵节",140,"我们是时候做些什么了","武山讲雷州话"],["BV1mAxseMEcp","重塑元宵节",215,"积极向上的正能量的生活态度","武山讲雷州话"],["BV1mAxseMEcp","重塑元宵节",240,"驱散人们心中的阴霾","武山讲雷州话"],["BV1mAxseMEcp","重塑元宵节",245,"病树前头万木春","武山讲雷州话"],["BV1o7xCe6Ebp","雷州文化味",10,"今天我演讲的主题是《雷州文化味》","武山讲雷州话"],["BV1o7xCe6Ebp","雷州文化味",20,"烧猪肉","武山讲雷州话"],["BV1o7xCe6Ebp","雷州文化味",30,"传说雷州古时候有个秀才上京赶考","武山讲雷州话"],["BV1o7xCe6Ebp","雷州文化味",45,"初到雷州","武山讲雷州话"],["BV1o7xCe6Ebp","雷州文化味",50,"她家婆担心都不止","武山讲雷州话"],["BV1o7xCe6Ebp","雷州文化味",60,"蒸熟后软软粘粘","武山讲雷州话"],["BV1o7xCe6Ebp","雷州文化味",100,"说到这里大家是不是口水都流啦","武山讲雷州话"],["BV1o7xCe6Ebp","雷州文化味",140,"围炉的意义是什么嘞","武山讲雷州话"],["BV1o7xCe6Ebp","雷州文化味",160,"都可以闻到好浓的香火味","武山讲雷州话"],["BV1o7xCe6Ebp","雷州文化味",195,"显露出半岛人民的热情","武山讲雷州话"],["BV1o7xCe6Ebp","雷州文化味",235,"都体现了浓郁的雷州文化味","武山讲雷州话"],["BV1o7xCe6Ebp","雷州文化味",245,"买水果也会便宜几角钱斤","武山讲雷州话"],["BV1o7xCe6Ebp","雷州文化味",255,"老师都是用休息时间来指导我们","武山讲雷州话"],["BV1o7xCe6Ebp","雷州文化味",270,"通过这次比赛我更加骄傲我是雷州人","武山讲雷州话"],["BV1o7xCe6Ebp","雷州文化味",280,"要记住乡愁","武山讲雷州话"],["BV1ofxCekESj","尽全力，只为雷州",10,"尽全力，只为雷州","武山讲雷州话"],["BV1ofxCekESj","尽全力，只为雷州",20,"自古有天南重地","武山讲雷州话"],["BV1ofxCekESj","尽全力，只为雷州",160,"家乡龙门镇得以迅速度过难关","武山讲雷州话"],["BV1ofxCekESj","尽全力，只为雷州",165,"我们雷州","武山讲雷州话"],["BV1ofxCekESj","尽全力，只为雷州",255,"背井离乡","武山讲雷州话"],["BV1ofxCekESj","尽全力，只为雷州",265,"我怎能不爱","武山讲雷州话"],["BV1ofxCekESj","尽全力，只为雷州",275,"让我们常怀一颗感恩之心","武山讲雷州话"],["BV1qZxCeVEhh","感雷州师恩",40,"放眼利利看书册","武山讲雷州话"],["BV1qZxCeVEhh","感雷州师恩",55,"读书的重要性","武山讲雷州话"],["BV1qZxCeVEhh","感雷州师恩",60,"脱离不开雷州老师的教育","武山讲雷州话"],["BV1qZxCeVEhh","感雷州师恩",65,"雷州老师帮助过我的故事","武山讲雷州话"],["BV1qZxCeVEhh","感雷州师恩",70,"大家有没有打过寒暑假工啊","武山讲雷州话"],["BV1qZxCeVEhh","感雷州师恩",75,"我也打过","武山讲雷州话"],["BV1qZxCeVEhh","感雷州师恩",80,"自高一开始我就必须打寒暑假工","武山讲雷州话"],["BV1qZxCeVEhh","感雷州师恩",95,"哦你父母呢","武山讲雷州话"],["BV1qZxCeVEhh","感雷州师恩",145,"你们估下是谁打来的","武山讲雷州话"],["BV1qZxCeVEhh","感雷州师恩",160,"非常坚定温柔地说","武山讲雷州话"],["BV1qZxCeVEhh","感雷州师恩",225,"虽然他刚四十岁","武山讲雷州话"],["BV1qZxCeVEhh","感雷州师恩",270,"到大三","武山讲雷州话"],["BV1suxseNEtU","守护龙门",20,"去参观雷州一座手作博物馆","武山讲雷州话"],["BV1suxseNEtU","守护龙门",55,"雷州抗疫的警钟敲响","武山讲雷州话"],["BV1suxseNEtU","守护龙门",125,"疫情无情人有情","武山讲雷州话"],["BV1suxseNEtU","守护龙门",150,"他多日奋战","武山讲雷州话"],["BV1suxseNEtU","守护龙门",170,"疫情爆发后","武山讲雷州话"],["BV1t2x4e2ExG","做雷州学子的引路人",10,"不识字傻过猪","武山讲雷州话"],["BV1t2x4e2ExG","做雷州学子的引路人",20,"有很多雷州学子连高中都上不了","武山讲雷州话"],["BV1t2x4e2ExG","做雷州学子的引路人",50,"贫穷是每一户村民都要面对的问题","武山讲雷州话"],["BV1t2x4e2ExG","做雷州学子的引路人",65,"他们和我一样","武山讲雷州话"],["BV1t2x4e2ExG","做雷州学子的引路人",85,"东里中学","武山讲雷州话"],["BV1t2x4e2ExG","做雷州学子的引路人",95,"在这个过程中","武山讲雷州话"],["BV1t2x4e2ExG","做雷州学子的引路人",135,"去体验大学生活","武山讲雷州话"],["BV1t2x4e2ExG","做雷州学子的引路人",170,"虽然在同一个地方","武山讲雷州话"],["BV1t2x4e2ExG","做雷州学子的引路人",185,"我考到全校第十名","武山讲雷州话"],["BV1t2x4e2ExG","做雷州学子的引路人",200,"让我从懵懂中觉醒","武山讲雷州话"],["BV1t2x4e2ExG","做雷州学子的引路人",280,"是一棵树摇动另一棵树","武山讲雷州话"],["BV1t2x4e2ExG","做雷州学子的引路人",295,"雷州是生我养我的地方","武山讲雷州话"],["BV1wS4y1q7di","用另一种方式与故乡紧紧相连",20,"有日思夜想的大陆","武山讲雷州话"],["BV1wS4y1q7di","用另一种方式与故乡紧紧相连",80,"介绍我们的文化","武山讲雷州话"],["BV1wS4y1q7di","用另一种方式与故乡紧紧相连",150,"我还是激动不已","武山讲雷州话"],["BV1wS4y1q7di","用另一种方式与故乡紧紧相连",195,"刘武山先生出钱出力","武山讲雷州话"],["BV1wS4y1q7di","用另一种方式与故乡紧紧相连",225,"我想说的是","武山讲雷州话"],["BV1wS4y1q7di","用另一种方式与故乡紧紧相连",285,"作为时代激昂力量的我们","武山讲雷州话"],["BV1wS4y1q7di","用另一种方式与故乡紧紧相连",295,"因为奉献","武山讲雷州话"],["BV1xKxseTEvK","起跑线",5,"老师、同学们大家好","武山讲雷州话"],["BV1xKxseTEvK","起跑线",25,"看着金灿灿的“广州大学”四个大字","武山讲雷州话"],["BV1xKxseTEvK","起跑线",60,"那时候我才意识到","武山讲雷州话"],["BV1xKxseTEvK","起跑线",70,"但我好快就发现","武山讲雷州话"],["BV1xKxseTEvK","起跑线",75,"脸上的表情也从喜悦变了凝重","武山讲雷州话"],["BV1xKxseTEvK","起跑线",130,"作为一个父母","武山讲雷州话"],["BV1xKxseTEvK","起跑线",175,"一定会让你有书可读！","武山讲雷州话"],["BV1xKxseTEvK","起跑线",195,"老师，同学们","武山讲雷州话"],["BV1xKxseTEvK","起跑线",220,"累计奖励助学金200多万元","武山讲雷州话"],["BV1xKxseTEvK","起跑线",225,"从中能看得出","武山讲雷州话"],["BV1xKxseTEvK","起跑线",230,"我们雷州人的善心和爱心","武山讲雷州话"],["BV1zRxCeLE5N","家与乡情",25,"对于我爸爸来说","武山讲雷州话"],["BV1zRxCeLE5N","家与乡情",65,"小时候我也不明白","武山讲雷州话"],["BV1zRxCeLE5N","家与乡情",90,"虽然我回家的次数越来越少","武山讲雷州话"],["BV1zRxCeLE5N","家与乡情",115,"我妈妈说","武山讲雷州话"],["BV1zRxCeLE5N","家与乡情",130,"心里就有底","武山讲雷州话"],["BV1zRxCeLE5N","家与乡情",155,"子不嫌母丑","武山讲雷州话"],["BV1zRxCeLE5N","家与乡情",165,"比喻讲","武山讲雷州话"],["BV1zRxCeLE5N","家与乡情",200,"我们在湛江的家只是一个居住的地方","武山讲雷州话"],["BV1zRxCeLE5N","家与乡情",205,"休息的一个驿站而已","武山讲雷州话"],["BV1zRxCeLE5N","家与乡情",210,"只有雷州","武山讲雷州话"],["BV1zRxCeLE5N","家与乡情",225,"游子回家","武山讲雷州话"],["BV1zRxCeLE5N","家与乡情",230,"无论以后过得怎么样","武山讲雷州话"],["BV1zRxCeLE5N","家与乡情",240,"我们要爱家、顾家、建设好家","武山讲雷州话"]];
+frameEntries.push(...newLocations);
 const frameTopics=[...new Set(frameEntries.map(x=>x[1]))];
-frameEntries.forEach(([bvid,topic,frame,text])=>publicRows.push({
+frameEntries.forEach(([bvid,topic,frame,text,series])=>publicRows.push({
  i:publicRows.length,source:lessonIndex.sources.length+speechTopics.length+fieldTopics.length+frameTopics.indexOf(topic),
- bvid,topic,text,frame,start:frame*100,end:null,screen:true,preview:true,gloss:"",value:"",plain:""
+ series:series||"心悦翔帆",added:!!series,bvid,topic,text,frame,start:frame*100,end:null,screen:true,preview:true,gloss:"",value:"",plain:""
 }));
 const cueByCode = new Map(cueRows.map((c) => [c.code, c]));
 const stamp = (cs) =>
@@ -136,7 +138,7 @@ function cueCard(c) {
     c.text +
     "</b></span><small>" +
     (c.gloss ? "意为「" + c.gloss + "」 · " : "") +
-    (c.preview?"画面定位":c.fresh?"新音频 · 普通话大意":c.recording?(c.layer==="mandarin"?"录音或视频 · 释义": "录音或视频"):c.screen?"原片字幕":"教学原片") +
+    (c.preview?c.series+" · 画面定位":c.fresh?"近期音频 · 普通话大意":c.recording?(c.layer==="mandarin"?"录音或视频 · 释义": "录音或视频"):c.screen?"原片字幕":"教学原片") +
     "　" +
     stamp(c.start) +
     "</small></button>"
@@ -153,15 +155,15 @@ let voiceFilter=0;
 const playbackRows=publicRows.slice();
 const voiceGroups=[
  ["全部",()=>true],
- ["新音频",c=>c.fresh],
- ["新视频定位",c=>c.preview],
- ["日常与教学",c=>!c.recording&&(!c.screen||c.preview)],
- ["演讲",c=>c.screen&&!c.preview],
+ ["近期音频",c=>c.fresh],
+ ["本次新增",c=>c.added],
+ ["日常与教学",c=>!c.recording&&(!c.screen||c.preview&&c.series!=="武山讲雷州话")],
+ ["演讲",c=>c.screen&&(!c.preview||c.series==="武山讲雷州话")],
  ["乡音与童谣",c=>c.recording&&!/唱段|姑娘歌|雷歌/.test(c.topic)],
  ["歌唱与传习",c=>c.recording&&/唱段|姑娘歌|雷歌/.test(c.topic)]
 ];
 const voiceTopics=[...new Set(publicRows.map(c=>c.source))].map(i=>publicRows.find(c=>c.source===i));
-const voiceRank=c=>c.fresh?0:c.preview?1:2;
+const voiceRank=c=>c.added?(c.series==="心悦翔帆"?0:c.series==="阿七教学"?1:2):3;
 const browseRows=publicRows.slice().sort((a,b)=>voiceRank(a)-voiceRank(b)||a.source-b.source||a.start-b.start);
 function lessonHome(){
  body.innerHTML=stageHeading("听原声",publicRows.length+" 条 · 按场景找一句家乡话")+
@@ -180,7 +182,7 @@ function lessonHome(){
  #cueResults .cueCard small{font-size:13px;line-height:1.5;color:#546961}
  #cueResults .cueCard:hover{border-color:#147363}
  #cueResults .playMark{flex:none}
- </style><input type="search" aria-label="搜原声" maxlength="100" placeholder="搜词句、拼音、主题或心悦翔帆"><div id="lessonTabs"></div><div id="cueResults"></div>
+ </style><input type="search" aria-label="搜原声" maxlength="100" placeholder="搜词句、主题、作者或 BV 号"><div id="lessonTabs"></div><div id="cueResults"></div>
  <details><summary>对照听读</summary>`+contrastPanel()+"</details>";
  if(manageAudio)sourceChoices();
  drawSegments();showTracks();
@@ -192,6 +194,9 @@ function lessonHome(){
 function filterVoice(i){
  voiceFilter=i;lessonSource=-1;lessonPage=0;drawLessons();
 }
+function voiceSeries(c){
+ return c.series||(xyVideos.has(c.bvid)?"心悦翔帆":c.screen?"武山讲雷州话":"");
+}
 function drawLessons(){
  const pool=browseRows.filter(voiceGroups[voiceFilter][1]);
  const sources=new Set(pool.map(c=>c.source));
@@ -199,8 +204,10 @@ function drawLessons(){
  '<button aria-pressed="'+(i===voiceFilter)+'" onclick="filterVoice('+i+')">'+name+((i===1||i===2)?' · '+publicRows.filter(test).length:'')+'</button>').join("")+
  '</div><select aria-label="按主题筛选原声" onchange="lessonSource=Number(this.value);lessonPage=0;drawLessons()"><option value="-1">全部主题</option>'+
  voiceTopics.filter(c=>sources.has(c.source)).map(c=>'<option value="'+c.source+'" '+(lessonSource===c.source?'selected':'')+'>'+c.topic+'</option>').join("")+'</select>';
- const q=lessonText.trim(),creator=q.includes("心悦翔帆");
- const rows=matchLessons(q.replace("心悦翔帆","").trim(),lessonSource,creator?pool.filter(c=>xyVideos.has(c.bvid)):pool);
+ const q=lessonText.trim();
+ const key=q.match(/BV[a-zA-Z0-9]{10}|心悦翔帆|阿七教学|阿七|武山讲雷州话|武山/i)?.[0]||"";
+ const matches=c=>!key||c.bvid?.toLowerCase()===key.toLowerCase()||voiceSeries(c).includes(key);
+ const rows=matchLessons(q.replace(key,"").trim(),lessonSource,pool.filter(matches));
  const groups=new Map();
  for(const c of rows.slice(lessonPage,lessonPage+lessonLimit)){
    if(!groups.has(c.topic))groups.set(c.topic,[]);
@@ -398,7 +405,7 @@ function hearLesson(i, video = false, sequence = null) {
   if (!c) return;
   stopVoice();
   if(c.recording)return playField(c);
-  const seconds = Math.max(0, Math.floor(c.start / 100 - 0.22));
+  const seconds = c.preview ? c.frame : Math.max(0, Math.floor(c.start / 100 - 0.22));
   const original =
     "https://www.bilibili.com/video/" + c.bvid + "/?t=" + seconds;
   const playerUrl =
@@ -411,7 +418,7 @@ function hearLesson(i, video = false, sequence = null) {
   // 更换片段和关闭弹窗时都移除 iframe，防止两个原片同时出声。
   stage.replaceChildren();
   stage.innerHTML =
-    (c.preview ? "<small>心悦翔帆 · 画面定位 · " : c.screen ? "<small>武山讲雷州话 · 画面字幕 · " : "<small>教学原片　·　") +
+    (c.preview ? "<small>"+c.series+" · 画面定位 · " : c.screen ? "<small>武山讲雷州话 · 画面字幕 · " : "<small>教学原片　·　") +
     c.topic +
     "</small><h2>" +
     c.text +
@@ -428,10 +435,27 @@ function hearLesson(i, video = false, sequence = null) {
   cueDialog.scrollTop = 0;
   if (c.preview) {
     stage.querySelector("p:last-of-type").textContent="字幕画面在 "+stamp(c.start)+"，原片从附近开始播放，关闭即停。";
-    stage.querySelector("small:last-of-type").textContent="文字取自教学画面，时间仅标记画面位置，未核对语音起止。";
+    stage.querySelector("small:last-of-type").textContent="文字按画面整理，时间仅标记画面位置，未核对语音起止。";
   } else if (c.screen) {
     stage.querySelector("p:last-of-type").textContent = "原片区间 " + stamp(c.start) + " – " + stamp(Math.ceil(c.end/100)*100) + "，字幕画面在 " + stamp(c.frame*100) + "。原片会继续播放，关闭即停。";
     stage.querySelector("small:last-of-type").textContent = "文字来自视频画面，仅供理解语境，尚未逐字听审。";
+  }
+  if(c.screen){
+    const list=publicRows.filter(x=>x.bvid===c.bvid).sort((a,b)=>a.start-b.start);
+    const pos=list.indexOf(c),nav=document.createElement("div");
+    nav.className="clipControls";
+    for(const [label,target] of [["上一处",list[pos-1]],["提前 3 秒",c],["下一处",list[pos+1]]]){
+      const button=document.createElement("button");
+      button.textContent=label;
+      button.disabled=!target||(target===c&&seconds<1);
+      button.onclick=()=>{
+        if(target!==c)return hearLesson(target.i);
+        const frame=stage.querySelector("iframe");
+        if(frame)frame.src=playerUrl.replace("&t="+seconds+"&","&t="+Math.max(0,seconds-3)+"&");
+      };
+      nav.append(button);
+    }
+    stage.querySelector(".clipControls").after(nav);
   }
   if (!c.screen && localPack && !video) {
     const [pos, n] = localPack.clips[c.code];
