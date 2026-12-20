@@ -58,7 +58,7 @@ function loadCultureScript(src) {
   cultureScripts.set(src,task);return task;
 }
 async function ensureCultureUI(){
-  await Promise.all([loadCultureScript("culture.js?v=2026122004"),loadCultureScript("culture-covers.js?v=109").catch(()=>{})]);
+  await Promise.all([...[0,250,500,750].map(n=>loadCultureScript("culture-extra-"+n+".js?v=131").catch(()=>{})),loadCultureScript("culture.js?v=2026122004"),loadCultureScript("culture-covers.js?v=109").catch(()=>{})]);
 }
 async function openFreshCulture() {
   const serial = ++cultureRequestSerial;
@@ -91,6 +91,11 @@ async function openFreshCulture() {
   if(serial!==cultureRequestSerial||page!==8)return;
   if(!window.CULTURE_DATA?.items?.length){try{await loadCultureScript("culture-data.js?v=2026122005");}catch(error){if(page===8&&serial===cultureRequestSerial)body.textContent="文化目录加载失败，请重新进入雷州文化重试。";return;}}
   if(serial!==cultureRequestSerial||page!==8)return;
+  const catalog=window.CULTURE_DATA.items,known=new Set(catalog.map(x=>x.url.replace(/\/$/,"")));
+  for(const x of Object.values(window.leiExtras||{}).flat()){
+    const key=x.url.replace(/\/$/,"");
+    if(!known.has(key)){known.add(key);catalog.push(x)}
+  }
   if(!cached?.items?.length)window.showCulture(body);
   else if(online && JSON.stringify(cached.items)!==JSON.stringify(window.CULTURE_DATA.items)){
     const state=window.captureCultureState?.();
@@ -525,15 +530,15 @@ function composeVoices108(line,verb,object){
   const t=clean(c.text);
   if(!t||seen.has(t))continue;
   const gloss=c.layer==="mandarin";
-  const rank=t===key?0:t.includes(key)?1:t===phrase?2:t.includes(phrase)?3:t===object?4:t.includes(object)&&object.length>1?5:t===verb?6:relatedTerms108[object]?.includes(t)?7:99;
+  const rank=t===key?0:t.includes(key)?1:t===phrase?2:t.includes(phrase)?3:t===object?4:t.includes(object)&&object.length>1?5:t===verb?6:relatedTerms108[object]?.includes(t)?7:verb.length>=2&&t.includes(verb)?8:t.length>=3&&t.startsWith(verb)&&t.length<=9&&!gloss?9:99;
   if(rank===99)continue;
   seen.add(t);
   hits.push({c,rank,gloss});
  }
  hits.sort((a,b)=>a.rank-b.rank||a.c.text.length-b.c.text.length);
  if(!hits.length)return '<p>暂无匹配原声</p>';
- return '<div class="composeRecordings">'+hits.slice(0,3).map(({c,rank,gloss})=>{
-  const kind=rank===7?"相关词句":gloss?"相关释义":rank===0?"整句原声":rank===1||rank===3||rank===5?"相关原句":"词语原声";
+ return '<div class="composeRecordings">'+hits.slice(0,5).map(({c,rank,gloss})=>{
+  const kind=rank>=7?"相关词句":gloss?"相关释义":rank===0?"整句原声":rank===1||rank===3||rank===5?"相关原句":"词语原声";
   return '<div class="sceneRelatedAudio"><span>'+kind+' · '+bottle(c.text)+'</span>'+cueButton(c,"听原声")+'</div>';
  }).join("")+'</div>';
 }
@@ -875,6 +880,20 @@ function sceneDictionary108(c){
  return entries.map(w=>btn(bottle(w.word),"detail("+w.id+")")).join("");
 }
 let sceneQuery="",sceneN=0,chosen108=read("practice108",[]);
+const pairCache108=new Map();
+function related108(c){
+ if(pairCache108.has(c.code))return pairCache108.get(c.code);
+ const s=clean(c.text),chars=[...new Set(s.replace(/[我汝伊个的有是啊啦咧了也都]/g,""))];
+ const links=practice108.filter(v=>v.code!==c.code&&v.text!==c.text&&
+ (v.bvid!==c.bvid||v.end<=c.start||v.start>=c.end)).map(v=>{
+ const t=clean(v.text),same=curatedScene108[c.code]===curatedScene108[v.code];
+ const overlap=chars.filter(x=>t.includes(x)).length;
+ let score=overlap*4+(same?3:0);
+ for(let i=1;i<s.length;i++)if(t.includes(s.slice(i-1,i+1)))score+=6;
+ return {v,score,near:Math.abs(c.i-v.i)};
+ }).filter(x=>x.score>0).sort((x,y)=>y.score-x.score||x.near-y.near).slice(0,3).map(x=>x.v);
+ pairCache108.set(c.code,links);return links;
+}
 function sceneRows108(n=sceneN,k=0){
  sceneN=n;
  const list=practice108.filter(c=>(n===-1?chosen108.includes(c.code):n===scenes108.length-1||curatedScene108[c.code]===scenes108[n][0])&&norm(c.text+(c.gloss||"")+c.value+c.plain).includes(sceneQuery));
@@ -882,7 +901,7 @@ function sceneRows108(n=sceneN,k=0){
  const go=(i,j=0)=>"sceneRows108("+i+","+j+")";
  const tabs=scenes108.map(([t],i)=>btn(t+" · "+practice108.filter(c=>i===scenes108.length-1||curatedScene108[c.code]===t).length,go(i),i===n)).join("");
  $("#scenes108").innerHTML='<div class="sceneTabsUnified">'+tabs+'</div><div id="compose108">'+composePanel108()+'</div><div class="sceneListHead"><h3>'+(n===-1?"收藏复习":scenes108[n][0])+' <small>'+list.length+' 句</small></h3>'+btn("收藏复习",go(-1),n===-1)+'</div>'+
- (list.length?list.slice(offset*size,(offset+1)*size).map(c=>'<article class="sceneSentenceUnified">'+(sceneVocabulary108.has(c.code)?'<small>场景词汇</small>':'')+'<div class="sceneSentenceTop"><strong>'+bottle(c.text)+'</strong>'+sceneAudio108(c)+'</div>'+(c.gloss?'<p>'+bottle(c.gloss)+'</p>':'')+'<details><summary>字词与相关表达</summary><div>'+sceneDictionary108(c)+'</div><small>字典文本匹配，义项与连读待核。</small><div>'+practice108.filter(v=>v.code!==c.code&&curatedScene108[v.code]===curatedScene108[c.code]).slice(0,3).map(v=>'<div class="sceneRelatedAudio"><span>'+bottle(v.text)+'</span> '+sceneAudio108(v)+'</div>').join("")+'</div><small>'+bottle(c.topic)+' · '+stamp(c.start)+' · 教学字幕待听审</small></details>'+btn(chosen108.includes(c.code)?"取消收藏":"收藏","toggle108("+c.i+","+offset+")")+'</article>').join("")+'<div class="scenePagerUnified">'+(offset?btn("上一页",go(n,offset-1)):"")+'<small>'+(offset+1)+' / '+Math.ceil(list.length/size)+'</small>'+(offset+1<Math.ceil(list.length/size)?btn("下一页",go(n,offset+1)):"")+'</div>':'<p>暂无匹配的语句。</p>');
+ (list.length?list.slice(offset*size,(offset+1)*size).map(c=>'<article class="sceneSentenceUnified soundCard"><small>'+bottle(curatedScene108[c.code])+' · '+(sceneVocabulary108.has(c.code)?'词汇':'表达')+'</small>'+'<div class="sceneSentenceTop"><strong>'+bottle(c.text)+'</strong>'+sceneAudio108(c)+'</div>'+(c.gloss?'<p>'+bottle(c.gloss)+'</p>':'')+'<details><summary>对照听 · 相关表达与字词</summary><div>'+sceneDictionary108(c)+'</div><small>字典文本匹配，义项与连读待核。</small><div>'+related108(c).map(v=>'<div class="sceneRelatedAudio"><span>'+bottle(v.text)+'</span> '+sceneAudio108(v)+'</div>').join("")+'</div><small>'+bottle(c.topic)+' · '+stamp(c.start)+' · 教学字幕待听审</small></details>'+btn(chosen108.includes(c.code)?"取消收藏":"收藏","toggle108("+c.i+","+offset+")")+'</article>').join("")+'<div class="scenePagerUnified">'+(offset?btn("上一页",go(n,offset-1)):"")+'<small>'+(offset+1)+' / '+Math.ceil(list.length/size)+'</small>'+(offset+1<Math.ceil(list.length/size)?btn("下一页",go(n,offset+1)):"")+'</div>':'<p>暂无匹配的语句。</p>');
 }
 function toggle108(i,k){
  const id=cueRows[i].code;
