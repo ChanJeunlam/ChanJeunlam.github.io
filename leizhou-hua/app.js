@@ -55,7 +55,7 @@ async function openFreshCulture() {
   else body.textContent="正在读取目录…";
   let online = false;
   const controller = new AbortController();
-  const timeout = setTimeout(() => controller.abort(), 4000);
+  const timeout = setTimeout(() => controller.abort(), 15000);
   try {
     const url = new URL("culture-data.js", location.href);
     url.searchParams.set("fresh", String(Date.now()));
@@ -76,11 +76,9 @@ async function openFreshCulture() {
   if (typeof window.showCulture !== "function") {body.textContent = "文化目录暂未加载，请刷新。"; return;}
   if(!cached?.items?.length)window.showCulture(body);
   else if(online && JSON.stringify(cached.items)!==JSON.stringify(window.CULTURE_DATA.items)){
-    const update=document.createElement("button");
-    update.textContent="有新内容 · 更新列表";
-    update.onclick=()=>{window.closeCulture();window.showCulture(body);};
-    body.querySelector(".culture-heading").append(update);
-    return;
+    const state=window.captureCultureState?.();
+    window.showCulture(body);
+    window.restoreCultureState?.(state);
   }
   const status = body.querySelector(".culture-heading p");
   if (status) status.textContent = "乡音、雷歌、雷剧与生活故事 · "+(window.CULTURE_DATA?.items?.length||0)+" 条 · "+(online?"已联网重新获取":"网络请求失败，显示上次可用目录");
