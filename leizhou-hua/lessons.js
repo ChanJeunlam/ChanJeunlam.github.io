@@ -1285,7 +1285,7 @@ function drawLessons(){
    if(!groups.has(title))groups.set(title,[]);
    groups.get(title).push(c);
  }
- $("#cueResults").innerHTML='<small>找到 '+rows.length+' 条 · 点开听原片，画面时间仅供定位</small>'+
+ $("#cueResults").innerHTML='<small>找到 '+rows.length+' 条 · 点击播放原片 · 画面定位</small>'+
  [...groups].map(([title,items])=>'<h3 class="voiceTopic">'+title+'</h3><div class="cueGrid">'+items.map(cueCard).join("")+'</div>').join("")+
  (rows.length?pager(rows.length,lessonPage,lessonLimit,"nextLessonPage"):'<button onclick="restoreLessons()">清除筛选，查看全部</button>');
 }
@@ -1507,10 +1507,10 @@ function hearLesson(i, video = false, sequence = null) {
   cueDialog.scrollTop = 0;
   if (c.preview) {
     stage.querySelector("p:last-of-type").textContent="字幕画面在 "+stamp(c.start)+"，原片从附近开始播放，关闭即停。";
-    stage.querySelector("small:last-of-type").textContent="文字按画面整理，时间仅标记画面位置，未核对语音起止。";
+    stage.querySelector("small:last-of-type").textContent="视频字幕 · 画面时间定位";
   } else if (c.screen) {
     stage.querySelector("p:last-of-type").textContent = "原片区间 " + stamp(c.start) + " – " + stamp(Math.ceil(c.end/100)*100) + "，字幕画面在 " + stamp(c.frame*100) + "。原片会继续播放，关闭即停。";
-    stage.querySelector("small:last-of-type").textContent = "文字来自视频画面，仅供理解语境，尚未逐字听审。";
+    stage.querySelector("small:last-of-type").textContent = "视频字幕 · 语境参考 · 待校音";
   }
   if(c.screen){
     const list=publicRows.filter(x=>x.bvid===c.bvid).sort((a,b)=>a.start-b.start);
@@ -1693,7 +1693,7 @@ function contrastPanel() {
         );
       })
       .join("") +
-    "</div><small>单独说和句中说法请分别听。字稿待核，重音与语气也会改变音高。</small></section>"
+    "</div><small>单字与整句对照 · 重音、语气与音高 · 字稿待校</small></section>"
   );
 }
 function changePair(i) {
