@@ -1,4 +1,4 @@
-const version = "leiyu-0.10.9-lazy-2026122005";
+const version = "leiyu-0.10.9-geology-20261221";
 const assets = [
   "./",
   "./index.html",
@@ -10,6 +10,15 @@ const assets = [
   "./voices.js?v=109",
   "./stage.js?v=109",
   "./peninsula.webp",
+  "./geology/peninsula.webp",
+  "./geology/eruption-stages.jpg",
+  "./geology/drill-age-horizons.jpg",
+  "./geology/age-spectrum.jpg",
+  "./geology/volcanic-field.jpg",
+  "./geology/maar-lake.jfif",
+  "./geology/ash-stratigraphy.png",
+  "./geology/basalt-tas-cipw.png",
+  "./geology/basalt-weathering-clay.png",
   "./reader.js?v=109",
   "./phonation.js?v=109",
   "./config.js?v=109",
