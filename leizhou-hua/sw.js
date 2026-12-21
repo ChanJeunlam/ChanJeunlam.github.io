@@ -1,4 +1,4 @@
-const version = "leiyu-0.10.12-geology-20261221";
+const version = "leiyu-0.10.13-geology-20261221";
 const assets = [
   "./",
   "./index.html",
