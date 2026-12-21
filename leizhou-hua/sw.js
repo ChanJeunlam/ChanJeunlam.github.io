@@ -1,4 +1,4 @@
-const version = "leiyu-0.10.10-geology-20261221";
+const version = "leiyu-0.10.11-geology-20261221";
 const assets = [
   "./",
   "./index.html",
@@ -14,6 +14,9 @@ const assets = [
   "./geology/eruption-stages.jpg",
   "./geology/volcanic-plan-section.jpg",
   "./geology/stratigraphic-column.jpg",
+  "./geology/suixi-columnar-joints.jpg",
+  "./geology/naozhou-coast-01.jpg",
+  "./geology/naozhou-coast-02.jpg",
   "./geology/drill-age-horizons.jpg",
   "./geology/age-spectrum.jpg",
   "./geology/volcanic-field.jpg",
