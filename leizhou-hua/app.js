@@ -434,7 +434,7 @@ function detail(i) {
     .filter((n) => n >= 0)
     .slice(0, 2);
   const own=reviewedMatch(w.word);
-  const cues = (own ? btn("听本机候选 · 未复核",own):"")+(contextExamples(w.word)||cueLinks(w.word,3));
+  const cues = (own ? btn("本机试听 · 待校音",own):"")+(contextExamples(w.word)||cueLinks(w.word,3));
   const highlighted = !page ? w.search.indexOf(cueQuery(query)) : -1;
   const rows = w.sounds
     .map(
@@ -452,10 +452,10 @@ function detail(i) {
  ${w.meaning ? "<p>" + w.meaning + "</p>" : ""}
  ${cues ? cues + "<small>原课按完整词句回放，片中读法未逐音核定。</small>" : "<small>尚无对应的教学原声。</small>"}
  ${single&&w.sounds.length>1?'<div class="soundIndex">'+w.sounds.map((py,n)=>btn(py,"pronounce("+i+","+n+",this)")).join("")+'<small> 选音试读</small></div>':""}
- <h3>雷州拼音 <small>${attestedForms.has(w.word) ? "词内变读" : "字典本调"} · 合成音待核</small></h3>
+ <h3>雷州拼音 <small>${attestedForms.has(w.word) ? "词内变读" : "字典本调"} · 合成音 · 待校音</small></h3>
  ${w.reference ? "<p>参照「" + w.reference + "」字音，待核对。</p>" : ""}
  ${rows || "<p>字表暂无可核对的雷州音。</p>"}
- ${!single && !["字表原例", "字典变读"].includes(w.origin) ? "<small>按单字注音，词义与连读待核。</small>" : ""}
+ ${!single && !["字表原例", "字典变读"].includes(w.origin) ? "<small>单字注音 · 词义与连读待校</small>" : ""}
  ${
    related.length
      ? "<h3>" +
@@ -545,13 +545,13 @@ function composeVoices108(line,verb,object){
 function composePanel108(){
  const [verb,objects]=composeActions108[composeAction108],line=composeLine108(),py=reading(line),valid=py.length>0&&py.every(x=>x&&x!=="?");
  const group=(label,values,selected,slot)=>'<p>'+label+'</p><div>'+values.map((v,i)=>btn(v||"不指定","composeChange108("+slot+","+i+")",i===selected)).join("")+'</div>';
- return '<details class="sceneSentenceUnified" open><summary>自由组句 · 按需组合</summary>'+btn("简单组句","composeMode108(false)",!composeAdvanced108)+btn("高级组句","composeMode108(true)",composeAdvanced108)+group("人称",composeSubjects108,composeSubject108,0)+(composeAdvanced108?composeExtras108.slice(0,3).map(([label,vs],i)=>group(label,vs,composeExtra108[i],3+i)).join(""):"")+group("动作",composeActions108.map(x=>x[0]),composeAction108,1)+group("对象",objects,composeObject108,2)+(composeAdvanced108?(composeMeasures108[objects[composeObject108]]?group("数量",["","一","两","三"].map((x,i)=>i?x+composeMeasures108[objects[composeObject108]]:""),composeNumber108,7):"")+group("句式",["陈述","疑问（吗）"],composeExtra108[3],6):"")+'<h3>'+bottle(line)+'</h3><details><summary>查询句中字词</summary><div>'+sceneDictionary108({text:line})+'</div></details><div>'+(valid?btn("机读","composeSpeak108(this)"):"<small>部分字音缺失</small>")+composeVoices108(line,verb,objects[composeObject108])+'</div><small>教学拟句，词语搭配及高级语序待母语者核实；合成音不是真人原声。</small></details>';
+ return '<details class="sceneSentenceUnified" open><summary>自由组句 · 按需组合</summary>'+btn("简单组句","composeMode108(false)",!composeAdvanced108)+btn("高级组句","composeMode108(true)",composeAdvanced108)+group("人称",composeSubjects108,composeSubject108,0)+(composeAdvanced108?composeExtras108.slice(0,3).map(([label,vs],i)=>group(label,vs,composeExtra108[i],3+i)).join(""):"")+group("动作",composeActions108.map(x=>x[0]),composeAction108,1)+group("对象",objects,composeObject108,2)+(composeAdvanced108?(composeMeasures108[objects[composeObject108]]?group("数量",["","一","两","三"].map((x,i)=>i?x+composeMeasures108[objects[composeObject108]]:""),composeNumber108,7):"")+group("句式",["陈述","疑问（吗）"],composeExtra108[3],6):"")+'<h3>'+bottle(line)+'</h3><details><summary>查询句中字词</summary><div>'+sceneDictionary108({text:line})+'</div></details><div>'+(valid?btn("机读","composeSpeak108(this)"):"<small>部分字音缺失</small>")+composeVoices108(line,verb,objects[composeObject108])+'</div><small>组句练习 · 合成朗读 · 待校音</small></details>';
 }
 function composeMode108(v){composeAdvanced108=v;$("#compose108").innerHTML=composePanel108();}
 function composeChange108(slot,i){if(slot===0)composeSubject108=i;if(slot===1){composeAction108=i;composeObject108=0;composeNumber108=0;}if(slot===2){composeObject108=i;composeNumber108=0;}if(slot>=3&&slot<=6)composeExtra108[slot-3]=i;if(slot===7)composeNumber108=i;$("#compose108").innerHTML=composePanel108();}
 function composeSpeak108(button){const py=reading(composeLine108());if(py.length&&py.every(x=>x&&x!=="?"))playLines([py],button);}
 function sceneAudio108(c){const py=reading(c.text);return '<span class="sceneAudioControls">'+cueButton(c,"原声")+btn("机读","sceneSpeak108("+c.i+",this)")+"</span>"+(py.length&&py.every(x=>x&&x!=="?")?"":"<small>部分字音待补</small>");}
-function sceneSpeak108(i,button){const py=reading(cueRows[i].text);if(py.length&&py.every(x=>x&&x!=="?"))playLines([py],button);else alert("该句部分字音尚未收录，暂不能完整合成朗读。");}
+function sceneSpeak108(i,button){const py=reading(cueRows[i].text);if(py.length&&py.every(x=>x&&x!=="?"))playLines([py],button);else alert("部分字音未收录，暂无法完整朗读。");}
 let poemSelection = [],
   authorFilter = "";
 function openPoem(i) {
@@ -676,10 +676,10 @@ function jumpPoems(n) {
   $("#ptabs").scrollIntoView({ block: "start" });
 }
 function usage() {
-  show(`<h2>听真人，查字音</h2><p>「原声」从教学视频的对应时间开始播放。「句中」播放含这个字的整句。「相关」提供意思相近的讲法。教学提示按画面整理，可能含借音字，尚待母语者复核。点播放时才联网加载 B 站，原片会继续播放。</p><p>试试「爸」「爸爸」「ba5」或「be6」。默认按雷州拼音排序，可切换到普通话拼音。带数字可指定声调，不带数字可跨调找字。# 列出缺音项。</p>
+  show(`<h2>听真人，查字音</h2><p>「原声」播放教学视频对应片段；「句中」播放整句；「相关」展示近义表达。教学文字取自视频画面，待校音。点击后联网播放原片。</p><p>试试「爸」「爸爸」「ba5」或「be6」。默认按雷州拼音排序，可切换到普通话拼音。带数字可指定声调，不带数字可跨调找字。# 列出缺音项。</p>
  <h3>区分拼音体系</h3><p>页面显示雷州字表原拼音，数字是调号。原来输入 zui2、jia6 bui1 仍能检索到水和食饭。切换普通话排序可按 bà、ba4 查找。</p>
- <h3>试读范围</h3><p>标有「合成」「慢读」的按钮才会使用设备内的模拟音。音色机械，不能当作标准示范。组词、句子和诗歌可能读错多音字及连读变调。缺少依据的字保留普通话检索，不用其他语言代读。</p>
- <p>收录 8,105 个规范字和方言扩展字，共 ${count(originStat)} 个字头有候选音。通用组词供查字，不保证是雷州话惯用说法。</p>`);
+ <h3>试读范围</h3><p>「合成」「慢读」使用设备合成音。多音字、文读及连读变调待校音。未收录字音的字支持普通话检索。</p>
+ <p>收录 8,105 个规范字和方言扩展字，共 ${count(originStat)} 个字头有候选音。通用组词 · 方言用法待校。</p>`);
 }
 function credits() {
   const refs = [...legacy.values()]
@@ -776,7 +776,7 @@ function verseWorkshop(i){
   const [title,,lines]=anthology[i];
   const original=listeningVideos.findIndex(([kind,name])=>kind==="诗文"&&name===title);
   return '<section class="ear"><b>逐句研读</b>　'+(original>=0?btn("听同题原片","watchOriginal("+original+")"):"")+
-    '<p>展开诗句，点字查读音。先听慢读，再尝试背诵。文读和连读均待核。</p>'+
+    '<p>展开诗句，点字查音，听慢读。文读与连读待校音。</p>'+
     lines.map((line,j)=>'<details><summary>'+line+'</summary><div>'+charButtons(line)+'</div>'+
       (reading(line,true).includes("?")?"缺音待补":btn("慢读本句","playLines([reading(anthology["+i+"][2]["+j+"],true)],this,null,.72)"))+
       (lines[j+1]?'<details><summary>下一句是什么？</summary><p>'+lines[j+1]+'</p></details>':"")+'</details>').join("")+'</section>';
@@ -795,7 +795,7 @@ for (const w of characters.values()) {
 function toneSheet(q="爸"){
   show(`<h2>同音异调表</h2><p>输入单字或雷州拼音，多音字可切换音节，点字查看释义。</p>
     <input id="toneQuery" type="search" aria-label="查同音异调" placeholder="爸、ba、ba5" maxlength="22" oninput="toneRows(this.value)">
-    <div id="toneRows"></div><small>按词典调号分组，空格表示暂未收录。试听为实验合成，实际连读可能变调。</small>`);
+    <div id="toneRows"></div><small>按词典调号分组，空格为未收录字音。合成试听 · 连读变调待校。</small>`);
   $("#toneQuery").value=q;
   toneRows(q);
 }
@@ -903,7 +903,7 @@ function sceneRows108(n=sceneN,k=0){
  const go=(i,j=0)=>"sceneRows108("+i+","+j+")";
  const tabs=scenes108.map(([t],i)=>btn(t+" · "+practice108.filter(c=>i===scenes108.length-1||curatedScene108[c.code]===t).length,go(i),i===n)).join("");
  $("#scenes108").innerHTML='<div class="sceneTabsUnified">'+tabs+'</div><div id="compose108">'+composePanel108()+'</div><div class="sceneListHead"><h3>'+(n===-1?"收藏复习":scenes108[n][0])+' <small>'+list.length+' 句</small></h3>'+btn("收藏复习",go(-1),n===-1)+'</div>'+
- (list.length?list.slice(offset*size,(offset+1)*size).map(c=>'<article class="sceneSentenceUnified soundCard"><small>'+bottle(curatedScene108[c.code])+' · '+(sceneVocabulary108.has(c.code)?'词汇':'表达')+'</small>'+'<div class="sceneSentenceTop"><strong>'+bottle(c.text)+'</strong>'+sceneAudio108(c)+'</div>'+(c.gloss?'<p>'+bottle(c.gloss)+'</p>':'')+'<details><summary>对照听 · 相关表达与字词</summary><div>'+sceneDictionary108(c)+'</div><small>字典文本匹配，义项与连读待核。</small><div>'+related108(c).map(v=>'<div class="sceneRelatedAudio"><span>'+bottle(v.text)+'</span> '+sceneAudio108(v)+'</div>').join("")+'</div><small>'+bottle(c.topic)+' · '+stamp(c.start)+' · 教学字幕待听审</small></details>'+btn(chosen108.includes(c.code)?"取消收藏":"收藏","toggle108("+c.i+","+offset+")")+'</article>').join("")+'<div class="scenePagerUnified">'+(offset?btn("上一页",go(n,offset-1)):"")+jumpBox(offset+1,Math.ceil(list.length/size),"sceneRows108("+n+",targetIndex)")+(offset+1<Math.ceil(list.length/size)?btn("下一页",go(n,offset+1)):"")+'</div>':'<p>暂无匹配的语句。</p>');
+ (list.length?list.slice(offset*size,(offset+1)*size).map(c=>'<article class="sceneSentenceUnified soundCard"><small>'+bottle(curatedScene108[c.code])+' · '+(sceneVocabulary108.has(c.code)?'词汇':'表达')+'</small>'+'<div class="sceneSentenceTop"><strong>'+bottle(c.text)+'</strong>'+sceneAudio108(c)+'</div>'+(c.gloss?'<p>'+bottle(c.gloss)+'</p>':'')+'<details><summary>对照听 · 相关表达与字词</summary><div>'+sceneDictionary108(c)+'</div><small>字典匹配 · 义项与连读待校</small><div>'+related108(c).map(v=>'<div class="sceneRelatedAudio"><span>'+bottle(v.text)+'</span> '+sceneAudio108(v)+'</div>').join("")+'</div><small>'+bottle(c.topic)+' · '+stamp(c.start)+' · 教学字幕待听审</small></details>'+btn(chosen108.includes(c.code)?"取消收藏":"收藏","toggle108("+c.i+","+offset+")")+'</article>').join("")+'<div class="scenePagerUnified">'+(offset?btn("上一页",go(n,offset-1)):"")+jumpBox(offset+1,Math.ceil(list.length/size),"sceneRows108("+n+",targetIndex)")+(offset+1<Math.ceil(list.length/size)?btn("下一页",go(n,offset+1)):"")+'</div>':'<p>暂无匹配的语句。</p>');
 }
 function toggle108(i,k){
  const id=cueRows[i].code;
