@@ -4,8 +4,9 @@
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>风电机组 · 三维拆解图谱</title>
 <link rel="icon" href="./assets/mark-C9qmf3sp.svg">
-  <script type="module" crossorigin src="./assets/index-REwcbsiI.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-CrbYkM_O.css">
+  <script type="module" crossorigin src="./assets/index-IM0vLnKz.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/three.core-CNPvmjIV.js">
+  <link rel="stylesheet" crossorigin href="./assets/index-DOeSmLTq.css">
 </head>
 <body>
 <div id="scene"></div>
@@ -16,8 +17,9 @@
   <div id="machines" role="group" aria-label="切换机型"><button id="five">5 MW</button><button id="fifteen">15 MW</button></div>
   <span class="machine">WT-01 <b>/</b> 5.0 MW</span>
   <div class="spacer"></div>
+  <a class="evidenceBtn originals" href="./originals.html" target="_blank" rel="noopener">原图 / STEP</a>
   <button class="evidenceBtn" data-sheet>二维图纸</button>
-  <button data-grc class="evidenceBtn">试验测点</button><span class="demo"><i></i>演示数据</span><span class="divider"></span>
+  <span class="demo"><i></i>演示数据</span><span class="divider"></span>
   <button id="help" title="操作指南"><i data-lucide="CircleHelp"></i><span>操作指南</span></button>
   <button id="full" title="全屏"><i data-lucide="Maximize"></i></button>
 </header>
@@ -25,7 +27,7 @@
  <div class="heading"><i data-lucide="Layers"></i>部件目录<span class="spacer"></span><button id="fold" title="收起目录"><i data-lucide="PanelLeftClose"></i></button></div>
  <div class="search"><i data-lucide="Search"></i><input type="search" placeholder="搜索部件或测点" aria-label="搜索部件或测点"></div>
  <div id="filters"><button class="on">全部</button><button>机械</button><button>电气</button><button>传感器</button></div>
- <div id="tree"></div><div id="ieaTree"></div><div class="refs"><button id="direct">15 MW 直驱 CAD</button><button id="grcGear">GRC 传动链</button></div>
+ <div id="tree"></div><div id="ieaTree"></div><div class="refs"><button id="direct">15 MW 直驱 CAD</button><button id="gearFive">5 MW 参考箱</button></div>
  <div class="tour"><button id="tour"><i data-lucide="CirclePlay"></i>开启导览<i data-lucide="ChevronRight"></i></button></div>
 </aside>
 <aside id="right" class="panel">
@@ -75,5 +77,5 @@
 <h3>部件探索</h3><p>拖动模型或使用方向键调整视角，自动环绕可连续旋转。点击详情按钮进入分层拆解。点击零件可查看说明、单独观察或纵向剖切。左侧底部可查看独立参考机型，顶部试验测点提供原报告链接。按 Esc 返回。</p><h3>标签与测点</h3><p>L 开关部件标签，S 显示所选部件的测点。传感器筛选显示各部件的代表测点。点击脉冲标记或右侧测点可查看安装位置与参数含义。窄屏可收起侧栏。</p>
 <h3>模型与数据边界</h3><p>本图谱采用 5 MW 齿轮增速、永磁同步、全功率变流教学方案。尺寸、布置和锚点经过简化，曲线与状态均为演示，不可用于施工、操作或故障判定。</p>
 </section></dialog>
-<dialog id="bladeReport"></dialog><dialog id="evidence"></dialog>
+<dialog id="bladeReport"></dialog>
 <dialog id="sheets" aria-label="二维图纸"></dialog></body></html>
