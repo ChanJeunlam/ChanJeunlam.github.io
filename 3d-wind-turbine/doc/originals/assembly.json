@@ -1,0 +1,38 @@
+[
+  {
+    "file": "assembly/IEA-15-240-RWT.scad.zip",
+    "bytes": 6601373,
+    "sha256": "820cb66548522b6d23106e23dc3df7360fb1f1a7601f31b8b4c3647578b08b0d"
+  },
+  {
+    "file": "assembly/IEA-15-240-RWT.stl.zip",
+    "bytes": 4506915,
+    "sha256": "c6910922aab031fc8ca9b34ab5f21815f8cb59585e00dce7751b294c56a7835e",
+    "preview": "full15",
+    "meshes": [
+      [
+        1064952,
+        354984
+      ]
+    ],
+    "bounds": [
+      [
+        -6015.65,
+        16001.300000000001
+      ],
+      [
+        0.0,
+        268163.0
+      ],
+      [
+        -104855.0,
+        104921.0
+      ]
+    ]
+  },
+  {
+    "file": "assembly/IEA-15-240-RWT_Solidworks.zip",
+    "bytes": 56293408,
+    "sha256": "3a4286677facbb5012299da31c894d16cd2fc6da0abff22cd239ff8195e270aa"
+  }
+]
