@@ -1,3 +1,509 @@
+const coursePoints=[
+ {
+  "bvid": "BV1czmSz2E5V",
+  "cid": 44508840127,
+  "part": 1,
+  "name": "初级",
+  "owner": "努力生活的娃",
+  "frame": 0,
+  "seconds": 0,
+  "text": "招呼问候",
+  "url": "https://www.bilibili.com/video/BV1czmSz2E5V/?t=0",
+  "speech_verified": false
+ },
+ {
+  "bvid": "BV1czmSz2E5V",
+  "cid": 44508840127,
+  "part": 1,
+  "name": "初级",
+  "owner": "努力生活的娃",
+  "frame": 15,
+  "seconds": 90,
+  "text": "人物称呼",
+  "url": "https://www.bilibili.com/video/BV1czmSz2E5V/?t=90",
+  "speech_verified": false
+ },
+ {
+  "bvid": "BV1czmSz2E5V",
+  "cid": 44508840127,
+  "part": 1,
+  "name": "初级",
+  "owner": "努力生活的娃",
+  "frame": 86,
+  "seconds": 516,
+  "text": "询问处所",
+  "url": "https://www.bilibili.com/video/BV1czmSz2E5V/?t=516",
+  "speech_verified": false
+ },
+ {
+  "bvid": "BV1czmSz2E5V",
+  "cid": 44508840127,
+  "part": 1,
+  "name": "初级",
+  "owner": "努力生活的娃",
+  "frame": 127,
+  "seconds": 762,
+  "text": "吃喝与休闲",
+  "url": "https://www.bilibili.com/video/BV1czmSz2E5V/?t=762",
+  "speech_verified": false
+ },
+ {
+  "bvid": "BV1czmSz2E5V",
+  "cid": 44508840127,
+  "part": 1,
+  "name": "初级",
+  "owner": "努力生活的娃",
+  "frame": 169,
+  "seconds": 1014,
+  "text": "感官动词",
+  "url": "https://www.bilibili.com/video/BV1czmSz2E5V/?t=1014",
+  "speech_verified": false
+ },
+ {
+  "bvid": "BV1czmSz2E5V",
+  "cid": 44508840127,
+  "part": 1,
+  "name": "初级",
+  "owner": "努力生活的娃",
+  "frame": 191,
+  "seconds": 1146,
+  "text": "询问需求",
+  "url": "https://www.bilibili.com/video/BV1czmSz2E5V/?t=1146",
+  "speech_verified": false
+ },
+ {
+  "bvid": "BV1czmSz2E5V",
+  "cid": 44508840127,
+  "part": 1,
+  "name": "初级",
+  "owner": "努力生活的娃",
+  "frame": 211,
+  "seconds": 1266,
+  "text": "感情交流",
+  "url": "https://www.bilibili.com/video/BV1czmSz2E5V/?t=1266",
+  "speech_verified": false
+ },
+ {
+  "bvid": "BV1czmSz2E5V",
+  "cid": 44508840127,
+  "part": 1,
+  "name": "初级",
+  "owner": "努力生活的娃",
+  "frame": 278,
+  "seconds": 1668,
+  "text": "主动邀请",
+  "url": "https://www.bilibili.com/video/BV1czmSz2E5V/?t=1668",
+  "speech_verified": false
+ },
+ {
+  "bvid": "BV1czmSz2E5V",
+  "cid": 44508840127,
+  "part": 1,
+  "name": "初级",
+  "owner": "努力生活的娃",
+  "frame": 301,
+  "seconds": 1806,
+  "text": "初级第十五课",
+  "url": "https://www.bilibili.com/video/BV1czmSz2E5V/?t=1806",
+  "speech_verified": false
+ },
+ {
+  "bvid": "BV1czmSz2E5V",
+  "cid": 44508840127,
+  "part": 1,
+  "name": "初级",
+  "owner": "努力生活的娃",
+  "frame": 372,
+  "seconds": 2232,
+  "text": "从哪里来，到哪里去",
+  "url": "https://www.bilibili.com/video/BV1czmSz2E5V/?t=2232",
+  "speech_verified": false
+ },
+ {
+  "bvid": "BV1czmSz2E5V",
+  "cid": 44508840127,
+  "part": 1,
+  "name": "初级",
+  "owner": "努力生活的娃",
+  "frame": 394,
+  "seconds": 2364,
+  "text": "情感表达",
+  "url": "https://www.bilibili.com/video/BV1czmSz2E5V/?t=2364",
+  "speech_verified": false
+ },
+ {
+  "bvid": "BV1czmSz2E5V",
+  "cid": 44508840127,
+  "part": 1,
+  "name": "初级",
+  "owner": "努力生活的娃",
+  "frame": 715,
+  "seconds": 4290,
+  "text": "下决心与表态",
+  "url": "https://www.bilibili.com/video/BV1czmSz2E5V/?t=4290",
+  "speech_verified": false
+ },
+ {
+  "bvid": "BV1ZJmZzhEhc",
+  "cid": 44536759752,
+  "part": 1,
+  "name": "中级",
+  "owner": "努力生活的娃",
+  "frame": 0,
+  "seconds": 0,
+  "text": "人称代词",
+  "url": "https://www.bilibili.com/video/BV1ZJmZzhEhc/?t=0",
+  "speech_verified": false
+ },
+ {
+  "bvid": "BV1ZJmZzhEhc",
+  "cid": 44536759752,
+  "part": 1,
+  "name": "中级",
+  "owner": "努力生活的娃",
+  "frame": 287,
+  "seconds": 1722,
+  "text": "时间与日期",
+  "url": "https://www.bilibili.com/video/BV1ZJmZzhEhc/?t=1722",
+  "speech_verified": false
+ },
+ {
+  "bvid": "BV1ZJmZzhEhc",
+  "cid": 44536759752,
+  "part": 1,
+  "name": "中级",
+  "owner": "努力生活的娃",
+  "frame": 357,
+  "seconds": 2142,
+  "text": "家庭关系词语",
+  "url": "https://www.bilibili.com/video/BV1ZJmZzhEhc/?t=2142",
+  "speech_verified": false
+ },
+ {
+  "bvid": "BV1ZJmZzhEhc",
+  "cid": 44536759752,
+  "part": 1,
+  "name": "中级",
+  "owner": "努力生活的娃",
+  "frame": 397,
+  "seconds": 2382,
+  "text": "量词",
+  "url": "https://www.bilibili.com/video/BV1ZJmZzhEhc/?t=2382",
+  "speech_verified": false
+ },
+ {
+  "bvid": "BV1ZJmZzhEhc",
+  "cid": 44536759752,
+  "part": 1,
+  "name": "中级",
+  "owner": "努力生活的娃",
+  "frame": 746,
+  "seconds": 4476,
+  "text": "一般疑问句",
+  "url": "https://www.bilibili.com/video/BV1ZJmZzhEhc/?t=4476",
+  "speech_verified": false
+ },
+ {
+  "bvid": "BV1ZJmZzhEhc",
+  "cid": 44536759752,
+  "part": 1,
+  "name": "中级",
+  "owner": "努力生活的娃",
+  "frame": 798,
+  "seconds": 4788,
+  "text": "有没有",
+  "url": "https://www.bilibili.com/video/BV1ZJmZzhEhc/?t=4788",
+  "speech_verified": false
+ },
+ {
+  "bvid": "BV1ZJmZzhEhc",
+  "cid": 44536759752,
+  "part": 1,
+  "name": "中级",
+  "owner": "努力生活的娃",
+  "frame": 900,
+  "seconds": 5400,
+  "text": "颜色",
+  "url": "https://www.bilibili.com/video/BV1ZJmZzhEhc/?t=5400",
+  "speech_verified": false
+ },
+ {
+  "bvid": "BV1ZJmZzhEhc",
+  "cid": 44536759752,
+  "part": 1,
+  "name": "中级",
+  "owner": "努力生活的娃",
+  "frame": 921,
+  "seconds": 5526,
+  "text": "情态动词",
+  "url": "https://www.bilibili.com/video/BV1ZJmZzhEhc/?t=5526",
+  "speech_verified": false
+ },
+ {
+  "bvid": "BV1ZJmZzhEhc",
+  "cid": 44536759752,
+  "part": 1,
+  "name": "中级",
+  "owner": "努力生活的娃",
+  "frame": 966,
+  "seconds": 5796,
+  "text": "方位词",
+  "url": "https://www.bilibili.com/video/BV1ZJmZzhEhc/?t=5796",
+  "speech_verified": false
+ },
+ {
+  "bvid": "BV1ZJmZzhEhc",
+  "cid": 44536759752,
+  "part": 1,
+  "name": "中级",
+  "owner": "努力生活的娃",
+  "frame": 1143,
+  "seconds": 6858,
+  "text": "前进后退",
+  "url": "https://www.bilibili.com/video/BV1ZJmZzhEhc/?t=6858",
+  "speech_verified": false
+ },
+ {
+  "bvid": "BV1ZJmZzhEhc",
+  "cid": 44536759752,
+  "part": 1,
+  "name": "中级",
+  "owner": "努力生活的娃",
+  "frame": 1223,
+  "seconds": 7338,
+  "text": "眼部动作",
+  "url": "https://www.bilibili.com/video/BV1ZJmZzhEhc/?t=7338",
+  "speech_verified": false
+ },
+ {
+  "bvid": "BV1ZJmZzhEhc",
+  "cid": 44536759752,
+  "part": 1,
+  "name": "中级",
+  "owner": "努力生活的娃",
+  "frame": 1239,
+  "seconds": 7434,
+  "text": "语气助词",
+  "url": "https://www.bilibili.com/video/BV1ZJmZzhEhc/?t=7434",
+  "speech_verified": false
+ },
+ {
+  "bvid": "BV1WBU5zWE9y",
+  "cid": 44589648267,
+  "part": 1,
+  "name": "高级",
+  "owner": "努力生活的娃",
+  "frame": 0,
+  "seconds": 0,
+  "text": "心情表达",
+  "url": "https://www.bilibili.com/video/BV1WBU5zWE9y/?t=0",
+  "speech_verified": false
+ },
+ {
+  "bvid": "BV1WBU5zWE9y",
+  "cid": 44589648267,
+  "part": 1,
+  "name": "高级",
+  "owner": "努力生活的娃",
+  "frame": 92,
+  "seconds": 552,
+  "text": "高级第二课",
+  "url": "https://www.bilibili.com/video/BV1WBU5zWE9y/?t=552",
+  "speech_verified": false
+ },
+ {
+  "bvid": "BV1WBU5zWE9y",
+  "cid": 44589648267,
+  "part": 1,
+  "name": "高级",
+  "owner": "努力生活的娃",
+  "frame": 145,
+  "seconds": 870,
+  "text": "房屋住所",
+  "url": "https://www.bilibili.com/video/BV1WBU5zWE9y/?t=870",
+  "speech_verified": false
+ },
+ {
+  "bvid": "BV1WBU5zWE9y",
+  "cid": 44589648267,
+  "part": 1,
+  "name": "高级",
+  "owner": "努力生活的娃",
+  "frame": 184,
+  "seconds": 1104,
+  "text": "家具家电",
+  "url": "https://www.bilibili.com/video/BV1WBU5zWE9y/?t=1104",
+  "speech_verified": false
+ },
+ {
+  "bvid": "BV1WBU5zWE9y",
+  "cid": 44589648267,
+  "part": 1,
+  "name": "高级",
+  "owner": "努力生活的娃",
+  "frame": 303,
+  "seconds": 1818,
+  "text": "商务办公",
+  "url": "https://www.bilibili.com/video/BV1WBU5zWE9y/?t=1818",
+  "speech_verified": false
+ },
+ {
+  "bvid": "BV1WBU5zWE9y",
+  "cid": 44589648267,
+  "part": 1,
+  "name": "高级",
+  "owner": "努力生活的娃",
+  "frame": 571,
+  "seconds": 3426,
+  "text": "并列关系",
+  "url": "https://www.bilibili.com/video/BV1WBU5zWE9y/?t=3426",
+  "speech_verified": false
+ },
+ {
+  "bvid": "BV1WBU5zWE9y",
+  "cid": 44589648267,
+  "part": 1,
+  "name": "高级",
+  "owner": "努力生活的娃",
+  "frame": 607,
+  "seconds": 3642,
+  "text": "因果关系",
+  "url": "https://www.bilibili.com/video/BV1WBU5zWE9y/?t=3642",
+  "speech_verified": false
+ },
+ {
+  "bvid": "BV1WBU5zWE9y",
+  "cid": 44589648267,
+  "part": 1,
+  "name": "高级",
+  "owner": "努力生活的娃",
+  "frame": 623,
+  "seconds": 3738,
+  "text": "转折关系",
+  "url": "https://www.bilibili.com/video/BV1WBU5zWE9y/?t=3738",
+  "speech_verified": false
+ },
+ {
+  "bvid": "BV1WBU5zWE9y",
+  "cid": 44589648267,
+  "part": 1,
+  "name": "高级",
+  "owner": "努力生活的娃",
+  "frame": 648,
+  "seconds": 3888,
+  "text": "高级第十一课",
+  "url": "https://www.bilibili.com/video/BV1WBU5zWE9y/?t=3888",
+  "speech_verified": false
+ },
+ {
+  "bvid": "BV1WBU5zWE9y",
+  "cid": 44589648267,
+  "part": 1,
+  "name": "高级",
+  "owner": "努力生活的娃",
+  "frame": 670,
+  "seconds": 4020,
+  "text": "选择关系",
+  "url": "https://www.bilibili.com/video/BV1WBU5zWE9y/?t=4020",
+  "speech_verified": false
+ },
+ {
+  "bvid": "BV1srUjzFEpE",
+  "cid": 44594891226,
+  "part": 1,
+  "name": "“你”开头句子强化",
+  "owner": "努力生活的娃",
+  "frame": 0,
+  "seconds": 0,
+  "text": "句型示范",
+  "url": "https://www.bilibili.com/video/BV1srUjzFEpE/?t=0",
+  "speech_verified": false
+ },
+ {
+  "bvid": "BV1srUjzFEpE",
+  "cid": 44594891226,
+  "part": 1,
+  "name": "“你”开头句子强化",
+  "owner": "努力生活的娃",
+  "frame": 31,
+  "seconds": 186,
+  "text": "双行对照练习",
+  "url": "https://www.bilibili.com/video/BV1srUjzFEpE/?t=186",
+  "speech_verified": false
+ },
+ {
+  "bvid": "BV1srUjzFEpE",
+  "cid": 44594891226,
+  "part": 1,
+  "name": "“你”开头句子强化",
+  "owner": "努力生活的娃",
+  "frame": 47,
+  "seconds": 282,
+  "text": "双行对照练习（二）",
+  "url": "https://www.bilibili.com/video/BV1srUjzFEpE/?t=282",
+  "speech_verified": false
+ },
+ {
+  "bvid": "BV1srUjzFEpE",
+  "cid": 44594891226,
+  "part": 1,
+  "name": "“你”开头句子强化",
+  "owner": "努力生活的娃",
+  "frame": 52,
+  "seconds": 312,
+  "text": "双行对照练习（三）",
+  "url": "https://www.bilibili.com/video/BV1srUjzFEpE/?t=312",
+  "speech_verified": false
+ },
+ {
+  "bvid": "BV1BRGk6UEV2",
+  "cid": 38641009057,
+  "part": 1,
+  "name": "语音手册（下）",
+  "owner": "潮外潮",
+  "frame": 0,
+  "seconds": 0,
+  "text": "第三声",
+  "url": "https://www.bilibili.com/video/BV1BRGk6UEV2/?t=0",
+  "speech_verified": false
+ },
+ {
+  "bvid": "BV1BRGk6UEV2",
+  "cid": 38641009057,
+  "part": 1,
+  "name": "语音手册（下）",
+  "owner": "潮外潮",
+  "frame": 200,
+  "seconds": 1001,
+  "text": "第四声",
+  "url": "https://www.bilibili.com/video/BV1BRGk6UEV2/?t=1001",
+  "speech_verified": false
+ },
+ {
+  "bvid": "BV1BRGk6UEV2",
+  "cid": 38641009057,
+  "part": 1,
+  "name": "语音手册（下）",
+  "owner": "潮外潮",
+  "frame": 325,
+  "seconds": 1626,
+  "text": "第五声",
+  "url": "https://www.bilibili.com/video/BV1BRGk6UEV2/?t=1626",
+  "speech_verified": false
+ },
+ {
+  "bvid": "BV1BRGk6UEV2",
+  "cid": 38641009057,
+  "part": 1,
+  "name": "语音手册（下）",
+  "owner": "潮外潮",
+  "frame": 475,
+  "seconds": 2376,
+  "text": "第六声",
+  "url": "https://www.bilibili.com/video/BV1BRGk6UEV2/?t=2376",
+  "speech_verified": false
+ }
+];
 // 教学片段是按画面和时间整理的弱标注。只把原片用作听辨参考，不将语境、释义或拼音命中当作单字发音。
 const lessonAliases = new Map(
   Object.entries({
@@ -1250,7 +1756,7 @@ function lessonHome(){
  #cueResults .cueCard small{font-size:13px;line-height:1.5;color:#546961}
  #cueResults .cueCard:hover{border-color:#147363}
  #cueResults .playMark{flex:none}
- </style><input type="search" aria-label="搜原声" maxlength="100" placeholder="搜亲戚称呼、数字、词句或 BV 号"><div id="lessonTabs"></div><div id="cueResults"></div>
+ </style>`+coursePanel()+`<input type="search" aria-label="搜原声" maxlength="100" placeholder="搜亲戚称呼、数字、词句或 BV 号"><div id="lessonTabs"></div><div id="cueResults"></div>
  <details><summary>对照听读</summary>`+contrastPanel()+"</details>";
  if(manageAudio)sourceChoices();
  drawSegments();showTracks();
@@ -1421,6 +1927,11 @@ function playRadio(c){
   stage.querySelector("small").textContent=c.topic+" · "+(c.recording==="omny3"?"童谣大意":"普通话释义");
   stage.querySelector("h2").textContent=c.text;
   const note=stage.querySelector("p"),buttons=stage.querySelectorAll("button");
+  const mode=document.createElement("button");
+  mode.textContent="只听本句";
+  buttons[0].after(mode);
+  let short=false;
+  mode.onclick=()=>{short=!short;mode.textContent=short?"连续听":"只听本句";replay()};
   async function replay(){
     stopRadio();const token=radioRequest;
     note.textContent="正在从原节目定位这一段…";
@@ -1436,9 +1947,9 @@ function playRadio(c){
       voice.buffer=buffer;voice.connect(radioContext.destination);
       radioVoice=voice;
       const duration=(c.end-c.start)/100;
-      note.textContent="播放中 · "+duration.toFixed(1)+" 秒";
+      note.textContent=short?"本句 · "+duration.toFixed(1)+" 秒":"连续播放 · "+stamp(c.start)+" 起";
       voice.onended=()=>{if(token===radioRequest){radioVoice=null;note.textContent="播放完毕，可以重听。"}};
-      voice.start(0,c.start/100+shift,duration);
+      if(short)voice.start(0,c.start/100+shift,duration);else voice.start(0,c.start/100+shift);
     }catch(e){if(token===radioRequest)note.textContent="未能准确定位，请打开原节目收听。"}
   }
   buttons[0].onclick=replay;
@@ -1461,13 +1972,20 @@ function playField(c) {
   stage.querySelector("h2").textContent=c.text;
   stage.querySelector("a").href=south?"https://news.southcn.com/node_54a44f01a2/2de77a4ff3.shtml":song?"https://www.zjwtv.com/fccommon/Home/detail?cid=55886&detail_type=1&site_id=75":"https://phonemica.net/x/"+c.recording+"/0";
   const audio=stage.querySelector("audio,video"),note=stage.querySelector("p");
-  note.textContent=stamp(c.start)+" – "+stamp(c.end)+" · "+(end-start).toFixed(1)+" 秒";
-  audio.src=url+"#t="+start+","+end;
-  audio.onplay=()=>{if(audio.currentTime<start||audio.currentTime>=end)audio.currentTime=start};
-  audio.ontimeupdate=()=>{if(audio.currentTime>=end&&!audio.paused)audio.pause()};
-  audio.onseeking=()=>{if(audio.currentTime+0.05<start)audio.currentTime=start};
+  let short=false;
+  const mode=document.createElement("button");
+  const describe=()=>{
+    mode.textContent=short?"连续听":"只听本句";
+    note.textContent=short?"本句 "+stamp(c.start)+" – "+stamp(c.end):"连续播放 · "+stamp(c.start)+" 起";
+  };
+  stage.querySelector("button").after(mode);
+  describe();
+  audio.src=url+"#t="+start;
+  audio.ontimeupdate=()=>{if(short&&audio.currentTime>=end&&!audio.paused)audio.pause()};
+  audio.onplay=()=>{if(short&&(audio.currentTime<start||audio.currentTime>=end))audio.currentTime=start};
+  mode.onclick=()=>{short=!short;describe();replay()};
   audio.onerror=()=>{note.textContent="录音暂时无法加载，请打开原站 "+stamp(c.start)+" 处。"};
-  const replay=()=>{audio.currentTime=start;audio.play().catch(()=>{})};
+  const replay=()=>{audio.currentTime=start;audio.play().catch(()=>{if(audio.isConnected&&!audio.error)note.textContent="点播放键从 "+stamp(c.start)+" 开始听"})};
   stage.querySelector("button").onclick=replay;
   if(!cueDialog.open)cueDialog.showModal();
   cueDialog.scrollTop=0;
@@ -2563,4 +3081,17 @@ function sourceTime(offset=0){
  }
  if(clips.length>6)row.append(jumpNode(offset/6+1,Math.ceil(clips.length/6),i=>sourceTime(i*6)));
  out.append(row);
+}
+function coursePanel(){
+ const names=[...new Set(coursePoints.map(p=>p.name))];
+ return '<details class="courseBook" style="margin:12px 0;background:#edf3ed;border-radius:14px;padding:14px"><summary style="cursor:pointer;color:#16564b;font-weight:bold">原声课程 · 5 部　'+coursePoints.length+' 个定位</summary>'+names.map((name,j)=>'<details '+(j?'':'open')+' style="margin-top:12px"><summary style="cursor:pointer">'+name+' · '+coursePoints.find(p=>p.name===name).owner+'</summary><div class="voiceFilters" style="margin-top:8px">'+coursePoints.map((p,i)=>p.name===name?'<button onclick="courseListen('+i+')">'+courseTime(p.seconds)+'　'+p.text+'</button>':'').join('')+'</div></details>').join('')+'</details>';
+}
+function courseTime(t){return Math.floor(t/60)+':'+String(t%60).padStart(2,'0')}
+function courseListen(i,back=0){
+ const p=coursePoints[i];if(!p)return;
+ clearClip();stopVoice();
+ const s=$("#cueStage"),t=Math.max(0,p.seconds-back);
+ s.innerHTML='<small>'+p.owner+' · '+p.name+' · '+courseTime(t)+'</small><h2>'+p.text+'</h2><div id="clipFrame"><iframe title="'+p.text+'" allow="autoplay; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin" src="https://player.bilibili.com/player.html?bvid='+p.bvid+'&p=1&t='+t+'&autoplay=1&muted=0&danmaku=0"></iframe></div><div class="clipControls"><button onclick="courseListen('+i+')">重听</button><button onclick="courseListen('+i+',5)">提前 5 秒</button><a target="_blank" rel="noopener noreferrer" href="https://www.bilibili.com/video/'+p.bvid+'/?t='+t+'">在 B 站打开 ↗</a></div>';
+ for(const [n,label] of [[i-1,'上一处'],[i+1,'下一处']])if(coursePoints[n]?.bvid===p.bvid){const button=document.createElement('button');button.textContent=label;button.onclick=()=>courseListen(n);s.querySelector('.clipControls').append(button)}
+ if(!cueDialog.open)cueDialog.showModal();cueDialog.scrollTop=0;
 }
