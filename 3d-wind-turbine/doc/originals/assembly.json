@@ -34,5 +34,31 @@
     "file": "assembly/IEA-15-240-RWT_Solidworks.zip",
     "bytes": 56293408,
     "sha256": "3a4286677facbb5012299da31c894d16cd2fc6da0abff22cd239ff8195e270aa"
+  },
+  {
+    "file": "assembly/IEA-15-240-RWT_VolturnUS-S.stl.zip",
+    "bytes": 2572784,
+    "sha256": "698b84fd4d66f2a21b229078826129c71fc820e8dfbb659a6e9ecd4b0004de70",
+    "preview": "float15",
+    "meshes": [
+      [
+        606366,
+        202122
+      ]
+    ],
+    "bounds": [
+      [
+        -57950.7,
+        32125.0
+      ],
+      [
+        -21297.899999999998,
+        268164.0
+      ],
+      [
+        -104856.0,
+        104922.0
+      ]
+    ]
   }
 ]
