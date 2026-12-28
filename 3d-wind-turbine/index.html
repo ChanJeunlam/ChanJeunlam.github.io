@@ -4,9 +4,9 @@
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>风电机组 · 三维拆解图谱</title>
 <link rel="icon" href="./assets/mark-C9qmf3sp.svg">
-  <script type="module" crossorigin src="./assets/index-B6_Oafi5.js"></script>
-  <link rel="modulepreload" crossorigin href="./assets/BufferGeometryUtils-Dez8X4KP.js">
-  <link rel="stylesheet" crossorigin href="./assets/index-DB3ZpY3k.css">
+  <script type="module" crossorigin src="./assets/index-Dftu15yw.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/BufferGeometryUtils-CkD9twfJ.js">
+  <link rel="stylesheet" crossorigin href="./assets/index-qh5JEgHK.css">
 </head>
 <body>
 <div id="scene"></div>
@@ -56,12 +56,12 @@
   <button title="向左旋转" data-dir="1,0">←</button><button title="向上旋转" data-dir="0,1">↑</button><button title="向下旋转" data-dir="0,-1">↓</button><button title="向右旋转" data-dir="-1,0">→</button>
   <button id="spin">自动环绕</button>
  </div>
- <div id="section" class="bar" hidden><button id="back">← 返回</button><button id="cycle" title="播放拆解">▶</button><label for="cut"></label><input id="cut" type="range" min="0" max="100" value="65"><span id="depth"></span></div>
+ <div id="section" class="bar" hidden><button id="back">← 返回</button><button id="spreadAll">全部展开</button><button id="cycle" title="播放拆解">▶</button><label for="cut"></label><input id="cut" type="range" min="0" max="100" value="65"><span id="depth"></span></div>
  <svg id="axes" viewBox="-42 -42 84 84"></svg>
  <div id="slider" class="bar">
    <button id="play" title="播放拆解动画"><i data-lucide="Play"></i></button>
-   <label for="amount">拆解程度</label>
-   <input id="amount" type="range" min="0" max="100" value="55">
+   <button id="openMachine">全部展开</button>
+   <input id="amount" aria-label="拆解程度" type="range" min="0" max="100" value="55">
    <output>55%</output>
    <span class="divider"></span>
    <button id="rebuild" title="还原装配"><i data-lucide="RotateCcw"></i></button>
@@ -72,7 +72,7 @@
 <div id="loader"><img src="data:image/svg+xml,%3csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2050%2050'%3e%3cdefs%3e%3clinearGradient%20id='a'%20x1='0'%20y1='0'%20x2='1'%20y2='0.83'%3e%3cstop%20stop-color='%23b1f8ff'/%3e%3cstop%20offset='.5'%20stop-color='%2344c3ff'/%3e%3cstop%20offset='1'%20stop-color='%230075ff'/%3e%3c/linearGradient%3e%3cpath%20id='b'%20d='M23%2021%20C18%2015%2026%208%2039%202%20C36%206%2033%2014%2028%2020%20Q26%2018%2023%2021'%20fill='url(%23a)'/%3e%3c/defs%3e%3cuse%20href='%23b'/%3e%3cuse%20href='%23b'%20transform='rotate(120%2025%2025)'/%3e%3cuse%20href='%23b'%20transform='rotate(240%2025%2025)'/%3e%3ccircle%20cx='25'%20cy='25'%20r='3.6'%20fill='%23eaffff'/%3e%3cpath%20d='M5%2021A21%2021%200%200%201%2025%204M44%2019A21%2021%200%200%201%2041%2039M24%2046A21%2021%200%200%201%207%2035'%20stroke='%2331adff'%20stroke-width='2'%20fill='none'/%3e%3c/svg%3e" alt=""><strong>正在构建三维机组</strong><progress max="100" value="12"></progress></div>
 <dialog><div class="heading"><i data-lucide="BookOpen"></i>操作指南<span class="spacer"></span><button title="关闭"><i data-lucide="X"></i></button></div>
 <section>
-<h3>探索机组</h3><p>左键拖动旋转，右键拖动平移，滚轮缩放。单击选中，双击聚焦。点击目录的系统名称查看子系统，再点击部件查看细节。按 R 恢复当前模式的默认视角。</p>
+<h3>探索机组</h3><p>左键拖动旋转，右键拖动平移，滚轮缩放。单击选中，双击聚焦。点击目录的系统名称查看子系统，再点击部件查看细节。15 MW 整机双击总成进入其内部或叶片截面，分层视图双击可单独查看。底栏「全部展开」展开当前总成，「合拢」回到装配位置。按 R 恢复当前模式的默认视角。</p>
 <h3>拆解与透视</h3><p>整机视图展示整座风机。拆解视图默认聚焦机舱，拖动滑块控制间距。透视视图淡化机舱罩和塔筒。点击播放可连续拆开或合拢。</p>
 <h3>部件探索</h3><p>拖动模型或使用方向键调整视角，自动环绕可连续旋转。点击详情按钮进入分层拆解。点击零件可查看说明、单独观察或纵向剖切。顶部切换 5 MW 和 15 MW，右侧可查阅对应参考资料。按 Esc 返回。</p><h3>标签与测点</h3><p>L 开关部件标签，S 显示所选部件的测点。传感器筛选显示各部件的代表测点。点击脉冲标记或右侧测点可查看安装位置与参数含义。窄屏可收起侧栏。</p>
 <h3>模型与数据边界</h3><p>本图谱采用 5 MW 齿轮增速、永磁同步、全功率变流教学方案。尺寸、布置和锚点经过简化，曲线与状态均为演示，不可用于施工、操作或故障判定。</p>
