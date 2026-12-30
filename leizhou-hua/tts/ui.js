@@ -9,7 +9,7 @@ function voiceWav(pcm){
 customElements.define('leizhou-tts',class extends HTMLElement{
   connectedCallback(){
     this.innerHTML=stageHeading('雷州话试读','输入字词或短句，查看字典读音，试听 V3 合成语音。')+
-      '<section class="ttsForm"><label>输入文字<textarea maxlength="100" rows="2">陈俊霖</textarea></label><div class="ttsSounds"></div><button type="button">生成语音</button><p role="status"></p><div class="ttsOutput"></div></section>';
+      '<section class="ttsForm"><label>输入文字<textarea maxlength="100" rows="2">陈俊霖</textarea></label><div class="ttsSounds"></div><button type="button">▶ 播放试读</button><p role="status"></p><div class="ttsOutput"></div></section>';
     const input=this.querySelector('textarea'),box=this.querySelector('.ttsSounds'),button=this.querySelector('button'),status=this.querySelector('[role=status]'),out=this.querySelector('.ttsOutput');
     let groups=[];
     const clear=()=>{this.worker?.terminate();this.worker=null;if(this.url)URL.revokeObjectURL(this.url);this.url=null;out.replaceChildren();status.textContent='';button.disabled=false};
@@ -42,9 +42,12 @@ customElements.define('leizhou-tts',class extends HTMLElement{
       this.worker.onmessage=({data})=>{
         if(data.error)return fail(data.error);
         this.url=URL.createObjectURL(voiceWav(data.pcm));
-        const audio=document.createElement('audio'),download=document.createElement('a');
-        audio.controls=true;audio.src=this.url;download.href=this.url;download.download=input.value.slice(0,45)+'.wav';download.textContent='下载 WAV';
-        out.replaceChildren(audio,download);status.textContent='已生成 · '+(data.pcm.length/16000).toFixed(2)+' 秒';button.disabled=false;audio.play().catch(()=>{});
+        const audio=document.createElement('audio');
+        audio.controls=true;audio.src=this.url;audio.setAttribute('controlslist','nodownload');
+        out.replaceChildren(audio);
+        this.worker.terminate();this.worker=null;
+        audio.onended=()=>{clear();status.textContent='播放完毕';};
+        status.textContent='已生成 · '+(data.pcm.length/16000).toFixed(2)+' 秒';button.disabled=false;audio.play().catch(()=>{});
       };
       this.worker.postMessage(groups.map(g=>g.map(s=>reader.ipa[s.value])));
     };

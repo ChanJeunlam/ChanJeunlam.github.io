@@ -22,19 +22,17 @@
   }
   function clip(row, label) {
     const card = node('article');
-    const title = row.text || row.gloss || '文字待核对';
-    card.append(node('strong', label ? label + ' · ' + title : title));
-    if (row.gloss && row.gloss !== title) card.append(node('span', '普通话 · ' + row.gloss));
-    const entry = dictionary().get(row.text || (row.kind === '单字' ? row.gloss : ''));
-    const text = row.text || (row.kind === '单字' ? row.gloss : '');
-    const fallback = !entry?.sounds?.length && text ? reading(text) : [];
-    const sounds = entry?.sounds?.length ? entry.sounds : fallback.length && fallback.every(p=>reader.ipa[p]) ? [fallback.join(' ')] : [];
-    for (const sound of sounds) {
-      const pronunciation = node('div');
-      pronunciation.className='ybPron';
-      if(fallback.length) pronunciation.append(node('small','字典推读'));
-      pronunciation.append(node('em',sound),node('small',sound.split(' ').map(p=>reader.ipa[p]).filter(Boolean).join(' ')));
-      card.append(pronunciation);
+    const marked=/[=#]/.test(row.text);
+    const title=(marked ? row.gloss : row.text) || row.gloss || row.text || '文字待核对';
+    card.append(node('strong',label ? label+' · '+title : title));
+    if(marked && !row.text.includes('#')) card.append(node('span','记音用字 · '+row.text.replaceAll('=','')));
+    if(row.gloss && row.gloss!==title)card.append(node('span','普通话 · '+row.gloss));
+    if(row.ipa || marked){
+      const details=node('details');
+      details.append(node('summary','采录标注'));
+      if(row.text)details.append(node('p','方言转写 · '+row.text));
+      if(row.ipa)details.append(node('p','语保记音 · '+row.ipa.replace(/(\d+)(?=[^\d\s，。？！,.!?])/gu,'$1 ')));
+      card.append(details);
     }
     const button=node('button','▶ 听原声');
     button.type='button';
