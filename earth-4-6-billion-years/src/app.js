@@ -1,17 +1,17 @@
-import {eventTarget,studies} from './journey-model.js?v=60ab5997a8';
-import {installPair} from './pair.js?v=60ab5997a8';
-import {gallery} from './photos.js?v=60ab5997a8';
-import {atlas} from './atlas.js?v=60ab5997a8';
+import {eventTarget,studies} from './journey-model.js?v=c2c0633872';
+import {installPair} from './pair.js?v=c2c0633872';
+import {gallery} from './photos.js?v=c2c0633872';
+import {atlas} from './atlas.js?v=c2c0633872';
 let mapLayers,plotting=false;
-import {intervalExplorer,detail} from './explorer.js?v=60ab5997a8';
-import {installLabs} from './labs.js?v=60ab5997a8';
+import {intervalExplorer,detail} from './explorer.js?v=c2c0633872';
+import {installLabs} from './labs.js?v=c2c0633872';
 let explorer,openLab;
-import {drawLatitude} from './latitude.js?v=60ab5997a8';
-import {createGlobe} from './globe.js?v=60ab5997a8';
-import {clamp,frameFor,reconstruct} from './geo.js?v=60ab5997a8';
-import {ageText,periodAt,eraAt,nextTime,closestEvent} from './time.js?v=60ab5997a8';
+import {drawLatitude} from './latitude.js?v=c2c0633872';
+import {createGlobe} from './globe.js?v=c2c0633872';
+import {clamp,frameFor,reconstruct} from './geo.js?v=c2c0633872';
+import {ageText,periodAt,eraAt,nextTime,closestEvent} from './time.js?v=c2c0633872';
 
-import {clades,occurrences,visiblePoints,windowAt} from './fossils.js?v=60ab5997a8';
+import {clades,occurrences,visiblePoints,windowAt} from './fossils.js?v=c2c0633872';
 let clade=null, samples, sites=[], fossilLoad, tour=null, tourIndex=0;
 const $=id=>document.getElementById(id);
 const iconPaths={
@@ -527,7 +527,8 @@ function chooseAge(){
   $('findCity').onclick=citySearch;
   $('findLife').onclick=fossilPanel;
 }
-const openPair=installPair({stop,remember,mapKey,frameText,visit:(t,view)=>{
+const openPair=installPair({stop,remember,mapKey,frameText,visit:(t,view,fromStudy)=>{
+  if(fromStudy){explorer.hide();explorer.reset();mapLayers.reset();selected=null;clade=null}
   Object.assign(camera,view);
   $('grid').setAttribute('aria-pressed',view.grid);
   stop();tour=null;ma=t;
@@ -641,7 +642,7 @@ try{
       refreshAtlas();
       globe.redraw();
     }});
-  openLab=installLabs({stop,db,events,mapKey,frameText,getAge:()=>ma,visit:(t,view)=>{
+  openLab=installLabs({stop,db,events,mapKey,frameText,compare:(a,b,view)=>openPair(a,b,view,null,db,new URLSearchParams(),true),getAge:()=>ma,visit:(t,view)=>{
     explorer.hide();explorer.reset();mapLayers.reset();
     if(view){
       selected=null;clade=null;Object.assign(camera,view);

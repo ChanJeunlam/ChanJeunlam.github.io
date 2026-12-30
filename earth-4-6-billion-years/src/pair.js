@@ -1,13 +1,27 @@
-import {createGlobe} from './globe.js?v=60ab5997a8';
-import {frameFor,reconstruct,clamp} from './geo.js?v=60ab5997a8';
-import {periodAt} from './time.js?v=60ab5997a8';
+import {isotopeComparison} from './journey-model.js?v=c2c0633872';
+import {createGlobe} from './globe.js?v=c2c0633872';
+import {frameFor,reconstruct,clamp} from './geo.js?v=c2c0633872';
+import {periodAt} from './time.js?v=c2c0633872';
 
 export function installPair({stop,remember,mapKey,frameText,visit}){
   const dialog=document.getElementById('pair');
   const find=s=>dialog.querySelector(s);
   const cards=[...dialog.querySelectorAll('section')];
-  let globes,ages,place,db,view;
+  let globes,ages,place,db,view,fromStudy;
   const versions=[0,0];
+  const comparison=document.createElement('div');
+  comparison.id='pairIsotopes';
+  find('#pairReading').after(comparison);
+  let series,request;
+  function compare(){
+    comparison.textContent=isotopeComparison(series,...ages);
+    comparison.hidden=!comparison.textContent;
+    if(series||request||ages.some(age=>age>66))return;
+    request=fetch('./data/lab/isotopes.json').then(r=>{
+      if(!r.ok)throw Error(r.status);
+      return r.json();
+    }).then(rows=>{series=rows;compare()}).catch(()=>{request=null});
+  }
   function sync(index){
     const {lon,lat,zoom,grid}=globes[index].state;
     view={lon,lat,zoom,grid};
@@ -31,14 +45,17 @@ export function installPair({stop,remember,mapKey,frameText,visit}){
       };
       card.querySelector('.retryPair').onclick=()=>load(i,ages[i]);
       card.querySelector('.usePair').onclick=()=>{
-        dialog.close();visit(ages[i],view);
+        dialog.close();
+        const lab=document.getElementById('lab');
+        if(lab.open)lab.close();
+        visit(ages[i],view,fromStudy);
       };
       return globe;
     });
   }
   async function load(i,t){
     const card=cards[i],serial=++versions[i],sphere=card.querySelector('.pairSphere');
-    ages[i]=t;
+    ages[i]=t;compare();
     card.querySelector('input').value=t;
     card.querySelector('b').textContent=(i?'乙 · ':'甲 · ')+periodAt(t)[1];
     const point=reconstruct(place,frameFor(t),db);
@@ -86,12 +103,14 @@ export function installPair({stop,remember,mapKey,frameText,visit}){
     remember();
     const url=new URL(location.href),p=new URLSearchParams(url.hash.slice(1));
     for(const [k,v] of Object.entries({pairA:ages[0],pairB:ages[1],pairLon:view.lon,pairLat:view.lat,pairZoom:view.zoom,pairGrid:+view.grid}))p.set(k,v);
+    if(fromStudy){for(const k of ['city','back','fossil','from','to','overlay'])p.delete(k)}
     url.hash=p.toString();
     const field=find('#pairUrl');
     field.value=url.href;field.hidden=false;field.select();
     try{await navigator.clipboard.writeText(url.href);find('#pairShare').textContent='已复制'}catch{field.focus();field.select()}
   };
-  return function open(a,b,camera,selected,data,params=new URLSearchParams()){
+  return function open(a,b,camera,selected,data,params=new URLSearchParams(),study=false){
+    fromStudy=study;
     stop();place=selected;db=data;
     if(!globes)setup();
     const read=(name,fallback,min,max)=>{

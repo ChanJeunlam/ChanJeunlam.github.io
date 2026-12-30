@@ -1,4 +1,4 @@
-import {project,reconstruct} from './geo.js?v=60ab5997a8';
+import {project,reconstruct} from './geo.js?v=c2c0633872';
 
 export const clades={
   Dinosauria:{name:'恐龙类',age:200,description:'中生代恐龙类记录，包括部分鸟类'},

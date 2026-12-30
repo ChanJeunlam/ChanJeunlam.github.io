@@ -49,3 +49,13 @@ export function windowChange(rows,{start,end}){
   const mean=i=>rows.slice(i,i+5).reduce((s,r)=>s+r.value,0)/5;
   return {early:mean(start),late:mean(end-4)};
 }
+
+// Compare only actual samples. No temperature conversion or interpolation.
+export function isotopeComparison(series,a,b){
+  if(!series)return '';
+  const pair=[a,b].map(age=>series[Math.round(age*20)]);
+  if(pair[0]?.[0]!==a||pair[1]?.[0]!==b)return '';
+  const [first,second]=pair.map(row=>row[1]);
+  const delta=second-first;
+  return 'CENOGRID S34 · 底栖 δ¹⁸O · 甲 '+first.toFixed(3)+'‰　乙 '+second.toFixed(3)+'‰　乙−甲 '+(delta>0?'+':'')+delta.toFixed(3)+'‰';
+}

@@ -1,4 +1,4 @@
-import {reconstruct,frameFor} from './geo.js?v=60ab5997a8';
+import {reconstruct,frameFor} from './geo.js?v=c2c0633872';
 
 export function historyOf(city,db){
   return Array.from({length:109},(_,i)=>{

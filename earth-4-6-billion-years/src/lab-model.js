@@ -1,4 +1,4 @@
-import {clamp,wrap} from './geo.js?v=60ab5997a8';
+import {clamp,wrap} from './geo.js?v=c2c0633872';
 export function seaIndex(lon,lat){
   return clamp(Math.floor(90-lat),0,179)*360+Math.floor(wrap(lon)+180);
 }

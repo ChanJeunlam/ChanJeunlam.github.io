@@ -1,5 +1,5 @@
-import {terrain,stripFor} from './terrain.js?v=60ab5997a8';
-import {RAD, clamp, wrap, project} from './geo.js?v=60ab5997a8';
+import {terrain,stripFor} from './terrain.js?v=c2c0633872';
+import {RAD, clamp, wrap, project} from './geo.js?v=c2c0633872';
 
 // The two renderers share the same inverse orthographic projection as the marker.
 // A static scene costs no animation loop. Texture changes are last-request-wins.

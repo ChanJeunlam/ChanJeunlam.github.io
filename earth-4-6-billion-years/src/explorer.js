@@ -1,7 +1,7 @@
-import {gallery} from './photos.js?v=60ab5997a8';
-import {histogram,matchTaxa,filterTaxa,getChunk,query,record,num,fmt,findPeriod,limits,coordRange} from './catalog.js?v=60ab5997a8';
-import {periods,eras} from './time.js?v=60ab5997a8';
-import {reconstruct,frameFor} from './geo.js?v=60ab5997a8';
+import {gallery} from './photos.js?v=c2c0633872';
+import {histogram,matchTaxa,filterTaxa,getChunk,query,record,num,fmt,findPeriod,limits,coordRange} from './catalog.js?v=c2c0633872';
+import {periods,eras} from './time.js?v=c2c0633872';
+import {reconstruct,frameFor} from './geo.js?v=c2c0633872';
 const $=id=>document.getElementById(id);
 let rockData=[],openLab,table,spans=[],reversals=[],current,results,events,db,view=null,open=false,pane='events',strict=false,
   cursor=0,last='',seek,enter,inspect,mark,stop,plot=false,wait,selectedRange,dragging;

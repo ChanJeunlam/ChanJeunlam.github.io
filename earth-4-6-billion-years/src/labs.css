@@ -239,3 +239,15 @@ html[data-native] #share{display:none}
  #controls #jPlay,#controls #jPrev,#controls #jNext,.jZoom button{min-height:38px}
  #stage.journey{gap:5px}
 }
+
+#pairIsotopes{margin:6px auto 12px;padding:8px 12px;border-radius:12px;text-align:center;color:#ffdc9b;background:#15283a;font-size:14px;font-variant-numeric:tabular-nums}
+#controls #jPair{color:#ffd891;border:1px solid #ad8348}
+@media(max-width:760px){
+ #labGrid:has(.journey) #controls{display:flex;flex-direction:column;align-items:stretch}
+ .journeyNav{order:-2}
+ #controls .journeyNav .choice{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px}
+ #controls .journeyNav button{min-width:0;padding:7px 2px;min-height:40px}
+ #controls .journeyNav label{margin:0}
+ #controls #jBack{order:-1;align-self:flex-start}
+ #pairIsotopes{font-size:12px;line-height:1.6}
+}

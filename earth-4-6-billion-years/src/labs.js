@@ -1,9 +1,9 @@
-import {chapters,chapterOf,neighbors,lens,studies,windowChange} from './journey-model.js?v=60ab5997a8';
-import {gallery} from './photos.js?v=60ab5997a8';
-import {modes,seaRead,polarity} from './lab-model.js?v=60ab5997a8';
-import {createGlobe} from './globe.js?v=60ab5997a8';
-import {wrap,clamp,reconstruct,frameFor} from './geo.js?v=60ab5997a8';
-import {periodAt} from './time.js?v=60ab5997a8';
+import {chapters,chapterOf,neighbors,lens,studies,windowChange} from './journey-model.js?v=c2c0633872';
+import {gallery} from './photos.js?v=c2c0633872';
+import {modes,seaRead,polarity} from './lab-model.js?v=c2c0633872';
+import {createGlobe} from './globe.js?v=c2c0633872';
+import {wrap,clamp,reconstruct,frameFor} from './geo.js?v=c2c0633872';
+import {periodAt} from './time.js?v=c2c0633872';
 const $=id=>document.getElementById(id);
 const dialog=$('lab'),controls=$('controls'),graphic=$('graphic'),caption=$('caption');
 const link=(url,label)=>'<a target="_blank" rel="noopener noreferrer" href="'+url+'">'+label+' ↗</a>';
@@ -143,9 +143,9 @@ function journey(route,age,state={},trail=[]){
     '<path id="jRange" stroke="#ffd17e" stroke-width="7" stroke-linecap="round"/><path id="jLine" stroke="#ffcf80" stroke-width="3" d="M0 0v156"/><circle id="jDot" r="8" fill="#ffc979" stroke="#102333" stroke-width="2"/></svg>'+
     '<div class="scale"><span id="jOld">'+rows[0].ma+' Ma</span><span>'+(climateMode?'底栖 δ¹⁸O · ‰ PDB':'点击时间轴选站')+'</span><span id="jYoung">现代</span></div>';
   controls.innerHTML=(trail.length?btn('jBack','‹ 返回上次观察'):'')+bar(...routes.map((k,i)=>btn('route'+i,['曲线','生命','五次灭绝','火山','大陆','冰期','气候事件'][i])))+
-    (climateMode?'<select id="jStudy" aria-label="气候读图练习"><option value="">选择读图练习…</option>'+studies.map((s,i)=>'<option value="'+i+'">'+s.label+'</option>').join('')+'</select>'+bar(btn('warm','52 Ma'),btn('ice','34 Ma'),btn('today','现代'),btn('anchor','设为比较基准')):'<select id="jPick" aria-label="选择导览站"></select>')+
-    range('jSlider',climateMode?'每步 5 万年 · 放大后逐点播放':'逐站浏览 · 自动播放每站 9 秒',0,last,1,0)+
-    bar(btn('jPrev','上一步'),btn('jPlay','播放'),btn('jNext','下一步'),btn('jShare','复制此站'))+
+    (climateMode?'<select id="jStudy" aria-label="气候读图练习"><option value="">选择读图练习…</option>'+studies.map((s,i)=>'<option value="'+i+'">'+s.label+'</option>').join('')+'</select>'+bar(btn('warm','52 Ma'),btn('ice','34 Ma'),btn('today','现代'),btn('anchor','设为比较基准'),btn('jPair','双球对照')):'<select id="jPick" aria-label="选择导览站"></select>')+
+    '<div class="journeyNav">'+range('jSlider',climateMode?'每步 5 万年 · 放大后逐点播放':'逐站浏览 · 自动播放每站 9 秒',0,last,1,0)+
+    bar(btn('jPrev','上一步'),btn('jPlay','播放'),btn('jNext','下一步'),btn('jShare','复制此站'))+'</div>'+
     '<div id="jLesson"></div><div id="jStory"></div><section id="jLinks"></section>'+bar(btn('toAge','进入主时间轴'),btn('jMore',climateMode?'冰盛期海温':fossils?'双化石对比':'生命时间轴'))+
     '<button id="jRetry" hidden>重试地图</button>';
   if(climateMode){
@@ -253,6 +253,7 @@ function journey(route,age,state={},trail=[]){
     const story=$('jStory');
     if(climateMode){
       $('jBase').setAttribute('transform','translate('+x(rows[baseline].ma)+' 0)');
+      $('jPair').disabled=baseline===index;
       const delta=r.value-rows[baseline].value;
       story.innerHTML=title('CENOGRID S34 · LOESS 平滑 · 1,321 点','与 '+rows[baseline].ma+' Ma 相比，δ¹⁸O '+(delta>0?'+':'')+delta.toFixed(3)+' ‰')+
         note('底栖有孔虫壳体 δ¹⁸O 同时受深海温度和海水同位素组成影响。深海降温或陆冰增加都能使该值升高。球面显示古地形。曲线每 5 万年取一点，短期峰值会受平滑和采样间隔影响。')+
@@ -295,6 +296,7 @@ function journey(route,age,state={},trail=[]){
   };
   $('toAge').onclick=()=>{pause();dialog.close();visit(rows[index].ma,{lon:camera.lon,lat:camera.lat,zoom:camera.zoom})};
   if(climateMode){
+    $('jPair').onclick=()=>{pause();context.compare(rows[baseline].ma,rows[index].ma,camera)};
     $('anchor').onclick=()=>{baseline=index;seek(index)};
     $('warm').onclick=()=>seek(280);$('ice').onclick=()=>seek(640);$('today').onclick=()=>seek(last);
   }

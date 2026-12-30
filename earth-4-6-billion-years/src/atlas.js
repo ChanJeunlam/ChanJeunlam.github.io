@@ -1,6 +1,6 @@
-import {frameFor,reconstruct,project} from './geo.js?v=60ab5997a8';
-import {getChunk,record} from './catalog.js?v=60ab5997a8';
-import {polarity} from './lab-model.js?v=60ab5997a8';
+import {frameFor,reconstruct,project} from './geo.js?v=c2c0633872';
+import {getChunk,record} from './catalog.js?v=c2c0633872';
+import {polarity} from './lab-model.js?v=c2c0633872';
 
 const $=id=>document.getElementById(id);
 const load=async path=>(await fetch('./data/'+path+'.json')).json();
