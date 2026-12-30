@@ -110,8 +110,9 @@ function render(n) {
   else if (n === 9 && !historyHashes.includes(location.hash)) history.replaceState(null, "", "#history");
   else if (n !== 8 && n !== 9 && ["#culture",...historyHashes].includes(location.hash)) history.replaceState(null, "", location.pathname + location.search);
   const navIcons = {"0":"<path d=\"M12 6v15M3 4h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5v15h-5a4 4 0 0 0-4 2 4 4 0 0 0-4-2H3z\"/>","1":"<path d=\"M4 4h16v12H9l-5 4zM8 8h8M8 12h5\"/>","2":"<path d=\"M5 3h14v18H5zM8 7h8M8 11h8M8 15h5\"/>","7":"<path d=\"M3 14v-3a9 9 0 0 1 18 0v3M3 13h4v7H5a2 2 0 0 1-2-2zM21 13h-4v7h2a2 2 0 0 0 2-2z\"/>","8":"<path d=\"M3 9l9-6 9 6M5 10v9M10 10v9M14 10v9M19 10v9M3 21h18\"/>","9":"<circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M12 7v5l4 2\"/>"};
-  $("nav").innerHTML = [0, 10, 7, 1, 2, 8, 9].map(i => `<button type="button" class="mainNavItem ${n === i ? "on" : ""}" aria-current="${n === i ? "page" : "false"}" onclick="navigateMain(${i})"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${navIcons[i] || navIcons[7]}</svg><span>${i === 9 ? "雷州历史" : i === 10 ? "语保原声" : pages[i]}</span></button>`).join("");
+  $("nav").innerHTML = [0, 10, 7, 11, 1, 2, 8, 9].map(i => `<button type="button" class="mainNavItem ${n === i ? "on" : ""}" aria-current="${n === i ? "page" : "false"}" onclick="navigateMain(${i})"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${navIcons[i] || navIcons[7]}</svg><span>${i === 9 ? "雷州历史" : i === 10 ? "语保原声" : i === 11 ? "试读" : pages[i]}</span></button>`).join("");
   if (n === 9) { body.replaceChildren(document.getElementById(historyHashes.includes(location.hash) && location.hash!=="#history" ? location.hash.slice(9)+"Template" : "historyTemplate").content.cloneNode(true)); window.scrollTo(0,0); return; }
+  if (n === 11) { body.replaceChildren(document.createElement("leizhou-tts")); return; }
   if (n === 10) { body.replaceChildren(document.createElement("yubao-library")); return; }
   if (n === 8) return openFreshCulture();
   if (n === 7) return lessonHome();
@@ -912,7 +913,7 @@ function toggle108(i,k){
  localStorage.setItem("practice108",JSON.stringify(chosen108));sceneRows108(sceneN,k);
 }
 const historyHashes=["#history","#history-geology","#history-human"];
-const mainHashes={0:"#dictionary",1:"#sentence",2:"#poetry",7:"#listen",8:"#culture",9:"#history",10:"#yubao"};
+const mainHashes={0:"#dictionary",1:"#sentence",2:"#poetry",7:"#listen",8:"#culture",9:"#history",10:"#yubao",11:"#tts"};
 function navigateMain(n){
   if(location.hash!==mainHashes[n]) location.hash=mainHashes[n];
   else render(n);
