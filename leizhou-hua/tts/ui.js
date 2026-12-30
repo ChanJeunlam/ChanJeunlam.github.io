@@ -9,7 +9,7 @@ function voiceWav(pcm){
 customElements.define('leizhou-tts',class extends HTMLElement{
   connectedCallback(){
     this.innerHTML=stageHeading('雷州话试读','输入字词或短句，查看字典读音，试听 V3 合成语音。')+
-      '<section class="ttsForm"><label>输入文字<textarea maxlength="100" rows="2">陈俊霖</textarea></label><div class="ttsSounds"></div><button type="button">▶ 播放试读</button><p role="status"></p><div class="ttsOutput"></div></section>';
+      '<section class="ttsForm"><label>输入文字<textarea maxlength="100" rows="2" placeholder="输入字词或短句"></textarea></label><div class="ttsSounds"></div><button type="button">▶ 播放试读</button><p role="status"></p><div class="ttsOutput"></div></section>';
     const input=this.querySelector('textarea'),box=this.querySelector('.ttsSounds'),button=this.querySelector('button'),status=this.querySelector('[role=status]'),out=this.querySelector('.ttsOutput');
     let groups=[];
     const clear=()=>{this.worker?.terminate();this.worker=null;if(this.url)URL.revokeObjectURL(this.url);this.url=null;out.replaceChildren();status.textContent='';button.disabled=false};
