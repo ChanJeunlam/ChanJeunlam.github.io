@@ -93,7 +93,9 @@ function render(params){
   return Int16Array.from(out,v=>v*23500/peak);
 }
 onmessage=async({data})=>{try{
-  model ||= await load();const segments=data.map(group=>render(predict(group,model)));
+  model ||= await load();
+  postMessage({stage:"ready"});
+  const segments=data.map(group=>render(predict(group,model)));
   const result=new Int16Array(segments.reduce((n,s)=>n+s.length,0)+2000*(segments.length-1));
   let offset=0;for(const s of segments){result.set(s,offset);offset+=s.length+2000}
   postMessage({pcm:result},[result.buffer]);

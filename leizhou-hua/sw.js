@@ -1,14 +1,30 @@
-const version = "leiyu-yubao-20261230";
-const assets = [
+const version = "leiyu-menu-tts-v5";
+const startup = [
   "./",
   "./index.html",
-  "./style.css?v=109",
+  "./style.css?v=120",
+  "./reader.css?v=109",
+  "./culture.css?v=130",
   "./data.js?v=109",
   "./library.js?v=109",
-  "./reader.css?v=109",
-  "./coast.svg",
+  "./reader.js?v=109",
+  "./config.js?v=109",
+  "./features.js?v=109",
+  "./speech.js?v=109",
+  "./phonation.js?v=128",
+  "./lesson-index.js?v=109",
+  "./dialogue.js?v=109",
+  "./segments.js?v=109",
   "./voices.js?v=109",
   "./stage.js?v=109",
+  "./lessons.js?v=137",
+  "./tts/ui.js?v=5",
+  "./yubao.js?v=3",
+  "./app.js?v=tts1",
+];
+const assets = [
+  ...startup,
+  "./coast.svg",
   "./peninsula.webp",
   "./geology/peninsula.webp",
   "./geology/eruption-stages.jpg",
@@ -24,18 +40,10 @@ const assets = [
   "./geology/ash-stratigraphy.png",
   "./geology/basalt-tas-cipw.png",
   "./geology/basalt-weathering-clay.png",
-  "./reader.js?v=109",
-  "./phonation.js?v=109",
-  "./config.js?v=109",
-  "./features.js?v=109",
-  "./speech.js?v=109",
-  "./lesson-index.js?v=109",
-  "./dialogue.js?v=109",
-  "./segments.js?v=109",
-  "./lessons.js?v=109",
-  "./app.js?v=2026122005",
+  "./tts/worker.js?v=5",
+  "./tts/model.json",
+  "./tts/voice-a4b53aa2e79a.bin",
   "./culture.html",
-  "./culture.css?v=109",
   "./culture-data.js?v=2026122005",
   "./culture.js?v=2026122004",
   "./culture-covers.js?v=109",
@@ -45,7 +53,7 @@ self.oninstall = (e) =>
     caches
       .open(version)
       .then((c) =>
-        c.addAll(["./","./index.html","./style.css?v=120"].map((url) => new Request(url, { cache: "reload" }))),
+        c.addAll(startup.map(url => new Request(url, { cache: url.includes("?v=") ? "default" : "reload" }))),
       )
       .then(() => self.skipWaiting()),
   );

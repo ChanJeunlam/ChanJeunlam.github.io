@@ -9,6 +9,17 @@
     <link rel="icon" href="coast.svg" type="image/svg+xml" />
     <title>雷语 · 雷州话字典</title>
     <meta name="theme-color" content="#f8f7f2" />
+    <script>
+      // Capture failed resources before deferred scripts run.
+      window.startupFailures = new Set();
+      window.addEventListener('error', event => {
+        const item = event.target;
+        if (item.matches?.('script[defer][src],link[rel=stylesheet]')) {
+          window.startupFailures.add(item.getAttribute('src') || item.getAttribute('href'));
+          window.dispatchEvent(new Event('startupfailure'));
+        }
+      }, true);
+    </script>
     <link rel="stylesheet" href="style.css?v=120" />
     <link rel="stylesheet" href="reader.css?v=109" />
     <link rel="stylesheet" href="culture.css?v=130" />
@@ -25,6 +36,9 @@
 html:has(#wordDialog[open]){overflow:hidden}
 @media(max-width:730px){#wordDialog{width:calc(100% - 24px);max-width:calc(100% - 24px);margin:auto;max-height:84vh;max-height:84dvh;border-radius:20px}#wordDialog>article{padding:0 16px 18px}#wordDialog>form{padding:8px 10px 2px}}
 </style><style>
+#navPending{color:#315a50;padding:12px;line-height:1.6}
+#navPending button{background:#145b50;color:white;padding:12px;border-radius:10px}
+#navPending button[hidden]{display:none}
 header nav{display:flex;gap:8px;overflow:visible;align-items:stretch;justify-content:flex-end}
 header nav .mainNavItem{display:flex;align-items:center;justify-content:center;gap:6px;min-width:0;min-height:44px;padding:9px 12px;border:1px solid transparent;border-radius:10px;white-space:nowrap;font-size:14px;color:#315a50;background:transparent}
 header nav .mainNavItem svg{position:static;display:block;flex:none;width:20px;height:20px;max-width:20px;max-height:20px;transform:none}
@@ -133,10 +147,16 @@ body .pager:has(.pageJump) button,body .scenePagerUnified:has(.pageJump) button,
       <button type="button" id="mobileMenu" aria-label="展开功能菜单" aria-expanded="false" aria-controls="mainNavigation"><span aria-hidden="true">☰</span><small>菜单</small></button><strong><i>雷</i> 雷语</strong><span id="mobilePage">字典</span>
       <button type="button" id="menuShade" aria-label="关闭菜单" hidden></button>
       <div id="drawerHeading"><strong>雷语 · 功能导航</strong><button type="button" id="menuClose" aria-label="关闭菜单">×</button></div>
-      <nav id="mainNavigation" aria-label="主要功能"><a href="#yubao">语保原声</a> <a href="#listen">听原声</a> <a href="#culture">雷州文化</a> <a href="#history">雷州历史</a></nav>
+      <nav id="mainNavigation" aria-label="主要功能"><div id="navPending" role="status">
+        <p>功能加载中，请稍候…</p>
+        <button type="button" hidden>重新加载</button>
+      </div></nav>
 
-    </header><aside id="mobileMenuHint" hidden><span>点击左上角「菜单」，切换字典、听原声、组句、诗词、雷州文化和历史。</span><button type="button" aria-label="关闭提示">×</button></aside>
+    </header><aside id="mobileMenuHint" hidden><span>点击左上角「菜单」，切换字典、语保原声、听原声、试读、组句、诗词、雷州文化和历史。</span><button type="button" aria-label="关闭提示">×</button></aside>
     <main>
+      <div id="startupNotice" role="status" hidden style="padding:14px;background:#fff2df;color:#643519">
+        <span></span> <button type="button" style="padding:10px;background:#145b50;color:white;border-radius:8px">重新加载</button>
+      </div>
       <div id="body"><section aria-label="雷语正在加载" style="padding:32px 16px;min-height:55vh"><h1>雷语 · 雷州话</h1><p>听乡音，学雷州话，发现雷州文化。</p><p role="status">正在加载字词与原声资料，请稍候。无需下载 APP。</p></section></div>
       <footer>
         雷语 · 0.10.13　<button onclick="credits()">资料来源</button>　<button
@@ -278,7 +298,7 @@ body .pager:has(.pageJump) button,body .scenePagerUnified:has(.pageJump) button,
 
 
 
-    <script defer src="tts/ui.js?v=3"></script>
+    <script defer src="tts/ui.js?v=5"></script>
     <script defer src="yubao.js?v=3"></script>
     <script defer src="app.js?v=tts1"></script>
       <script>
@@ -297,9 +317,30 @@ body .pager:has(.pageJump) button,body .scenePagerUnified:has(.pageJump) button,
     </script>
   <script>
 (()=>{const header=document.querySelector('header'),menu=document.getElementById('mobileMenu'),nav=document.getElementById('mainNavigation'),shade=document.getElementById('menuShade'),close=document.getElementById('menuClose'),label=document.getElementById('mobilePage');if(!menu||!nav)return;
+const pending=nav.querySelector('#navPending');
+const notice=document.getElementById('startupNotice');
+const reload=()=>location.reload();
+notice.querySelector('button').onclick=reload;
+pending.querySelector('button').onclick=reload;
+function showStartupProblem(){
+  const files=[...window.startupFailures];
+  if(!pending.isConnected && !files.length)return;
+  const message=!navigator.onLine ? '网络已断开，请联网后重新加载。'
+    : files.length ? (files.some(file=>file.includes('.css')) ? '页面样式未加载完整。' : '部分功能加载失败，请检查网络。')
+    : '加载时间较长，可以继续等待或重新加载。';
+  notice.hidden=false;
+  notice.querySelector('span').textContent=message;
+  pending.querySelector('p').textContent=message;
+  pending.querySelector('button').hidden=false;
+}
+const timeout=setTimeout(showStartupProblem,12000);
+window.addEventListener('startupfailure',showStartupProblem);
+window.addEventListener('offline',()=>{if(pending.isConnected)showStartupProblem()});
+window.addEventListener('online',()=>{if(!notice.hidden)showStartupProblem()});
+if(window.startupFailures.size)showStartupProblem();
 function toggle(open){header.classList.toggle('menuOpen',open);menu.setAttribute('aria-expanded',String(open));shade.hidden=!open;if(open)close.focus();else if(document.activeElement===close||nav.contains(document.activeElement))menu.focus();}
-function sync(){const active=nav.querySelector('[aria-current="page"]');if(active)label.textContent=active.textContent.trim();}
-menu.addEventListener('click',()=>toggle(!header.classList.contains('menuOpen')));close.addEventListener('click',()=>toggle(false));shade.addEventListener('click',()=>toggle(false));nav.addEventListener('click',e=>{if(e.target.closest('button')){sync();toggle(false);}});document.addEventListener('keydown',e=>{if(e.key==='Escape'&&header.classList.contains('menuOpen'))toggle(false);});new MutationObserver(sync).observe(nav,{childList:true,subtree:true});matchMedia('(max-width:860px)').addEventListener('change',()=>toggle(false));sync();
+function sync(){const active=nav.querySelector('[aria-current="page"]');if(active){clearTimeout(timeout);if(!window.startupFailures.size)notice.hidden=true;label.textContent=active.textContent.trim();}}
+menu.addEventListener('click',()=>toggle(!header.classList.contains('menuOpen')));close.addEventListener('click',()=>toggle(false));shade.addEventListener('click',()=>toggle(false));nav.addEventListener('click',e=>{if(e.target.closest('.mainNavItem')){sync();toggle(false);}});document.addEventListener('keydown',e=>{if(e.key==='Escape'&&header.classList.contains('menuOpen'))toggle(false);});new MutationObserver(sync).observe(nav,{childList:true,subtree:true});matchMedia('(max-width:860px)').addEventListener('change',()=>toggle(false));sync();
 })();
 </script><script>(()=>{const h=document.getElementById('mobileMenuHint'),m=document.getElementById('mobileMenu');if(!h||!m)return;let seen=false;try{seen=localStorage.getItem('leiyu-menu-guide-v1')==='1'}catch(e){}if(!seen)h.hidden=false;function dismiss(){h.hidden=true;try{localStorage.setItem('leiyu-menu-guide-v1','1')}catch(e){}}h.querySelector('button').addEventListener('click',dismiss);m.addEventListener('click',dismiss)})();</script></body>
 </html>

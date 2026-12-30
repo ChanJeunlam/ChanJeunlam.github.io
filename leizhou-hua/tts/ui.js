@@ -12,7 +12,7 @@ customElements.define('leizhou-tts',class extends HTMLElement{
       '<section class="ttsForm"><label>输入文字<textarea maxlength="100" rows="2" placeholder="输入字词或短句"></textarea></label><div class="ttsSounds"></div><button type="button">▶ 播放试读</button><p role="status"></p><div class="ttsOutput"></div></section>';
     const input=this.querySelector('textarea'),box=this.querySelector('.ttsSounds'),button=this.querySelector('button'),status=this.querySelector('[role=status]'),out=this.querySelector('.ttsOutput');
     let groups=[];
-    const clear=()=>{this.worker?.terminate();this.worker=null;if(this.url)URL.revokeObjectURL(this.url);this.url=null;out.replaceChildren();status.textContent='';button.disabled=false};
+    const clear=()=>{clearTimeout(this.timer);out.querySelector("audio")?.pause();this.worker?.terminate();this.worker=null;if(this.url)URL.revokeObjectURL(this.url);this.url=null;out.replaceChildren();status.textContent='';button.disabled=false};
     const refresh=()=>{
       clear();box.replaceChildren();groups=[];
       try{
@@ -35,22 +35,33 @@ customElements.define('leizhou-tts',class extends HTMLElement{
     };
     input.oninput=refresh;refresh();
     button.onclick=()=>{
-      clear();button.disabled=true;status.textContent='正在生成…';
-      const fail=msg=>{button.disabled=false;status.textContent=msg;this.worker?.terminate();this.worker=null};
-      this.worker=new Worker('tts/worker.js');
+      const previous=out.querySelector('audio');
+      const play=audio=>audio.play().catch(()=>{
+        if(audio.isConnected)status.textContent='未能自动播放，请点击下方播放器的 ▶';
+      });
+      if(previous && !previous.error){previous.currentTime=0;play(previous);return}
+      clear();button.disabled=true;status.textContent='正在加载语音模型…';
+      const fail=msg=>{clearTimeout(this.timer);button.disabled=false;status.textContent=msg;this.worker?.terminate();this.worker=null};
+      try{this.worker=new Worker('tts/worker.js?v=5')}
+      catch{return fail('无法启动试读，请用系统浏览器打开后重试')}
+      this.timer=setTimeout(()=>fail('生成超时，请检查网络后重试'),45000);
       this.worker.onerror=()=>fail('推理程序加载失败，请重试');
       this.worker.onmessage=({data})=>{
-        if(data.error)return fail(data.error);
+        if(data.stage==='ready'){status.textContent='正在生成语音…';return}
+        clearTimeout(this.timer);
+        if(data.error)return fail(data.error==='Failed to fetch'?'语音模型下载失败，请检查网络后重试':data.error);
         this.url=URL.createObjectURL(voiceWav(data.pcm));
         const audio=document.createElement('audio');
         audio.controls=true;audio.src=this.url;audio.setAttribute('controlslist','nodownload');
         out.replaceChildren(audio);
         this.worker.terminate();this.worker=null;
-        audio.onended=()=>{clear();status.textContent='播放完毕';};
-        status.textContent='已生成 · '+(data.pcm.length/16000).toFixed(2)+' 秒';button.disabled=false;audio.play().catch(()=>{});
+        audio.onerror=()=>{status.textContent='播放失败，请重新点击播放试读';};
+        audio.onplaying=()=>{status.textContent='正在播放';};
+        audio.onended=()=>{status.textContent='播放完毕，可再次播放';};
+        status.textContent='已生成 · '+(data.pcm.length/16000).toFixed(2)+' 秒';button.disabled=false;play(audio);
       };
       this.worker.postMessage(groups.map(g=>g.map(s=>reader.ipa[s.value])));
     };
   }
-  disconnectedCallback(){this.worker?.terminate();if(this.url)URL.revokeObjectURL(this.url)}
+  disconnectedCallback(){clearTimeout(this.timer);this.querySelector("audio")?.pause();this.worker?.terminate();if(this.url)URL.revokeObjectURL(this.url)}
 });
