@@ -6,10 +6,10 @@
   <meta name="theme-color" content="#070e17">
   <title>地球四十六亿年 · 深时地球仪</title>
   <link rel="icon" href="./src/orbit.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="./src/style.css?v=atlas1">
-  <link rel="stylesheet" href="./src/explorer.css">
-  <link rel="stylesheet" href="./src/labs.css">
-  <script type="module" src="./src/earth.js?v=atlas1"></script>
+  <link rel="stylesheet" href="./src/style.css?v=60ab5997a8">
+  <link rel="stylesheet" href="./src/explorer.css?v=60ab5997a8">
+  <link rel="stylesheet" href="./src/labs.css?v=60ab5997a8">
+  <script type="module" src="./src/app.js?v=60ab5997a8"></script>
 </head>
 <body>
   <canvas id="stars" aria-hidden="true"></canvas>
@@ -19,6 +19,7 @@
       <button id="search" class="pill" aria-label="搜索家乡"><i data-icon="search"></i><span>搜索家乡</span><kbd>/</kbd></button>
       <button id="fossils" aria-label="化石地图" title="化石地图"><i data-icon="shell"></i><span>化石地图</span></button>
       <button id="events" aria-label="地球大事记" title="地球大事记"><i data-icon="book"></i><span>地球大事记</span></button>
+      <button id="dual" title="双球对比" aria-label="双球对比"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="8" cy="12" r="7"/><circle cx="16" cy="12" r="7"/></svg><span>双球对比</span></button>
       <button id="about" aria-label="数据与方法" title="数据与方法"><i data-icon="info"></i></button>
       <button id="share" aria-label="复制场景链接" title="复制场景链接"><i data-icon="share"></i></button>
     </nav>
@@ -44,7 +45,7 @@
     <article>
       <div class="eyebrow" id="era"></div>
       <h1 id="period"></h1>
-      <div id="age"></div>
+      <button id="age" aria-haspopup="dialog" title="选择年代与探索路线"></button>
       <div id="story">
         <div class="tag" id="category"></div>
         <h2 id="headline"></h2>
@@ -130,5 +131,24 @@
     </div>
   </dialog>
   <div id="toast" role="status" hidden></div>
+  <dialog id="pair" aria-label="双球对比">
+    <div class="pairHead"><strong>双球对比</strong><span id="pairGap"></span><button id="pairClose" aria-label="关闭对比">×</button></div>
+    <div class="pairTools"><button data-ages="200,0">盘古大陆与今天</button><button data-ages="120,60">大西洋扩张</button><button data-ages="1000,650">元古宙</button></div>
+    <div id="pairReading" role="status"></div>
+    <div class="pairCards">
+      <section>
+        <div><b></b><input type="number" min="0" max="4600" step="any" required inputmode="decimal" aria-label="甲距今百万年"> Ma</div>
+        <div class="pairWorld"><div class="pairSphere"><canvas tabindex="0" aria-label="甲地球，拖动或方向键旋转"></canvas><i hidden></i></div><button class="retryPair" hidden>重试</button></div>
+        <output></output><button class="usePair">在主图查看 ↗</button>
+      </section>
+      <section>
+        <div><b></b><input type="number" min="0" max="4600" step="any" required inputmode="decimal" aria-label="乙距今百万年"> Ma</div>
+        <div class="pairWorld"><div class="pairSphere"><canvas tabindex="0" aria-label="乙地球，拖动或方向键旋转"></canvas><i hidden></i></div><button class="retryPair" hidden>重试</button></div>
+        <output></output><button class="usePair">在主图查看 ↗</button>
+      </section>
+    </div>
+    <div class="pairTools"><button data-delta="-.15" aria-label="同步缩小">−</button><button data-delta=".15" aria-label="同步放大">＋</button><button id="pairGrid">经纬网</button><button id="pairSwap">互换</button><button id="pairShare">复制链接</button></div>
+    <input id="pairUrl" readonly hidden aria-label="对比链接">
+  </dialog>
 </body>
 </html>

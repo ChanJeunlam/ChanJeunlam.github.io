@@ -119,3 +119,20 @@ footer{padding-top:9px;padding-bottom:11px}
  footer{padding-top:6px;padding-bottom:7px}
  #frameNote{margin-top:4px}
 }
+
+#ageUnit{min-width:0;max-width:38%;border:1px solid #425970;border-radius:9px;background:#102338;color:#dbe9f0;font-size:13px}
+#agePreview{display:block;margin-top:8px;color:#9be3d5;font-size:12px;line-height:1.5}
+@media(max-width:760px) and (min-height:521px){
+ #story{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;column-gap:6px}
+ #story .tag,#story #summary,#story #rangeInfo{grid-column:1/-1}
+ #story #headline{grid-column:1;grid-row:2;padding:0}
+ #story #evidence{position:static;grid-column:2;grid-row:2;min-height:28px}
+ #story .tag{grid-row:1}
+ #story #summary{grid-row:3}
+ #story #rangeInfo{grid-row:4}
+}
+@media(max-width:420px){
+ #seekAge div{gap:5px}
+ #seekAge button{padding-inline:12px}
+ #targetAge{padding-inline:7px}
+}

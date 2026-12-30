@@ -40,13 +40,13 @@
 .specimen em{font-size:14px;color:#b8ccdc;font-weight:400}
 .specimen p{margin:5px 0 10px}
 .rockName{text-align:center;font:24px var(--serif)}
-.rock{width:60%;aspect-ratio:1.35;margin:auto;clip-path:polygon(0 55%,19% 17%,52% 0,85% 12%,100% 59%,84% 88%,31% 100%,8% 84%);box-shadow:inset -40px -75px 60px #15101a66}
-.material0{background:repeating-radial-gradient(ellipse at 40% 60%,#faac41,#d03917 18px,#6f1f11 26px,#fe7911 35px)}
-.material1,.material2,.material3{background:radial-gradient(ellipse at 30% 45%,#87909b 8%,transparent 24%),radial-gradient(ellipse at 70% 80%,#bbb8ae 16%,transparent 40%),#404552;background-size:7px 6px}
-.material2{background-size:24px 29px}
-.material3{background-size:16px 15px;background-color:transparent;box-shadow:none}
-.material4{background:repeating-linear-gradient(174deg,#c59776,#e9be91 18px,#916651 21px)}
-.material5{background:repeating-radial-gradient(ellipse at 140% 250%,#787078,#c3b19f 7px,#594950 11px)}
+
+
+
+
+
+
+
 @media(max-width:960px){
  [data-lab]{padding:7px 8px}
  .labHead,#labTabs{gap:1px}
@@ -122,4 +122,120 @@ html[data-native] #share{display:none}
  #needle{height:44px;top:12px}
  .footnotes{margin:2px}
  #place,#layer{bottom:0;left:62%}
+}
+
+/* Film projection and transport share the same live 3D canvas. */
+#stage.theatre{padding:24px 0 146px;background:radial-gradient(ellipse at 48% 42%,#152e43,transparent 61%),radial-gradient(#b5dcff59 .65px,transparent .95px) 0 0/71px 83px,radial-gradient(#b5dcff45 .6px,transparent .9px) 15px 8px/113px 57px,#020710}
+.theatre #orb{box-shadow:0 0 3px #99caff9c,-10px -5px 48px #287bb866}
+.theatre #orb[data-frame].loading canvas{opacity:1}
+#filmDeck{position:absolute;bottom:0;left:0;right:0;padding:26px 6% 20px;background:linear-gradient(transparent,#030a13 50%)}
+.subtitles{text-align:center;font-size:14px;line-height:1.65;color:#d0dfed;text-wrap:balance}
+.subtitles strong{display:block;color:#ffe0ac;letter-spacing:.06em;font-size:17px}
+.transportFilm{display:flex;align-items:center;gap:12px;margin-top:16px}
+.transportFilm input{flex:1;min-width:20px;accent-color:var(--gold);cursor:pointer}
+.transportFilm button{font-size:13px;border:1px solid #385169;border-radius:24px;min-height:34px;padding:4px 12px}
+#screenPlay{background:var(--gold);color:#152438;border-color:transparent;min-width:76px}
+#lab.wideFilm{width:100vw;height:100svh;max-width:100vw;max-height:100svh;border:none;border-radius:0;background:#020710}
+.wideFilm #labGrid{display:block}
+.wideFilm #controls,.wideFilm #labTabs{display:none}
+.wideFilm .labHead{position:absolute;right:0;top:0;background:none;border:0}
+.wideFilm #stage{height:100svh}
+.wideFilm #orb{width:min(90vw,100svh - 180px)}
+.wideFilm #filmDeck{padding-inline:max(5%,50% - 460px)}
+@media(max-width:760px),(max-height:500px){
+ #stage.theatre{padding:14px 0 138px}
+ .theatre #orb{width:min(70vw,36svh)}
+ #filmDeck{padding:15px 4% 13px}
+ .subtitles{font-size:12px}
+ .subtitles strong{font-size:14px}
+ .transportFilm{gap:6px;margin-top:10px}
+ .transportFilm button{font-size:12px;padding:3px 10px}
+ #lab.wideFilm #orb{width:min(89vw,100svh - 160px)}
+}
+
+#dual svg{width:21px;height:21px;stroke:currentColor;fill:none;stroke-width:1.6}
+@media(max-width:1200px){#dual span{display:none}}
+@media(max-width:520px){nav{gap:7px}#search span{display:none}#search{padding:0;border:0}}
+@media(max-width:375px){.brand img{display:none}nav{gap:5px}}
+#pair{width:min(1120px,96vw);padding:14px;background:radial-gradient(ellipse at center,#132c44,#07111d 76%);overflow:auto}
+.pairHead,.pairTools,#pair section>div:first-child{display:flex;align-items:center;justify-content:center;gap:10px;flex-wrap:wrap}
+.pairHead{justify-content:space-between;padding:0 8px}
+#pairGap,#pair b{color:var(--gold)}
+#pair button{border-radius:18px;padding:7px 12px;background:#183045;font-size:13px;min-height:34px}
+#pair button:hover,#pair button[aria-pressed=true]{background:#28536a}
+#pair #pairClose{font-size:22px;background:none}
+.pairTools{margin:10px 0}
+.pairCards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+#pair section{text-align:center;padding:12px 0;border:1px solid var(--line);border-radius:18px;color:#a5bdd0;font-size:13px}
+#pair input{width:94px;border:1px solid #43627a;border-radius:8px;background:#0a1826;padding:6px;text-align:center;font:16px var(--mono);color:white}
+#pair #pairUrl{width:100%;font-size:13px}
+.pairWorld{display:grid;place-items:center;overflow:hidden;height:min(43vw,52svh);position:relative}
+.pairSphere{width:min(94%,47svh);aspect-ratio:1;position:relative;transform:scale(var(--zoom,1));border-radius:50%;box-shadow:0 0 20px #529ade45}
+.pairSphere canvas{display:block;width:100%;height:100%;touch-action:none;cursor:grab;border-radius:50%}
+.pairSphere i{position:absolute;width:10px;height:10px;border-radius:50%;background:var(--gold);border:2px solid white;transform:translate(-50%,-50%);pointer-events:none}
+#pair output{display:block;margin:0 4px 6px}
+.retryPair{position:absolute}
+@media(max-width:650px) and (orientation:portrait){
+ .pairCards{grid-template-columns:1fr;gap:5px}
+ .pairWorld{height:26svh}
+ .pairSphere{width:min(25svh,85%)}
+ #pair section{padding:4px 0}
+ #pair output{display:inline;font-size:11px}
+ #pair .usePair{font-size:11px;background:none;color:#90dece}
+}
+@media(max-width:700px),(max-height:540px){
+ #pair{padding:6px}
+ .pairTools{gap:3px;margin:4px 0}
+ #pair button{font-size:12px;padding:4px 7px}
+}
+
+#pairReading{text-align:center;color:#9be3d5;font-size:12px;margin:6px 0 10px}
+
+#stage.journey{gap:18px;align-content:center}
+.journey #orb{width:min(64%,42svh)}
+.journey #orb:is(.loading,.failed) canvas{opacity:0}
+.journey #graphic{position:relative;background:#071420ee;border:1px solid #284657;border-radius:15px;padding:12px 18px;z-index:1}
+.journey svg.trace{display:block;overflow:hidden;margin:8px 0}
+#jRead{color:var(--gold);font-size:17px;font-variant-numeric:tabular-nums}
+#jStory{margin:20px 0;line-height:1.65}
+#jStory h2{font-size:21px;margin-bottom:10px}
+#jStory a{color:#8be6d7}
+#jSlider{min-height:26px}
+#controls #jPlay{background:#8be6d7;color:#082332;min-width:80px}
+@media(max-width:760px){
+ #stage.journey{gap:10px;padding:12px 0 44px}
+ .journey #orb{width:min(54vw,27svh)}
+ .journey #graphic{width:94%;padding:8px 12px}
+ #labGrid:has(.journey) #controls{padding:8px 16px 24px}
+}
+
+.jZoom{display:flex;gap:6px;justify-content:center;margin:8px auto}
+.jZoom button,#controls #jBack{background:#19364a;color:#cce5ef;padding:7px 14px;border-radius:15px;font-size:13px}
+.jZoom button[aria-pressed=true]{background:#86dfce;color:#092337}
+#jStats{font:12px/1.5 system-ui;color:#b1c5d5;text-align:center}
+#jLinks{display:grid;gap:5px;padding:12px 0;border-block:1px solid #324356}
+#controls #jLinks button{display:block;text-align:left;line-height:1.55;border-radius:7px}
+#jLinks button:focus-visible,.jZoom button:focus-visible{outline:2px solid #f8d380}
+#jLinks button[data-ref^="occ:"]{border-left:3px solid #8be6d7}
+#jLinks button[data-ref=curve]{border-left:3px solid #ffcf80}
+#jStory{margin:12px 0}
+@media(min-width:761px) and (min-height:600px){
+ #stage.journey{position:sticky;top:68px;align-self:start;min-height:calc(90svh - 68px)}
+ .journey #orb{width:min(63%,36svh)}
+}
+@media(max-width:760px){
+ .journey #graphic{padding:6px 10px}
+ #jLinks button{min-height:40px}
+ .jZoom{margin:3px auto}
+}
+
+#jLesson:not(:empty){margin:12px 0;padding:12px 14px;border:1px solid #456056;border-radius:12px;background:#102c32;line-height:1.65}
+#jLesson summary{cursor:pointer;color:#a3eadc;padding:6px 0}
+#jLesson p{font-variant-numeric:tabular-nums;color:var(--gold)}
+#controls #jStudy{border-color:#518575}
+#controls button:disabled{opacity:.45;cursor:default}
+@media(max-width:760px){
+ #controls #jSlider{min-height:36px}
+ #controls #jPlay,#controls #jPrev,#controls #jNext,.jZoom button{min-height:38px}
+ #stage.journey{gap:5px}
 }
