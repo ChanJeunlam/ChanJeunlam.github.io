@@ -1,4 +1,4 @@
-const version = "leiyu-0.10.13-geology-20261221-copyedit1";
+const version = "leiyu-yubao-20261230";
 const assets = [
   "./",
   "./index.html",
