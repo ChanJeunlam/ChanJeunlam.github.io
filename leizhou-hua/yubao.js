@@ -15,45 +15,58 @@
     if (text) el.textContent = text;
     return el;
   }
+  let entries;
+  function dictionary(){
+    if(!entries) entries=new Map(words.map(w=>[w.word,w]));
+    return entries;
+  }
   function clip(row, label) {
     const card = node('article');
     const title = row.text || row.gloss || '文字待核对';
     card.append(node('strong', label ? label + ' · ' + title : title));
     if (row.gloss && row.gloss !== title) card.append(node('span', '普通话 · ' + row.gloss));
-    card.append(node('small', [row.kind, row.id, row.ipa].filter(Boolean).join(' · ')));
-    const audio = node('audio');
-    audio.controls = true;
-    audio.preload = 'none';
-    audio.setAttribute('aria-label', title + '原声 ' + row.id);
-    audio.src = base + row.id + '.wav';
-    audio.addEventListener('play', () => {
-      if (playing && playing !== audio) playing.pause();
-      playing = audio;
-    });
-    audio.addEventListener('error', () => {
-      const a = node('a', '音频未能载入，查看语保采录点');
-      a.href = source;
-      if (!card.querySelector('a')) card.append(a);
-    });
-    card.append(audio);
+    const entry = dictionary().get(row.text || (row.kind === '单字' ? row.gloss : ''));
+    const text = row.text || (row.kind === '单字' ? row.gloss : '');
+    const fallback = !entry?.sounds?.length && text ? reading(text) : [];
+    const sounds = entry?.sounds?.length ? entry.sounds : fallback.length && fallback.every(p=>reader.ipa[p]) ? [fallback.join(' ')] : [];
+    for (const sound of sounds) {
+      const pronunciation = node('div');
+      pronunciation.className='ybPron';
+      if(fallback.length) pronunciation.append(node('small','字典推读'));
+      pronunciation.append(node('em',sound),node('small',sound.split(' ').map(p=>reader.ipa[p]).filter(Boolean).join(' ')));
+      card.append(pronunciation);
+    }
+    const button=node('button','▶ 听原声');
+    button.type='button';
+    button.onclick=()=>{
+      if(playing){playing.pause();playing.remove();}
+      const audio=node('audio');playing=audio;
+      audio.controls=true;audio.src=base+row.id+'.wav';
+      audio.setAttribute('aria-label',title+'原声');
+      card.append(audio);audio.play().catch(()=>{});
+    };
+    card.append(button);
     return card;
   }
   class Library extends HTMLElement {
     async connectedCallback() {
       this.className = 'yubaoPanel';
-      this.innerHTML = '<h1>语保原声</h1><p>广东湛江雷州 · 中国语言资源保护工程　<a href="' + source + '" target="_blank" rel="noopener">官方采录点 15F45 ↗</a></p><label>查找录音 <input type="search" placeholder="汉字、词语、读音或编号"></label> <label>类别 <select><option>全部</option><option>单字</option><option>词汇</option><option>例句</option></select></label><p role="status">正在读取目录…</p><div class="yubaoList"></div><div class="yubaoPager"></div>';
+      this.innerHTML = stageHeading('语保原声','广东湛江雷州 · 中国语言资源保护工程')+
+        '<section class="ybShelf"><div class="ybSearch"><input aria-label="搜索录音" type="search" placeholder="搜索汉字、词语或拼音"><a href="'+source+'" target="_blank" rel="noopener">官方采录点 ↗</a></div><div class="ybTabs" role="group" aria-label="录音分类"></div><p role="status">正在读取目录…</p><div class="yubaoList"></div><div class="yubaoPager"></div></section>';
       const status = this.querySelector('[role=status]'), list = this.querySelector('.yubaoList');
-      const pager = this.querySelector('.yubaoPager'), input = this.querySelector('input'), category = this.querySelector('select');
+      const pager = this.querySelector('.yubaoPager'), input = this.querySelector('input');
+      let category='全部';
       let rows;
       try { rows = await load(); } catch { status.textContent = '目录加载失败，请刷新重试。'; return; }
       if (!this.isConnected) return;
       let page = 0;
       function draw() {
         const q = input.value.trim().toLowerCase();
-        const hits = rows.filter(r => (category.value === '全部' || category.value === r.kind) &&
-          [r.text,r.gloss,r.ipa,r.id].some(x => x.toLowerCase().includes(q)));
+        const hits = rows.filter(r => (category === '全部' || category === r.kind) &&
+          [r.text,r.gloss,r.ipa,r.id,...(dictionary().get(r.text)?.sounds || [])].some(x => x.toLowerCase().includes(q)));
         const pages = Math.ceil(hits.length / 20);
         status.textContent = hits.length ? hits.length + ' 条录音 · 第 ' + (page+1) + ' / ' + pages + ' 页' : '没有匹配的录音';
+        if(playing && list.contains(playing)) playing.pause();
         list.replaceChildren(...hits.slice(page*20,page*20+20).map(r => clip(r)));
         pager.replaceChildren();
         if (pages <= 1) return;
@@ -62,7 +75,13 @@
           b.onclick=()=>{page+=delta;draw();status.scrollIntoView({block:'center'});}; pager.append(b);
         }
       }
-      input.oninput=category.onchange=()=>{page=0;draw();};draw();
+      for(const name of ['全部','单字','词汇','例句']){
+        const button=node('button',name+' · '+rows.filter(r=>name==='全部'||r.kind===name).length);
+        button.setAttribute('aria-pressed',String(category===name));
+        button.onclick=()=>{category=name;page=0;for(const b of this.querySelectorAll('.ybTabs button'))b.setAttribute('aria-pressed',String(b===button));draw();};
+        this.querySelector('.ybTabs').append(button);
+      }
+      input.oninput=()=>{page=0;draw();};draw();
     }
   }
   class Matches extends HTMLElement {
