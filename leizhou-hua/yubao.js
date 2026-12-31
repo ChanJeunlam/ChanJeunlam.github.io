@@ -25,6 +25,18 @@
     const marked=/[=#]/.test(row.text);
     const title=(marked ? row.gloss : row.text) || row.gloss || row.text || '文字待核对';
     card.append(node('strong',label ? label+' · '+title : title));
+    // Use the same dictionary codes and IPA table as the dictionary detail view.
+    const word=row.text || (row.kind==='单字' ? row.gloss : '');
+    const exact=word && !marked ? dictionary().get(word)?.sounds : null;
+    const inferred=!exact?.length && !marked && word ? reading(word) : [];
+    const sounds=exact?.length ? exact : inferred.length && inferred.every(code=>reader.ipa[code]) ? [inferred.join(' ')] : [];
+    for(const sound of sounds){
+      const ipa=sound.split(' ').map(code=>reader.ipa[code]);
+      if(!ipa.every(Boolean))continue;
+      const line=node('div');line.className='ybPron';
+      line.append(node('small',exact?.length?'字典读音':'字典推读'),node('em',sound),node('span',ipa.join(' ')));
+      card.append(line);
+    }
     if(marked && !row.text.includes('#')) card.append(node('span','记音用字 · '+row.text.replaceAll('=','')));
     if(row.gloss && row.gloss!==title)card.append(node('span','普通话 · '+row.gloss));
     if(row.ipa || marked){
