@@ -4,9 +4,9 @@
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>风电机组 · 三维拆解图谱</title>
 <link rel="icon" href="./assets/mark-C9qmf3sp.svg">
-  <script type="module" crossorigin src="./assets/index-CPcjfhCh.js"></script>
+  <script type="module" crossorigin src="./assets/index-8MqBqNgG.js"></script>
   <link rel="modulepreload" crossorigin href="./assets/BufferGeometryUtils-Di5N65OH.js">
-  <link rel="stylesheet" crossorigin href="./assets/index-D0l_U-AG.css">
+  <link rel="stylesheet" crossorigin href="./assets/index-osuT5UWX.css">
 </head>
 <body>
 <div id="scene"></div>
@@ -37,7 +37,8 @@
 <button id="openLeft" class="panel" title="展开目录"><i data-lucide="PanelLeftOpen"></i></button>
 <button id="openRight" class="panel" title="展开详情"><i data-lucide="PanelRightOpen"></i></button>
 <main>
- <div class="bar" id="rwtNav" hidden><button id="headView">机舱近景</button><button id="liftHood">打开机舱罩</button><button data-off="P15">单桩基础</button><button data-off="E15">机舱电气</button><button data-drive>直驱拆解</button><button data-foil>叶片截面</button><button data-off="C15">拆解外罩</button><button id="seaMode">海浪</button></div>
+ <div class="bar" id="rwtNav" hidden><button id="headView">机舱近景</button><button id="liftHood">机舱内部</button><button id="openLayout">原图对照</button><button id="otherBay" hidden>变压器侧</button><button data-off="P15">单桩基础</button><button data-off="E15">机舱电气</button><button data-drive>直驱拆解</button><button data-foil>叶片截面</button><button data-off="C15">拆解外罩</button><button id="seaMode">海浪</button></div>
+ <div class="bar" id="bedRef" hidden><a href="./originals.html#bedplate" target="_blank" rel="noopener">机座 STEP 对照 ↗</a><a href="./doc/originals/NREL-75698.pdf#page=38" target="_blank" rel="noopener">原图 5-3 ↗</a></div>
  <div class="bar" id="compareBar" hidden><button id="reAlign"></button><button data-sheet>查看图纸 ↗</button></div>
  <div id="modes" class="bar">
   <button><i data-lucide="Box"></i>整机视图</button>
@@ -77,5 +78,17 @@
 <h3>部件探索</h3><p>拖动模型或使用方向键调整视角，自动环绕可连续旋转。点击详情按钮进入分层拆解。点击零件可查看说明、单独观察或纵向剖切。顶部切换 5 MW 和 15 MW，右侧可查阅对应参考资料。按 Esc 返回。</p><h3>标签与测点</h3><p>L 开关部件标签，S 显示所选部件的测点。传感器筛选显示各部件的代表测点。点击脉冲标记或右侧测点可查看安装位置与参数含义。窄屏可收起侧栏。</p>
 <h3>模型与数据边界</h3><p>本图谱采用 5 MW 齿轮增速、永磁同步、全功率变流教学方案。尺寸、布置和锚点经过简化，曲线与状态均为演示，不可用于施工、操作或故障判定。</p>
 </section></dialog>
+<dialog id="layout15" aria-label="15 MW 装配对照">
+ <div class="heading">IEA 15 MW　装配对照<span class="spacer"></span><button id="closeLayout" aria-label="关闭对照">×</button></div>
+ <section>
+ <div class="layoutTabs"><button data-pose="drive">传动链</button><button data-pose="shaft">轴系剖视</button><button data-pose="tower">塔顶连接</button></div>
+ <div class="layoutViews">
+  <div><div class="layoutCap">网页模型 · 合拢侧投影</div><canvas width="900" height="540" aria-label="网页机组侧投影"></canvas></div>
+  <div><div class="layoutCap"><a id="layoutPdf" target="_blank" rel="noopener"></a></div><div class="layoutCrop"><img alt="NREL 原报告图示"></div></div>
+ </div>
+ <p id="layoutText"></p>
+ <div class="layoutFoot">原图用于核对连接顺序，不能按图量尺寸。两图均省略叶片。网页中的外罩和电柜布置为拟合示意。<a href="./originals.html#bedplate" target="_blank" rel="noopener">查看机座 STEP ↗</a></div>
+ </section>
+</dialog>
 <dialog id="bladeReport"></dialog>
 <dialog id="sheets" aria-label="二维图纸"></dialog></body></html>
