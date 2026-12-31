@@ -14919,6 +14919,20 @@
       "status": "普查村名及当时归属已核；宗族资料待考",
       "evidence": "official_census",
       "recordType": "village"
+    },
+    {
+      "region": "遂溪·洋青·车路头",
+      "village": "车路头村",
+      "surname": null,
+      "period": null,
+      "origin": null,
+      "ancestor": null,
+      "source": "https://www.zhanjiang.gov.cn/zjsfw/bmdh/dfz/zwgk/tzgg/content/mpost_1281986.html",
+      "description": "2017年洋青镇普查将车路头村、过路村列在车路头村委会。同年建新镇土札名册另有“车路头”，两条按镇和村委分别收录。",
+      "record": "2017年洋青镇自然村普查",
+      "status": "普查村名及当时归属已核；宗族资料待考",
+      "evidence": "official_census",
+      "recordType": "village"
     }
   ],
   "events": [
