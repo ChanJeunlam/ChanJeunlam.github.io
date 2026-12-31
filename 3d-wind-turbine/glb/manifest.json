@@ -33,5 +33,13 @@
     "bytes": 12379336,
     "meshes": 1,
     "triangles": 680838
+  },
+  "bedplate": {
+    "file": "bedplate.STEP",
+    "sha256": "b12ed1f70c50e514a0a7516308aee65ab620d4e3fa72a98168cced6b649f83b1",
+    "glbSha256": "9b01f3a56c019a41c1d7a00bbb133e6b2c5048720c4be9b22b534ba7aafdf62f",
+    "bytes": 3030204,
+    "meshes": 1,
+    "triangles": 167380
   }
 }
