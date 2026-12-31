@@ -8,11 +8,12 @@ function voiceWav(pcm){
 }
 customElements.define('leizhou-tts',class extends HTMLElement{
   connectedCallback(){
-    this.innerHTML=stageHeading('雷州话试读','输入字词或短句，查看字典读音，试听 V3 合成语音。')+
-      '<section class="ttsForm"><label>输入文字<textarea maxlength="100" rows="2" placeholder="输入字词或短句"></textarea></label><div class="ttsSounds"></div><button type="button">▶ 播放试读</button><p role="status"></p><div class="ttsOutput"></div></section>';
+    this.innerHTML=stageHeading('雷州话试读','输入字词或短句，查看字典读音，比较 V3 合成与字典规则拼读。')+
+      '<section class="ttsForm"><label>输入文字<textarea maxlength="100" rows="2" placeholder="输入字词或短句"></textarea></label><div class="ttsSounds"></div><button type="button">▶ V3 合成</button> <button type="button" class="ruleVoice">▶ 字典规则拼读</button><p role="status"></p><div class="ttsOutput"></div></section>';
     const input=this.querySelector('textarea'),box=this.querySelector('.ttsSounds'),button=this.querySelector('button'),status=this.querySelector('[role=status]'),out=this.querySelector('.ttsOutput');
+    const rule=this.querySelector('.ruleVoice');
     let groups=[];
-    const clear=()=>{clearTimeout(this.timer);out.querySelector("audio")?.pause();this.worker?.terminate();this.worker=null;if(this.url)URL.revokeObjectURL(this.url);this.url=null;out.replaceChildren();status.textContent='';button.disabled=false};
+    const clear=()=>{stopVoice();clearTimeout(this.timer);out.querySelector("audio")?.pause();this.worker?.terminate();this.worker=null;if(this.url)URL.revokeObjectURL(this.url);this.url=null;out.replaceChildren();status.textContent='';button.disabled=false};
     const refresh=()=>{
       clear();box.replaceChildren();groups=[];
       try{
@@ -30,11 +31,17 @@ customElements.define('leizhou-tts',class extends HTMLElement{
             select.onchange=clear;label.append(select);box.append(label);group.push(select);
           });
         }
-        button.disabled=!groups.length;
-      }catch(e){status.textContent=e.message;button.disabled=true}
+        rule.disabled=button.disabled=!groups.length;
+      }catch(e){status.textContent=e.message;rule.disabled=button.disabled=true}
     };
     input.oninput=refresh;refresh();
+    rule.onclick=()=>{
+      if(rule.getAttribute('aria-pressed')==='true'){stopVoice();return}
+      clear();
+      playLines(groups.map(group=>group.map(select=>select.value)),rule);
+    };
     button.onclick=()=>{
+      stopVoice();
       const previous=out.querySelector('audio');
       const play=audio=>audio.play().catch(()=>{
         if(audio.isConnected)status.textContent='未能自动播放，请点击下方播放器的 ▶';
@@ -63,5 +70,5 @@ customElements.define('leizhou-tts',class extends HTMLElement{
       this.worker.postMessage(groups.map(g=>g.map(s=>reader.ipa[s.value])));
     };
   }
-  disconnectedCallback(){clearTimeout(this.timer);this.querySelector("audio")?.pause();this.worker?.terminate();if(this.url)URL.revokeObjectURL(this.url)}
+  disconnectedCallback(){stopVoice();clearTimeout(this.timer);this.querySelector("audio")?.pause();this.worker?.terminate();if(this.url)URL.revokeObjectURL(this.url)}
 });
