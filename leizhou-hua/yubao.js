@@ -50,7 +50,7 @@
     async connectedCallback() {
       this.className = 'yubaoPanel';
       this.innerHTML = stageHeading('语保原声','广东湛江雷州 · 中国语言资源保护工程')+
-        '<section class="ybShelf"><div class="ybSearch"><input aria-label="搜索录音" type="search" placeholder="搜索汉字、词语或拼音"><a href="'+source+'" target="_blank" rel="noopener">官方采录点 ↗</a></div><div class="ybTabs" role="group" aria-label="录音分类"></div><p role="status">正在读取目录…</p><div class="yubaoList"></div><div class="yubaoPager"></div></section>';
+        '<section class="ybShelf"><div class="ybSearch"><input aria-label="搜索录音" type="search" placeholder="搜索汉字、词语或拼音"><a href="'+source+'" target="_blank" rel="noopener">官方采录点 ↗</a></div><div class="ybTabs" role="group" aria-label="录音分类"></div><p role="status">正在读取目录…</p><div class="yubaoList"></div><div class="yubaoPager catalogPager"></div></section>';
       const status = this.querySelector('[role=status]'), list = this.querySelector('.yubaoList');
       const pager = this.querySelector('.yubaoPager'), input = this.querySelector('input');
       let category='全部';
@@ -66,12 +66,9 @@
         status.textContent = hits.length ? hits.length + ' 条录音 · 第 ' + (page+1) + ' / ' + pages + ' 页' : '没有匹配的录音';
         if(playing && list.contains(playing)) playing.pause();
         list.replaceChildren(...hits.slice(page*20,page*20+20).map(r => clip(r)));
-        pager.replaceChildren();
-        if (pages <= 1) return;
-        for (const [name,delta] of [['上一页',-1],['下一页',1]]) {
-          const b=node('button',name); b.disabled=page+delta<0||page+delta>=pages;
-          b.onclick=()=>{page+=delta;draw();status.scrollIntoView({block:'center'});}; pager.append(b);
-        }
+        renderCatalogPager(pager,page,pages,target=>{
+          page=target;draw();status.scrollIntoView({block:'center'});
+        });
       }
       for(const name of ['全部','单字','词汇','例句']){
         const button=node('button',name+' · '+rows.filter(r=>name==='全部'||r.kind===name).length);
