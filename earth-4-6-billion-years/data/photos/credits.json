@@ -1,0 +1,434 @@
+{
+  "Anomalocaris": {
+    "label": "奇虾类",
+    "kind": "化石参考图",
+    "author": "Ghedoghedo",
+    "license": "CC BY-SA 3.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Anomalocaris_canadensis_fossil_1.jpg",
+    "title": "Anomalocaris canadensis fossil 1.jpg"
+  },
+  "Olenellus": {
+    "label": "奥伦虫",
+    "kind": "化石参考图",
+    "author": "Skye McDavid",
+    "license": "CC BY-SA 4.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Olenellus_sp_fossil.jpg",
+    "title": "Olenellus sp fossil.jpg"
+  },
+  "Hallucigenia": {
+    "label": "怪诞虫",
+    "kind": "化石参考图",
+    "author": "Han Zeng",
+    "license": "CC0",
+    "terms": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "url": "https://commons.wikimedia.org/wiki/File:USNM_PAL_83935_Hallucigenia_sparsa_Image_1.jpg",
+    "title": "USNM PAL 83935 Hallucigenia sparsa Image 1.jpg"
+  },
+  "Opabinia": {
+    "label": "欧巴宾虫",
+    "kind": "化石参考图",
+    "author": "Han Zeng",
+    "license": "CC0",
+    "terms": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "url": "https://commons.wikimedia.org/wiki/File:USNM_PAL_57683_Opabinia_regalis_Image_3.jpg",
+    "title": "USNM PAL 57683 Opabinia regalis Image 3.jpg"
+  },
+  "Arandaspis": {
+    "label": "阿兰达鱼",
+    "kind": "化石参考图",
+    "author": "Michal Maňas",
+    "license": "Public domain",
+    "terms": "",
+    "url": "https://commons.wikimedia.org/wiki/File:Arandaspis_prionotolepis_fossil.jpg",
+    "title": "Arandaspis prionotolepis fossil.jpg"
+  },
+  "Eurypterus": {
+    "label": "广翅鲎",
+    "kind": "化石参考图",
+    "author": "James St. John",
+    "license": "CC BY 2.0",
+    "terms": "https://creativecommons.org/licenses/by/2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Eurypterus_tetragonophthalmus_(fossil_sea_scorpion)_(Upper_Silurian;_Podolia,_Ukraine)_2.jpg",
+    "title": "Eurypterus tetragonophthalmus (fossil sea scorpion) (Upper Silurian; Podolia, Ukraine) 2.jpg"
+  },
+  "Cooksonia": {
+    "label": "库克逊植物",
+    "kind": "化石参考图",
+    "author": "Skot",
+    "license": "CC BY-SA 4.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Cooksonia_barrandei_(National_Museum_in_Prague).jpg",
+    "title": "Cooksonia barrandei (National Museum in Prague).jpg"
+  },
+  "Tiktaalik": {
+    "label": "提塔利克鱼",
+    "kind": "头骨铸模",
+    "author": "photographed by Richard G. Clegg, tweaked by dave souza",
+    "license": "CC BY-SA 3.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "url": "https://commons.wikimedia.org/wiki/File:Tiktaalik_skull_front.jpg",
+    "title": "Tiktaalik skull front.jpg"
+  },
+  "Dunkleosteus": {
+    "label": "邓氏鱼",
+    "kind": "化石参考图",
+    "author": "James St. John",
+    "license": "CC BY 2.0",
+    "terms": "https://creativecommons.org/licenses/by/2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Dunkleosteus_terrelli_(fossil_fish)_(Cleveland_Shale_Member,_Ohio_Shale,_Upper_Devonian;_Rocky_River_Valley,_Cleveland,_Ohio,_USA)_16_(33289195654).jpg",
+    "title": "Dunkleosteus terrelli (fossil fish) (Cleveland Shale Member, Ohio Shale, Upper Devonian; Rocky River Valley, Cleveland, Ohio, USA) 16 (33289195654).jpg"
+  },
+  "Lepidodendron": {
+    "label": "鳞木",
+    "kind": "化石参考图",
+    "author": "Ghedoghedo",
+    "license": "CC BY-SA 4.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Lepidodendron_obovatum_34.JPG",
+    "title": "Lepidodendron obovatum 34.JPG"
+  },
+  "Meganeura": {
+    "label": "巨脉蜻蜓",
+    "kind": "化石参考图",
+    "author": "Didier Descouens",
+    "license": "CC BY-SA 4.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Meganeura_monyi_au_Museum_de_Toulouse.jpg",
+    "title": "Meganeura monyi au Museum de Toulouse.jpg"
+  },
+  "Dimetrodon": {
+    "label": "异齿龙",
+    "kind": "博物馆陈列",
+    "author": "JJonahJackalope",
+    "license": "CC BY-SA 4.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Dimetrodon_limbatus_fossil,_Tellus_Science_Museum.jpg",
+    "title": "Dimetrodon limbatus fossil, Tellus Science Museum.jpg"
+  },
+  "Lystrosaurus": {
+    "label": "水龙兽",
+    "kind": "化石参考图",
+    "author": "Smithsonian Institution",
+    "license": "CC0",
+    "terms": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "url": "https://commons.wikimedia.org/wiki/File:Lystrosaurus_curvatus_Owen,_1876.jpg",
+    "title": "Lystrosaurus curvatus Owen, 1876.jpg"
+  },
+  "Coelophysis": {
+    "label": "腔骨龙",
+    "kind": "化石参考图",
+    "author": "A Cynical Idealist",
+    "license": "CC BY 4.0",
+    "terms": "https://creativecommons.org/licenses/by/4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Coelophysis_sp_skull_Harvard.jpg",
+    "title": "Coelophysis sp skull Harvard.jpg"
+  },
+  "Morganucodon": {
+    "label": "摩尔根兽",
+    "kind": "化石参考图",
+    "author": "Ghedoghedo",
+    "license": "CC BY-SA 3.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Morganucodon_watsoni.JPG",
+    "title": "Morganucodon watsoni.JPG"
+  },
+  "Ichthyosaurus": {
+    "label": "鱼龙类",
+    "kind": "化石参考图",
+    "author": "Ghedoghedo",
+    "license": "CC BY-SA 3.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Ichthyosaurus_communis_(fossil).jpg",
+    "title": "Ichthyosaurus communis (fossil).jpg"
+  },
+  "Stegosaurus": {
+    "label": "剑龙",
+    "kind": "博物馆陈列",
+    "author": "DraconicDark",
+    "license": "CC BY-SA 4.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Apex_(dinosaur).jpg",
+    "title": "Apex (dinosaur).jpg"
+  },
+  "Diplodocus": {
+    "label": "梁龙",
+    "kind": "博物馆陈列",
+    "author": "Vicpeters",
+    "license": "CC BY 4.0",
+    "terms": "https://creativecommons.org/licenses/by/4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Diplodocus_longus_bones,_first_fossils_at_American_Museum_of_Natural_History.jpg",
+    "title": "Diplodocus longus bones, first fossils at American Museum of Natural History.jpg"
+  },
+  "Confuciusornis": {
+    "label": "孔子鸟",
+    "kind": "化石参考图",
+    "author": "Tommy from Arad",
+    "license": "CC BY 2.0",
+    "terms": "https://creativecommons.org/licenses/by/2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Confuciusornis_male.jpg",
+    "title": "Confuciusornis male.jpg"
+  },
+  "Triceratops": {
+    "label": "三角龙",
+    "kind": "博物馆陈列",
+    "author": "TheUltimateGrass",
+    "license": "CC0",
+    "terms": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "url": "https://commons.wikimedia.org/wiki/File:Fossil_Triceratops.jpg",
+    "title": "Fossil Triceratops.jpg"
+  },
+  "Tyrannosaurus": {
+    "label": "霸王龙",
+    "kind": "博物馆陈列",
+    "author": "Jorge Jaramillo",
+    "license": "CC BY-SA 4.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:SUE-T-REX-FMNH-PR-2081-By-JJxFile.jpg",
+    "title": "SUE-T-REX-FMNH-PR-2081-By-JJxFile.jpg"
+  },
+  "Hyracotherium": {
+    "label": "始祖马类",
+    "kind": "历史图版",
+    "author": "Richard Owen.",
+    "license": "Public domain",
+    "terms": "",
+    "url": "https://commons.wikimedia.org/wiki/File:Hyracotherium_leporinum.jpg",
+    "title": "Hyracotherium leporinum.jpg"
+  },
+  "Basilosaurus": {
+    "label": "龙王鲸",
+    "kind": "博物馆陈列",
+    "author": "Asmoth",
+    "license": "CC BY-SA 4.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Basilosaurus_isis_fossil,_Nantes_History_Museum_02.jpg",
+    "title": "Basilosaurus isis fossil, Nantes History Museum 02.jpg"
+  },
+  "Smilodon": {
+    "label": "剑齿虎",
+    "kind": "博物馆陈列",
+    "author": "JJonahJackalope",
+    "license": "CC BY-SA 4.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Smilodon_populator_fossil,_Tellus_Science_Museum_1.jpg",
+    "title": "Smilodon populator fossil, Tellus Science Museum 1.jpg"
+  },
+  "Australopithecus": {
+    "label": "南方古猿",
+    "kind": "化石参考图",
+    "author": "Photo by Brett Eloff. Courtesy Profberger and Wits University who release it under the terms below.",
+    "license": "CC BY-SA 4.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Australopithecus_sediba.JPG",
+    "title": "Australopithecus sediba.JPG"
+  },
+  "Megatherium": {
+    "label": "大地懒",
+    "kind": "博物馆陈列",
+    "author": "en:User:Ballista",
+    "license": "CC BY-SA 3.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "url": "https://commons.wikimedia.org/wiki/File:Megatherium_americanum_Skeleton_NHM.JPG",
+    "title": "Megatherium americanum Skeleton NHM.JPG"
+  },
+  "Bivalvia": {
+    "label": "双壳类",
+    "kind": "化石参考图",
+    "author": "H. Zell",
+    "license": "CC BY-SA 3.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Gryphaea_arcuata_01.jpg",
+    "title": "Gryphaea arcuata 01.jpg"
+  },
+  "Gastropoda": {
+    "label": "腹足类",
+    "kind": "化石参考图",
+    "author": "H. Zell",
+    "license": "CC BY-SA 3.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Ocenebra_erinaceus_fossil_01.jpg",
+    "title": "Ocenebra erinaceus fossil 01.jpg"
+  },
+  "Brachiopoda": {
+    "label": "腕足动物",
+    "kind": "化石参考图",
+    "author": "Fernando Losada Rodríguez",
+    "license": "CC BY-SA 4.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Unidentified_Brachiopoda.001_-_Ordov%C3%ADcico_superior.jpg",
+    "title": "Unidentified Brachiopoda.001 - Ordovícico superior.jpg"
+  },
+  "Bryozoa": {
+    "label": "苔藓动物",
+    "kind": "化石参考图",
+    "author": "Rynoceras",
+    "license": "CC BY-SA 4.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Fan_Bryozoa_fossil_(Stictoporellina_cribrosa).jpg",
+    "title": "Fan Bryozoa fossil (Stictoporellina cribrosa).jpg"
+  },
+  "Crinoidea": {
+    "label": "海百合",
+    "kind": "化石参考图",
+    "author": "RomanDeckert",
+    "license": "CC BY-SA 4.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Crinoidea_Devonian_Merzouga-Maroc_MuseeCantonalDeGeologie-Lausanne_RomanDeckert20210424.jpg",
+    "title": "Crinoidea Devonian Merzouga-Maroc MuseeCantonalDeGeologie-Lausanne RomanDeckert20210424.jpg"
+  },
+  "Echinoidea": {
+    "label": "海胆",
+    "kind": "化石参考图",
+    "author": "JA ALT",
+    "license": "CC BY-SA 4.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Fossil_Echinoidea_(Seeigel),_Rethen_(Vordorf),_Germany.jpg",
+    "title": "Fossil Echinoidea (Seeigel), Rethen (Vordorf), Germany.jpg"
+  },
+  "Foraminifera": {
+    "label": "有孔虫",
+    "kind": "化石参考图",
+    "author": "Ghedoghedo",
+    "license": "CC BY-SA 4.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Nummulites_atacicus.jpg",
+    "title": "Nummulites atacicus.jpg"
+  },
+  "Ostracoda": {
+    "label": "介形虫",
+    "kind": "介形虫与三叶虫共生岩板",
+    "author": "Paul H.",
+    "license": "CC0",
+    "terms": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "url": "https://commons.wikimedia.org/wiki/File:Fossil_ostracods_and_trilobites_Pogonip_Group_Fossil_Mountain_Utah.jpg",
+    "title": "Fossil ostracods and trilobites Pogonip Group Fossil Mountain Utah.jpg"
+  },
+  "Conodonta": {
+    "label": "牙形石",
+    "kind": "化石参考图",
+    "author": "作者未列出",
+    "license": "Public domain",
+    "terms": "",
+    "url": "https://commons.wikimedia.org/wiki/File:Conodonts.jpg",
+    "title": "Conodonts.jpg"
+  },
+  "Graptoloidea": {
+    "label": "笔石",
+    "kind": "化石参考图",
+    "author": "James St. John",
+    "license": "CC BY 2.0",
+    "terms": "https://creativecommons.org/licenses/by/2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Leptograptus_fossil_graptolites_(Viola_Formation,_Ordovician;_Murray_County,_Oklahoma,_USA)_(17391415055).jpg",
+    "title": "Leptograptus fossil graptolites (Viola Formation, Ordovician; Murray County, Oklahoma, USA) (17391415055).jpg"
+  },
+  "Trilobita": {
+    "label": "三叶虫",
+    "kind": "化石参考图",
+    "author": "Didier Descouens",
+    "license": "CC BY-SA 3.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Pseudoasaphus_praecurrens_MHNT.PAL.2003.439.jpg",
+    "title": "Pseudoasaphus praecurrens MHNT.PAL.2003.439.jpg"
+  },
+  "Rugosa": {
+    "label": "四射珊瑚",
+    "kind": "化石参考图",
+    "author": "ノボホショコロトソ",
+    "license": "CC BY 4.0",
+    "terms": "https://creativecommons.org/licenses/by/4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Rugosa_fossil_in_Kagekiyo-do_03.jpg",
+    "title": "Rugosa fossil in Kagekiyo-do 03.jpg"
+  },
+  "Tabulata": {
+    "label": "床板珊瑚",
+    "kind": "历史图版",
+    "author": "Nicholson, Henry Alleyne, 1844-1899",
+    "license": "Public domain",
+    "terms": "",
+    "url": "https://commons.wikimedia.org/wiki/File:Tabulata_Favosites.jpg",
+    "title": "Tabulata Favosites.jpg"
+  },
+  "Nautilida": {
+    "label": "鹦鹉螺类",
+    "kind": "化石参考图",
+    "author": "ErikAbner",
+    "license": "CC BY 4.0",
+    "terms": "https://creativecommons.org/licenses/by/4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Ordovician_period_nautiloid_fossil_from_Ontika_beach.jpg",
+    "title": "Ordovician period nautiloid fossil from Ontika beach.jpg"
+  },
+  "Belemnitida": {
+    "label": "箭石",
+    "kind": "化石参考图",
+    "author": "Partonez",
+    "license": "CC BY-SA 4.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Belemnite_in_Shale,_Golden_Cap.jpg",
+    "title": "Belemnite in Shale, Golden Cap.jpg"
+  },
+  "Lamniformes": {
+    "label": "鼠鲨目",
+    "kind": "化石参考图",
+    "author": "Dominik Vogt",
+    "license": "CC BY-SA 3.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "url": "https://commons.wikimedia.org/wiki/File:Fossil_Shark_Tooth_Lamniformes.jpg",
+    "title": "Fossil Shark Tooth Lamniformes.jpg"
+  },
+  "Mammuthus": {
+    "label": "猛犸象",
+    "kind": "化石参考图",
+    "author": "James St. John",
+    "license": "CC BY 2.0",
+    "terms": "https://creativecommons.org/licenses/by/2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Mammoth_fossil_tooth_-_Pleistocene,_USA_-_23202566565.jpg",
+    "title": "Mammoth fossil tooth - Pleistocene, USA - 23202566565.jpg"
+  },
+  "Radiolaria": {
+    "label": "放射虫",
+    "kind": "化石参考图",
+    "author": "Picturepest",
+    "license": "CC BY 2.0",
+    "terms": "https://creativecommons.org/licenses/by/2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Radiolaria_-_Dictyoprora_(Sethamphora)_mongolfieri_-_400x_(46419193611).jpg",
+    "title": "Radiolaria - Dictyoprora (Sethamphora) mongolfieri - 400x (46419193611).jpg"
+  },
+  "Coccolithophyceae": {
+    "label": "颗石藻",
+    "kind": "化石参考图",
+    "author": "Hannes Grobe",
+    "license": "CC BY 3.0",
+    "terms": "https://creativecommons.org/licenses/by/3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Nanoplankton-fossil-sediment_hg.jpg",
+    "title": "Nanoplankton-fossil-sediment hg.jpg"
+  },
+  "Bacillariophyceae": {
+    "label": "硅藻",
+    "kind": "化石参考图",
+    "author": "Jakub Witkowski, David M. Harwood, Bridget S. Wade, Karolina Bryłka",
+    "license": "CC BY 4.0",
+    "terms": "https://creativecommons.org/licenses/by/4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Eocene_diatoms_-_Western_North_Atlantic.jpg",
+    "title": "Eocene diatoms - Western North Atlantic.jpg"
+  },
+  "Ammonitida": {
+    "label": "菊石",
+    "kind": "化石参考图",
+    "author": "Michael Rowe",
+    "license": "CC BY-SA 4.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Ammonite_fossil_3.jpg",
+    "title": "Ammonite fossil 3.jpg"
+  },
+  "Scleractinia": {
+    "label": "石珊瑚",
+    "kind": "侏罗纪 · 英国韦茅斯 · Thecosmilia annularis",
+    "author": "James St. John",
+    "license": "CC BY 2.0",
+    "terms": "https://creativecommons.org/licenses/by/2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Thecosmilia_annularis_(fossil_scleractinian_coral)_(Jurassic;_Weymouth,_England)_(35396422650).jpg",
+    "title": "Thecosmilia annularis (fossil scleractinian coral) (Jurassic; Weymouth, England) (35396422650).jpg"
+  }
+}

@@ -1,0 +1,748 @@
+[
+  {
+    "file": "bedplate.STEP",
+    "bytes": 590926,
+    "sha256": "b12ed1f70c50e514a0a7516308aee65ab620d4e3fa72a98168cced6b649f83b1",
+    "meshes": [
+      [
+        255162,
+        502140
+      ]
+    ]
+  },
+  {
+    "file": "blade_section_0.0.pdf",
+    "rebuilt": false,
+    "bytes": 78036,
+    "sha256": "fbd890ce375f7277b765b046f603206bbb3e03df951242896ccef44c00db7c89"
+  },
+  {
+    "file": "blade_section_0.01.pdf",
+    "rebuilt": false,
+    "bytes": 77648,
+    "sha256": "9b3a652182e05a945f750a3d6b7b961b0417d50c452e1a604e805b6b72e3211b"
+  },
+  {
+    "file": "blade_section_0.02.pdf",
+    "rebuilt": false,
+    "bytes": 81881,
+    "sha256": "67fbeb20c8946fec91b2075cd2d977418df47e3af58699a61499161ea1bce93b"
+  },
+  {
+    "file": "blade_section_0.03.pdf",
+    "rebuilt": false,
+    "bytes": 84426,
+    "sha256": "08a36cb0f965a109015406ef3722b55a83ecc3004aaa615f235da8824df314d9"
+  },
+  {
+    "file": "blade_section_0.04.pdf",
+    "rebuilt": false,
+    "bytes": 84483,
+    "sha256": "c01a1038be590e8ac8ec9aa0e0b373a48b94a53a0151429ee9fc04dfe4bb7cc7"
+  },
+  {
+    "file": "blade_section_0.05.pdf",
+    "rebuilt": false,
+    "bytes": 84353,
+    "sha256": "4e749b940c63ce45d56aa36eeba27866dcf555c9eff5a0c04f24d6d70937bca3"
+  },
+  {
+    "file": "blade_section_0.075.pdf",
+    "rebuilt": false,
+    "bytes": 84807,
+    "sha256": "ef6d437d91d9cc2760dfb11f2dca26a1a10d16990f7c1bef5ea52e9d2043e551"
+  },
+  {
+    "file": "blade_section_0.1.pdf",
+    "rebuilt": false,
+    "bytes": 162054,
+    "sha256": "248231901ae0ac1ab24f215f0350aa7184faf3f204752a1a8f11294ec2f3692b"
+  },
+  {
+    "file": "blade_section_0.15.pdf",
+    "rebuilt": false,
+    "bytes": 154840,
+    "sha256": "0e3634d9f68a81be3adbd24a603934ab3084782fbaea7c9921843d0159b434e1"
+  },
+  {
+    "file": "blade_section_0.2.pdf",
+    "rebuilt": false,
+    "bytes": 149101,
+    "sha256": "51cb4445c2ddc36599fcf04556725bcbf878fb4e0c7d40a5e90c3bd4747c3202"
+  },
+  {
+    "file": "blade_section_0.25.pdf",
+    "rebuilt": false,
+    "bytes": 141325,
+    "sha256": "a4492fe6117847a71a244c924791f5cac0d1422ea49a2f5e431888d436ffdf23"
+  },
+  {
+    "file": "blade_section_0.3.pdf",
+    "rebuilt": false,
+    "bytes": 138433,
+    "sha256": "3769ff0808e566f7ab78e7d0920337361ebef4127b24c5687944909c6c7ded93"
+  },
+  {
+    "file": "blade_section_0.35.pdf",
+    "rebuilt": false,
+    "bytes": 137041,
+    "sha256": "b75528e95c832cf468c7c10408bff46c2abf40474be485cdffbae4c85e79391e"
+  },
+  {
+    "file": "blade_section_0.4.pdf",
+    "rebuilt": false,
+    "bytes": 131839,
+    "sha256": "8624212da0f22f8a4d7dd721d0efacf4f0f3ec741ca2d94fd7507ac49b82cb73"
+  },
+  {
+    "file": "blade_section_0.45.pdf",
+    "rebuilt": false,
+    "bytes": 132684,
+    "sha256": "4ea4acee00d72a9784e770ec252c39b42414e142c55c3ed9b11080c2567cfc3c"
+  },
+  {
+    "file": "blade_section_0.5.pdf",
+    "rebuilt": false,
+    "bytes": 131268,
+    "sha256": "3b73059359d12f47906d190987de253d0edb8fd016c838089a278dbb28fc3681"
+  },
+  {
+    "file": "blade_section_0.55.pdf",
+    "rebuilt": false,
+    "bytes": 130968,
+    "sha256": "6c67d3673b57a4ce8d4966ee417c87de49fb044d7cc0d81cf62ff33c079d98aa"
+  },
+  {
+    "file": "blade_section_0.6.pdf",
+    "rebuilt": false,
+    "bytes": 129184,
+    "sha256": "3a3468202880b320f0ad2b9ad0350b9e9d6314d3d6a6cecbeda0a8cc966e0902"
+  },
+  {
+    "file": "blade_section_0.65.pdf",
+    "rebuilt": false,
+    "bytes": 128072,
+    "sha256": "c8c38da8af7f205f4cc3a54b38080352974bfebc32f714ce4656a7ca57580ad0"
+  },
+  {
+    "file": "blade_section_0.7.pdf",
+    "rebuilt": false,
+    "bytes": 127409,
+    "sha256": "2b2f64834e87fc49cb1094d44ca7a0a340380c09c41b9bf6e6d24fca7ef9a847"
+  },
+  {
+    "file": "blade_section_0.75.pdf",
+    "rebuilt": false,
+    "bytes": 125654,
+    "sha256": "73bc978605249a637a11a9b6a90339ad67cfed424acdd977491a3a6b8f7c02ec"
+  },
+  {
+    "file": "blade_section_0.8.pdf",
+    "rebuilt": false,
+    "bytes": 125621,
+    "sha256": "32e2ab363ffeff16df8305b2eaea6dd745dcf01b1382991e4ebc94d0b16797a1"
+  },
+  {
+    "file": "blade_section_0.85.pdf",
+    "rebuilt": false,
+    "bytes": 112845,
+    "sha256": "4451a2e3f608df0ea3efdbbedb6bd915e80ec284be4601180e0872742e4dc7b7"
+  },
+  {
+    "file": "blade_section_0.9.pdf",
+    "rebuilt": false,
+    "bytes": 114176,
+    "sha256": "0eea8f18eb7c44f768284883b8f18232cfa677d88ffbf9b9604b64714387b76c"
+  },
+  {
+    "file": "blade_section_0.95.pdf",
+    "rebuilt": false,
+    "bytes": 113989,
+    "sha256": "26a84638cb799929c699ea1a9b2c1d326548ac3b09fafd7ef7688f24a3ad5a81"
+  },
+  {
+    "file": "blade_section_1.0.pdf",
+    "rebuilt": false,
+    "bytes": 83241,
+    "sha256": "469beba3bb45ff66d114336c5ce8638f53d38fb92e06c8dbb3e2a27877432005"
+  },
+  {
+    "file": "Generator_detail.STEP",
+    "bytes": 9347548,
+    "sha256": "bd67d112e13e8a9b6aced6d771fe3086ce2747786d3a216c1b5b2773c2de4fca",
+    "meshes": [
+      [
+        117966,
+        97302
+      ],
+      [
+        6048,
+        6024
+      ]
+    ]
+  },
+  {
+    "file": "IEA_15MW_CFD.stp",
+    "bytes": 993200,
+    "sha256": "2dada8507c566515774e9ecc0d5d1ed77221d26a3cb99ea1a55ac95fbb9edfd9",
+    "meshes": [
+      [
+        120,
+        114
+      ],
+      [
+        4536,
+        8835
+      ],
+      [
+        6693,
+        13149
+      ]
+    ]
+  },
+  {
+    "file": "NREL-38060.pdf",
+    "rebuilt": false,
+    "bytes": 952922,
+    "sha256": "b4ce1e088368857cb75460af0729411cc64c8a68efe0df4fb0c1324e96a21ff2"
+  },
+  {
+    "file": "NREL-54530.pdf",
+    "rebuilt": false,
+    "bytes": 6315879,
+    "sha256": "5cb0e25fe3edff66436019af1609b42d7b5f61a07f489df28657b6f4a054b716"
+  },
+  {
+    "file": "NREL-75698.pdf",
+    "rebuilt": false,
+    "bytes": 6290463,
+    "sha256": "93762e252922b1e75df59a453d2c08ef3f556367adf57229bc1800a4b1b11dbd"
+  },
+  {
+    "file": "rotor_half.STEP",
+    "bytes": 4414249,
+    "sha256": "5615286a5380a3ce22ca9764ecac879f8600e7c3e1d53a1751fdff06b57eeed9",
+    "meshes": [
+      [
+        30696,
+        25872
+      ],
+      [
+        19446,
+        30864
+      ],
+      [
+        19446,
+        30864
+      ],
+      [
+        30792,
+        51888
+      ],
+      [
+        32358,
+        53748
+      ],
+      [
+        86790,
+        118140
+      ],
+      [
+        24420,
+        42120
+      ],
+      [
+        86790,
+        118140
+      ],
+      [
+        32322,
+        53676
+      ],
+      [
+        19446,
+        30864
+      ],
+      [
+        19446,
+        30864
+      ],
+      [
+        30792,
+        51888
+      ],
+      [
+        32358,
+        53748
+      ],
+      [
+        86790,
+        118140
+      ],
+      [
+        24420,
+        42120
+      ],
+      [
+        86790,
+        118140
+      ],
+      [
+        32322,
+        53676
+      ],
+      [
+        4776,
+        4752
+      ]
+    ]
+  },
+  {
+    "file": "stator_half.STEP",
+    "bytes": 3070437,
+    "sha256": "80ce6145e486bbb16239fdcb50b9f9be602cc344537197e954c74d46a44866b0",
+    "meshes": [
+      [
+        285855,
+        563280
+      ],
+      [
+        3912,
+        3888
+      ],
+      [
+        31176,
+        25380
+      ],
+      [
+        6228,
+        6192
+      ]
+    ]
+  },
+  {
+    "file": "torsion_spring.STEP",
+    "bytes": 7505389,
+    "sha256": "146dfcbad791bb31eef1c72474cdcba86021b40a08b64ba2e2e67ea37032901b",
+    "meshes": [
+      [
+        255471,
+        502758
+      ],
+      [
+        3912,
+        3888
+      ],
+      [
+        31176,
+        25380
+      ],
+      [
+        30696,
+        25872
+      ],
+      [
+        19446,
+        30864
+      ],
+      [
+        19446,
+        30864
+      ],
+      [
+        30792,
+        51888
+      ],
+      [
+        32358,
+        53748
+      ],
+      [
+        86790,
+        118140
+      ],
+      [
+        24420,
+        42120
+      ],
+      [
+        86790,
+        118140
+      ],
+      [
+        32322,
+        53676
+      ],
+      [
+        19446,
+        30864
+      ],
+      [
+        19446,
+        30864
+      ],
+      [
+        30792,
+        51888
+      ],
+      [
+        32358,
+        53748
+      ],
+      [
+        86790,
+        118140
+      ],
+      [
+        24420,
+        42120
+      ],
+      [
+        86790,
+        118140
+      ],
+      [
+        32322,
+        53676
+      ],
+      [
+        4776,
+        4752
+      ],
+      [
+        6228,
+        6192
+      ]
+    ]
+  },
+  {
+    "file": "UMaineSemi_Model_Description.pdf",
+    "rebuilt": false,
+    "bytes": 1071903,
+    "sha256": "65f65788fff1e58d9138eeabebf4f7ae9cfc690982f020d8198ac88a5211f335"
+  },
+  {
+    "file": "yaw_spring.STEP",
+    "bytes": 7549563,
+    "sha256": "d31929a970a612a4f8d93cf809dd8a190a2d487ee927612353ef763c9f11d9db",
+    "meshes": [
+      [
+        285960,
+        563490
+      ],
+      [
+        3912,
+        3888
+      ],
+      [
+        31176,
+        25380
+      ],
+      [
+        30696,
+        25872
+      ],
+      [
+        19446,
+        30864
+      ],
+      [
+        19446,
+        30864
+      ],
+      [
+        30792,
+        51888
+      ],
+      [
+        32358,
+        53748
+      ],
+      [
+        86790,
+        118140
+      ],
+      [
+        24420,
+        42120
+      ],
+      [
+        86790,
+        118140
+      ],
+      [
+        32322,
+        53676
+      ],
+      [
+        19446,
+        30864
+      ],
+      [
+        19446,
+        30864
+      ],
+      [
+        30792,
+        51888
+      ],
+      [
+        32358,
+        53748
+      ],
+      [
+        86790,
+        118140
+      ],
+      [
+        24420,
+        42120
+      ],
+      [
+        86790,
+        118140
+      ],
+      [
+        32322,
+        53676
+      ],
+      [
+        4776,
+        4752
+      ],
+      [
+        135597,
+        254820
+      ],
+      [
+        4296,
+        7920
+      ],
+      [
+        6228,
+        6192
+      ]
+    ]
+  },
+  {
+    "file": "BLADE_SHELL.STEP",
+    "bytes": 44149150,
+    "sha256": "ff149939c2e23fc891a727820181ec3de26b65a3608fb60c76b8a9a072f64476",
+    "meshes": [
+      [
+        899034,
+        1774230
+      ]
+    ]
+  },
+  {
+    "file": "Nejad5-gears.step",
+    "rebuilt": true,
+    "bytes": 9956947,
+    "sha256": "95020127e42489775f97afafa8c772c2da87fcef328c6ae36df1f5405894c28a",
+    "meshes": [
+      [
+        2928,
+        2916
+      ],
+      [
+        2928,
+        2916
+      ],
+      [
+        858,
+        840
+      ],
+      [
+        858,
+        840
+      ],
+      [
+        858,
+        840
+      ],
+      [
+        6282,
+        4932
+      ],
+      [
+        2274,
+        1860
+      ],
+      [
+        2274,
+        1860
+      ],
+      [
+        2274,
+        1860
+      ],
+      [
+        1908,
+        1896
+      ],
+      [
+        1908,
+        1896
+      ],
+      [
+        1908,
+        1896
+      ],
+      [
+        1908,
+        1896
+      ],
+      [
+        1908,
+        1896
+      ],
+      [
+        1908,
+        1896
+      ],
+      [
+        2214,
+        1752
+      ],
+      [
+        846,
+        828
+      ],
+      [
+        846,
+        828
+      ],
+      [
+        2532,
+        2520
+      ],
+      [
+        2532,
+        2520
+      ],
+      [
+        846,
+        828
+      ],
+      [
+        846,
+        828
+      ],
+      [
+        846,
+        828
+      ],
+      [
+        8658,
+        6420
+      ],
+      [
+        3570,
+        2700
+      ],
+      [
+        3570,
+        2700
+      ],
+      [
+        3570,
+        2700
+      ],
+      [
+        1824,
+        1812
+      ],
+      [
+        1824,
+        1812
+      ],
+      [
+        1824,
+        1812
+      ],
+      [
+        1824,
+        1812
+      ],
+      [
+        1824,
+        1812
+      ],
+      [
+        1824,
+        1812
+      ],
+      [
+        2142,
+        1704
+      ],
+      [
+        846,
+        828
+      ],
+      [
+        846,
+        828
+      ],
+      [
+        12246,
+        7680
+      ],
+      [
+        846,
+        828
+      ],
+      [
+        4014,
+        3144
+      ],
+      [
+        846,
+        828
+      ],
+      [
+        1692,
+        1680
+      ],
+      [
+        1764,
+        1752
+      ],
+      [
+        1764,
+        1752
+      ]
+    ]
+  },
+  {
+    "file": "NREL5-Blade.step",
+    "rebuilt": true,
+    "bytes": 1713336,
+    "sha256": "c35c88e4a7b467fc3912aa631fb51d45c919d74b459ccabbadc03c432da4c8b4",
+    "meshes": [
+      [
+        684885,
+        1352604
+      ]
+    ]
+  },
+  {
+    "file": "NREL5-review.pdf",
+    "rebuilt": true,
+    "bytes": 56795,
+    "sha256": "e5b5daf42c8d44361d1066dd8a003162982d0ff1b26b29bdea2f773287a22b20"
+  },
+  {
+    "file": "NREL5-Tower.step",
+    "rebuilt": true,
+    "bytes": 87268,
+    "sha256": "fd2301a10942772225c253500a6f5707975959aa252a0e3d3ff7d87c21cb8030",
+    "meshes": [
+      [
+        1052061,
+        2042514
+      ]
+    ]
+  }
+]

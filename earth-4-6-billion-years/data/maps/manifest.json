@@ -1,0 +1,553 @@
+{
+  "source": "https://zenodo.org/records/5460860/files/Scotese_Wright_2018_Maps_1-88_6minX6min_PaleoDEMS_nc.zip?download=1",
+  "sha256": "ab360184d8260a815ef5ed6b8b4e0abdbf99ef5ee8aa87dfd070af323ceb42da",
+  "attribution": "Scotese & Wright (2018), PALEOMAP PaleoDEMS, CC BY 4.0. Recoloured, shaded and resampled.",
+  "doi": "10.5281/zenodo.5460860",
+  "frames": [
+    {
+      "ma": 0,
+      "source": "Map01_PALEOMAP_6min_Holocene_0Ma.nc",
+      "sha256": "2aa30da657591984cadf22f534fd77f03c1928bce749456c249d8c60dba28f19"
+    },
+    {
+      "ma": 5,
+      "source": "Map03_PALEOMAP_6min_Pliocene_5Ma.nc",
+      "sha256": "d3cc612f7f6916154d2845c768737393fac2771c5e144b7b2a3f9e5a224fedc8"
+    },
+    {
+      "ma": 10,
+      "source": "Map05_PALEOMAP_6min_middle_Late_Miocene_10Ma.nc",
+      "sha256": "d9f472a76cb277a7a2259b87c10185a83e19e5a3e665803e4e2e2a72223cbcf1"
+    },
+    {
+      "ma": 15,
+      "source": "Map06_PALEOMAP_6min_Middle_Miocene_15Ma.nc",
+      "sha256": "fd772a2e7dcb599dbf43ae072b39a5d29eab7dba4ef05e91e0c29b87e071cc18"
+    },
+    {
+      "ma": 20,
+      "source": "Map07_PALEOMAP_6min_Early_Miocene_20Ma.nc",
+      "sha256": "3f160e0ca74aa15e80f014c45486230a7d341a822c5424e109743ac90d04163c"
+    },
+    {
+      "ma": 25,
+      "source": "Map08_PALEOMAP_6min_Late_Oligocene_25Ma.nc",
+      "sha256": "6dfdf44d92ebebeff29da31fcdaa8a1d58b5f7fdae7c09d3cd81a82581c7fca1"
+    },
+    {
+      "ma": 30,
+      "source": "Map09_PALEOMAP_6min_Early_Oligocene_30Ma.nc",
+      "sha256": "8ab4fbb2ca3ad2ea7adf027570f5e3f1ba5427a302c5a45398f6979485baf5b0"
+    },
+    {
+      "ma": 35,
+      "source": "Map10_PALEOMAP_6min_Late_Eocene_35Ma.nc",
+      "sha256": "f267385182da368912e1f4258ee2c5e93da3aad39d19ad479c2357c38f8dd921"
+    },
+    {
+      "ma": 40,
+      "source": "Map11_PALEOMAP_6min_late_Middle_Eocene_40Ma.nc",
+      "sha256": "7eca4bfd86a6045f3f0e63df7bccc7d39770e9ab1cecaf2ea4d677fa00b4d459"
+    },
+    {
+      "ma": 45,
+      "source": "Map12_PALEOMAP_6min_early_Middle_Eocene_45Ma.nc",
+      "sha256": "854263d7d69bb6d5929d31b9e76fbbfa24c3f0891ad51f2f57f39440cb1e7b08"
+    },
+    {
+      "ma": 50,
+      "source": "Map13_PALEOMAP_6min_Early_Eocene_50Ma.nc",
+      "sha256": "8c6aac1f5596cb4b39f5c061ba550c1f48a477d4c421b95bb3cae879ce996eb9"
+    },
+    {
+      "ma": 55,
+      "source": "Map14_PALEOMAP_6min_Paleocene_Eocene_Boundary_55Ma.nc",
+      "sha256": "b781a2971780580b334eb62bd3197ff996fc6360b8a44cd7adc61a99d9ab294d"
+    },
+    {
+      "ma": 60,
+      "source": "Map15_PALEOMAP_6min_Paleocene_60Ma.nc",
+      "sha256": "3e2b116bb05b22c829f0cce057d912a468b3e7bdc1699bee73529633498b261d"
+    },
+    {
+      "ma": 65,
+      "source": "Map16_PALEOMAP_6min_KT_Boundary_65Ma.nc",
+      "sha256": "81bb67129f30afad72e9758832d0dbfb89fcbe4a204c931f58479581267f4826"
+    },
+    {
+      "ma": 70,
+      "source": "Map17_PALEOMAP_6min_Late_Cretaceous_70Ma.nc",
+      "sha256": "5b3261b52111ca484191d7affd68d47095418950d49a51b20efe62803a71d1cd"
+    },
+    {
+      "ma": 75,
+      "source": "Map18_PALEOMAP_6min_Late_Cretaceous_75Ma.nc",
+      "sha256": "b38408baf2dc91a908258c3c0c8370a0a86dd00cb0975885b2a6ad9b3055f164"
+    },
+    {
+      "ma": 80,
+      "source": "Map19_PALEOMAP_6min_Late_Cretaceous_80Ma.nc",
+      "sha256": "650c0f2a388b549c6eb5062cb886e9247dfd5400786925e2c9dadb9a59b46044"
+    },
+    {
+      "ma": 85,
+      "source": "Map20_PALEOMAP_6min_Late_Cretaceous_85Ma.nc",
+      "sha256": "f9d16df6e4f94710d9c021a644f02b8d7e5e6648dd5cb8487f1d4d547a952c9e"
+    },
+    {
+      "ma": 90,
+      "source": "Map21_PALEOMAP_6min_Mid-Cretaceous_90Ma.nc",
+      "sha256": "4b8d523c97e04f8dc6c1aae83c78a89582143ffa695d0a218c4f83689e049642"
+    },
+    {
+      "ma": 95,
+      "source": "Map22_PALEOMAP_6min_Mid-Cretaceous_95Ma.nc",
+      "sha256": "0b54f42c6e3cc645d297ddfabb3ef58ae9d480b33817661fe56e98cb7a3ae9e2"
+    },
+    {
+      "ma": 100,
+      "source": "Map23_PALEOMAP_6min_Early_Cretaceous_100Ma.nc",
+      "sha256": "fea9e736443a1673f247d883f41588175f30e3cde2d56cbf777791402c984089"
+    },
+    {
+      "ma": 105,
+      "source": "Map24_PALEOMAP_6min_Early Cretaceous_105Ma.nc",
+      "sha256": "12b2b988236f5761638cef96dcbd58f4d3dbe5037b51fef8a796d9426a3a32e6"
+    },
+    {
+      "ma": 110,
+      "source": "Map25_PALEOMAP_6min_Early_Cretaceous_110Ma.nc",
+      "sha256": "555193788712f8d1775930dd848369d665ec0067bca025e23295eecd87f26ee1"
+    },
+    {
+      "ma": 115,
+      "source": "Map26_PALEOMAP_6min_Early_Cretaceous_115Ma.nc",
+      "sha256": "450d29ab202f42d56cdda66f6ebd1700779ead90f8101ce11480f8517ba03486"
+    },
+    {
+      "ma": 120,
+      "source": "Map27_PALEOMAP_6min_Early_Cretaceous_120Ma.nc",
+      "sha256": "a006405903373a6c450e33eaed5d39b9a60bf610f694cc488c88ea8ca9457a53"
+    },
+    {
+      "ma": 125,
+      "source": "Map28_PALEOMAP_6min_Early_Cretaceous_125Ma.nc",
+      "sha256": "5346fee6b1d7e617ef9b41d4fb84066b432458b4424cfde27ff2fed8c88cbdc9"
+    },
+    {
+      "ma": 130,
+      "source": "Map29_PALEOMAP_6min_Early_Cretaceous_130Ma.nc",
+      "sha256": "ac99f1476a9aab846bd2cb0fc9289aeb3fde81e2f0363f36fbfba637a527fd70"
+    },
+    {
+      "ma": 135,
+      "source": "Map30_PALEOMAP_6min_Early_Cretaceous_135Ma.nc",
+      "sha256": "9c50b028508ccb4115bddbd8251b493651ee336f0c574a0ee38f37cee73411eb"
+    },
+    {
+      "ma": 140,
+      "source": "Map31_PALEOMAP_6min_Early_Cretaceous_140Ma.nc",
+      "sha256": "c07929e9fc94673442ba2767924265c39fc39e1f502127701c97c90c689407e8"
+    },
+    {
+      "ma": 145,
+      "source": "Map32_PALEOMAP_6min_Jurassic_Cretaceous_Boundary_145Ma.nc",
+      "sha256": "8e4407e54d6d57215f5d34bbedfafe5a429e51706e6385a2757d5a39f8b13afe"
+    },
+    {
+      "ma": 150,
+      "source": "Map33_PALEOMAP_6min_Late_Jurassic_150Ma.nc",
+      "sha256": "51f8ae25566ea7086afe1640d598bfb29aa2aac6e271d984b2b041b357b4bd21"
+    },
+    {
+      "ma": 155,
+      "source": "Map34_PALEOMAP_6min_Late_Jurassic_155Ma.nc",
+      "sha256": "f023d60b07240424b8a6a870fa017ceda4ae9efe0193d59477ad8e056bc381e5"
+    },
+    {
+      "ma": 160,
+      "source": "Map35_PALEOMAP_6min_Late_Jurassic_160Ma.nc",
+      "sha256": "a8ed87504d74732fd1d77293d0d30b25a521ec84c11762b8bd0c79e40a693e71"
+    },
+    {
+      "ma": 165,
+      "source": "Map36_PALEOMAP_6min_Middle_Jurassic_165Ma.nc",
+      "sha256": "e73a760b5ccb33e1309c6bb61cf8c81ca51264e73da8f6e33162ef032db2173f"
+    },
+    {
+      "ma": 170,
+      "source": "Map37_PALEOMAP_6min_Middle_Jurassic_170Ma.nc",
+      "sha256": "5b9f2b5279702588c041a7029f4ebe466864ec625137c9c2f9755659bbc23bf2"
+    },
+    {
+      "ma": 175,
+      "source": "Map38_PALEOMAP_6min_Middle_Jurassic_175Ma.nc",
+      "sha256": "9322f71f84e3b399af104fda7d614f9f2a3757330a713b8f029636287426634f"
+    },
+    {
+      "ma": 180,
+      "source": "Map39_PALEOMAP_6min_Early_Jurassic_180Ma.nc",
+      "sha256": "f70673b9a93b72e55edab433caf061d5465c74f3d483eccb4ce8a2a677d66d6c"
+    },
+    {
+      "ma": 185,
+      "source": "Map40_PALEOMAP_6min_Early_Jurassic_185Ma.nc",
+      "sha256": "e4a11a84727aafa08c7b624c495f2a8f2cb25ce7e7d54d91052cb2b8672025b3"
+    },
+    {
+      "ma": 190,
+      "source": "Map41_PALEOMAP_6min_Early_Jurassic_190Ma.nc",
+      "sha256": "7c57b0870cded17881d75ad7d778decf4f773c8513d984f7895671430428458c"
+    },
+    {
+      "ma": 195,
+      "source": "Map42_PALEOMAP_6min_Early_Jurassic_195Ma.nc",
+      "sha256": "244747b40b08eab74d79b371999cec8ac50e602ae234731f037b4eea021a5739"
+    },
+    {
+      "ma": 200,
+      "source": "Map43_PALEOMAP_6min_Late_Triassic_200Ma.nc",
+      "sha256": "cbf671e30b3b6366c6eeb0e3a6d1aee7e9d4794e69811de2ca11b09860c9b5d1"
+    },
+    {
+      "ma": 205,
+      "source": "Map43.5_PALEOMAP_6min_Late_Triassic_205Ma.nc",
+      "sha256": "0ca9c8e02b03981d990693239903d528e5e226064c9a7eb0b9824a217e0a2f8e"
+    },
+    {
+      "ma": 210,
+      "source": "Map44_PALEOMAP_6min_Late_Triassic_210Ma.nc",
+      "sha256": "7ed1906637b8d72c19966e3a50be1ce2605b5ef12abd3b58ae347add5b9bafd8"
+    },
+    {
+      "ma": 215,
+      "source": "Map44.5_PALEOMAP_6min_Late_Triassic_215Ma.nc",
+      "sha256": "f8b8901a50fb40f8c659c392186af91e8501a13714c342cd2ebdc02e83e47556"
+    },
+    {
+      "ma": 220,
+      "source": "Map45_PALEOMAP_6min_Late_Triassic_220Ma.nc",
+      "sha256": "8daf6c63d71366db02a7cfe561b64ebd8a4ea0cd4a7476010e51a7300c51779d"
+    },
+    {
+      "ma": 225,
+      "source": "Map45.5_PALEOMAP_6min_Late_Triassic_225Ma.nc",
+      "sha256": "71637a4a2cdaf8ebaeac8ca5e040ec6a1af2bbddbb9bb755524f3397cbfd73d1"
+    },
+    {
+      "ma": 230,
+      "source": "Map46_PALEOMAP_6min_Late_Triassic_230Ma.nc",
+      "sha256": "ecea0f40ca66a4c1c392a027bf545b4b6c687081e366e6186f8a83b156d71e20"
+    },
+    {
+      "ma": 235,
+      "source": "Map46.5_PALEOMAP_6min_Late_Triassic_235Ma.nc",
+      "sha256": "20ed178a2463548f8b7bdc00bcd77507f3de0bbe7c21b305f756e1c127e34d6e"
+    },
+    {
+      "ma": 240,
+      "source": "Map47_PALEOMAP_6min_Middle_Triassic_240Ma.nc",
+      "sha256": "212e0bddc7e092bca407232799e0247eae98f52b4cea785ef8c306f366f1daee"
+    },
+    {
+      "ma": 245,
+      "source": "Map48_PALEOMAP_6min_Middle_Triassic_245Ma.nc",
+      "sha256": "677d4f8b8404fbe60971e0463a3acbfc8a25a96b8dcbc7e4621895c5c2c83e01"
+    },
+    {
+      "ma": 250,
+      "source": "Map49_PALEOMAP_6min_Permo-Triassic Boundary_250Ma.nc",
+      "sha256": "1b32b00c426c5e4213d20aee03f9e411f5953a09075407323841e6e48f24ad6e"
+    },
+    {
+      "ma": 255,
+      "source": "Map50_PALEOMAP_6min_LatePermian_255Ma.nc",
+      "sha256": "72e5cd65a9d73b72e221ce5f9665d4881877b961dbb1a4caf187adaab11f89d0"
+    },
+    {
+      "ma": 260,
+      "source": "Map51_PALEOMAP_6min_Middle_Permian_260Ma.nc",
+      "sha256": "d17b94867dda3b41d5842469f8ad09117653bc43d0716141de09338bd264736b"
+    },
+    {
+      "ma": 265,
+      "source": "Map51.5_PALEOMAP_6min_Middle_Permian_265Ma.nc",
+      "sha256": "7ec270618be75dc0447784165353fb5347d017f5486cff165b43f98466d6003c"
+    },
+    {
+      "ma": 270,
+      "source": "Map52_PALEOMAP_6min_Middle_Permian_270Ma.nc",
+      "sha256": "da559812f177b4f190a719b4b15ba02a7e1c2aa5e554bfd6aac242a00a90487d"
+    },
+    {
+      "ma": 275,
+      "source": "Map53_PALEOMAP_6min_Early_Permian_275Ma.nc",
+      "sha256": "7a5461bdadd73f3242225255c25f23cfb5bbcc0e72fef122f6187aaccf55583e"
+    },
+    {
+      "ma": 280,
+      "source": "Map53.5_PALEOMAP_6min_Early_Permian_280Ma.nc",
+      "sha256": "1cff869ef6bb6a9e08930b0f7f5cac6f68c29734bcbb114bfdecf97c4b2d05ef"
+    },
+    {
+      "ma": 285,
+      "source": "Map54_PALEOMAP_6min_Early_Permian_285Ma.nc",
+      "sha256": "7c19780654b8fa1e14a2e9e9d747028097bcc33f2c6efacac095bcdec289d8be"
+    },
+    {
+      "ma": 290,
+      "source": "Map55_PALEOMAP_6min_Early_Permian_290Ma.nc",
+      "sha256": "42a5f707895c083d338a5eaaa1e14e1ccb269628e27d56e223cf47b71c57655d"
+    },
+    {
+      "ma": 295,
+      "source": "Map56_PALEOMAP_6min_Early_Permian_295Ma.nc",
+      "sha256": "08afff5ae313f19d1afa192fcc1302b7d3a53225cac003763eb920fc16a9455a"
+    },
+    {
+      "ma": 300,
+      "source": "Map57_PALEOMAP_6min_Late_Pennsylvanian_300Ma.nc",
+      "sha256": "d0b97c01925ad48d868b18943fd89417aab3a097532f1c851ccfdba9dca1d7aa"
+    },
+    {
+      "ma": 305,
+      "source": "Map58_PALEOMAP_6min_Late_Pennsylvanian_305Ma.nc",
+      "sha256": "a1fe4fcf8d661b9cb0905702d4a6a5264b5505da8f4b94ef3c2473b00c62bbd6"
+    },
+    {
+      "ma": 310,
+      "source": "Map59_PALEOMAP_6min_Middle_Pennsylvanian_310Ma.nc",
+      "sha256": "00ba51c54739bad15ae00d867e794effa082c304e54823a5ab6301536c09b939"
+    },
+    {
+      "ma": 315,
+      "source": "Map59.5_PALEOMAP_6min_EarlyMiddleCarboniferous_315Ma.nc",
+      "sha256": "9c3308731a54320b97df1ae57dee4aeebe72dac21f9daaf1457abbe6f58c02b2"
+    },
+    {
+      "ma": 320,
+      "source": "Map60_PALEOMAP_6min_Early_Pennsylvanian_320Ma.nc",
+      "sha256": "4e17022cb2ec6d1c0b0ca299906e007f2a4bc45df8ebc6cfc73c5f7ea184b107"
+    },
+    {
+      "ma": 325,
+      "source": "Map61_PALEOMAP_6min_Late_Mississippian_325Ma.nc",
+      "sha256": "d1037f1ee08e07955337a7a21fd38199eec15a28fc15a503c027efbc8eaad6e9"
+    },
+    {
+      "ma": 330,
+      "source": "Map62_PALEOMAP_6min_Late_Mississippian_330Ma.nc",
+      "sha256": "efcc5bc366f74d1232f727298338618e5212f7b4d254ee4e420c358fc4995fac"
+    },
+    {
+      "ma": 335,
+      "source": "Map62.5_PALEOMAP_6min_Middle_Mississippian_335Ma.nc",
+      "sha256": "e1c51581ec60f02286feb525972abae90c3fcab838d0cd0866ddd9ee5ee7e8bb"
+    },
+    {
+      "ma": 340,
+      "source": "Map63_PALEOMAP_6min_Middle_Mississippian_340Ma.nc",
+      "sha256": "71d8caea481680f8f3dc85bca03b0a1661ae23a8df1bf0b3682e8d1ddfebc169"
+    },
+    {
+      "ma": 345,
+      "source": "Map63.5_PALEOMAP_6min_Middle_Mississippian_345Ma.nc",
+      "sha256": "300b4063b615459877d2f2e793caad5d7a167b4a3e84650b7458c2cb432bf15e"
+    },
+    {
+      "ma": 350,
+      "source": "Map64_PALEOMAP_6min_Early_Mississippian_350Ma.nc",
+      "sha256": "e217ec859af700a5d925ec44be55fe5b22498025932cea055b36110b828baa4e"
+    },
+    {
+      "ma": 355,
+      "source": "Map64.5_PALEOMAP_6min_Early_Mississippian_355Ma.nc",
+      "sha256": "ca93b09594723ab9a313999b452d41476821feb24fa64dcbd44fff8724cd5dd4"
+    },
+    {
+      "ma": 360,
+      "source": "Map65_PALEOMAP_6min_Devono-Carboniferous Boundary_360Ma.nc",
+      "sha256": "d4a169005adf41868a04674499bc07d6668df6521afc4e8c695a964191eecc4c"
+    },
+    {
+      "ma": 365,
+      "source": "Map65.5_PALEOMAP_6min_Late_Devonian_365Ma.nc",
+      "sha256": "093b1e44fcc7ceba106c7b50ee37233c49a50caa6d64422a85b2bafc0cbf80d5"
+    },
+    {
+      "ma": 370,
+      "source": "Map66_PALEOMAP_6min_Late_Devonian_370Ma.nc",
+      "sha256": "1bc0ed76493dd67b1fa742396781170240776d6980dce9a98518db9dc74d0c09"
+    },
+    {
+      "ma": 375,
+      "source": "Map66.5_PALEOMAP_6min_Late_Devonian_375Ma.nc",
+      "sha256": "94d470443800fac57a81f8a6803c4ef7cb5b9b8cb18a07f2efab08c6f611aeb4"
+    },
+    {
+      "ma": 380,
+      "source": "Map67_PALEOMAP_6min_Late_Devonian_380Ma.nc",
+      "sha256": "936079c48ae4612e1338ddd914893bc1b561922622109ef6de193a1ee63bf2c4"
+    },
+    {
+      "ma": 385,
+      "source": "Map67.5_PALEOMAP_6min_Middle_Devonian_385Ma.nc",
+      "sha256": "ff2fc6698802e9c5686ac132bff168f7a4d524216aaff677b2e02d04819400af"
+    },
+    {
+      "ma": 390,
+      "source": "Map68_PALEOMAP_6min_Middle_Devonian_390Ma.nc",
+      "sha256": "c7a735cce395e5a70f971659039a86b45638d1e399a67d077045ffb28bcd3bb8"
+    },
+    {
+      "ma": 395,
+      "source": "Map69_PALEOMAP_6min_Early_Devonian_395Ma.nc",
+      "sha256": "9629c310fe9839ff0dc59d862195aef4041b07f0ad3677257515aead7e5ebdc0"
+    },
+    {
+      "ma": 400,
+      "source": "Map70_PALEOMAP_6min_Early_Devonian_400Ma.nc",
+      "sha256": "5c52b2b377bba586323fee846ddee237715df1ba8ed5118e055847de226c0021"
+    },
+    {
+      "ma": 405,
+      "source": "Map70.5_PALEOMAP_6min_Early_Devonian_405Ma.nc",
+      "sha256": "7c934abb2ffcb1f1d8abd12fcf17eb94db411d8e6570848bb8966b5f3fa208aa"
+    },
+    {
+      "ma": 410,
+      "source": "Map71_PALEOMAP_6min_Early_Devonian_410Ma.nc",
+      "sha256": "74b8c6c1b7de8a61f37666b0e08cbf7c10212a21e0d23bdd4bf2b48b54f9b380"
+    },
+    {
+      "ma": 415,
+      "source": "Map72_PALEOMAP_6min_Early_Devonian_415Ma.nc",
+      "sha256": "6a6e386443918cb39b8d7a32356d2ba5ced93c86bcbde5987eb8ad168e852311"
+    },
+    {
+      "ma": 420,
+      "source": "Map73_PALEOMAP_6min_Late_Silurian_420Ma.nc",
+      "sha256": "ffbb88f71a979146ae49e66caf6af5f4fedb6a38d82516e6648f3fb17db374ee"
+    },
+    {
+      "ma": 425,
+      "source": "Map74_PALEOMAP_6min_Late_Silurian_425Ma.nc",
+      "sha256": "8776ff76ddfcc71880fc56b3ff8c3eb5a6b7fa05c62817d7b7844e0872755516"
+    },
+    {
+      "ma": 430,
+      "source": "Map75_PALEOMAP_6min_Middle_Silurian_430Ma.nc",
+      "sha256": "be77ef8e7be691f3ff5d488f68237588b0095cc2b600fea43b5fdbd21ca84ae9"
+    },
+    {
+      "ma": 435,
+      "source": "Map75.5_PALEOMAP_6min_Early_Silurian_435Ma.nc",
+      "sha256": "16bad5883259be698e25149f2e40830296204f8dde2282b19235052b18c2bf6a"
+    },
+    {
+      "ma": 440,
+      "source": "Map76_PALEOMAP_6min_Early_Silurian_440Ma.nc",
+      "sha256": "e9cffe5303f683f937ac01f8078f3115e77d58bbe8466293f3bf5b40122392b7"
+    },
+    {
+      "ma": 445,
+      "source": "Map77_PALEOMAP_6min_Late_Ordovician_445Ma.nc",
+      "sha256": "1378777c61b6a0a950b11f1fb84fc21ef8dacc7e972aab38fe2f94354745f445"
+    },
+    {
+      "ma": 450,
+      "source": "Map78_PALEOMAP_6min_Late_Ordovician_450Ma.nc",
+      "sha256": "fed276d476c75db77b9bce3c42af7aed0eab0e835e879a5e540866e06286ebda"
+    },
+    {
+      "ma": 455,
+      "source": "Map79_PALEOMAP_6min_Late_Ordovician_455Ma.nc",
+      "sha256": "33e56c1b05a566baeafe2566af1ad236d8a8fe01e550cf4e9ff9ca8efb8825a2"
+    },
+    {
+      "ma": 460,
+      "source": "Map80_PALEOMAP_6min_Middle_Ordovician_460Ma.nc",
+      "sha256": "ab8176ca87768a0061ee28d5f0c1000e10bc360945c1e480c03b0381d716dd8b"
+    },
+    {
+      "ma": 465,
+      "source": "Map80.5_PALEOMAP_6min_Middle_Ordovician_465Ma.nc",
+      "sha256": "fdddf13b83b1b3932a5292cbfd88aba9cf7da9543df069e11c24075d56d20638"
+    },
+    {
+      "ma": 470,
+      "source": "Map81_PALEOMAP_6min_Early_Ordovician_470Ma.nc",
+      "sha256": "af5cb0635f83b867e808a20428cb7535011c41500b16eec11d285fcab8b8b08c"
+    },
+    {
+      "ma": 475,
+      "source": "Map81.5_PALEOMAP_6min_Early_Ordovician_475Ma.nc",
+      "sha256": "3a74f564699b8000aefb7816b720d529b7d0ed7193f4545ac77696d1f8e13cd5"
+    },
+    {
+      "ma": 480,
+      "source": "Map82_PALEOMAP_6min_Early_Ordovician_480Ma.nc",
+      "sha256": "283ef4bc8c672dfb07f533b8bf08ccba8ddb5161d9f302eede429320300f87d9"
+    },
+    {
+      "ma": 485,
+      "source": "Map82.5_PALEOMAP_6min_Cambro-Ordovician_Boundary_485Ma.nc",
+      "sha256": "5ebbc92a4319848b56bdc6810a02a078c28c5d3ab26a2823edb37c273b2f2dc5"
+    },
+    {
+      "ma": 490,
+      "source": "Map83_PALEOMAP_6min_Late_Cambrian_490Ma.nc",
+      "sha256": "28da8a4788687b7308ae26b81be6be1a7a5007462533a35da46b885850f2f9c6"
+    },
+    {
+      "ma": 495,
+      "source": "Map83.5_PALEOMAP_6min_Late_Cambrian_495Ma.nc",
+      "sha256": "92a65d8b75d6307fe8b03b5afe87bb9ee1347056a197185605009bdb1f0bb353"
+    },
+    {
+      "ma": 500,
+      "source": "Map84_PALEOMAP_6min_late_Middle_Cambrian_500Ma.nc",
+      "sha256": "e9195947fcfdce8aed47732fd589b810f45e1640b96269101fb7b4b6afb748db"
+    },
+    {
+      "ma": 505,
+      "source": "Map84.1_PALEOMAP_6min_late_Middle_Cambrian_505Ma.nc",
+      "sha256": "c3515311c13226424c6b6f7f6fcab63ed7c04d6cce61f8eb541670aab1e58893"
+    },
+    {
+      "ma": 510,
+      "source": "Map84.2_PALEOMAP_6min_early_Middle_Cambrian_510Ma.nc",
+      "sha256": "e589038fe2edb0b063e3327aacfd13cb4c9e0bfdac7a21c2878af8cf14a68bde"
+    },
+    {
+      "ma": 515,
+      "source": "Map85_PALEOMAP_6min_early_Middle_Cambrian_515Ma.nc",
+      "sha256": "a21457c217f63dd3ed83d4382258bacb97d6bb7ffb89f1cafd0123eee770d2c0"
+    },
+    {
+      "ma": 520,
+      "source": "Map86_PALEOMAP_6min_Early_Middle_Cambrian_boundary_520Ma.nc",
+      "sha256": "f093b4ef212d904f1ef2cdfdeef498814e7d5c52918861cb2e2689e7380d5a07"
+    },
+    {
+      "ma": 525,
+      "source": "Map86.5_PALEOMAP_6min_Early_Cambrian_525Ma.nc",
+      "sha256": "5ea293487030814d69ea5fd47d5fdfaa1510b0ac4d7c0f4e67bbb6888a702780"
+    },
+    {
+      "ma": 530,
+      "source": "Map87_PALEOMAP_6min_Early_Cambrian_530Ma.nc",
+      "sha256": "d66406f48431cc1bc9142fc3b757fd6c9f7e2f4f4957805deffee38a602a1ed0"
+    },
+    {
+      "ma": 535,
+      "source": "Map87.5_PALEOMAP_6min_Early_Cambrian_535Ma.nc",
+      "sha256": "81d81bba0b97036f1ede1b7f9db63b2456901748692b2633a9ddfaafcd29df4d"
+    },
+    {
+      "ma": 540,
+      "source": "Map88_PALEOMAP_6min_Cambrian_Precambrian boundary_540Ma.nc",
+      "sha256": "9530266b27b258e3389bdc5f14fd7b596eba2d9f69eedd29799bd914e3115134"
+    }
+  ]
+}

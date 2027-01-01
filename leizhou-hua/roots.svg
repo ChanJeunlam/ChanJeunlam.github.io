@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 230" fill="none">
+<defs>
+ <pattern id="sea" width="54" height="18" patternUnits="userSpaceOnUse"><path d="M0 8Q13 0 27 8T54 8" stroke="#8bc7bb" stroke-opacity=".26"/></pattern>
+ <linearGradient id="mist"><stop stop-color="#124b4c"/><stop offset="1" stop-color="#124b4c" stop-opacity="0"/></linearGradient>
+</defs>
+<path fill="url(#sea)" d="M0 156H480V230H0z"/>
+<g stroke="#87bdb0" opacity=".43"><circle cx="337" cy="119" r="103"/><circle cx="337" cy="119" r="95" stroke-dasharray="1 6"/><path d="M337 4v220M218 119h232M252 34l170 170M252 204L422 34"/></g>
+<path d="M43 174Q156 2 218 85T456 49" stroke="#f4cc7a" stroke-width="2" stroke-dasharray="5 7"/>
+<g fill="#ffd48b" stroke="#124b4c" stroke-width="3"><circle cx="218" cy="85" r="7"/><circle cx="455" cy="49" r="7"/></g>
+<g stroke="#123d43" stroke-width="2.5" stroke-linejoin="round">
+<path fill="#e6ad60" d="M244 165l46 8h96l48-17-36 32H276Z"/>
+<path d="M329 39v134m-48-80v79m104-99v99" stroke="#ffdb9c" stroke-width="3"/>
+<path fill="#ffdfa0" d="M331 44q50 32 44 105l-44 10Z M327 52q-38 44-32 104l32 3Z"/>
+<path fill="#eda951" d="M387 76q28 26 28 65l-28 11Z M279 94q-26 29-29 56l29 5Z"/>
+<path d="M330 72l25-2m-25 26 36-4m-36 30 43-5m-46-24-23-2m23 30-30-3m90-8 20-3m-20 23 25-4M278 128l-21-3" opacity=".5"/>
+</g>
+<path d="M208 190h197m-163 9h111m22 0h55m-162 8h90" stroke="#9ed5c6" stroke-width="2"/>
+<path fill="url(#mist)" d="M0 0h270v230H0z"/>
+</svg>

@@ -1,0 +1,77 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:,"><title>光复路上的十九小 · 三维校园</title>  <script id="online-recovery">
+(() => {
+  const model = document.createElement("link");
+  model.rel="preload";
+  model.as="fetch";
+  model.crossOrigin="anonymous";
+  model.href="./campus.bin?v=8ef98dd1af06";
+  document.head.append(model);
+  const revision = () => document.querySelector('script[type="module"][src]')?.getAttribute("src")?.split("/").pop()?.replace(/^index-|\.js$/g, "") || "Z0FhWFDJ";
+  document.addEventListener("DOMContentLoaded", () => {
+    const link = document.querySelector('a[href="./offline.html"]');
+    if (link) link.href += "?v=" + encodeURIComponent(revision());
+  });
+  let completed = false;
+  const fallback = (reason) => {
+    if (completed || window.__ZJ19_AUTO_FALLBACK__) return;
+    window.__ZJ19_AUTO_FALLBACK__ = true;
+    const target = new URL("./offline.html", window.location.href);
+    target.searchParams.set("fallback", "1");
+    target.searchParams.set("reason", reason);
+    target.searchParams.set("v", revision());
+    target.hash = window.location.hash;
+    const status = document.getElementById("loading");
+    if (status) status.textContent = "正在切换到单文件离线版…";
+    window.location.replace(target.href);
+  };
+  const timeout = window.setTimeout(() => fallback("original-page-timeout"), 10000);
+  window.addEventListener("zj19:model-ready", () => {
+    completed = true;
+    window.clearTimeout(timeout);
+  }, { once: true });
+  window.addEventListener("zj19:model-failed", () => fallback("campus-model-failed"), { once: true });
+  window.addEventListener("error", (event) => {
+    const resource = event.target;
+    if (resource && resource.tagName === "SCRIPT" && resource.src && resource.src.includes("/assets/")) {
+      fallback("javascript-file-unavailable");
+      return;
+    }
+    if (resource && resource.tagName === "LINK" && resource.rel === "stylesheet") {
+      fallback("stylesheet-unavailable");
+      return;
+    }
+    if (event.filename && /\/assets\/index-[^/]+\.js(?:$|\?)/.test(event.filename)) {
+      fallback("javascript-execution-failed");
+    }
+  }, true);
+})();
+</script>
+<script type="module" crossorigin src="./assets/index-Z0FhWFDJ.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-BBXEsDup.css">
+</head>
+<body>
+<main id="map" aria-label="三维校园"><div id="pins"></div></main>
+<header><div class="logo">19</div><div><h1>湛江市第十九小学</h1><small id="subtitle">赤坎 · 光复路　 /　 CAMPUS ATLAS</small></div></header>
+<section><button id="tags">隐藏标注</button><button hidden id="walk">▶ 校园步行</button><button id="fly">▶ 空中飞览</button><button id="gallery">校园影集 ↗</button></section>
+
+
+<div id="loading" role="status">正在载入校园模型…</div>
+<footer><label id="timebar"><output id="clock">09:00</output><input type="range" aria-label="模拟校园时间" min="5" max="21" step="0.083333333" value="9" id="hour"></label><p id="hint">单指转动 · 双指平移或缩放 · 双击定点</p><nav aria-label="校园地点"></nav>
+<small>卫星影像与校园照片参考 · 非官方示意复原 · <a href="https://www.openstreetmap.org/copyright">© OpenStreetMap 贡献者</a> · <a href="./diagnose.html">网络诊断</a> · <a href="./offline.html">国内网络备用版（单文件）</a> · <a href="https://github.com/ChanJeunlam/ChanJeunlam.github.io/releases/tag/zj19-offline-7">Android / Windows 离线端下载</a></small></footer>
+<dialog aria-labelledby="title"><form method="dialog"><button>关闭 ×</button></form><h2 id="title">光复路上的十九小</h2><p>十二个 Blender 取景点　/　校园外观示意</p>
+<figure><img src="./gate.webp" alt="校门全景"><figcaption>01　校门　｜　橙瓦门房、班牌架、校名石和荣誉牌</figcaption></figure>
+<figure><img src="./hero.webp" loading="lazy" alt="穿过校门眺望东楼"><figcaption>02　抬头看东楼　｜　红字校名与五边形校徽</figcaption></figure>
+<figure><img src="./flag.webp" loading="lazy" alt="雅德楼旁的舞台、单杆旗座与主楼"><figcaption>03　从蓝跑道看升旗台　｜　左侧是雅正大舞台，旗座在舞台和主楼之间</figcaption></figure>
+<figure><img src="./court.webp" loading="lazy" alt="雅思楼前两段宽阶"><figcaption>04　球场东端　｜　雅思楼、电子屏与两段宽阶</figcaption></figure>
+<figure><img src="./west.webp" loading="lazy" alt="西侧楼"><figcaption>05　向西回望　｜　米色外廊与架空层</figcaption></figure>
+<figure><img src="./garden.webp" loading="lazy" alt="植物园"><figcaption>06　门旁的植物园　｜　花架和种植区为示意</figcaption></figure>
+<figure><img src="./overview.webp" loading="lazy" alt="校园与光复路"><figcaption>07　鸟瞰光复路　｜　沿街建筑为示意</figcaption></figure>
+<figure><img src="./lane.webp" loading="lazy" alt="光复路到校门的斜巷"><figcaption>08　光复路三巷　｜　从巷口看校门，穿过球场能望见东区主楼</figcaption></figure>
+<figure><img src="./sweet.webp" loading="lazy" alt="喜盈门甜品店示意"><figcaption>09　喜盈门　｜　放学后的糖水、叠碗和小圆桌</figcaption></figure>
+<figure><img src="./fish.webp" loading="lazy" alt="四海鱼蛋铺示意"><figcaption>10　四海鱼蛋　｜　沿光复路走到跃进路口</figcaption></figure>
+<figure><img src="./tree.webp" loading="lazy" alt="雅乐楼前挂着红灯笼的老树"><figcaption>11　雅乐楼前　｜　砖池里盘着粗根，枝头挂着红灯笼</figcaption></figure>
+<figure><img src="./badminton.webp" loading="lazy" alt="西区教学楼和雅德楼之间的羽毛球场"><figcaption>12　课间　｜　西区教学楼和雅德楼之间的羽毛球场</figcaption></figure>
+<p>切到喜盈门或四海鱼蛋，轻点店面进店，拖动环顾，缩放前后走，再轻点回街边。两间店根据校友记忆、地图和旧报道推估。铺位、店招配色和陈设为创作示意，不代表店铺当前状态。</p>
+<p>根据公开地图、卫星影像和不同时期的校园照片建模。尺寸、颜色、校徽细节和树木位置均有估算。地图数据 © OpenStreetMap 贡献者，天空来自 Poly Haven 的 Greg Zaal。交互使用 Three.js。</p></dialog></body></html>

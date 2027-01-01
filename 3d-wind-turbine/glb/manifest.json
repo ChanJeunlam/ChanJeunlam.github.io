@@ -1,0 +1,45 @@
+{
+  "gen": {
+    "file": "Generator_detail.STEP",
+    "sha256": "bd67d112e13e8a9b6aced6d771fe3086ce2747786d3a216c1b5b2773c2de4fca",
+    "glbSha256": "b45c5cb0996a866136533af82c6532fd7cfcd21fc96a0cfc5ffdec70b4d5bbaf",
+    "bytes": 911064,
+    "meshes": 2,
+    "triangles": 34442
+  },
+  "gear5": {
+    "file": "Nejad5-gears.step",
+    "rebuilt": true,
+    "sha256": "95020127e42489775f97afafa8c772c2da87fcef328c6ae36df1f5405894c28a",
+    "glbSha256": "b73168bd58830b88e8736450fc38aad16ae668bd31cbc15afa7a0cbcecd541d3",
+    "bytes": 786696,
+    "meshes": 43,
+    "triangles": 29196
+  },
+  "blade5": {
+    "file": "NREL5-Blade.step",
+    "rebuilt": true,
+    "sha256": "c35c88e4a7b467fc3912aa631fb51d45c919d74b459ccabbadc03c432da4c8b4",
+    "glbSha256": "3a1614770eaf29799d2f726172570fd1c9fd85cf339eb6b9455899d048ef18ae",
+    "bytes": 8151004,
+    "meshes": 1,
+    "triangles": 450868
+  },
+  "tower5": {
+    "file": "NREL5-Tower.step",
+    "rebuilt": true,
+    "sha256": "fd2301a10942772225c253500a6f5707975959aa252a0e3d3ff7d87c21cb8030",
+    "glbSha256": "6f5e6ae88d74d2d01ba0bca730d1650bcedec30b69d0d80588e0fc5a17b04043",
+    "bytes": 12379336,
+    "meshes": 1,
+    "triangles": 680838
+  },
+  "bedplate": {
+    "file": "bedplate.STEP",
+    "sha256": "b12ed1f70c50e514a0a7516308aee65ab620d4e3fa72a98168cced6b649f83b1",
+    "glbSha256": "9b01f3a56c019a41c1d7a00bbb133e6b2c5048720c4be9b22b534ba7aafdf62f",
+    "bytes": 3030204,
+    "meshes": 1,
+    "triangles": 167380
+  }
+}

@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#070e17">
+  <title>地球四十六亿年 · 深时地球仪</title>
+  <link rel="icon" href="./src/orbit.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./src/style.css?v=c2c0633872">
+  <link rel="stylesheet" href="./src/explorer.css?v=c2c0633872">
+  <link rel="stylesheet" href="./src/labs.css?v=c2c0633872">
+  <script type="module" src="./src/app.js?v=c2c0633872"></script>
+</head>
+<body>
+  <canvas id="stars" aria-hidden="true"></canvas>
+  <header>
+    <div class="brand"><img src="./src/orbit.svg" alt="" width="42" height="42"><b>地球四十六亿年<small>EARTH THROUGH TIME</small></b></div>
+    <nav>
+      <button id="search" class="pill" aria-label="搜索家乡"><i data-icon="search"></i><span>搜索家乡</span><kbd>/</kbd></button>
+      <button id="fossils" aria-label="化石地图" title="化石地图"><i data-icon="shell"></i><span>化石地图</span></button>
+      <button id="events" aria-label="地球大事记" title="地球大事记"><i data-icon="book"></i><span>地球大事记</span></button>
+      <button id="dual" title="双球对比" aria-label="双球对比"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="8" cy="12" r="7"/><circle cx="16" cy="12" r="7"/></svg><span>双球对比</span></button>
+      <button id="about" aria-label="数据与方法" title="数据与方法"><i data-icon="info"></i></button>
+      <button id="share" aria-label="复制场景链接" title="复制场景链接"><i data-icon="share"></i></button>
+    </nav>
+  </header>
+  <div id="labBar" aria-label="探索专题"></div>
+  <main>
+    <section id="scene" aria-label="交互地球">
+      <div id="sphere" class="loading">
+        <canvas tabindex="0" aria-label="三维地球，可拖动、滚轮缩放或使用方向键旋转"></canvas>
+        <div id="atlas" hidden></div><div id="dots"></div>
+        <div id="pin" hidden><span></span></div>
+      </div>
+      <button id="wait" aria-live="polite">正在载入古地形…</button>
+      <span id="buffer" role="status" hidden>正在缓冲下一帧…</span>
+      <div id="mapReadout" hidden></div>
+      <div id="mapBar" hidden aria-label="地图图层">
+        <button id="onMap" title="轮流定位附近年代的事件地点"></button>
+        <button id="autoSites" title="显示或隐藏定年包含当前时刻的化石采集地"></button>
+        <button id="drifting">板块轨迹</button>
+        <button id="field">地磁</button>
+      </div>
+    </section>
+    <article>
+      <div class="eyebrow" id="era"></div>
+      <h1 id="period"></h1>
+      <button id="age" aria-haspopup="dialog" title="选择年代与探索路线"></button>
+      <div id="story">
+        <div class="tag" id="category"></div>
+        <h2 id="headline"></h2>
+        <p id="summary"></p>
+        <button id="rangeInfo" title="浏览该时期全部资料">事件和化石 ›</button><button id="evidence">查看依据 <i data-icon="next"></i></button>
+      </div>
+    </article>
+    <section id="rangePanel" hidden aria-label="窗口内的全部资料">
+      <div class="rangeHead"><b id="rangeTitle"></b><button id="panelBack">收起 ×</button></div>
+      <div id="nowAt"></div><div id="periodMeta"></div>
+      <div class="rangeHead tabs"><button data-pane="events">事件</button><button data-pane="samples">化石</button><button data-pane="rocks">岩石</button><button data-pane="stages">分期</button></div>
+      <div id="sampleControls" hidden>
+        <input type="search" id="taxon" aria-label="按学名开头筛选" placeholder="查学名或示例，如 Stegosaurus、剑龙" list="taxonNames" autocomplete="off"><datalist id="taxonNames"></datalist>
+        <label><input type="checkbox" id="contained"> 完全落入区间</label><button id="mapSamples">在球面标点</button>
+        <div id="mapped"></div>
+      </div>
+      <div id="periodList"></div>
+    </section>
+    <aside id="tools">
+      <button id="plus" aria-label="放大" title="放大"><i data-icon="plus"></i></button>
+      <button id="minus" aria-label="缩小" title="缩小"><i data-icon="minus"></i></button>
+      <button id="grid" title="经纬网" aria-label="经纬网" aria-pressed="false"><i data-icon="grid"></i></button>
+      <button id="center" title="重新居中" aria-label="重新居中"><i data-icon="center"></i></button>
+    </aside>
+    <button id="tourBadge" hidden title="退出导览"></button>
+    <div id="layer" hidden>
+      <button id="layerInfo"></button>
+      <button id="layerOff" aria-label="关闭化石图层"><i data-icon="close"></i></button>
+    </div>
+    <div id="place" hidden>
+      <div><b id="placeName"></b><span id="coords"></span></div>
+      <button id="track" class="pill">古纬度</button>
+      <button id="compare" class="pill">对比今天</button>
+      <button id="clear" aria-label="取消追踪"><i data-icon="close"></i></button>
+    </div>
+  </main>
+  <footer>
+    <div class="timelineTop">
+      <div class="transport">
+        <button id="older" aria-label="向更早一帧" title="向更早一帧"><i data-icon="prev"></i></button>
+        <button id="play" aria-label="播放时间轴"><i data-icon="play"></i></button>
+        <button id="newer" aria-label="向更新一帧" title="向更新一帧"><i data-icon="next"></i></button>
+        <button id="tempo" title="播放速度">1×</button>
+      </div>
+      <div class="ranges">
+        <button data-range="4600">46 亿年全史</button>
+        <button data-range="540" class="chosen">近 5.4 亿年</button>
+      </div>
+      <button id="frameNote" title="查看数据来源"></button>
+    </div>
+    <div id="axis">
+      <div id="density" aria-hidden="true"></div><div id="ticks"></div>
+      <div id="bands"></div>
+      <input id="time" type="range" min="0" max="540" value="340" step="1" aria-label="地质时间轴，从远古到现代">
+      <div id="marks"></div><div id="brush" hidden></div><output id="hoverAge" hidden></output>
+      <div id="needle"></div>
+    </div>
+    <div class="footnotes">
+      <div id="zoomTools">
+        <select id="intervalPick" aria-label="选取地层年代"><option value="">地层分期</option></select>
+        <button id="panLeft" title="向远古平移" aria-label="向远古平移">←</button>
+        <button id="zoomIn" title="放大时间轴" aria-label="放大时间轴">＋</button>
+        <button id="zoomOut" title="缩小时间轴" aria-label="缩小时间轴">−</button>
+        <button id="panRight" title="向现代平移" aria-label="向现代平移">→</button>
+        <button id="zoomReset">复位</button>
+      </div>
+      <span class="tip">拖动金线看年代 · 在色带上拖选区间</span>
+      <span id="legend"></span>
+    </div>
+  </footer>
+  <dialog id="panel">
+    <div class="panelTitle"><h2></h2><button id="close" aria-label="关闭"><i data-icon="close"></i></button></div>
+    <div id="panelBody"></div>
+  </dialog>
+  <dialog id="lab" aria-label="探索专题">
+    <div class="labHead"><div id="labTabs"></div><button id="labClose" aria-label="关闭专题">×</button></div>
+    <div id="labGrid">
+      <section id="stage">
+        <div id="orb" hidden><canvas tabindex="0" aria-label="专题地球，拖动旋转"></canvas><i id="probe" hidden></i></div>
+        <div id="graphic"></div><div id="caption"></div>
+      </section>
+      <section id="controls"></section>
+    </div>
+  </dialog>
+  <div id="toast" role="status" hidden></div>
+  <dialog id="pair" aria-label="双球对比">
+    <div class="pairHead"><strong>双球对比</strong><span id="pairGap"></span><button id="pairClose" aria-label="关闭对比">×</button></div>
+    <div class="pairTools"><button data-ages="200,0">盘古大陆与今天</button><button data-ages="120,60">大西洋扩张</button><button data-ages="1000,650">元古宙</button></div>
+    <div id="pairReading" role="status"></div>
+    <div class="pairCards">
+      <section>
+        <div><b></b><input type="number" min="0" max="4600" step="any" required inputmode="decimal" aria-label="甲距今百万年"> Ma</div>
+        <div class="pairWorld"><div class="pairSphere"><canvas tabindex="0" aria-label="甲地球，拖动或方向键旋转"></canvas><i hidden></i></div><button class="retryPair" hidden>重试</button></div>
+        <output></output><button class="usePair">在主图查看 ↗</button>
+      </section>
+      <section>
+        <div><b></b><input type="number" min="0" max="4600" step="any" required inputmode="decimal" aria-label="乙距今百万年"> Ma</div>
+        <div class="pairWorld"><div class="pairSphere"><canvas tabindex="0" aria-label="乙地球，拖动或方向键旋转"></canvas><i hidden></i></div><button class="retryPair" hidden>重试</button></div>
+        <output></output><button class="usePair">在主图查看 ↗</button>
+      </section>
+    </div>
+    <div class="pairTools"><button data-delta="-.15" aria-label="同步缩小">−</button><button data-delta=".15" aria-label="同步放大">＋</button><button id="pairGrid">经纬网</button><button id="pairSwap">互换</button><button id="pairShare">复制链接</button></div>
+    <input id="pairUrl" readonly hidden aria-label="对比链接">
+  </dialog>
+</body>
+</html>

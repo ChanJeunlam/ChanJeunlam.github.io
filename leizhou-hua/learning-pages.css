@@ -1,0 +1,7 @@
+/* Shared learning-page spacing and form controls; preserve each chapter illustration. */
+#body :is(#hero,.chapter){box-sizing:border-box;border-radius:18px;padding:clamp(20px,3vw,36px);margin:0 0 18px}
+#body :is(#hero h1,.chapter h2){font-family:Georgia,"Songti SC","SimSun",serif;font-size:clamp(29px,4vw,42px);line-height:1.2;color:#164b42}
+#body :is(.ybShelf,.ttsForm,.scene108.unifiedScene,.stage108.voice109){box-sizing:border-box;width:100%;max-width:none;margin:16px 0;padding:clamp(14px,2vw,24px);border:1px solid #dae2d7;border-radius:16px;background:#f0f4ed}
+#body :is(#hero,.ybShelf,.ttsForm,.scene108,.voice109) :is(input[type=search],textarea),#body input[aria-label="搜原声"]{box-sizing:border-box;max-width:100%;min-height:46px;padding:10px 14px;border:1px solid #bbcbc0;border-radius:12px;background:#fff;font:inherit}
+#body :is(input[type=search],textarea):focus-visible{outline:2px solid #206d60;outline-offset:2px}
+.ybPron{display:flex;align-items:baseline;flex-wrap:wrap;gap:.3em .65em;overflow-wrap:anywhere}.ybPron em{font-style:normal;font-weight:600;color:#195b4d}.ybPron span{color:#415b53}

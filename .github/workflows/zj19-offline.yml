@@ -1,0 +1,58 @@
+name: Build ZJ19 single-file offline page
+
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - master
+    paths:
+      - "zj-19-xiaoxue/index.html"
+      - "zj-19-xiaoxue/assets/**"
+      - "zj-19-xiaoxue/*.bin"
+      - "zj-19-xiaoxue/*.webp"
+      - "zj-19-xiaoxue/build-offline.mjs"
+      - ".github/workflows/zj19-offline.yml"
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: zj19-offline
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+      - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38 # v6
+        with:
+          node-version: 24
+      - name: Build one-file campus page
+        run: node zj-19-xiaoxue/build-offline.mjs
+      - name: Push generated page to a pull request
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -B bot/zj19-offline-page
+          git add zj-19-xiaoxue/offline.html
+          if git diff --cached --quiet; then
+            echo "Offline page is already up to date."
+            exit 0
+          fi
+          git commit -m "Build ZJ19 single-file offline page"
+          git push --force origin HEAD:refs/heads/bot/zj19-offline-page
+          pr_number=$(gh pr list --state open --head bot/zj19-offline-page --base master --json number --jq '.[0].number // empty')
+          if [ -z "$pr_number" ]; then
+            gh pr create \
+              --base master \
+              --head bot/zj19-offline-page \
+              --title "Publish ZJ19 single-file offline page" \
+              --body "This PR adds the generated self-contained campus guide. The HTML embeds the published JavaScript, CSS, GLB model and all 12 WebP images so the page does not request separate runtime assets."
+          else
+            echo "Updated existing offline page PR #$pr_number"
+          fi
