@@ -1,4 +1,4 @@
-const version = "leiyu-menu-tts-v5";
+const version = "leiyu-menu-sentence-v6";
 const startup = [
   "./",
   "./index.html",
@@ -19,8 +19,8 @@ const startup = [
   "./stage.js?v=109",
   "./lessons.js?v=137",
   "./tts/ui.js?v=5",
-  "./yubao.js?v=3",
-  "./app.js?v=tts1",
+  "./yubao.js?v=6",
+  "./app.js?v=sentence2",
 ];
 const assets = [
   ...startup,
@@ -28,11 +28,6 @@ const assets = [
   "./peninsula.webp",
   "./geology/peninsula.webp",
   "./geology/eruption-stages.jpg",
-  "./geology/volcanic-plan-section.jpg",
-  "./geology/stratigraphic-column.jpg",
-  "./geology/suixi-columnar-joints.jpg",
-  "./geology/naozhou-coast-01.jpg",
-  "./geology/naozhou-coast-02.jpg",
   "./geology/drill-age-horizons.jpg",
   "./geology/age-spectrum.jpg",
   "./geology/volcanic-field.jpg",

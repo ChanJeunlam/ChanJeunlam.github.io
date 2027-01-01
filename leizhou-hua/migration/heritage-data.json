@@ -1,5 +1,5 @@
 {
-  "version": "0.16",
+  "version": "0.17",
   "villages": [
     {
       "region": "雷州·附城·南郡",
@@ -16795,6 +16795,90 @@
       "evidence": "official_census",
       "status": "2017年普查村名及归属已核",
       "description": "界炮镇人民政府2017年8月1日填报的自然村名册中，陆和村列于周灵村委会。"
+    },
+    {
+      "region": "遂溪·界炮·坦塘",
+      "village": "龙桥村",
+      "surname": null,
+      "period": null,
+      "origin": null,
+      "ancestor": null,
+      "source": "https://www.zhanjiang.gov.cn/zjsfw/bmdh/dfz/zwgk/tzgg/content/mpost_1281986.html",
+      "record": "2017年界炮镇自然村普查",
+      "recordType": "village",
+      "evidence": "official_census",
+      "status": "2017年普查村名及归属已核",
+      "description": "2017年界炮镇普查列于坦塘村委会。"
+    },
+    {
+      "region": "遂溪·界炮·坦塘",
+      "village": "上坦塘村",
+      "surname": null,
+      "period": null,
+      "origin": null,
+      "ancestor": null,
+      "source": "https://www.zhanjiang.gov.cn/zjsfw/bmdh/dfz/zwgk/tzgg/content/mpost_1281986.html",
+      "record": "2017年界炮镇自然村普查",
+      "recordType": "village",
+      "evidence": "official_census",
+      "status": "2017年普查村名及归属已核",
+      "description": "2017年界炮镇普查列于坦塘村委会。"
+    },
+    {
+      "region": "遂溪·界炮·坦塘",
+      "village": "下坦塘村",
+      "surname": null,
+      "period": null,
+      "origin": null,
+      "ancestor": null,
+      "source": "https://www.zhanjiang.gov.cn/zjsfw/bmdh/dfz/zwgk/tzgg/content/mpost_1281986.html",
+      "record": "2017年界炮镇自然村普查",
+      "recordType": "village",
+      "evidence": "official_census",
+      "status": "2017年普查村名及归属已核",
+      "description": "2017年界炮镇普查列于坦塘村委会。"
+    },
+    {
+      "region": "遂溪·界炮·坦塘",
+      "village": "姓方村",
+      "surname": null,
+      "period": null,
+      "origin": null,
+      "ancestor": null,
+      "source": "https://www.zhanjiang.gov.cn/zjsfw/bmdh/dfz/zwgk/tzgg/content/mpost_1281986.html",
+      "record": "2017年界炮镇自然村普查",
+      "recordType": "village",
+      "evidence": "official_census",
+      "status": "2017年普查村名及归属已核",
+      "description": "2017年界炮镇普查列于坦塘村委会。"
+    },
+    {
+      "region": "遂溪·界炮·坦塘",
+      "village": "上大岭坑",
+      "surname": null,
+      "period": null,
+      "origin": null,
+      "ancestor": null,
+      "source": "https://www.zhanjiang.gov.cn/zjsfw/bmdh/dfz/zwgk/tzgg/content/mpost_1281986.html",
+      "record": "2017年界炮镇自然村普查",
+      "recordType": "village",
+      "evidence": "official_census",
+      "status": "2017年普查村名及归属已核",
+      "description": "2017年界炮镇普查列于坦塘村委会。"
+    },
+    {
+      "region": "遂溪·界炮·坦塘",
+      "village": "下大岭坑",
+      "surname": null,
+      "period": null,
+      "origin": null,
+      "ancestor": null,
+      "source": "https://www.zhanjiang.gov.cn/zjsfw/bmdh/dfz/zwgk/tzgg/content/mpost_1281986.html",
+      "record": "2017年界炮镇自然村普查",
+      "recordType": "village",
+      "evidence": "official_census",
+      "status": "2017年普查村名及归属已核",
+      "description": "2017年界炮镇普查列于坦塘村委会。"
     }
   ],
   "events": [

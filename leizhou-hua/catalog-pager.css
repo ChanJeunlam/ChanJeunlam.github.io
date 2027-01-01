@@ -1,6 +1,0 @@
-.catalogPager:not([hidden]){display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:.45rem;margin:1.25rem 0}
-.catalogPager[hidden]{display:none}
-.catalogPager .pageJump{display:inline-flex;align-items:center;gap:.4rem;margin:0;white-space:nowrap}
-.catalogPager .pageJump input{box-sizing:border-box;width:4em;min-width:0;text-align:center}
-.catalogPager button,.catalogPager .pageJump input{min-height:42px;border:1px solid #c3d2c9;border-radius:8px;padding:.35rem .65rem;background:#fff;color:#19574c;font:inherit}
-.catalogPager button:disabled{opacity:.45}

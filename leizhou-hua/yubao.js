@@ -98,12 +98,15 @@
       let rows;
       try {rows=await load();} catch {this.textContent='语保原声目录暂不可用';return;}
       if (!this.isConnected) return;
-      const found=rows.filter(r=>r.text && line.includes(r.text)).sort((a,b)=>b.text.length-a.text.length);
+      const clean=s=>s.replace(/[，。！？、,.!?\s]/gu,'');
+      const phrase=clean(line);
+      const rank={'例句':0,'词汇':1,'单字':2};
+      const found=rows.filter(r=>r.text && !/[=#]/.test(r.text) && clean(r.text) && phrase.includes(clean(r.text))).sort((a,b)=>clean(b.text).length-clean(a.text).length || rank[a.kind]-rank[b.kind]);
       const seen=new Set(), clips=[];
       for (const r of found) {
         if (seen.has(r.text)) continue;
         seen.add(r.text);
-        clips.push(clip(r,r.text===line?'整句原声':r.kind==='单字'?'句中单字':'句中词语'));
+        clips.push(clip(r,clean(r.text)===phrase && r.kind==='例句'?'整句原声':r.kind==='单字'?'句中单字':'句中词语'));
         if (clips.length===5) break;
       }
       this.replaceChildren(node('h4','语保原声对照'),...clips);
