@@ -1,0 +1,87 @@
+{
+  "scope": "公开仓库指定版本的递归文件名。已另查 IEA 归档 SolidWorks、叶片及发电机包。无法据此推断厂商文件、其他版本、其他压缩包或外部下载内容。",
+  "extensions": [
+    "dwg",
+    "dxf",
+    "slddrw",
+    "catdrawing",
+    "edrw",
+    "drw",
+    "idw",
+    "dwf",
+    "dgn",
+    "dft"
+  ],
+  "records": [
+    {
+      "repo": "NLRWindSystems/WISDEM",
+      "tree": "https://api.github.com/repos/NLRWindSystems/WISDEM/git/trees/78d438540bd30381bf8a70e83ef190ea003c9e43?recursive=1",
+      "files": 758,
+      "matches": [],
+      "pdfCount": 81
+    },
+    {
+      "repo": "IEAWindSystems/IEA-15-240-RWT",
+      "tree": "https://api.github.com/repos/IEAWindSystems/IEA-15-240-RWT/git/trees/2e4c0346ec3ac7cf027c27b815bedb07bbf45a2e?recursive=1",
+      "files": 306,
+      "matches": [],
+      "pdfCount": 27
+    },
+    {
+      "repo": "OpenFAST/r-test",
+      "tree": "https://api.github.com/repos/OpenFAST/r-test/git/trees/63be288b3a252c86fe7340459151a8f34864e17f?recursive=1",
+      "files": 3412,
+      "matches": [],
+      "pdfCount": 0
+    },
+    {
+      "repo": "OpenFAST/openfast",
+      "tree": "https://api.github.com/repos/OpenFAST/openfast/git/trees/190ed7ec464f341c7a66861480610b356e96aa9f?recursive=1",
+      "files": 1440,
+      "matches": [],
+      "pdfCount": 56
+    },
+    {
+      "repo": "sandialabs/NuMAD",
+      "tree": "https://api.github.com/repos/sandialabs/NuMAD/git/trees/dc64ea5992b4c547339d925b7cd2d7b1f88da2d8?recursive=1",
+      "files": 1242,
+      "matches": [],
+      "pdfCount": 3
+    },
+    {
+      "repo": "NLRWindSystems/DriveSE",
+      "tree": "https://api.github.com/repos/NLRWindSystems/DriveSE/git/trees/3edf703897ef55106b6f2574031322438b5ad326?recursive=1",
+      "files": 64,
+      "matches": [],
+      "pdfCount": 13
+    },
+    {
+      "repo": "NLRWindSystems/GeneratorSE",
+      "tree": "https://api.github.com/repos/NLRWindSystems/GeneratorSE/git/trees/76744f89fb402fa9a4a7c68d799db08d577619f9?recursive=1",
+      "files": 98,
+      "matches": [],
+      "pdfCount": 13
+    },
+    {
+      "repo": "NLRWindSystems/RotorSE",
+      "tree": "https://api.github.com/repos/NLRWindSystems/RotorSE/git/trees/a4f75ed79f5ca10c869ed803037b52d5e74f0927?recursive=1",
+      "files": 910,
+      "matches": [],
+      "pdfCount": 7
+    },
+    {
+      "repo": "NatLabRockies/ROSCO",
+      "tree": "https://api.github.com/repos/NatLabRockies/ROSCO/git/trees/9d6c0a763abe7a9f9d8100f85fe9e5517de143ae?recursive=1",
+      "files": 878,
+      "matches": [],
+      "pdfCount": 0
+    },
+    {
+      "repo": "IEAWindSystems/windio2cad",
+      "tree": "https://api.github.com/repos/IEAWindSystems/windio2cad/git/trees/3a11b38d2c4003c13c9907cbed42f541fa057d9d?recursive=1",
+      "files": 9,
+      "matches": [],
+      "pdfCount": 0
+    }
+  ]
+}

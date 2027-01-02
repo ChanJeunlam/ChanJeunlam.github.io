@@ -1,0 +1,110 @@
+{
+  "repo": "https://github.com/NLRWindSystems/WISDEM",
+  "commit": "78d438540bd30381bf8a70e83ef190ea003c9e43",
+  "description": "WISDEM DrivetrainSE 通用布置与载荷原图。仅作参考，非指定机组制造图。",
+  "license": {
+    "path": "LICENSE",
+    "bytes": 11310,
+    "sha256": "3fac029624560e27e757cf190dce14ad5ef4ebaa776862ed36f23cb8f663ecdb",
+    "gitBlob": "cbd5c75817180726695b1f54b21bb47d4c49078b"
+  },
+  "notice": {
+    "path": "NOTICE",
+    "bytes": 609,
+    "sha256": "8cef64c64b1a6020b195df7f7df0d43c23d0b5326b2cefeb3d1b4faa7bb44924",
+    "gitBlob": "0f9d83f94f4a359ad1b4e569004c1052794398b5"
+  },
+  "files": [
+    {
+      "title": "直驱总成外形",
+      "path": "docs/images/drivetrainse/layout_picture.pdf",
+      "bytes": 206466,
+      "sha256": "795be568867db97c778b629622a2f173825396367bf5c0416948872b55f0a717",
+      "gitBlob": "73be5d780d11cac19f59d59c68f4591e53ccdc33"
+    },
+    {
+      "title": "主轴、主轴承与固定支座",
+      "path": "docs/images/drivetrainse/layout_lss.pdf",
+      "bytes": 154955,
+      "sha256": "0bcd118fcb0ba57592ff973d303e9e9e62ec0a7885937f51645e63e427a73e37",
+      "gitBlob": "8a3633c1b5bd3e2045172dc1c3ffd5104ed96439"
+    },
+    {
+      "title": "固定支座与机座尺寸符号",
+      "path": "docs/images/drivetrainse/layout_bedplate.pdf",
+      "bytes": 127473,
+      "sha256": "d5d08248b97870b5983d2cbacd1b1371132776590d3d3c96a9d3e89a9338c3ac",
+      "gitBlob": "ed1b13152d10fe0f2f792c4219aad67cb5f7645d"
+    },
+    {
+      "title": "直驱发电机剖视",
+      "path": "docs/images/drivetrainse/layout_stator.pdf",
+      "bytes": 125797,
+      "sha256": "a09a19e20ead9284861d9c2adcbfd511cb38abfe2a9b54a3784eb0a4d9b889f5",
+      "gitBlob": "5575669a050071bfd5a4cdcf56a0e923f0dd2644"
+    },
+    {
+      "title": "直驱装配尺寸符号",
+      "path": "docs/images/drivetrainse/layout_detail.pdf",
+      "bytes": 15475,
+      "sha256": "2c05990b359e8b634d6de4efe602cdf450d474091971ccc7ffc4dcb7de32bc7f",
+      "gitBlob": "687870086e9dc0a0f66beabaa41fa807c2592dbc"
+    },
+    {
+      "title": "直驱传动路径",
+      "path": "docs/images/drivetrainse/layout_diagram.pdf",
+      "bytes": 23592,
+      "sha256": "28d6a4a9fb33e54bd67ef85f0975ed0ea436bed215f31a6ac2e70b8bda674057",
+      "gitBlob": "dc40b515cef2e7114a3a16d46d2e782bceb1fb65"
+    },
+    {
+      "title": "齿轮传动尺寸符号",
+      "path": "docs/images/drivetrainse/geared_detail.pdf",
+      "bytes": 22055,
+      "sha256": "222136cf57fc7ceafddbea80fa857ec9362f515dc0d40224d899b7c5fd515c54",
+      "gitBlob": "d77694de0d67d2296fefb97e2d541d059386fb7f"
+    },
+    {
+      "title": "齿轮传动路径",
+      "path": "docs/images/drivetrainse/geared_diagram.pdf",
+      "bytes": 17360,
+      "sha256": "75434d4933d73db59cb4df8741468c4c20711af778e1422c8e6e027fc8b7c22a",
+      "gitBlob": "b868dd469d04ae613260a7a7abb12cc2b90fbad0"
+    },
+    {
+      "title": "高速轴载荷",
+      "path": "docs/images/drivetrainse/hss_diagram.pdf",
+      "bytes": 11625,
+      "sha256": "a9c0588762ab40cc09a8574e878d4b872eab8594de05b97f5e2960ea58e6a3da",
+      "gitBlob": "561783ffb023033cecdc1a8129148cc198d87a0a"
+    },
+    {
+      "title": "低速轴载荷",
+      "path": "docs/images/drivetrainse/lss_diagram.pdf",
+      "bytes": 14431,
+      "sha256": "21ea9d15a8d853401f474a7c3be2d40245567943cce95b6553a4f929f8a3f32a",
+      "gitBlob": "c8a6a587a134e0aa108062dbccbdaee91ec59ddc"
+    },
+    {
+      "title": "机座载荷",
+      "path": "docs/images/drivetrainse/bed_diagram.pdf",
+      "bytes": 23888,
+      "sha256": "ebb994620a4fb44a13d53673cba006f7a305fe3405900b3ce72bfe2fb5a37962",
+      "gitBlob": "71474f29f26a10bb5b01585beda4a9ec16a8b603"
+    },
+    {
+      "title": "固定支座载荷",
+      "path": "docs/images/drivetrainse/nose_diagram.pdf",
+      "bytes": 14776,
+      "sha256": "2637eec7d1b93c317dd3b3f90de9b4d361b9d00b7a75a03fb8367614ab9152a3",
+      "gitBlob": "4cfa7ac5300f1b608a4e383294e47710ff793657"
+    },
+    {
+      "title": "工字梁截面",
+      "path": "docs/images/drivetrainse/Ibeam_cross.pdf",
+      "bytes": 7151,
+      "sha256": "02332a2fa073b2248502433c6c53dd77fff76cf57c5d37d940baaeaa312e71c3",
+      "gitBlob": "282d0caf906eca5d6df292719195e1aaa7b9c666"
+    }
+  ]
+}
